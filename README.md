@@ -54,7 +54,7 @@ If you like the project, please consider:
     </thead>
     <tbody>
     <tr>
-        <th colspan=4>2026-12-01 01:15:32 (UTC)</th>
+        <th colspan=4>2026-12-01 01:30:36 (UTC)</th>
     </tr>
     <tr>
             <th>Today</th>
@@ -189,7 +189,7 @@ Full request/response shapes live in the <a href="https://tweetfeed.live/openapi
 | :--- | :---: | :---: | :---: | :---: |
 | **:link: URLs** | 4 | 540 | 3146 | 43773 |
 | **:globe_with_meridians: Domains** | 4 | 307 | 2287 | 37295 |
-| **:triangular_flag_on_post: IPs** | 0 | 316 | 1359 | 8680 |
+| **:triangular_flag_on_post: IPs** | 17 | 333 | 1376 | 8697 |
 | **:1234: SHA256** | 0 | 206 | 939 | 3848 |
 | **:1234: MD5** | 0 | 32 | 188 | 2079 |
 
@@ -229,10 +229,10 @@ These are the busiest 10 of <!-- TAG_COUNT_START -->95<!-- TAG_COUNT_END --> tag
 <!-- TOP_REPORTERS_START -->
 | Number | User | IOCs |
 | :--- | :---: | :---: |
-| **#1** | [TKemmerling](https://x.com/TKemmerling) | 4 |
-| **#2** | [PhishStats](https://x.com/PhishStats) | 2 |
-| **#3** | [JAMESWT_WT](https://x.com/JAMESWT_WT) | 2 |
-| **#4** | [-](https://x.com/-) | 0 |
+| **#1** | [skocherhan](https://x.com/skocherhan) | 17 |
+| **#2** | [TKemmerling](https://x.com/TKemmerling) | 4 |
+| **#3** | [PhishStats](https://x.com/PhishStats) | 2 |
+| **#4** | [JAMESWT_WT](https://x.com/JAMESWT_WT) | 2 |
 | **#5** | [-](https://x.com/-) | 0 |
 | **#6** | [-](https://x.com/-) | 0 |
 | **#7** | [-](https://x.com/-) | 0 |
