@@ -1,7 +1,7 @@
 ; TweetFeed blocklist - Response Policy Zone (BIND/Unbound/PowerDNS Recursor)
 ; Window: 30 days
-; Entries: 2049
-; Updated: 2026-12-01T00:15:31Z
+; Entries: 2050
+; Updated: 2026-12-01T04:15:30Z
 ; Regenerated every 15 min - poll at most every 15 min
 ; Send If-None-Match (ETag) or If-Modified-Since to receive 304 Not Modified
 ; License: CC0
@@ -10,7 +10,7 @@
 ; Community-reported IOCs. Use at your own risk.
 
 $TTL 300
-@ IN SOA localhost. root.localhost. (1796084131 43200 3600 259200 300)
+@ IN SOA localhost. root.localhost. (1796098530 43200 3600 259200 300)
 @ IN NS localhost.
 
 ; == entries ==
@@ -332,6 +332,8 @@ allegro.yuwenmi.sbs CNAME .
 *.allegro.yuwenmi.sbs CNAME .
 allegrolokalnie.01097978.sbs CNAME .
 *.allegrolokalnie.01097978.sbs CNAME .
+allegrolokalnie.93lk38rezerwacja.top CNAME .
+*.allegrolokalnie.93lk38rezerwacja.top CNAME .
 allegrolokalnie.aukcja-73819465.cfd CNAME .
 *.allegrolokalnie.aukcja-73819465.cfd CNAME .
 allegrolokalnie.bbdbw.shop CNAME .
