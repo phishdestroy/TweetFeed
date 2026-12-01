@@ -54,7 +54,7 @@ If you like the project, please consider:
     </thead>
     <tbody>
     <tr>
-        <th colspan=4>2026-12-01 10:00:37 (UTC)</th>
+        <th colspan=4>2026-12-01 10:15:36 (UTC)</th>
     </tr>
     <tr>
             <th>Today</th>
@@ -187,10 +187,10 @@ Full request/response shapes live in the <a href="https://tweetfeed.live/openapi
 
 | Type | Today | Week | Month | Year |
 | :--- | :---: | :---: | :---: | :---: |
-| **:link: URLs** | 20 | 556 | 3162 | 43789 |
-| **:globe_with_meridians: Domains** | 19 | 322 | 2302 | 37310 |
-| **:triangular_flag_on_post: IPs** | 20 | 336 | 1379 | 8700 |
-| **:1234: SHA256** | 3 | 209 | 942 | 3851 |
+| **:link: URLs** | 22 | 558 | 3164 | 43791 |
+| **:globe_with_meridians: Domains** | 20 | 323 | 2303 | 37311 |
+| **:triangular_flag_on_post: IPs** | 22 | 338 | 1381 | 8702 |
+| **:1234: SHA256** | 4 | 210 | 943 | 3852 |
 | **:1234: MD5** | 6 | 38 | 194 | 2085 |
 
 </div>
@@ -204,7 +204,7 @@ Full request/response shapes live in the <a href="https://tweetfeed.live/openapi
 <!-- TAG_TABLE_START -->
 | Tag | Today | Week | Month | Year |
 | :--- | :---: | :---: | :---: | :---: |
-| **#phishing** | 30 | 401 | 2492 | 30501 |
+| **#phishing** | 33 | 404 | 2495 | 30504 |
 | **#Kimsuky** | 0 | 4 | 101 | 13404 |
 | **#DPRK** | 0 | 0 | 0 | 11687 |
 | **#malware** | 3 | 228 | 1257 | 5190 |
@@ -232,13 +232,13 @@ These are the busiest 10 of <!-- TAG_COUNT_START -->95<!-- TAG_COUNT_END --> tag
 | **#1** | [skocherhan](https://x.com/skocherhan) | 21 |
 | **#2** | [harugasumi](https://x.com/harugasumi) | 11 |
 | **#3** | [JAMESWT_WT](https://x.com/JAMESWT_WT) | 10 |
-| **#4** | [TKemmerling](https://x.com/TKemmerling) | 8 |
-| **#5** | [PhishStats](https://x.com/PhishStats) | 6 |
+| **#4** | [PhishStats](https://x.com/PhishStats) | 9 |
+| **#5** | [TKemmerling](https://x.com/TKemmerling) | 8 |
 | **#6** | [masaomi346](https://x.com/masaomi346) | 3 |
 | **#7** | [JRoosen](https://x.com/JRoosen) | 2 |
 | **#8** | [jessica_ps1](https://x.com/jessica_ps1) | 2 |
 | **#9** | [AddressIntel](https://x.com/AddressIntel) | 2 |
-| **#10** | [Fact_Finder03](https://x.com/Fact_Finder03) | 2 |
+| **#10** | [smica83](https://x.com/smica83) | 2 |
 <!-- TOP_REPORTERS_END -->
 
 </div>
