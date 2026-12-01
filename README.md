@@ -54,7 +54,7 @@ If you like the project, please consider:
     </thead>
     <tbody>
     <tr>
-        <th colspan=4>2026-12-01 11:30:35 (UTC)</th>
+        <th colspan=4>2026-12-01 11:45:37 (UTC)</th>
     </tr>
     <tr>
             <th>Today</th>
@@ -187,9 +187,9 @@ Full request/response shapes live in the <a href="https://tweetfeed.live/openapi
 
 | Type | Today | Week | Month | Year |
 | :--- | :---: | :---: | :---: | :---: |
-| **:link: URLs** | 24 | 560 | 3166 | 43793 |
-| **:globe_with_meridians: Domains** | 22 | 325 | 2305 | 37313 |
-| **:triangular_flag_on_post: IPs** | 22 | 338 | 1381 | 8702 |
+| **:link: URLs** | 39 | 575 | 3181 | 43808 |
+| **:globe_with_meridians: Domains** | 34 | 337 | 2317 | 37325 |
+| **:triangular_flag_on_post: IPs** | 25 | 341 | 1384 | 8705 |
 | **:1234: SHA256** | 4 | 210 | 943 | 3852 |
 | **:1234: MD5** | 6 | 38 | 194 | 2085 |
 
@@ -229,16 +229,16 @@ These are the busiest 10 of <!-- TAG_COUNT_START -->95<!-- TAG_COUNT_END --> tag
 <!-- TOP_REPORTERS_START -->
 | Number | User | IOCs |
 | :--- | :---: | :---: |
-| **#1** | [skocherhan](https://x.com/skocherhan) | 25 |
-| **#2** | [harugasumi](https://x.com/harugasumi) | 11 |
-| **#3** | [JAMESWT_WT](https://x.com/JAMESWT_WT) | 10 |
-| **#4** | [PhishStats](https://x.com/PhishStats) | 9 |
-| **#5** | [TKemmerling](https://x.com/TKemmerling) | 8 |
-| **#6** | [masaomi346](https://x.com/masaomi346) | 3 |
-| **#7** | [JRoosen](https://x.com/JRoosen) | 2 |
-| **#8** | [jessica_ps1](https://x.com/jessica_ps1) | 2 |
-| **#9** | [AddressIntel](https://x.com/AddressIntel) | 2 |
-| **#10** | [smica83](https://x.com/smica83) | 2 |
+| **#1** | [LandscapeThreat](https://x.com/LandscapeThreat) | 30 |
+| **#2** | [skocherhan](https://x.com/skocherhan) | 25 |
+| **#3** | [harugasumi](https://x.com/harugasumi) | 11 |
+| **#4** | [JAMESWT_WT](https://x.com/JAMESWT_WT) | 10 |
+| **#5** | [PhishStats](https://x.com/PhishStats) | 9 |
+| **#6** | [TKemmerling](https://x.com/TKemmerling) | 8 |
+| **#7** | [masaomi346](https://x.com/masaomi346) | 3 |
+| **#8** | [JRoosen](https://x.com/JRoosen) | 2 |
+| **#9** | [jessica_ps1](https://x.com/jessica_ps1) | 2 |
+| **#10** | [AddressIntel](https://x.com/AddressIntel) | 2 |
 <!-- TOP_REPORTERS_END -->
 
 </div>
