@@ -1,5 +1,5 @@
 {
-  "count": 5133,
+  "count": 5163,
   "dead_tweets": {
     "2117357108056498381": {
       "attempts": 2,
@@ -622,6 +622,20 @@
       "tweet_id": "2121257105076142465",
       "type": "sha256",
       "value": "07213fea47525bfdcd70b5355390c97761cee899929a885a55f8f060b59ffc12"
+    },
+    "0778202b7477dfd29b5d091e5b6cd4bc95c9960e5b07b1579a8ab0a9833f9b56": {
+      "confidence": 0.55,
+      "date": "2026-11-30 22:29:15",
+      "enriched_at": "2026-12-01T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware"
+      ],
+      "summary": "Fake 'WindowsUpdate.exe' sample using a trycloudflare domain flagged as FUD.",
+      "threat_type": "malware",
+      "tweet_id": "2127530425216094378",
+      "type": "sha256",
+      "value": "0778202b7477dfd29b5d091e5b6cd4bc95c9960e5b07b1579a8ab0a9833f9b56"
     },
     "07a6ff4d6df9c05201319ca04e4d52bae8fe8d5e6b226907e81431da73c0f7c9": {
       "confidence": 0.2,
@@ -8255,6 +8269,21 @@
       "type": "url",
       "value": "http://157.254.221.36"
     },
+    "157.66.27.237": {
+      "confidence": 0.6,
+      "date": "2026-11-30 23:06:40",
+      "enriched_at": "2026-12-01T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "c2",
+        "malware"
+      ],
+      "summary": "Malicious 'Invoice 842.pdf.vhdx' sample seen from Italy; the sample communicates with a C2 server over TCP port 56001.",
+      "threat_type": "c2",
+      "tweet_id": "2127539840610664531",
+      "type": "ip",
+      "value": "157.66.27.237"
+    },
     "157.90.208.40": {
       "confidence": 0.5,
       "date": "2026-11-17 16:58:29",
@@ -8452,22 +8481,6 @@
       "tweet_id": "2127391936428626214",
       "type": "sha256",
       "value": "15d6587e67c3fadc6d430078f29312fb153346df1d5bf8b6f44b001341891de8"
-    },
-    "16.171.12.83": {
-      "confidence": 0.9,
-      "date": "2026-10-31 19:04:29",
-      "enriched_at": "2026-11-01T00:40:04Z",
-      "family": "Metasploit",
-      "suggested_tags": [
-        "opendir",
-        "c2",
-        "malware"
-      ],
-      "summary": "Open directory on 16.171.12.83:8080 (AWS Stockholm) holding Metasploit Meterpreter payloads, AMSI bypasses, VBS droppers and a Discord webhook-based C2 stager.",
-      "threat_type": "c2",
-      "tweet_id": "2116607259006656760",
-      "type": "ip",
-      "value": "16.171.12.83"
     },
     "161.118.172.62": {
       "confidence": 0.85,
@@ -8821,6 +8834,36 @@
       "tweet_id": "2124382603914743944",
       "type": "ip",
       "value": "165.232.60.112"
+    },
+    "165.232.60.112:1975/chromelevator.exe": {
+      "confidence": 0.5,
+      "date": "2026-11-30 22:35:31",
+      "enriched_at": "2026-12-01T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware",
+        "opendir"
+      ],
+      "summary": "UMPDC.dll sample seen from France that downloads hbd.bin and chromelevator.exe from an open HTTP server, suggesting browser credential theft tooling.",
+      "threat_type": "malware",
+      "tweet_id": "2127532001418793006",
+      "type": "url",
+      "value": "http://165.232.60.112:1975/chromelevator.exe"
+    },
+    "165.232.60.112:1975/hbd.bin": {
+      "confidence": 0.5,
+      "date": "2026-11-30 22:35:31",
+      "enriched_at": "2026-12-01T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware",
+        "opendir"
+      ],
+      "summary": "UMPDC.dll sample seen from France that downloads hbd.bin and chromelevator.exe from an open HTTP server, suggesting browser credential theft tooling.",
+      "threat_type": "malware",
+      "tweet_id": "2127532001418793006",
+      "type": "url",
+      "value": "http://165.232.60.112:1975/hbd.bin"
     },
     "166.0.112.83": {
       "confidence": 0.5,
@@ -9269,6 +9312,22 @@
       "tweet_id": "2117951023784595909",
       "type": "ip",
       "value": "169.58.23.32"
+    },
+    "16e11cb29554f59a87dbab25e00d2ce629ec054aa2c8dd7cf6c7344a1e484c8f": {
+      "confidence": 0.7,
+      "date": "2026-11-30 22:34:20",
+      "enriched_at": "2026-12-01T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "android",
+        "phishing",
+        "malware"
+      ],
+      "summary": "Android malware impersonating Tokyo Electric Power, delivered via a phishing site.",
+      "threat_type": "phishing",
+      "tweet_id": "2127531705556967550",
+      "type": "sha256",
+      "value": "16e11cb29554f59a87dbab25e00d2ce629ec054aa2c8dd7cf6c7344a1e484c8f"
     },
     "16f8a627f45be80228a2e9878b155a3b691ed218ec7b7f85d9f367f8a3bb400f": {
       "confidence": 0.4,
@@ -11972,20 +12031,6 @@
       "tweet_id": "2125358482081849542",
       "type": "url",
       "value": "http://193.233.217.51"
-    },
-    "193.233.75.208": {
-      "confidence": 0.9,
-      "date": "2026-10-31 21:08:20",
-      "enriched_at": "2026-11-01T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Phishing site vpnaegis2[.]site hosted on 193.233.75.208 (Germany, AS209207), reported via PhishStats.",
-      "threat_type": "phishing",
-      "tweet_id": "2116638423809147107",
-      "type": "ip",
-      "value": "193.233.75.208"
     },
     "193.29.104.84": {
       "confidence": 0.75,
@@ -17423,6 +17468,48 @@
       "type": "url",
       "value": "http://31.172.87.124:8080"
     },
+    "31.25.239.6": {
+      "confidence": 0.6,
+      "date": "2026-11-30 23:01:08",
+      "enriched_at": "2026-12-01T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware"
+      ],
+      "summary": "Zip with a .url shortcut fetching guide.pdf and system.zip from a remote host; a trycloudflare domain is also used. Croatian payment-notice lure.",
+      "threat_type": "malware",
+      "tweet_id": "2127538446843679044",
+      "type": "ip",
+      "value": "31.25.239.6"
+    },
+    "31.25.239.6:6065/share/guide.pdf": {
+      "confidence": 0.6,
+      "date": "2026-11-30 23:01:08",
+      "enriched_at": "2026-12-01T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware"
+      ],
+      "summary": "Zip with a .url shortcut fetching guide.pdf and system.zip from a remote host; a trycloudflare domain is also used. Croatian payment-notice lure.",
+      "threat_type": "malware",
+      "tweet_id": "2127538446843679044",
+      "type": "url",
+      "value": "http://31.25.239.6:6065/share/guide.pdf"
+    },
+    "31.25.239.6:6065/share/system.zip": {
+      "confidence": 0.6,
+      "date": "2026-11-30 23:01:08",
+      "enriched_at": "2026-12-01T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware"
+      ],
+      "summary": "Zip with a .url shortcut fetching guide.pdf and system.zip from a remote host; a trycloudflare domain is also used. Croatian payment-notice lure.",
+      "threat_type": "malware",
+      "tweet_id": "2127538446843679044",
+      "type": "url",
+      "value": "http://31.25.239.6:6065/share/system.zip"
+    },
     "31.31.30.79": {
       "confidence": 0.9,
       "date": "2026-11-19 22:45:20",
@@ -21459,6 +21546,20 @@
       "type": "sha256",
       "value": "45d3835079574c1d3bc1366fcbee2cfae2c4cf5470a3d20bbcd696526d8b38c4"
     },
+    "45ee8377736eddffbeaffc419c356253dee33a58c37ae931c521df5316746c8d": {
+      "confidence": 0.3,
+      "date": "2026-11-30 19:34:55",
+      "enriched_at": "2026-12-01T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware"
+      ],
+      "summary": "Related ELF sample containing a README_FOR_ANALYSTS.txt note, uploaded to MalwareBazaar.",
+      "threat_type": "malware",
+      "tweet_id": "2127486551034646887",
+      "type": "sha256",
+      "value": "45ee8377736eddffbeaffc419c356253dee33a58c37ae931c521df5316746c8d"
+    },
     "46.151.182.203": {
       "confidence": 0.6,
       "date": "2026-11-19 10:16:11",
@@ -22776,6 +22877,20 @@
       "tweet_id": "2117742491029917723",
       "type": "ip",
       "value": "47.99.48.84"
+    },
+    "4718d7903ba81688f33f79a8939342447d0ca754d4edc9d6c3e1d7b1e572340c": {
+      "confidence": 0.45,
+      "date": "2026-11-30 22:32:28",
+      "enriched_at": "2026-12-01T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware"
+      ],
+      "summary": "Executable masquerading as a document ('Logistics List. docx.exe'), a double-extension malware lure.",
+      "threat_type": "malware",
+      "tweet_id": "2127531234926510339",
+      "type": "sha256",
+      "value": "4718d7903ba81688f33f79a8939342447d0ca754d4edc9d6c3e1d7b1e572340c"
     },
     "47466e256b277072371218884dc105ec945d4c2b4fcb7681404e80fae67790c6": {
       "confidence": 0.9,
@@ -26637,6 +26752,20 @@
       "type": "sha256",
       "value": "6b48f46bfc3d8a5e6e1f581e85f6b6bae6d4231acd50c5c9e0c653c8e6e13ead"
     },
+    "6b6eaa9a1d408ef34dfbad01ec8db734cfc653e9a2b2b978ada929f69665b360": {
+      "confidence": 0.4,
+      "date": "2026-11-30 19:55:01",
+      "enriched_at": "2026-12-01T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware"
+      ],
+      "summary": "'WindowsSystemService.exe' sample seen from Turkey; no further context, likely malware masquerading as a Windows component.",
+      "threat_type": "malware",
+      "tweet_id": "2127491611223347276",
+      "type": "sha256",
+      "value": "6b6eaa9a1d408ef34dfbad01ec8db734cfc653e9a2b2b978ada929f69665b360"
+    },
     "6b7f7295d046602235cb0dba38197cd6": {
       "confidence": 0.6,
       "date": "2026-11-20 08:03:36",
@@ -27148,6 +27277,20 @@
       "tweet_id": "2117956883139252716",
       "type": "sha256",
       "value": "717ce10ab324d01bc51602cf360ce03854ec607a360548bb764b623293a4de45"
+    },
+    "71ae3e65d13defec5a0a9a814a96de882e7259fd1464e036c51b47c85507a9a8": {
+      "confidence": 0.6,
+      "date": "2026-11-30 23:01:08",
+      "enriched_at": "2026-12-01T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware"
+      ],
+      "summary": "Zip with a .url shortcut fetching guide.pdf and system.zip from a remote host; a trycloudflare domain is also used. Croatian payment-notice lure.",
+      "threat_type": "malware",
+      "tweet_id": "2127538446843679044",
+      "type": "sha256",
+      "value": "71ae3e65d13defec5a0a9a814a96de882e7259fd1464e036c51b47c85507a9a8"
     },
     "72.167.226.9": {
       "confidence": 0.5,
@@ -31049,6 +31192,21 @@
       "type": "url",
       "value": "http://9.247.136.91"
     },
+    "907eaa7dec6fed43bd6ab21fdada943431fbe3464e39ccd4261c534216201bc7": {
+      "confidence": 0.6,
+      "date": "2026-11-30 23:06:40",
+      "enriched_at": "2026-12-01T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "c2",
+        "malware"
+      ],
+      "summary": "Malicious 'Invoice 842.pdf.vhdx' sample seen from Italy; the sample communicates with a C2 server over TCP port 56001.",
+      "threat_type": "c2",
+      "tweet_id": "2127539840610664531",
+      "type": "sha256",
+      "value": "907eaa7dec6fed43bd6ab21fdada943431fbe3464e39ccd4261c534216201bc7"
+    },
     "9081f967486635a71fc9ab2418baa3b56ad21ee8bb0576e363ef89b9e23ae723": {
       "confidence": 0.55,
       "date": "2026-11-10 14:31:22",
@@ -31508,6 +31666,20 @@
       "tweet_id": "2126016209170878825",
       "type": "sha256",
       "value": "935ea9f9f05a086362bec818be1b8a98d635fb864f8baf9820c2c5597e0fa03c"
+    },
+    "93f9fe69ebf031a67061fc38b09450e34c14fcf6a284aa9a7bbe3e1248ac7e3a": {
+      "confidence": 0.6,
+      "date": "2026-11-30 22:44:43",
+      "enriched_at": "2026-12-01T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware"
+      ],
+      "summary": "Malicious batch file posing as an oral health file and radiograph, downloading a further .bat payload from GitHub via a tinyurl redirect.",
+      "threat_type": "malware",
+      "tweet_id": "2127534318683664737",
+      "type": "sha256",
+      "value": "93f9fe69ebf031a67061fc38b09450e34c14fcf6a284aa9a7bbe3e1248ac7e3a"
     },
     "94.103.2.76": {
       "confidence": 0.5,
@@ -32764,6 +32936,22 @@
       "tweet_id": "2117513261260153072",
       "type": "sha256",
       "value": "a1bd1a3af026c176afe52c941622858227214d0aa5234b2d791a1631ea20ea0c"
+    },
+    "a1e2f0a88c348d7c2830c6867fd9d52ceeef792878ad78b6e7ce1d5ceb3a0ff7": {
+      "confidence": 0.7,
+      "date": "2026-11-30 22:39:28",
+      "enriched_at": "2026-12-01T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "android",
+        "phishing",
+        "malware"
+      ],
+      "summary": "Android malware impersonating a driver's license information center, delivered via a phishing site.",
+      "threat_type": "phishing",
+      "tweet_id": "2127532994261033286",
+      "type": "sha256",
+      "value": "a1e2f0a88c348d7c2830c6867fd9d52ceeef792878ad78b6e7ce1d5ceb3a0ff7"
     },
     "a1ec177a3a82fde9e66bacbe001a07456d20c4412061933d1c54f29dd68285de": {
       "confidence": 0.6,
@@ -34548,6 +34736,20 @@
       "type": "url",
       "value": "http://allegrolokalnie.aukcja-73819465.cfd/logowanie/37908"
     },
+    "allegrolokalnie.bbdbw.shop": {
+      "confidence": 0.85,
+      "date": "2026-11-30 20:01:36",
+      "enriched_at": "2026-12-01T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Phishing site impersonating Allegro Lokalnie (Polish marketplace), behind Cloudflare.",
+      "threat_type": "phishing",
+      "tweet_id": "2127493266191086042",
+      "type": "domain",
+      "value": "allegrolokalnie.bbdbw.shop"
+    },
     "allegrolokalnie.oferta-4902.sbs": {
       "confidence": 0.85,
       "date": "2026-11-30 04:56:19",
@@ -34561,6 +34763,20 @@
       "tweet_id": "2127265443417395673",
       "type": "domain",
       "value": "allegrolokalnie.oferta-4902.sbs"
+    },
+    "allegrolokalnie.oplackoszyk.sbs": {
+      "confidence": 0.85,
+      "date": "2026-11-30 22:01:26",
+      "enriched_at": "2026-12-01T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Phishing site impersonating Allegro Lokalnie (Polish marketplace), behind Cloudflare.",
+      "threat_type": "phishing",
+      "tweet_id": "2127523423002013808",
+      "type": "domain",
+      "value": "allegrolokalnie.oplackoszyk.sbs"
     },
     "allegrolokalnie.pk-transport83746.top": {
       "confidence": 0.9,
@@ -38925,6 +39141,20 @@
       "type": "sha256",
       "value": "b1022d3e58a0318b52feb8aa8048376113ca7596830cb0da750c08f2c8ece583"
     },
+    "b1037a32a3d8d4bcf0ee350e284740c0b28d3d9e1bda33d50ba3bafd0a888fed": {
+      "confidence": 0.5,
+      "date": "2026-11-30 21:47:31",
+      "enriched_at": "2026-12-01T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware"
+      ],
+      "summary": "Related sample downloaded from an installer URL on node.elloryai.com, associated with a suspicious elloryai.com domain.",
+      "threat_type": "malware",
+      "tweet_id": "2127519924046438898",
+      "type": "sha256",
+      "value": "b1037a32a3d8d4bcf0ee350e284740c0b28d3d9e1bda33d50ba3bafd0a888fed"
+    },
     "b1073f7b9a8d5001047a84f0c3fbdabea4ac3ba58b7d4f82f847c27ff85b8e7a": {
       "confidence": 0.8,
       "date": "2026-11-24 12:52:43",
@@ -41072,6 +41302,20 @@
       "type": "url",
       "value": "http://boost.tanmath.shop/emart/res/bb.php"
     },
+    "borasurucukursu.com": {
+      "confidence": 0.85,
+      "date": "2026-12-01 00:05:16",
+      "enriched_at": "2026-12-01T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Phishing site at borasurucukursu.com, hosted behind Cloudflare, reported by PhishStats.",
+      "threat_type": "phishing",
+      "tweet_id": "2127554586701627460",
+      "type": "domain",
+      "value": "borasurucukursu.com"
+    },
     "bossbeycity.click": {
       "confidence": 0.45,
       "date": "2026-11-12 12:43:59",
@@ -42105,21 +42349,6 @@
       "type": "sha256",
       "value": "c857a95736794b28ffda64f24f824b81ace9bb6b17ef310155fbeae04127b10d"
     },
-    "c90dbfb630d06f03fbd6ac066a1c9d20f65b42c323beb182631aee9bc13f1fd9": {
-      "confidence": 0.8,
-      "date": "2026-10-31 19:45:04",
-      "enriched_at": "2026-11-01T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "malware",
-        "trojan"
-      ],
-      "summary": "Fake Microsoft Teams meeting page spoofing the Microsoft Store auto-downloads Teams_Installer.exe, urges user to run it, and tracks visitors via Telegram notifications.",
-      "threat_type": "malware",
-      "tweet_id": "2116617471994261848",
-      "type": "sha256",
-      "value": "c90dbfb630d06f03fbd6ac066a1c9d20f65b42c323beb182631aee9bc13f1fd9"
-    },
     "c9ffa2bf788a4ad683d521333658d719d932b7ffa9f00667adc2daff6388d360": {
       "confidence": 0.6,
       "date": "2026-11-30 13:18:57",
@@ -42208,6 +42437,20 @@
       "tweet_id": "2122041545482256608",
       "type": "md5",
       "value": "ca9656e50f0e5d1c592eace09435872c"
+    },
+    "cabinet-substitute-moves-ringtones.trycloudflare.com": {
+      "confidence": 0.6,
+      "date": "2026-11-30 22:41:35",
+      "enriched_at": "2026-12-01T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware"
+      ],
+      "summary": "Fake 'GTA 6 FPS 60 +.exe' game-booster lure seen from Thailand, using a trycloudflare domain.",
+      "threat_type": "malware",
+      "tweet_id": "2127533529709871577",
+      "type": "domain",
+      "value": "cabinet-substitute-moves-ringtones.trycloudflare.com"
     },
     "cache-provider.com": {
       "confidence": 0.85,
@@ -48380,6 +48623,20 @@
       "type": "sha256",
       "value": "e3b3599d9efcaea3fd2c4835c31144b883b4858a9d17d8c1b3bd9a65e31181c5"
     },
+    "e42c2231b45f33a2fdd079f2d9286fccd0b14babbbaa6305f18b9580001f58d9": {
+      "confidence": 0.4,
+      "date": "2026-11-30 18:53:21",
+      "enriched_at": "2026-12-01T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware"
+      ],
+      "summary": "'WindowsSecurity.exe' sample seen from Turkey; no further context, likely malware masquerading as a Windows component.",
+      "threat_type": "malware",
+      "tweet_id": "2127476091065352693",
+      "type": "sha256",
+      "value": "e42c2231b45f33a2fdd079f2d9286fccd0b14babbbaa6305f18b9580001f58d9"
+    },
     "e459fb3e03f73c6fbcdad01dbe40679c32e9c82afd3d295b4f24a821ae672c8f": {
       "confidence": 0.7,
       "date": "2026-11-26 00:23:37",
@@ -50064,6 +50321,18 @@
       "type": "domain",
       "value": "elitewealthdaily.com"
     },
+    "elloryai.com": {
+      "confidence": 0.3,
+      "date": "2026-11-30 21:41:28",
+      "enriched_at": "2026-12-01T00:40:04Z",
+      "family": null,
+      "suggested_tags": [],
+      "summary": "Suspicious domain elloryai.com flagged by a researcher, with no further context.",
+      "threat_type": "other",
+      "tweet_id": "2127518401455394886",
+      "type": "domain",
+      "value": "elloryai.com"
+    },
     "eltapackage.firebaseapp.com": {
       "confidence": 0.75,
       "date": "2026-11-11 13:31:17",
@@ -50745,6 +51014,21 @@
       "type": "sha256",
       "value": "f26c05cff852f4e021e9c30b3b3bef60bdbcb6fee48401a8761c1519793f85c2"
     },
+    "f2cb9ab92097b4b2a49e41cd2829fc0c9ce2754027768ff4c7169932ed3e2ff4": {
+      "confidence": 0.5,
+      "date": "2026-11-30 22:35:31",
+      "enriched_at": "2026-12-01T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware",
+        "opendir"
+      ],
+      "summary": "UMPDC.dll sample seen from France that downloads hbd.bin and chromelevator.exe from an open HTTP server, suggesting browser credential theft tooling.",
+      "threat_type": "malware",
+      "tweet_id": "2127532001418793006",
+      "type": "sha256",
+      "value": "f2cb9ab92097b4b2a49e41cd2829fc0c9ce2754027768ff4c7169932ed3e2ff4"
+    },
     "f2cd5737a3fc13065fb4cd644b7189e8": {
       "confidence": 0.7,
       "date": "2026-11-17 10:56:22",
@@ -50941,6 +51225,20 @@
       "tweet_id": "2127240139017748607",
       "type": "sha256",
       "value": "f603db5a10c3d477355b0949c68ca2c8cfc9fbeae8bd2fc334759bd43d810b6c"
+    },
+    "f668ba1e6f3bcb60f98e70609e2ee3d98623ef0b4c605b6a1c0e400826502010": {
+      "confidence": 0.6,
+      "date": "2026-11-30 22:41:35",
+      "enriched_at": "2026-12-01T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware"
+      ],
+      "summary": "Fake 'GTA 6 FPS 60 +.exe' game-booster lure seen from Thailand, using a trycloudflare domain.",
+      "threat_type": "malware",
+      "tweet_id": "2127533529709871577",
+      "type": "sha256",
+      "value": "f668ba1e6f3bcb60f98e70609e2ee3d98623ef0b4c605b6a1c0e400826502010"
     },
     "f6ed37559bca28eff3379e4a87c36383e0b0913c058bf124a8b20d5ea975706d": {
       "confidence": 0.85,
@@ -51749,6 +52047,34 @@
       "tweet_id": "2122957259399479744",
       "type": "sha256",
       "value": "fd17b84f0abdbcb6c734727a3fb9346d8dd2a2b5c87b088bef5b7e7e163adc98"
+    },
+    "fd38bed9cc33b94052ef15bf4501f81d7012caf2ae7b5d19999101d2302b99b9": {
+      "confidence": 0.6,
+      "date": "2026-11-30 23:01:08",
+      "enriched_at": "2026-12-01T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware"
+      ],
+      "summary": "Zip with a .url shortcut fetching guide.pdf and system.zip from a remote host; a trycloudflare domain is also used. Croatian payment-notice lure.",
+      "threat_type": "malware",
+      "tweet_id": "2127538446843679044",
+      "type": "sha256",
+      "value": "fd38bed9cc33b94052ef15bf4501f81d7012caf2ae7b5d19999101d2302b99b9"
+    },
+    "fd73c06576785e0ce9aeaee6a9c90e61949c629b934d0792a3f3c6d37f087858": {
+      "confidence": 0.5,
+      "date": "2026-11-30 18:51:04",
+      "enriched_at": "2026-12-01T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware"
+      ],
+      "summary": "Zip posing as a travel itinerary that retrieves a text payload from a GitHub raw URL.",
+      "threat_type": "malware",
+      "tweet_id": "2127475518941352006",
+      "type": "sha256",
+      "value": "fd73c06576785e0ce9aeaee6a9c90e61949c629b934d0792a3f3c6d37f087858"
     },
     "fdeae021f4ad8083646db6cdda8e302f6e02728424ffc505a94848442cfd090a": {
       "confidence": 0.85,
@@ -53571,6 +53897,20 @@
       "type": "url",
       "value": "http://github.com/Thaeudt-11"
     },
+    "github.com/thaeudt-11/t/raw/main/udt.bat": {
+      "confidence": 0.6,
+      "date": "2026-11-30 22:44:43",
+      "enriched_at": "2026-12-01T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware"
+      ],
+      "summary": "Malicious batch file posing as an oral health file and radiograph, downloading a further .bat payload from GitHub via a tinyurl redirect.",
+      "threat_type": "malware",
+      "tweet_id": "2127534318683664737",
+      "type": "url",
+      "value": "https://github.com/Thaeudt-11/t/raw/main/udt.bat"
+    },
     "github.com/tommymusserlandscaping-sudo/tools-repo/releases/download/fh1793721373/screenconnect.clientsetup.msi": {
       "confidence": 0.85,
       "date": "2026-11-11 10:21:49",
@@ -53648,6 +53988,20 @@
       "tweet_id": "2122451359257481646",
       "type": "domain",
       "value": "github.pw"
+    },
+    "githublabs.com": {
+      "confidence": 0.5,
+      "date": "2026-11-30 20:02:58",
+      "enriched_at": "2026-12-01T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Domain githublabs.com impersonating GitHub, registered over six months ago and undetected on VirusTotal.",
+      "threat_type": "phishing",
+      "tweet_id": "2127493610358681875",
+      "type": "domain",
+      "value": "githublabs.com"
     },
     "gitlab.com/up-indexings/tasks/-/raw/main/config.json": {
       "confidence": 0.88,
@@ -54450,36 +54804,6 @@
       "type": "url",
       "value": "https://gwebportal.duckdns.org/g-pages/signin.html"
     },
-    "gwkinvestmicrosoftteams.com": {
-      "confidence": 0.8,
-      "date": "2026-10-31 19:45:04",
-      "enriched_at": "2026-11-01T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "malware",
-        "trojan"
-      ],
-      "summary": "Fake Microsoft Teams meeting page spoofing the Microsoft Store auto-downloads Teams_Installer.exe, urges user to run it, and tracks visitors via Telegram notifications.",
-      "threat_type": "malware",
-      "tweet_id": "2116617471994261848",
-      "type": "domain",
-      "value": "gwkinvestmicrosoftteams.com"
-    },
-    "gwkinvestmicrosoftteams.com/teams_installer.exe": {
-      "confidence": 0.8,
-      "date": "2026-10-31 19:45:04",
-      "enriched_at": "2026-11-01T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "malware",
-        "trojan"
-      ],
-      "summary": "Fake Microsoft Teams meeting page spoofing the Microsoft Store auto-downloads Teams_Installer.exe, urges user to run it, and tracks visitors via Telegram notifications.",
-      "threat_type": "malware",
-      "tweet_id": "2116617471994261848",
-      "type": "url",
-      "value": "https://gwkinvestmicrosoftteams.com/Teams_Installer.exe"
-    },
     "gylanthorvex.org": {
       "confidence": 0.85,
       "date": "2026-11-30 09:52:16",
@@ -54496,6 +54820,20 @@
       "tweet_id": "2127339924341055829",
       "type": "domain",
       "value": "gylanthorvex.org"
+    },
+    "h6eosgn6e2lcqwczsp4ktgww3uhmaqyylk75exsnhityjn6pcbd57sqd.onion": {
+      "confidence": 0.85,
+      "date": "2026-11-30 23:42:07",
+      "enriched_at": "2026-12-01T00:40:04Z",
+      "family": "Takahashi",
+      "suggested_tags": [
+        "ransomware"
+      ],
+      "summary": "Onion leak site for a newly added ransomware group named Takahashi.",
+      "threat_type": "ransomware",
+      "tweet_id": "2127548761534574854",
+      "type": "domain",
+      "value": "h6eosgn6e2lcqwczsp4ktgww3uhmaqyylk75exsnhityjn6pcbd57sqd.onion"
     },
     "halonatalents.com": {
       "confidence": 0.7,
@@ -54588,20 +54926,6 @@
       "tweet_id": "2118450511234150864",
       "type": "domain",
       "value": "happydiwali.tech"
-    },
-    "harborstonegroup.shop": {
-      "confidence": 0.7,
-      "date": "2026-10-31 22:02:14",
-      "enriched_at": "2026-11-30T06:40:06Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Phishing alert: a MEDVi weight-loss offer lure links to harborstonegroup.shop, a host flagged by threat intelligence providers.",
-      "threat_type": "phishing",
-      "tweet_id": "2116651991707623521",
-      "type": "domain",
-      "value": "harborstonegroup.shop"
     },
     "hardener33.opik.net": {
       "confidence": 0.4,
@@ -54768,18 +55092,6 @@
       "tweet_id": "2117779362707886178",
       "type": "domain",
       "value": "heightsviha-jp.com"
-    },
-    "heleket.com": {
-      "confidence": 0.4,
-      "date": "2026-10-31 20:57:32",
-      "enriched_at": "2026-11-01T00:40:04Z",
-      "family": null,
-      "suggested_tags": [],
-      "summary": "Report that bulletproof hosting providers use heleket.com, linked to post-CrazyRDP takedown bulletproof RDP infrastructure migration.",
-      "threat_type": "other",
-      "tweet_id": "2116635707431342544",
-      "type": "domain",
-      "value": "heleket.com"
     },
     "help-aws-login.zhcflow.com": {
       "confidence": 0.55,
@@ -57778,6 +58090,20 @@
       "tweet_id": "2122226137741046161",
       "type": "url",
       "value": "https://koreflow.cfd/drgsdfbdr/"
+    },
+    "kotikkkgwkvwbvsy7ipjn5jvpo4ir7cvqc5w4aiemmjl5hugx5rb5fid.onion": {
+      "confidence": 0.85,
+      "date": "2026-12-01 00:09:04",
+      "enriched_at": "2026-12-01T00:40:04Z",
+      "family": "Kotik",
+      "suggested_tags": [
+        "ransomware"
+      ],
+      "summary": "Dark web leak site (onion) announced for a new ransomware group named Kotik.",
+      "threat_type": "ransomware",
+      "tweet_id": "2127555544252621241",
+      "type": "domain",
+      "value": "kotikkkgwkvwbvsy7ipjn5jvpo4ir7cvqc5w4aiemmjl5hugx5rb5fid.onion"
     },
     "ksxcbz.com": {
       "confidence": 0.8,
@@ -61939,6 +62265,34 @@
       "type": "domain",
       "value": "nnmo57xxqhah6i2tydttlvjg7azar6ifek3odif2j5672mvhfq7ojnid.onion"
     },
+    "node.elloryai.com": {
+      "confidence": 0.5,
+      "date": "2026-11-30 21:47:31",
+      "enriched_at": "2026-12-01T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware"
+      ],
+      "summary": "Related sample downloaded from an installer URL on node.elloryai.com, associated with a suspicious elloryai.com domain.",
+      "threat_type": "malware",
+      "tweet_id": "2127519924046438898",
+      "type": "domain",
+      "value": "node.elloryai.com"
+    },
+    "node.elloryai.com/api/v1/installer/4a4bb5fa-fb3f-48d5-9049-5b051afd6f3a/8cdbf9ac69a691617e18/download": {
+      "confidence": 0.5,
+      "date": "2026-11-30 21:47:31",
+      "enriched_at": "2026-12-01T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware"
+      ],
+      "summary": "Related sample downloaded from an installer URL on node.elloryai.com, associated with a suspicious elloryai.com domain.",
+      "threat_type": "malware",
+      "tweet_id": "2127519924046438898",
+      "type": "url",
+      "value": "https://node.elloryai.com/api/v1/installer/4a4bb5fa-fb3f-48d5-9049-5b051afd6f3a/8cdbf9ac69a691617e18/download"
+    },
     "nodvian.us": {
       "confidence": 0.8,
       "date": "2026-11-17 21:06:27",
@@ -62629,6 +62983,22 @@
       "tweet_id": "2125507572559982835",
       "type": "domain",
       "value": "ollama-ko.com"
+    },
+    "onepagerviewu.com": {
+      "confidence": 0.7,
+      "date": "2026-11-30 22:34:20",
+      "enriched_at": "2026-12-01T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "android",
+        "phishing",
+        "malware"
+      ],
+      "summary": "Android malware impersonating Tokyo Electric Power, delivered via a phishing site.",
+      "threat_type": "phishing",
+      "tweet_id": "2127531705556967550",
+      "type": "domain",
+      "value": "onepagerviewu.com"
     },
     "onetime.sectornm.net": {
       "confidence": 0.85,
@@ -65788,6 +66158,34 @@
       "tweet_id": "2122706827746124195",
       "type": "domain",
       "value": "ratedbronzecrafts.com"
+    },
+    "raw-link-brothers-returned.trycloudflare.com": {
+      "confidence": 0.55,
+      "date": "2026-11-30 22:29:15",
+      "enriched_at": "2026-12-01T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware"
+      ],
+      "summary": "Fake 'WindowsUpdate.exe' sample using a trycloudflare domain flagged as FUD.",
+      "threat_type": "malware",
+      "tweet_id": "2127530425216094378",
+      "type": "domain",
+      "value": "raw-link-brothers-returned.trycloudflare.com"
+    },
+    "raw.githubusercontent.com/slynet999-coder/yambo/main/t.txt": {
+      "confidence": 0.5,
+      "date": "2026-11-30 18:51:04",
+      "enriched_at": "2026-12-01T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware"
+      ],
+      "summary": "Zip posing as a travel itinerary that retrieves a text payload from a GitHub raw URL.",
+      "threat_type": "malware",
+      "tweet_id": "2127475518941352006",
+      "type": "url",
+      "value": "https://raw.githubusercontent.com/slynet999-coder/Yambo/main/t.txt"
     },
     "rawchocolate-jp.com": {
       "confidence": 0.8,
@@ -71060,6 +71458,20 @@
       "type": "url",
       "value": "https://tinyurl.com/mt191126"
     },
+    "tinyurl.com/t3-tt1123": {
+      "confidence": 0.6,
+      "date": "2026-11-30 22:44:43",
+      "enriched_at": "2026-12-01T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware"
+      ],
+      "summary": "Malicious batch file posing as an oral health file and radiograph, downloading a further .bat payload from GitHub via a tinyurl redirect.",
+      "threat_type": "malware",
+      "tweet_id": "2127534318683664737",
+      "type": "url",
+      "value": "https://tinyurl.com/t3-tt1123"
+    },
     "tlschssl22read.cc": {
       "confidence": 0.7,
       "date": "2026-11-22 02:20:50",
@@ -71309,6 +71721,20 @@
       "tweet_id": "2118078249809162597",
       "type": "url",
       "value": "http://trastwallet.cam/wallet-integration.js"
+    },
+    "treasurer-dietary-designed-conversation.trycloudflare.com": {
+      "confidence": 0.6,
+      "date": "2026-11-30 23:01:08",
+      "enriched_at": "2026-12-01T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware"
+      ],
+      "summary": "Zip with a .url shortcut fetching guide.pdf and system.zip from a remote host; a trycloudflare domain is also used. Croatian payment-notice lure.",
+      "threat_type": "malware",
+      "tweet_id": "2127538446843679044",
+      "type": "domain",
+      "value": "treasurer-dietary-designed-conversation.trycloudflare.com"
     },
     "treasury-database-innovation-ferry.trycloudflare.com": {
       "confidence": 0.45,
@@ -75854,6 +76280,6 @@
       "value": "\u8acb\u6c42\u66f8\u660e\u7d30\u66f8.pdf.zip"
     }
   },
-  "generated_at": "2026-11-30T18:40:05Z",
+  "generated_at": "2026-12-01T00:40:04Z",
   "window_days": 30
 }
