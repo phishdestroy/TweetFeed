@@ -54,7 +54,7 @@ If you like the project, please consider:
     </thead>
     <tbody>
     <tr>
-        <th colspan=4>2026-12-01 06:15:35 (UTC)</th>
+        <th colspan=4>2026-12-01 06:30:35 (UTC)</th>
     </tr>
     <tr>
             <th>Today</th>
@@ -187,11 +187,11 @@ Full request/response shapes live in the <a href="https://tweetfeed.live/openapi
 
 | Type | Today | Week | Month | Year |
 | :--- | :---: | :---: | :---: | :---: |
-| **:link: URLs** | 16 | 552 | 3158 | 43785 |
+| **:link: URLs** | 17 | 553 | 3159 | 43786 |
 | **:globe_with_meridians: Domains** | 16 | 319 | 2299 | 37307 |
-| **:triangular_flag_on_post: IPs** | 17 | 333 | 1376 | 8697 |
+| **:triangular_flag_on_post: IPs** | 18 | 334 | 1377 | 8698 |
 | **:1234: SHA256** | 2 | 208 | 941 | 3850 |
-| **:1234: MD5** | 0 | 32 | 188 | 2079 |
+| **:1234: MD5** | 6 | 38 | 194 | 2085 |
 
 </div>
 
@@ -231,10 +231,10 @@ These are the busiest 10 of <!-- TAG_COUNT_START -->95<!-- TAG_COUNT_END --> tag
 | :--- | :---: | :---: |
 | **#1** | [skocherhan](https://x.com/skocherhan) | 17 |
 | **#2** | [harugasumi](https://x.com/harugasumi) | 11 |
-| **#3** | [TKemmerling](https://x.com/TKemmerling) | 8 |
-| **#4** | [PhishStats](https://x.com/PhishStats) | 6 |
-| **#5** | [masaomi346](https://x.com/masaomi346) | 3 |
-| **#6** | [JAMESWT_WT](https://x.com/JAMESWT_WT) | 2 |
+| **#3** | [JAMESWT_WT](https://x.com/JAMESWT_WT) | 10 |
+| **#4** | [TKemmerling](https://x.com/TKemmerling) | 8 |
+| **#5** | [PhishStats](https://x.com/PhishStats) | 6 |
+| **#6** | [masaomi346](https://x.com/masaomi346) | 3 |
 | **#7** | [JRoosen](https://x.com/JRoosen) | 2 |
 | **#8** | [AddressIntel](https://x.com/AddressIntel) | 2 |
 | **#9** | [-](https://x.com/-) | 0 |
