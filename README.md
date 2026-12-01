@@ -54,7 +54,7 @@ If you like the project, please consider:
     </thead>
     <tbody>
     <tr>
-        <th colspan=4>2026-11-16 15:30:27 (UTC)</th>
+        <th colspan=4>2026-12-01 15:45:33 (UTC)</th>
     </tr>
     <tr>
             <th>Today</th>
@@ -150,12 +150,12 @@ If you like the project, please consider:
         <tr>
             <td><b>REST API</b></td>
             <td><a href="https://api.tweetfeed.live/v1">api.tweetfeed.live</a></td>
-            <td>JSON, no auth, CORS enabled. <code>/v1/{today,week,month,year}[/filter][/filter]</code> where a filter is an IOC type, a tag, or an <code>@handle</code>. Order does not matter: <code>/v1/today/url/phishing</code> and <code>/v1/today/phishing/url</code> are the same query.</td>
+            <td>JSON, no auth, CORS enabled. <code>/v1/{today,week,month}[/filter][/filter]</code> where a filter is an IOC type, a tag, or an <code>@handle</code>. Order does not matter: <code>/v1/today/url/phishing</code> and <code>/v1/today/phishing/url</code> are the same query. <code>/v1/year</code> takes no filters: it redirects to the full, unfiltered <code>year.csv</code>.</td>
         </tr>
         <tr>
             <td><b>Incremental sync</b></td>
             <td><code>/v1/since/&lt;ISO8601&gt;</code></td>
-            <td>Only what landed after a timestamp, same filter syntax. Poll this instead of re-downloading <code>year.csv</code>. Returns <code>410</code> past the 365-day horizon.</td>
+            <td>Rows whose tweet <code>date</code> is after a timestamp, same filter syntax, last 30 days. Poll this instead of re-downloading <code>year.csv</code>. Rows can arrive late, so start each pull 48 hours before the last <code>X-Result-Window-End</code> and remove duplicates (<a href="https://tweetfeed.live/api/#late-rows">details</a>). Returns <code>410</code> past the 365-day horizon.</td>
         </tr>
         <tr>
             <td><b>Single-IOC lookup</b></td>
@@ -170,7 +170,7 @@ If you like the project, please consider:
         <tr>
             <td><b>MCP server</b></td>
             <td><a href="https://mcp.tweetfeed.live">mcp.tweetfeed.live</a></td>
-            <td>JSON-RPC 2.0 endpoint exposing 13 tools (<code>query_iocs</code>, <code>check_url</code>, <code>check_ip</code>, <code>check_hash</code>, <code>list_recent_iocs</code>, <code>get_tag_info</code>, <code>get_trending</code>, <code>enrich_ioc</code>, <code>get_campaigns</code>, <code>get_campaign_iocs</code>, <code>get_trends</code>, <code>search</code>, <code>fetch</code>) for Claude / AI agents</td>
+            <td>JSON-RPC 2.0 endpoint exposing 14 tools (<code>query_iocs</code>, <code>check_url</code>, <code>check_ip</code>, <code>check_hash</code>, <code>list_recent_iocs</code>, <code>get_tag_info</code>, <code>get_trending</code>, <code>enrich_ioc</code>, <code>get_campaigns</code>, <code>get_campaign_iocs</code>, <code>get_trends</code>, <code>get_feed_status</code>, <code>search</code>, <code>fetch</code>) for Claude / AI agents</td>
         </tr>
     </tbody>
 </table>
@@ -187,11 +187,11 @@ Full request/response shapes live in the <a href="https://tweetfeed.live/openapi
 
 | Type | Today | Week | Month | Year |
 | :--- | :---: | :---: | :---: | :---: |
-| **:link: URLs** | 181 | 660 | 3434 | 44039 |
-| **:globe_with_meridians: Domains** | 153 | 481 | 2851 | 37810 |
-| **:triangular_flag_on_post: IPs** | 38 | 331 | 2415 | 8252 |
-| **:1234: SHA256** | 96 | 219 | 680 | 3421 |
-| **:1234: MD5** | 4 | 54 | 155 | 2058 |
+| **:link: URLs** | 47 | 583 | 3189 | 43816 |
+| **:globe_with_meridians: Domains** | 38 | 341 | 2321 | 37329 |
+| **:triangular_flag_on_post: IPs** | 29 | 345 | 1388 | 8709 |
+| **:1234: SHA256** | 7 | 213 | 946 | 3855 |
+| **:1234: MD5** | 6 | 38 | 194 | 2085 |
 
 </div>
 
@@ -204,16 +204,16 @@ Full request/response shapes live in the <a href="https://tweetfeed.live/openapi
 <!-- TAG_TABLE_START -->
 | Tag | Today | Week | Month | Year |
 | :--- | :---: | :---: | :---: | :---: |
-| **#phishing** | 64 | 430 | 3849 | 30846 |
-| **#Kimsuky** | 10 | 10 | 42 | 13325 |
-| **#DPRK** | 0 | 0 | 18 | 11687 |
-| **#malware** | 34 | 302 | 1319 | 4515 |
-| **#scam** | 6 | 24 | 48 | 2597 |
-| **#C2** | 2 | 51 | 194 | 2055 |
-| **#APT** | 0 | 34 | 85 | 1471 |
-| **#ClickFix** | 17 | 68 | 284 | 1299 |
-| **#ransomware** | 0 | 26 | 82 | 703 |
-| **#opendir** | 0 | 7 | 26 | 675 |
+| **#phishing** | 39 | 410 | 2501 | 30510 |
+| **#Kimsuky** | 0 | 4 | 101 | 13404 |
+| **#DPRK** | 0 | 0 | 0 | 11687 |
+| **#malware** | 16 | 241 | 1270 | 5203 |
+| **#scam** | 0 | 0 | 61 | 2251 |
+| **#C2** | 2 | 32 | 195 | 2093 |
+| **#ClickFix** | 0 | 67 | 500 | 1615 |
+| **#APT** | 0 | 21 | 162 | 1520 |
+| **#ransomware** | 0 | 8 | 62 | 692 |
+| **#opendir** | 0 | 0 | 20 | 673 |
 <!-- TAG_TABLE_END -->
 
 These are the busiest 10 of <!-- TAG_COUNT_START -->95<!-- TAG_COUNT_END --> tags being matched. Every one of them is queryable through the [API](#gear-programmatic-access) and has its own [RSS feed](https://tweetfeed.live/rss/tag/phishing.xml); the highest-volume ones also get a curated landing page at [tweetfeed.live/tags/](https://tweetfeed.live/tags/).
@@ -229,16 +229,16 @@ These are the busiest 10 of <!-- TAG_COUNT_START -->95<!-- TAG_COUNT_END --> tag
 <!-- TOP_REPORTERS_START -->
 | Number | User | IOCs |
 | :--- | :---: | :---: |
-| **#1** | [KesaGataMe0](https://x.com/KesaGataMe0) | 199 |
-| **#2** | [skocherhan](https://x.com/skocherhan) | 107 |
-| **#3** | [anyrun_app](https://x.com/anyrun_app) | 34 |
-| **#4** | [romonlyht](https://x.com/romonlyht) | 31 |
-| **#5** | [JAMESWT_WT](https://x.com/JAMESWT_WT) | 15 |
-| **#6** | [Metemcyber](https://x.com/Metemcyber) | 12 |
-| **#7** | [Malwarehunterr](https://x.com/Malwarehunterr) | 11 |
-| **#8** | [copy_and_paster](https://x.com/copy_and_paster) | 10 |
-| **#9** | [harugasumi](https://x.com/harugasumi) | 8 |
-| **#10** | [masaomi346](https://x.com/masaomi346) | 7 |
+| **#1** | [skocherhan](https://x.com/skocherhan) | 31 |
+| **#2** | [LandscapeThreat](https://x.com/LandscapeThreat) | 30 |
+| **#3** | [harugasumi](https://x.com/harugasumi) | 11 |
+| **#4** | [JAMESWT_WT](https://x.com/JAMESWT_WT) | 10 |
+| **#5** | [PhishStats](https://x.com/PhishStats) | 9 |
+| **#6** | [TKemmerling](https://x.com/TKemmerling) | 8 |
+| **#7** | [masaomi346](https://x.com/masaomi346) | 6 |
+| **#8** | [moonlock_lab](https://x.com/moonlock_lab) | 6 |
+| **#9** | [smica83](https://x.com/smica83) | 3 |
+| **#10** | [phishunt_io](https://x.com/phishunt_io) | 3 |
 <!-- TOP_REPORTERS_END -->
 
 </div>
@@ -251,8 +251,8 @@ Search tweets that contain certain tags **or** that are posted by certain *infos
 
 <!-- TAGS_LIST_START -->
 ```
-#phishing, #Kimsuky, #DPRK, #malware, #scam, #C2, #APT,
-#ClickFix, #ransomware, #opendir
+#phishing, #Kimsuky, #DPRK, #malware, #scam, #C2, #ClickFix,
+#APT, #ransomware, #opendir
 ```
 <!-- TAGS_LIST_END -->
 
