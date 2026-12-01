@@ -1,7 +1,7 @@
 ; TweetFeed blocklist - Response Policy Zone (BIND/Unbound/PowerDNS Recursor)
 ; Window: 30 days
-; Entries: 2075
-; Updated: 2026-12-01T11:45:36Z
+; Entries: 2078
+; Updated: 2026-12-01T12:30:38Z
 ; Regenerated every 15 min - poll at most every 15 min
 ; Send If-None-Match (ETag) or If-Modified-Since to receive 304 Not Modified
 ; License: CC0
@@ -10,7 +10,7 @@
 ; Community-reported IOCs. Use at your own risk.
 
 $TTL 300
-@ IN SOA localhost. root.localhost. (1796125536 43200 3600 259200 300)
+@ IN SOA localhost. root.localhost. (1796128238 43200 3600 259200 300)
 @ IN NS localhost.
 
 ; == entries ==
@@ -1092,6 +1092,8 @@ certificadonetempresa.online CNAME .
 *.certificadonetempresa.online CNAME .
 cf-captcha-id.xyz CNAME .
 *.cf-captcha-id.xyz CNAME .
+cf.mactrk.com CNAME .
+*.cf.mactrk.com CNAME .
 cfgsync-relay.eastus.cloudapp.azure.com CNAME .
 *.cfgsync-relay.eastus.cloudapp.azure.com CNAME .
 cglue-154-18-187-47.run.pinggy-free.link CNAME .
@@ -1336,6 +1338,8 @@ deducationist.com CNAME .
 *.deducationist.com CNAME .
 defendercdn.com CNAME .
 *.defendercdn.com CNAME .
+delself.sh CNAME .
+*.delself.sh CNAME .
 demarcoenergy-jp.com CNAME .
 *.demarcoenergy-jp.com CNAME .
 deployment.eastus.cloudapp.azure.com CNAME .
@@ -3614,6 +3618,8 @@ sunnyinspace-jp.com CNAME .
 *.sunnyinspace-jp.com CNAME .
 superannuation-jp.com CNAME .
 *.superannuation-jp.com CNAME .
+superannuationn.com CNAME .
+*.superannuationn.com CNAME .
 superiorcode-jp.com CNAME .
 *.superiorcode-jp.com CNAME .
 support-team.website CNAME .

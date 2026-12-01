@@ -54,7 +54,7 @@ If you like the project, please consider:
     </thead>
     <tbody>
     <tr>
-        <th colspan=4>2026-12-01 12:15:36 (UTC)</th>
+        <th colspan=4>2026-12-01 12:30:39 (UTC)</th>
     </tr>
     <tr>
             <th>Today</th>
@@ -187,10 +187,10 @@ Full request/response shapes live in the <a href="https://tweetfeed.live/openapi
 
 | Type | Today | Week | Month | Year |
 | :--- | :---: | :---: | :---: | :---: |
-| **:link: URLs** | 39 | 575 | 3181 | 43808 |
-| **:globe_with_meridians: Domains** | 34 | 337 | 2317 | 37325 |
+| **:link: URLs** | 43 | 579 | 3185 | 43812 |
+| **:globe_with_meridians: Domains** | 37 | 340 | 2320 | 37328 |
 | **:triangular_flag_on_post: IPs** | 25 | 341 | 1384 | 8705 |
-| **:1234: SHA256** | 4 | 210 | 943 | 3852 |
+| **:1234: SHA256** | 6 | 212 | 945 | 3854 |
 | **:1234: MD5** | 6 | 38 | 194 | 2085 |
 
 </div>
@@ -204,10 +204,10 @@ Full request/response shapes live in the <a href="https://tweetfeed.live/openapi
 <!-- TAG_TABLE_START -->
 | Tag | Today | Week | Month | Year |
 | :--- | :---: | :---: | :---: | :---: |
-| **#phishing** | 33 | 404 | 2495 | 30504 |
+| **#phishing** | 36 | 407 | 2498 | 30507 |
 | **#Kimsuky** | 0 | 4 | 101 | 13404 |
 | **#DPRK** | 0 | 0 | 0 | 11687 |
-| **#malware** | 7 | 232 | 1261 | 5194 |
+| **#malware** | 10 | 235 | 1264 | 5197 |
 | **#scam** | 0 | 0 | 61 | 2251 |
 | **#C2** | 2 | 32 | 195 | 2093 |
 | **#ClickFix** | 0 | 67 | 500 | 1615 |
@@ -235,10 +235,10 @@ These are the busiest 10 of <!-- TAG_COUNT_START -->95<!-- TAG_COUNT_END --> tag
 | **#4** | [JAMESWT_WT](https://x.com/JAMESWT_WT) | 10 |
 | **#5** | [PhishStats](https://x.com/PhishStats) | 9 |
 | **#6** | [TKemmerling](https://x.com/TKemmerling) | 8 |
-| **#7** | [masaomi346](https://x.com/masaomi346) | 3 |
-| **#8** | [JRoosen](https://x.com/JRoosen) | 2 |
-| **#9** | [jessica_ps1](https://x.com/jessica_ps1) | 2 |
-| **#10** | [AddressIntel](https://x.com/AddressIntel) | 2 |
+| **#7** | [masaomi346](https://x.com/masaomi346) | 6 |
+| **#8** | [moonlock_lab](https://x.com/moonlock_lab) | 6 |
+| **#9** | [JRoosen](https://x.com/JRoosen) | 2 |
+| **#10** | [jessica_ps1](https://x.com/jessica_ps1) | 2 |
 <!-- TOP_REPORTERS_END -->
 
 </div>
