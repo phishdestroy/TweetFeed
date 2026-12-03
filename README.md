@@ -54,7 +54,7 @@ If you like the project, please consider:
     </thead>
     <tbody>
     <tr>
-        <th colspan=4>2026-12-03 00:00:45 (UTC)</th>
+        <th colspan=4>2026-12-03 00:15:34 (UTC)</th>
     </tr>
     <tr>
             <th>Today</th>
@@ -187,10 +187,10 @@ Full request/response shapes live in the <a href="https://tweetfeed.live/openapi
 
 | Type | Today | Week | Month | Year |
 | :--- | :---: | :---: | :---: | :---: |
-| **:link: URLs** | 0 | 548 | 3255 | 43642 |
-| **:globe_with_meridians: Domains** | 0 | 369 | 2375 | 37147 |
+| **:link: URLs** | 0 | 549 | 3256 | 43643 |
+| **:globe_with_meridians: Domains** | 0 | 370 | 2376 | 37148 |
 | **:triangular_flag_on_post: IPs** | 0 | 225 | 1405 | 8732 |
-| **:1234: SHA256** | 0 | 178 | 947 | 3886 |
+| **:1234: SHA256** | 0 | 179 | 948 | 3887 |
 | **:1234: MD5** | 0 | 17 | 192 | 2076 |
 
 </div>
@@ -204,10 +204,10 @@ Full request/response shapes live in the <a href="https://tweetfeed.live/openapi
 <!-- TAG_TABLE_START -->
 | Tag | Today | Week | Month | Year |
 | :--- | :---: | :---: | :---: | :---: |
-| **#phishing** | 0 | 341 | 2522 | 30443 |
+| **#phishing** | 0 | 344 | 2525 | 30446 |
 | **#Kimsuky** | 0 | 0 | 101 | 13404 |
 | **#DPRK** | 0 | 0 | 0 | 11687 |
-| **#malware** | 0 | 168 | 1264 | 5240 |
+| **#malware** | 0 | 171 | 1267 | 5243 |
 | **#scam** | 0 | 13 | 74 | 2188 |
 | **#C2** | 0 | 26 | 185 | 2094 |
 | **#ClickFix** | 0 | 8 | 498 | 1617 |
