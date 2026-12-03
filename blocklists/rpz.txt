@@ -1,7 +1,7 @@
 ; TweetFeed blocklist - Response Policy Zone (BIND/Unbound/PowerDNS Recursor)
 ; Window: 30 days
-; Entries: 2138
-; Updated: 2026-12-03T04:00:33Z
+; Entries: 2139
+; Updated: 2026-12-03T04:15:31Z
 ; Regenerated every 15 min - poll at most every 15 min
 ; Send If-None-Match (ETag) or If-Modified-Since to receive 304 Not Modified
 ; License: CC0
@@ -10,7 +10,7 @@
 ; Community-reported IOCs. Use at your own risk.
 
 $TTL 300
-@ IN SOA localhost. root.localhost. (1796270433 43200 3600 259200 300)
+@ IN SOA localhost. root.localhost. (1796271331 43200 3600 259200 300)
 @ IN NS localhost.
 
 ; == entries ==
@@ -2624,6 +2624,8 @@ microsoft-winupdate.com CNAME .
 *.microsoft-winupdate.com CNAME .
 microsoft.a.pinggy.link CNAME .
 *.microsoft.a.pinggy.link CNAME .
+microsoft365-notification.com CNAME .
+*.microsoft365-notification.com CNAME .
 microsoftsignin.azurewebsites.net CNAME .
 *.microsoftsignin.azurewebsites.net CNAME .
 microsot-team.com CNAME .
