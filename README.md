@@ -54,7 +54,7 @@ If you like the project, please consider:
     </thead>
     <tbody>
     <tr>
-        <th colspan=4>2026-12-03 06:00:34 (UTC)</th>
+        <th colspan=4>2026-12-03 06:15:33 (UTC)</th>
     </tr>
     <tr>
             <th>Today</th>
@@ -187,9 +187,9 @@ Full request/response shapes live in the <a href="https://tweetfeed.live/openapi
 
 | Type | Today | Week | Month | Year |
 | :--- | :---: | :---: | :---: | :---: |
-| **:link: URLs** | 6 | 555 | 3262 | 43649 |
-| **:globe_with_meridians: Domains** | 5 | 375 | 2381 | 37153 |
-| **:triangular_flag_on_post: IPs** | 1 | 226 | 1406 | 8733 |
+| **:link: URLs** | 10 | 559 | 3266 | 43653 |
+| **:globe_with_meridians: Domains** | 8 | 378 | 2384 | 37156 |
+| **:triangular_flag_on_post: IPs** | 2 | 227 | 1407 | 8734 |
 | **:1234: SHA256** | 3 | 182 | 951 | 3890 |
 | **:1234: MD5** | 0 | 17 | 192 | 2076 |
 
@@ -229,11 +229,11 @@ These are the busiest 10 of <!-- TAG_COUNT_START -->95<!-- TAG_COUNT_END --> tag
 <!-- TOP_REPORTERS_START -->
 | Number | User | IOCs |
 | :--- | :---: | :---: |
-| **#1** | [masaomi346](https://x.com/masaomi346) | 6 |
-| **#2** | [skocherhan](https://x.com/skocherhan) | 5 |
-| **#3** | [TKemmerling](https://x.com/TKemmerling) | 2 |
-| **#4** | [patialavii](https://x.com/patialavii) | 2 |
-| **#5** | [-](https://x.com/-) | 0 |
+| **#1** | [JAMESWT_WT](https://x.com/JAMESWT_WT) | 8 |
+| **#2** | [masaomi346](https://x.com/masaomi346) | 6 |
+| **#3** | [skocherhan](https://x.com/skocherhan) | 5 |
+| **#4** | [TKemmerling](https://x.com/TKemmerling) | 2 |
+| **#5** | [patialavii](https://x.com/patialavii) | 2 |
 | **#6** | [-](https://x.com/-) | 0 |
 | **#7** | [-](https://x.com/-) | 0 |
 | **#8** | [-](https://x.com/-) | 0 |
