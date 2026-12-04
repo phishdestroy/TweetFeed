@@ -54,7 +54,7 @@ If you like the project, please consider:
     </thead>
     <tbody>
     <tr>
-        <th colspan=4>2026-12-04 07:00:34 (UTC)</th>
+        <th colspan=4>2026-12-04 07:15:35 (UTC)</th>
     </tr>
     <tr>
             <th>Today</th>
@@ -191,7 +191,7 @@ Full request/response shapes live in the <a href="https://tweetfeed.live/openapi
 | **:globe_with_meridians: Domains** | 17 | 624 | 2607 | 37289 |
 | **:triangular_flag_on_post: IPs** | 1 | 235 | 1220 | 8748 |
 | **:1234: SHA256** | 5 | 173 | 967 | 3927 |
-| **:1234: MD5** | 0 | 25 | 198 | 2081 |
+| **:1234: MD5** | 6 | 31 | 204 | 2087 |
 
 </div>
 
@@ -229,13 +229,13 @@ These are the busiest 10 of <!-- TAG_COUNT_START -->95<!-- TAG_COUNT_END --> tag
 <!-- TOP_REPORTERS_START -->
 | Number | User | IOCs |
 | :--- | :---: | :---: |
-| **#1** | [skocherhan](https://x.com/skocherhan) | 8 |
-| **#2** | [PhishStats](https://x.com/PhishStats) | 7 |
-| **#3** | [TheM3gatr0n](https://x.com/TheM3gatr0n) | 6 |
-| **#4** | [AlvieriD](https://x.com/AlvieriD) | 6 |
-| **#5** | [harugasumi](https://x.com/harugasumi) | 5 |
-| **#6** | [masaomi346](https://x.com/masaomi346) | 3 |
-| **#7** | [JAMESWT_WT](https://x.com/JAMESWT_WT) | 3 |
+| **#1** | [JAMESWT_WT](https://x.com/JAMESWT_WT) | 9 |
+| **#2** | [skocherhan](https://x.com/skocherhan) | 8 |
+| **#3** | [PhishStats](https://x.com/PhishStats) | 7 |
+| **#4** | [TheM3gatr0n](https://x.com/TheM3gatr0n) | 6 |
+| **#5** | [AlvieriD](https://x.com/AlvieriD) | 6 |
+| **#6** | [harugasumi](https://x.com/harugasumi) | 5 |
+| **#7** | [masaomi346](https://x.com/masaomi346) | 3 |
 | **#8** | [TKemmerling](https://x.com/TKemmerling) | 2 |
 | **#9** | [-](https://x.com/-) | 0 |
 | **#10** | [-](https://x.com/-) | 0 |
