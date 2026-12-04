@@ -54,7 +54,7 @@ If you like the project, please consider:
     </thead>
     <tbody>
     <tr>
-        <th colspan=4>2026-12-04 08:30:34 (UTC)</th>
+        <th colspan=4>2026-12-04 08:45:34 (UTC)</th>
     </tr>
     <tr>
             <th>Today</th>
@@ -187,8 +187,8 @@ Full request/response shapes live in the <a href="https://tweetfeed.live/openapi
 
 | Type | Today | Week | Month | Year |
 | :--- | :---: | :---: | :---: | :---: |
-| **:link: URLs** | 20 | 836 | 3515 | 43817 |
-| **:globe_with_meridians: Domains** | 19 | 626 | 2609 | 37291 |
+| **:link: URLs** | 23 | 839 | 3518 | 43820 |
+| **:globe_with_meridians: Domains** | 22 | 629 | 2612 | 37294 |
 | **:triangular_flag_on_post: IPs** | 4 | 238 | 1223 | 8751 |
 | **:1234: SHA256** | 5 | 173 | 967 | 3927 |
 | **:1234: MD5** | 8 | 33 | 206 | 2089 |
@@ -229,8 +229,8 @@ These are the busiest 10 of <!-- TAG_COUNT_START -->95<!-- TAG_COUNT_END --> tag
 <!-- TOP_REPORTERS_START -->
 | Number | User | IOCs |
 | :--- | :---: | :---: |
-| **#1** | [JAMESWT_WT](https://x.com/JAMESWT_WT) | 11 |
-| **#2** | [skocherhan](https://x.com/skocherhan) | 8 |
+| **#1** | [skocherhan](https://x.com/skocherhan) | 14 |
+| **#2** | [JAMESWT_WT](https://x.com/JAMESWT_WT) | 11 |
 | **#3** | [PhishStats](https://x.com/PhishStats) | 7 |
 | **#4** | [TheM3gatr0n](https://x.com/TheM3gatr0n) | 6 |
 | **#5** | [AlvieriD](https://x.com/AlvieriD) | 6 |
