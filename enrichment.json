@@ -1,5 +1,5 @@
 {
-  "count": 5382,
+  "count": 5398,
   "dead_tweets": {
     "2123505733123588277": {
       "attempts": 2,
@@ -50,23 +50,6 @@
       "tweet_id": "2123445718568292524",
       "type": "sha256",
       "value": "002ce0d28ec990aadbbc89df457189de37d8adaadc9c084b78eb7be9a9820c81"
-    },
-    "00aac4cab3138dc2f4903d1dcd0e575f4446b45680d2e2db2b34708e5a6177f8": {
-      "confidence": 0.8,
-      "date": "2026-11-04 05:54:19",
-      "enriched_at": "2026-11-04T06:40:05Z",
-      "family": "NapsaWare",
-      "suggested_tags": [
-        "stealer",
-        "c2",
-        "malware",
-        "infostealer"
-      ],
-      "summary": "Two file hashes and a C2 panel at 130.61.254.7:8888 linked to NapsaWare, a stealer/grabber, reported by community researchers.",
-      "threat_type": "malware",
-      "tweet_id": "2117857958096998481",
-      "type": "sha256",
-      "value": "00aac4cab3138dc2f4903d1dcd0e575f4446b45680d2e2db2b34708e5a6177f8"
     },
     "00ca7d1903b3a565f13ed8e63b46a97f1fb87c4199f481e475fb8ac1d56396e8": {
       "confidence": 0.6,
@@ -2449,6 +2432,20 @@
       "type": "ip",
       "value": "104.199.183.74"
     },
+    "104.207.150.173": {
+      "confidence": 0.5,
+      "date": "2026-11-25 13:18:28",
+      "enriched_at": "2026-12-04T06:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware"
+      ],
+      "summary": "Wiz report on agentic offensive frameworks targeting cloud environments, with a large list of associated attacker IP addresses.",
+      "threat_type": "other",
+      "tweet_id": "2125579874718908568",
+      "type": "ip",
+      "value": "104.207.150.173"
+    },
     "104.207.93.111": {
       "confidence": 0.93,
       "date": "2026-11-11 14:53:43",
@@ -4565,23 +4562,6 @@
       "type": "ip",
       "value": "130.254.47.37"
     },
-    "130.61.254.7": {
-      "confidence": 0.82,
-      "date": "2026-11-04 05:53:28",
-      "enriched_at": "2026-11-04T06:40:05Z",
-      "family": "NapsaWare",
-      "suggested_tags": [
-        "c2",
-        "stealer",
-        "infostealer",
-        "malware"
-      ],
-      "summary": "C2 panel IP 130.61.254.7 on port 8888 associated with the NapsaWare stealer/grabber.",
-      "threat_type": "c2",
-      "tweet_id": "2117857741129830498",
-      "type": "ip",
-      "value": "130.61.254.7"
-    },
     "130.94.102.111": {
       "confidence": 0.4,
       "date": "2026-11-25 13:18:28",
@@ -4773,6 +4753,20 @@
       "tweet_id": "2126662673790369915",
       "type": "url",
       "value": "http://134.122.140.63:8001"
+    },
+    "134.122.163.240": {
+      "confidence": 0.5,
+      "date": "2026-11-25 13:18:28",
+      "enriched_at": "2026-12-04T06:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware"
+      ],
+      "summary": "Wiz report on agentic offensive frameworks targeting cloud environments, with a large list of associated attacker IP addresses.",
+      "threat_type": "other",
+      "tweet_id": "2125579874718908568",
+      "type": "ip",
+      "value": "134.122.163.240"
     },
     "134.122.173.40": {
       "confidence": 0.4,
@@ -7289,6 +7283,35 @@
       "type": "url",
       "value": "http://156.240.52.251"
     },
+    "156.246.94.183": {
+      "confidence": 0.55,
+      "date": "2026-12-03 23:02:14",
+      "enriched_at": "2026-12-04T06:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware",
+        "c2"
+      ],
+      "summary": "Infrastructure pivot on a loader server: cctv-update.top and two other domains resolved to the same set of IPs, not in the Huntress IOCs.",
+      "threat_type": "malware",
+      "tweet_id": "2128625889089073165",
+      "type": "url",
+      "value": "http://156.246.94.183"
+    },
+    "156.246.94.183:443": {
+      "confidence": 0.4,
+      "date": "2026-12-03 23:02:17",
+      "enriched_at": "2026-12-04T06:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware"
+      ],
+      "summary": "Host serving a self-signed CN=localhost certificate that also appears on a second host with TLS on mining-pool ports 3331 and 3333.",
+      "threat_type": "malware",
+      "tweet_id": "2128625900917039484",
+      "type": "url",
+      "value": "http://156.246.94.183:443"
+    },
     "156.254.6.60": {
       "confidence": 0.6,
       "date": "2026-11-13 13:58:29",
@@ -7652,22 +7675,6 @@
       "tweet_id": "2120221767838969867",
       "type": "url",
       "value": "http://162.0.239.85"
-    },
-    "162.213.193.26": {
-      "confidence": 0.7,
-      "date": "2026-11-04 06:38:37",
-      "enriched_at": "2026-11-04T12:40:04Z",
-      "family": "Tripaul",
-      "suggested_tags": [
-        "rat",
-        "c2",
-        "malware"
-      ],
-      "summary": "Tripaul RAT C2 panel reported at 162.213.193.26 on port 8000.",
-      "threat_type": "c2",
-      "tweet_id": "2117869103490994587",
-      "type": "ip",
-      "value": "162.213.193.26"
     },
     "162.214.159.190": {
       "confidence": 0.8,
@@ -11174,6 +11181,21 @@
       "type": "url",
       "value": "http://194.165.16.55"
     },
+    "194.53.53.115": {
+      "confidence": 0.55,
+      "date": "2026-12-03 23:02:14",
+      "enriched_at": "2026-12-04T06:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware",
+        "c2"
+      ],
+      "summary": "Infrastructure pivot on a loader server: cctv-update.top and two other domains resolved to the same set of IPs, not in the Huntress IOCs.",
+      "threat_type": "malware",
+      "tweet_id": "2128625889089073165",
+      "type": "url",
+      "value": "http://194.53.53.115"
+    },
     "194.59.30.128": {
       "confidence": 0.6,
       "date": "2026-11-18 09:44:18",
@@ -11636,6 +11658,20 @@
       "tweet_id": "2118609038128611810",
       "type": "url",
       "value": "http://199.19.77.18"
+    },
+    "199.19.77.84": {
+      "confidence": 0.45,
+      "date": "2026-11-06 07:38:51",
+      "enriched_at": "2026-12-04T06:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "apt"
+      ],
+      "summary": "Microsoft observed successful service principal sign-ins across tenants from a suspicious IP since Oct 28, 2026, with a hunting query provided.",
+      "threat_type": "other",
+      "tweet_id": "2118609038128611810",
+      "type": "url",
+      "value": "http://199.19.77.84"
     },
     "199.19.95.66": {
       "confidence": 0.8,
@@ -18819,6 +18855,20 @@
       "type": "url",
       "value": "http://43.167.124.235"
     },
+    "43.167.172.155": {
+      "confidence": 0.85,
+      "date": "2026-12-04 04:01:57",
+      "enriched_at": "2026-12-04T06:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Phishing site reported by PhishStats hosted on a Tencent-network IP in Japan.",
+      "threat_type": "phishing",
+      "tweet_id": "2128701314838233338",
+      "type": "ip",
+      "value": "43.167.172.155"
+    },
     "43.167.84.113": {
       "confidence": 0.85,
       "date": "2026-12-02 04:01:44",
@@ -19532,6 +19582,21 @@
       "type": "url",
       "value": "http://45.192.212.85"
     },
+    "45.196.97.119": {
+      "confidence": 0.55,
+      "date": "2026-12-03 23:02:14",
+      "enriched_at": "2026-12-04T06:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware",
+        "c2"
+      ],
+      "summary": "Infrastructure pivot on a loader server: cctv-update.top and two other domains resolved to the same set of IPs, not in the Huntress IOCs.",
+      "threat_type": "malware",
+      "tweet_id": "2128625889089073165",
+      "type": "url",
+      "value": "http://45.196.97.119"
+    },
     "45.199.130.20": {
       "confidence": 0.6,
       "date": "2026-11-13 13:58:29",
@@ -19694,6 +19759,34 @@
       "tweet_id": "2123091529044549711",
       "type": "ip",
       "value": "45.227.255.36"
+    },
+    "45.32.117.34": {
+      "confidence": 0.75,
+      "date": "2026-12-03 23:02:03",
+      "enriched_at": "2026-12-04T06:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware"
+      ],
+      "summary": "Attackers exploit exposed GeoVision WebCam Server to run a PowerShell download-and-execute from a remote IP as SYSTEM with no user interaction.",
+      "threat_type": "vulnerability",
+      "tweet_id": "2128625842041565582",
+      "type": "ip",
+      "value": "45.32.117.34"
+    },
+    "45.32.117.34/a": {
+      "confidence": 0.75,
+      "date": "2026-12-03 23:02:03",
+      "enriched_at": "2026-12-04T06:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware"
+      ],
+      "summary": "Attackers exploit exposed GeoVision WebCam Server to run a PowerShell download-and-execute from a remote IP as SYSTEM with no user interaction.",
+      "threat_type": "vulnerability",
+      "tweet_id": "2128625842041565582",
+      "type": "url",
+      "value": "http://45.32.117.34/a"
     },
     "45.32.88.221": {
       "confidence": 0.6,
@@ -22962,6 +23055,22 @@
       "type": "ip",
       "value": "58.243.42.153"
     },
+    "5819709d6a70c7d84a776814b2830c51690cbfa9c2476302a6ac6fca6f9dccb5": {
+      "confidence": 0.8,
+      "date": "2026-12-04 03:46:14",
+      "enriched_at": "2026-12-04T06:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "android",
+        "phishing",
+        "malware"
+      ],
+      "summary": "Scam emails impersonating Japan's Ministry of the Environment lead to a site that delivers an Android malware APK.",
+      "threat_type": "malware",
+      "tweet_id": "2128697361434349893",
+      "type": "sha256",
+      "value": "5819709d6a70c7d84a776814b2830c51690cbfa9c2476302a6ac6fca6f9dccb5"
+    },
     "5839a8364ceaf371e387440fecfef3c937ea8e5b61da472d53fb316e7feac4f2": {
       "confidence": 0.75,
       "date": "2026-11-16 08:59:18",
@@ -23398,6 +23507,22 @@
       "type": "md5",
       "value": "5dc1701316ce1a29235b5705fbcaf831"
     },
+    "5de238595a3a5f2d70ae3a9cd44bc59700136301fb9a08a465d401f5e60945a0": {
+      "confidence": 0.8,
+      "date": "2026-12-04 03:52:57",
+      "enriched_at": "2026-12-04T06:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "android",
+        "phishing",
+        "malware"
+      ],
+      "summary": "Phishing site impersonating a Japanese health insurance association (Kenpo) that delivers Android malware.",
+      "threat_type": "malware",
+      "tweet_id": "2128699050098933997",
+      "type": "sha256",
+      "value": "5de238595a3a5f2d70ae3a9cd44bc59700136301fb9a08a465d401f5e60945a0"
+    },
     "5e9ac74be9c6d5d0a75d5f3004e16c6ba19ec452660f7f24c9344e6e2438ec85": {
       "confidence": 0.6,
       "date": "2026-11-17 20:29:29",
@@ -23766,23 +23891,6 @@
       "tweet_id": "2123091529044549711",
       "type": "ip",
       "value": "62.164.177.209"
-    },
-    "62.182.84.123": {
-      "confidence": 0.75,
-      "date": "2026-11-04 05:45:14",
-      "enriched_at": "2026-11-04T06:40:05Z",
-      "family": "TITAN",
-      "suggested_tags": [
-        "c2",
-        "stealer",
-        "infostealer",
-        "malware"
-      ],
-      "summary": "C2 panel at 62.182.84.123 tied to the TITAN iOS stealer.",
-      "threat_type": "c2",
-      "tweet_id": "2117855670091612425",
-      "type": "ip",
-      "value": "62.182.84.123"
     },
     "62.197.49.81": {
       "confidence": 0.8,
@@ -25087,6 +25195,22 @@
       "type": "domain",
       "value": "6c57qobbbgvxjcmnf3lncl275l357vgrhlw5ogh7e63okozukoqpnjyd.onion"
     },
+    "6ca4d28f7456055f0317c72cff0bbd3d8b9329ded1ea61538816bac1ca0fcb95": {
+      "confidence": 0.85,
+      "date": "2026-12-04 05:57:14",
+      "enriched_at": "2026-12-04T06:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "android",
+        "malware",
+        "trojan"
+      ],
+      "summary": "Fake Google Play pages posing as TikTok 18+, TikTok Premium and Vinted distribute an Android dropper that prompts victims to allow installs from unknown sources.",
+      "threat_type": "malware",
+      "tweet_id": "2128730328009228364",
+      "type": "sha256",
+      "value": "6ca4d28f7456055f0317c72cff0bbd3d8b9329ded1ea61538816bac1ca0fcb95"
+    },
     "6cbec82d1344e9d602b38c7a3330964cb359791cae031bc264c255c41374c4e7": {
       "confidence": 0.85,
       "date": "2026-11-06 20:58:37",
@@ -25924,20 +26048,6 @@
       "type": "ip",
       "value": "75.119.134.80"
     },
-    "751cb36cbed40e557692e663cc678f45": {
-      "confidence": 0.55,
-      "date": "2026-11-04 00:45:02",
-      "enriched_at": "2026-11-04T06:40:05Z",
-      "family": "Mira",
-      "suggested_tags": [
-        "malware"
-      ],
-      "summary": "MD5 hash of a Mira malware sample flagged for retrohunting.",
-      "threat_type": "malware",
-      "tweet_id": "2117780121901736190",
-      "type": "md5",
-      "value": "751cb36cbed40e557692e663cc678f45"
-    },
     "7524fcf3ffc44fc2e9a53af761c2a308edac31d02df3dfb1a4b57504243aec48": {
       "confidence": 0.85,
       "date": "2026-11-27 11:33:16",
@@ -26055,6 +26165,22 @@
       "tweet_id": "2122840377904525595",
       "type": "sha256",
       "value": "765a5f66a7962ca02bc64338eba7899c63277fc638fb01f77028b1eb723c5137"
+    },
+    "766c060a0c73cbf83caf6b5437a3cbd3dee5e30edb25d0bcf0fb6dc13473fa67": {
+      "confidence": 0.85,
+      "date": "2026-12-04 05:57:14",
+      "enriched_at": "2026-12-04T06:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "android",
+        "malware",
+        "trojan"
+      ],
+      "summary": "Fake Google Play pages posing as TikTok 18+, TikTok Premium and Vinted distribute an Android dropper that prompts victims to allow installs from unknown sources.",
+      "threat_type": "malware",
+      "tweet_id": "2128730328009228364",
+      "type": "sha256",
+      "value": "766c060a0c73cbf83caf6b5437a3cbd3dee5e30edb25d0bcf0fb6dc13473fa67"
     },
     "7675b38aabebc8427171447edd484b5b": {
       "confidence": 0.8,
@@ -30135,6 +30261,20 @@
       "type": "url",
       "value": "http://94.103.2.76"
     },
+    "94.143.231.7": {
+      "confidence": 0.4,
+      "date": "2026-12-03 23:02:17",
+      "enriched_at": "2026-12-04T06:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware"
+      ],
+      "summary": "Host serving a self-signed CN=localhost certificate that also appears on a second host with TLS on mining-pool ports 3331 and 3333.",
+      "threat_type": "malware",
+      "tweet_id": "2128625900917039484",
+      "type": "url",
+      "value": "http://94.143.231.7"
+    },
     "94.156.114.17": {
       "confidence": 0.8,
       "date": "2026-11-14 13:52:56",
@@ -30458,6 +30598,22 @@
       "tweet_id": "2127946278420299982",
       "type": "sha256",
       "value": "95ca55fecc7a890785bdc7daabcfe89bf37809e3c5f6f7978fdd168025201ef5"
+    },
+    "95cb26688969c7ac1c62559fa216e52b089131a49ca56f4dd5f2a4706c545d01": {
+      "confidence": 0.85,
+      "date": "2026-12-04 05:57:14",
+      "enriched_at": "2026-12-04T06:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "android",
+        "malware",
+        "trojan"
+      ],
+      "summary": "Fake Google Play pages posing as TikTok 18+, TikTok Premium and Vinted distribute an Android dropper that prompts victims to allow installs from unknown sources.",
+      "threat_type": "malware",
+      "tweet_id": "2128730328009228364",
+      "type": "sha256",
+      "value": "95cb26688969c7ac1c62559fa216e52b089131a49ca56f4dd5f2a4706c545d01"
     },
     "95d6ec3e93e40c79807669981f887d8d": {
       "confidence": 0.6,
@@ -33050,6 +33206,38 @@
       "type": "domain",
       "value": "agznlsyqig44nihyodfjay3fnk33ktjduynv2kwcbsm5nbyarc42q4ad.onion"
     },
+    "ahcztfsy.com": {
+      "confidence": 0.8,
+      "date": "2026-12-04 03:46:14",
+      "enriched_at": "2026-12-04T06:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "android",
+        "phishing",
+        "malware"
+      ],
+      "summary": "Scam emails impersonating Japan's Ministry of the Environment lead to a site that delivers an Android malware APK.",
+      "threat_type": "malware",
+      "tweet_id": "2128697361434349893",
+      "type": "domain",
+      "value": "ahcztfsy.com"
+    },
+    "ahcztfsy.com/site/dmlx.shtml": {
+      "confidence": 0.8,
+      "date": "2026-12-04 03:46:14",
+      "enriched_at": "2026-12-04T06:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "android",
+        "phishing",
+        "malware"
+      ],
+      "summary": "Scam emails impersonating Japan's Ministry of the Environment lead to a site that delivers an Android malware APK.",
+      "threat_type": "malware",
+      "tweet_id": "2128697361434349893",
+      "type": "url",
+      "value": "https://ahcztfsy.com/site/dmlx.shtml"
+    },
     "ai.stacklab.bid": {
       "confidence": 0.75,
       "date": "2026-11-25 13:01:04",
@@ -33613,6 +33801,20 @@
       "type": "url",
       "value": "http://allegrolokalnie.aukcja-73819465.cfd/logowanie/37908"
     },
+    "allegrolokalnie.aukcja112.shop": {
+      "confidence": 0.9,
+      "date": "2026-12-04 02:01:27",
+      "enriched_at": "2026-12-04T06:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Phishing site impersonating Allegro Lokalnie (Polish marketplace) on a lookalike .shop domain behind Cloudflare.",
+      "threat_type": "phishing",
+      "tweet_id": "2128670991555703004",
+      "type": "domain",
+      "value": "allegrolokalnie.aukcja112.shop"
+    },
     "allegrolokalnie.bbdbw.shop": {
       "confidence": 0.85,
       "date": "2026-11-30 20:01:36",
@@ -33696,6 +33898,20 @@
       "tweet_id": "2127855763838341162",
       "type": "domain",
       "value": "allegrolokalnie.pl-124387a76.sbs"
+    },
+    "allegrolokalnie.pl-ogloszezenie1248911.shop": {
+      "confidence": 0.9,
+      "date": "2026-12-04 06:01:54",
+      "enriched_at": "2026-12-04T06:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Phishing site impersonating Allegro Lokalnie (Polish marketplace) on a lookalike .shop domain behind Cloudflare.",
+      "threat_type": "phishing",
+      "tweet_id": "2128731500589818206",
+      "type": "domain",
+      "value": "allegrolokalnie.pl-ogloszezenie1248911.shop"
     },
     "allegrolokalnie.prod24.top": {
       "confidence": 0.9,
@@ -34449,20 +34665,6 @@
       "tweet_id": "2122798544985690609",
       "type": "domain",
       "value": "anymeethub.com"
-    },
-    "aoqinwwrizxbrwm3qb6l4jzgujgmcetp4jaug7fqylbf3xcwqwzvbuid.onion": {
-      "confidence": 0.8,
-      "date": "2026-11-04 03:03:45",
-      "enriched_at": "2026-11-04T06:40:05Z",
-      "family": "AOQIN",
-      "suggested_tags": [
-        "ransomware"
-      ],
-      "summary": "Onion leak site attributed to the AOQIN ransomware group, shared with a #Ransomware tag.",
-      "threat_type": "ransomware",
-      "tweet_id": "2117815032478314557",
-      "type": "domain",
-      "value": "aoqinwwrizxbrwm3qb6l4jzgujgmcetp4jaug7fqylbf3xcwqwzvbuid.onion"
     },
     "aouhewo.cfd": {
       "confidence": 0.8,
@@ -39001,22 +39203,6 @@
       "type": "domain",
       "value": "babarahoney.wuaze.com"
     },
-    "baf42fcd4eb96c00f3393ebc6239e1ce8b07bc165786f1aa6469fd2899f43cc0": {
-      "confidence": 0.8,
-      "date": "2026-11-04 00:42:01",
-      "enriched_at": "2026-11-04T06:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "android",
-        "malware",
-        "phishing"
-      ],
-      "summary": "Android malware disguised as the Japan Pension Service, distributed via heightsviha-jp.com with an associated APK hash.",
-      "threat_type": "malware",
-      "tweet_id": "2117779362707886178",
-      "type": "sha256",
-      "value": "baf42fcd4eb96c00f3393ebc6239e1ce8b07bc165786f1aa6469fd2899f43cc0"
-    },
     "bafvgy.asia": {
       "confidence": 0.9,
       "date": "2026-11-22 10:27:48",
@@ -40203,6 +40389,22 @@
       "type": "url",
       "value": "https://birraalbaron.it/securitysoftware/"
     },
+    "biryanisspecirald.com": {
+      "confidence": 0.8,
+      "date": "2026-12-04 03:52:57",
+      "enriched_at": "2026-12-04T06:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "android",
+        "phishing",
+        "malware"
+      ],
+      "summary": "Phishing site impersonating a Japanese health insurance association (Kenpo) that delivers Android malware.",
+      "threat_type": "malware",
+      "tweet_id": "2128699050098933997",
+      "type": "domain",
+      "value": "biryanisspecirald.com"
+    },
     "bit.ly/4000xu": {
       "confidence": 0.7,
       "date": "2026-11-20 07:21:27",
@@ -40818,6 +41020,18 @@
       "tweet_id": "2123035908123570299",
       "type": "domain",
       "value": "bsd-capital.ai"
+    },
+    "btc.risqlist.org": {
+      "confidence": 0.5,
+      "date": "2026-12-03 20:46:10",
+      "enriched_at": "2026-12-04T06:40:04Z",
+      "family": null,
+      "suggested_tags": [],
+      "summary": "Commentary on a claimed classical attack weakening secp256k1; advises custodians to rotate addresses and watch risqlist.org pages. Not a malicious IOC.",
+      "threat_type": "other",
+      "tweet_id": "2128545577956782355",
+      "type": "domain",
+      "value": "btc.risqlist.org"
     },
     "bugsolve.net": {
       "confidence": 0.6,
@@ -42285,21 +42499,6 @@
       "type": "sha256",
       "value": "ccb25fb511d1156912433a97c5e6ecdfef4b0d4903a578d61902909f56d85a2f"
     },
-    "ccb9edfa233328c3351bd3a46fec037aeb27b3a74779c2bbb738e9e108c33e76": {
-      "confidence": 0.6,
-      "date": "2026-11-04 02:46:05",
-      "enriched_at": "2026-11-04T06:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "apt",
-        "malware"
-      ],
-      "summary": "Sample hash attributed to the Sandworm actor, linked to the CERT-UA report on attacks against Ukrainian ICS of about twenty enterprises.",
-      "threat_type": "malware",
-      "tweet_id": "2117810584519627072",
-      "type": "sha256",
-      "value": "ccb9edfa233328c3351bd3a46fec037aeb27b3a74779c2bbb738e9e108c33e76"
-    },
     "ccedc2b68f768fc6e47d0a826c8edcac": {
       "confidence": 0.85,
       "date": "2026-11-16 11:53:28",
@@ -42331,6 +42530,21 @@
       "tweet_id": "2123688482539458875",
       "type": "md5",
       "value": "ccfc9eb670411c2915ae609322b8aa1d"
+    },
+    "cctv-update.top": {
+      "confidence": 0.55,
+      "date": "2026-12-03 23:02:14",
+      "enriched_at": "2026-12-04T06:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware",
+        "c2"
+      ],
+      "summary": "Infrastructure pivot on a loader server: cctv-update.top and two other domains resolved to the same set of IPs, not in the Huntress IOCs.",
+      "threat_type": "malware",
+      "tweet_id": "2128625889089073165",
+      "type": "domain",
+      "value": "cctv-update.top"
     },
     "cd067abf727655d1d82d16506cee51fda6c200e7fe67ebac21b07e3eb9fd67f7": {
       "confidence": 0.8,
@@ -49297,23 +49511,6 @@
       "type": "sha256",
       "value": "ebf2287c6e16fbbc7d4e72c9a49d812498e569f2ad26a0a8a3f6386afb41a7aa"
     },
-    "ebf2340c7cbba01979d6163b057fd638d11a9f4514c5b042f5b5e9cb411787b5": {
-      "confidence": 0.8,
-      "date": "2026-11-04 05:54:19",
-      "enriched_at": "2026-11-04T06:40:05Z",
-      "family": "NapsaWare",
-      "suggested_tags": [
-        "stealer",
-        "c2",
-        "malware",
-        "infostealer"
-      ],
-      "summary": "Two file hashes and a C2 panel at 130.61.254.7:8888 linked to NapsaWare, a stealer/grabber, reported by community researchers.",
-      "threat_type": "malware",
-      "tweet_id": "2117857958096998481",
-      "type": "sha256",
-      "value": "ebf2340c7cbba01979d6163b057fd638d11a9f4514c5b042f5b5e9cb411787b5"
-    },
     "ebf715d57c17aafd41d529b658077e5e1c18be2198ac94d7aedd4862c744861d": {
       "confidence": 0.75,
       "date": "2026-11-16 08:59:18",
@@ -50885,6 +51082,18 @@
       "tweet_id": "2125293309941989395",
       "type": "domain",
       "value": "esyaccess.sectornm.net"
+    },
+    "eth.risqlist.org": {
+      "confidence": 0.5,
+      "date": "2026-12-03 20:46:10",
+      "enriched_at": "2026-12-04T06:40:04Z",
+      "family": null,
+      "suggested_tags": [],
+      "summary": "Commentary on a claimed classical attack weakening secp256k1; advises custodians to rotate addresses and watch risqlist.org pages. Not a malicious IOC.",
+      "threat_type": "other",
+      "tweet_id": "2128545577956782355",
+      "type": "domain",
+      "value": "eth.risqlist.org"
     },
     "eucrds8h.s3.us-east-1.amazonaws.com": {
       "confidence": 0.9,
@@ -55457,22 +55666,6 @@
       "type": "domain",
       "value": "heaven-ads.com"
     },
-    "heightsviha-jp.com": {
-      "confidence": 0.8,
-      "date": "2026-11-04 00:42:01",
-      "enriched_at": "2026-11-04T06:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "android",
-        "malware",
-        "phishing"
-      ],
-      "summary": "Android malware disguised as the Japan Pension Service, distributed via heightsviha-jp.com with an associated APK hash.",
-      "threat_type": "malware",
-      "tweet_id": "2117779362707886178",
-      "type": "domain",
-      "value": "heightsviha-jp.com"
-    },
     "help-aws-login.zhcflow.com": {
       "confidence": 0.55,
       "date": "2026-11-16 02:45:58",
@@ -57765,20 +57958,6 @@
       "type": "domain",
       "value": "japan-wind-1.com"
     },
-    "jasperbalcony.live": {
-      "confidence": 0.9,
-      "date": "2026-11-04 02:49:59",
-      "enriched_at": "2026-11-04T06:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Two phishing domains (thymeconcert.live, jasperbalcony.live) impersonating Interactive Brokers, targeting Japanese users.",
-      "threat_type": "phishing",
-      "tweet_id": "2117811567836496369",
-      "type": "domain",
-      "value": "jasperbalcony.live"
-    },
     "jasperly.cfd": {
       "confidence": 0.9,
       "date": "2026-11-16 07:11:54",
@@ -58743,6 +58922,20 @@
       "type": "domain",
       "value": "keysyncos.com"
     },
+    "kfc.com": {
+      "confidence": 0.7,
+      "date": "2026-12-04 00:28:52",
+      "enriched_at": "2026-12-04T06:40:04Z",
+      "family": "Inception",
+      "suggested_tags": [
+        "ransomware"
+      ],
+      "summary": "Inception extortion group lists KFC Corporation (US fast food, Yum! Brands division) as a victim.",
+      "threat_type": "ransomware",
+      "tweet_id": "2128647690326012159",
+      "type": "domain",
+      "value": "kfc.com"
+    },
     "kfszu.com": {
       "confidence": 0.65,
       "date": "2026-11-20 02:49:44",
@@ -59607,6 +59800,20 @@
       "type": "domain",
       "value": "legal-amd.com"
     },
+    "legal-anthropic.com": {
+      "confidence": 0.6,
+      "date": "2026-12-04 04:22:17",
+      "enriched_at": "2026-12-04T06:40:04Z",
+      "family": "Inception",
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Warning about 'legal-' lookalike domains (OpenAI, Anthropic, Reddit) used by Inception, a data extortion group, to target major companies.",
+      "threat_type": "other",
+      "tweet_id": "2127841496686580035",
+      "type": "domain",
+      "value": "legal-anthropic.com"
+    },
     "legal-creditkarma.com": {
       "confidence": 0.8,
       "date": "2026-11-24 20:42:54",
@@ -59635,6 +59842,34 @@
       "type": "domain",
       "value": "legal-henryschein.com"
     },
+    "legal-intuit.com": {
+      "confidence": 0.6,
+      "date": "2026-12-04 04:22:17",
+      "enriched_at": "2026-12-04T06:40:04Z",
+      "family": "Inception",
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Lookalike 'legal-' domains impersonating companies (Labcorp, Mutual of Omaha, Intuit) tied to the Inception data extortion group.",
+      "threat_type": "other",
+      "tweet_id": "2128706432870867269",
+      "type": "domain",
+      "value": "legal-intuit.com"
+    },
+    "legal-labcorp.com": {
+      "confidence": 0.6,
+      "date": "2026-12-04 04:22:17",
+      "enriched_at": "2026-12-04T06:40:04Z",
+      "family": "Inception",
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Lookalike 'legal-' domains impersonating companies (Labcorp, Mutual of Omaha, Intuit) tied to the Inception data extortion group.",
+      "threat_type": "other",
+      "tweet_id": "2128706432870867269",
+      "type": "domain",
+      "value": "legal-labcorp.com"
+    },
     "legal-lucidmotors.com": {
       "confidence": 0.8,
       "date": "2026-11-24 20:42:54",
@@ -59648,6 +59883,34 @@
       "tweet_id": "2124987118892007729",
       "type": "domain",
       "value": "legal-lucidmotors.com"
+    },
+    "legal-mutualofomaha.com": {
+      "confidence": 0.6,
+      "date": "2026-12-04 04:22:17",
+      "enriched_at": "2026-12-04T06:40:04Z",
+      "family": "Inception",
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Lookalike 'legal-' domains impersonating companies (Labcorp, Mutual of Omaha, Intuit) tied to the Inception data extortion group.",
+      "threat_type": "other",
+      "tweet_id": "2128706432870867269",
+      "type": "domain",
+      "value": "legal-mutualofomaha.com"
+    },
+    "legal-openai.com": {
+      "confidence": 0.6,
+      "date": "2026-12-04 04:22:17",
+      "enriched_at": "2026-12-04T06:40:04Z",
+      "family": "Inception",
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Warning about 'legal-' lookalike domains (OpenAI, Anthropic, Reddit) used by Inception, a data extortion group, to target major companies.",
+      "threat_type": "other",
+      "tweet_id": "2127841496686580035",
+      "type": "domain",
+      "value": "legal-openai.com"
     },
     "legal-paychex.com": {
       "confidence": 0.8,
@@ -60303,20 +60566,6 @@
       "tweet_id": "2120084847607628250",
       "type": "domain",
       "value": "loaderyodclick.com"
-    },
-    "loanfairfield.com": {
-      "confidence": 0.8,
-      "date": "2026-11-04 02:03:50",
-      "enriched_at": "2026-12-03T12:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Phishing alert: lending request confirmation lure links to unrelated domain loanfairfield[.]com, flagged by public threat intelligence providers.",
-      "threat_type": "phishing",
-      "tweet_id": "2117799952810487947",
-      "type": "domain",
-      "value": "loanfairfield.com"
     },
     "location.pansy.pw": {
       "confidence": 0.8,
@@ -68025,34 +68274,6 @@
       "type": "url",
       "value": "https://qutvb.com/smbccard/jp"
     },
-    "r0symss2.xyz": {
-      "confidence": 0.9,
-      "date": "2026-11-04 06:28:02",
-      "enriched_at": "2026-11-04T12:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Phishing site impersonating Docomo (Japan), hosted on r0symss2.xyz.",
-      "threat_type": "phishing",
-      "tweet_id": "2117866442578350467",
-      "type": "domain",
-      "value": "r0symss2.xyz"
-    },
-    "r0symss2.xyz/knaebynf": {
-      "confidence": 0.9,
-      "date": "2026-11-04 06:28:02",
-      "enriched_at": "2026-11-04T12:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Phishing site impersonating Docomo (Japan), hosted on r0symss2.xyz.",
-      "threat_type": "phishing",
-      "tweet_id": "2117866442578350467",
-      "type": "url",
-      "value": "https://r0symss2.xyz/KnaeByNf/"
-    },
     "r2.supbox.net": {
       "confidence": 0.8,
       "date": "2026-11-30 09:04:30",
@@ -68615,6 +68836,20 @@
       "tweet_id": "2124634303057527050",
       "type": "domain",
       "value": "redjaxfire.com"
+    },
+    "redwire3iwww5itwrmuvwk7z4udog7nxcvmbididr4pulqup3uzea6id.onion": {
+      "confidence": 0.9,
+      "date": "2026-12-04 01:19:24",
+      "enriched_at": "2026-12-04T06:40:04Z",
+      "family": "Redwire",
+      "suggested_tags": [
+        "ransomware"
+      ],
+      "summary": "Onion leak site of a newly listed ransomware group named Redwire.",
+      "threat_type": "ransomware",
+      "tweet_id": "2128660408126841004",
+      "type": "domain",
+      "value": "redwire3iwww5itwrmuvwk7z4udog7nxcvmbididr4pulqup3uzea6id.onion"
     },
     "reellisto.com": {
       "confidence": 0.7,
@@ -69759,34 +69994,6 @@
       "tweet_id": "2128397798060314735",
       "type": "domain",
       "value": "sagefoundry.live"
-    },
-    "salvoren.cfd": {
-      "confidence": 0.9,
-      "date": "2026-11-04 04:48:53",
-      "enriched_at": "2026-11-04T06:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Phishing site salvoren.cfd impersonating Mitsubishi UFJ eSmart Securities (Japan), hosted behind Cloudflare.",
-      "threat_type": "phishing",
-      "tweet_id": "2117841490005438710",
-      "type": "domain",
-      "value": "salvoren.cfd"
-    },
-    "salvoren.cfd/login/#/index": {
-      "confidence": 0.9,
-      "date": "2026-11-04 04:48:53",
-      "enriched_at": "2026-11-04T06:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Phishing site salvoren.cfd impersonating Mitsubishi UFJ eSmart Securities (Japan), hosted behind Cloudflare.",
-      "threat_type": "phishing",
-      "tweet_id": "2117841490005438710",
-      "type": "url",
-      "value": "https://salvoren.cfd/Login/#/index"
     },
     "samsung.beer": {
       "confidence": 0.7,
@@ -73358,6 +73565,21 @@
       "type": "domain",
       "value": "syndax.mountmykey.com"
     },
+    "systemd.cfd": {
+      "confidence": 0.55,
+      "date": "2026-12-03 23:02:14",
+      "enriched_at": "2026-12-04T06:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware",
+        "c2"
+      ],
+      "summary": "Infrastructure pivot on a loader server: cctv-update.top and two other domains resolved to the same set of IPs, not in the Huntress IOCs.",
+      "threat_type": "malware",
+      "tweet_id": "2128625889089073165",
+      "type": "domain",
+      "value": "systemd.cfd"
+    },
     "sysvolume.zip": {
       "confidence": 0.85,
       "date": "2026-11-26 11:42:58",
@@ -74188,20 +74410,6 @@
       "type": "domain",
       "value": "thulie.com"
     },
-    "thymeconcert.live": {
-      "confidence": 0.9,
-      "date": "2026-11-04 02:49:59",
-      "enriched_at": "2026-11-04T06:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Two phishing domains (thymeconcert.live, jasperbalcony.live) impersonating Interactive Brokers, targeting Japanese users.",
-      "threat_type": "phishing",
-      "tweet_id": "2117811567836496369",
-      "type": "domain",
-      "value": "thymeconcert.live"
-    },
     "thymeslipway.live": {
       "confidence": 0.8,
       "date": "2026-12-03 07:53:30",
@@ -74685,20 +74893,6 @@
       "tweet_id": "2123520689915445369",
       "type": "domain",
       "value": "trirme.com"
-    },
-    "truenorthworks.fun": {
-      "confidence": 0.78,
-      "date": "2026-11-04 01:05:20",
-      "enriched_at": "2026-12-03T06:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Phishing alert: Lending For Bad Credit offer links to unrelated host truenorthworks.fun, flagged by threat intel providers.",
-      "threat_type": "phishing",
-      "tweet_id": "2117785229893189977",
-      "type": "domain",
-      "value": "truenorthworks.fun"
     },
     "trustwallet.com-users.vip": {
       "confidence": 0.9,
@@ -77083,6 +77277,21 @@
       "type": "domain",
       "value": "wildfreedome.com"
     },
+    "willywonkaschocolatefactory.top": {
+      "confidence": 0.55,
+      "date": "2026-12-03 23:02:14",
+      "enriched_at": "2026-12-04T06:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware",
+        "c2"
+      ],
+      "summary": "Infrastructure pivot on a loader server: cctv-update.top and two other domains resolved to the same set of IPs, not in the Huntress IOCs.",
+      "threat_type": "malware",
+      "tweet_id": "2128625889089073165",
+      "type": "domain",
+      "value": "willywonkaschocolatefactory.top"
+    },
     "windtre.supportassistances.com": {
       "confidence": 0.8,
       "date": "2026-12-02 07:43:02",
@@ -78926,6 +79135,20 @@
       "type": "domain",
       "value": "yugernaut.com"
     },
+    "yum.com": {
+      "confidence": 0.7,
+      "date": "2026-12-04 00:29:07",
+      "enriched_at": "2026-12-04T06:40:04Z",
+      "family": "Inception",
+      "suggested_tags": [
+        "ransomware"
+      ],
+      "summary": "Inception extortion group lists Yum! Brands / Taco Bell (US restaurant company) as a victim.",
+      "threat_type": "ransomware",
+      "tweet_id": "2128647754394341717",
+      "type": "domain",
+      "value": "yum.com"
+    },
     "yummyhomebase.com": {
       "confidence": 0.85,
       "date": "2026-11-19 20:56:00",
@@ -79678,6 +79901,6 @@
       "value": "\u8acb\u6c42\u66f8\u660e\u7d30\u66f8.pdf.zip"
     }
   },
-  "generated_at": "2026-12-04T00:40:04Z",
+  "generated_at": "2026-12-04T06:40:04Z",
   "window_days": 30
 }
