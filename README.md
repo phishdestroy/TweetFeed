@@ -54,7 +54,7 @@ If you like the project, please consider:
     </thead>
     <tbody>
     <tr>
-        <th colspan=4>2026-12-04 04:15:34 (UTC)</th>
+        <th colspan=4>2026-12-04 04:30:36 (UTC)</th>
     </tr>
     <tr>
             <th>Today</th>
@@ -187,8 +187,8 @@ Full request/response shapes live in the <a href="https://tweetfeed.live/openapi
 
 | Type | Today | Week | Month | Year |
 | :--- | :---: | :---: | :---: | :---: |
-| **:link: URLs** | 10 | 826 | 3505 | 43807 |
-| **:globe_with_meridians: Domains** | 10 | 617 | 2600 | 37282 |
+| **:link: URLs** | 16 | 832 | 3511 | 43813 |
+| **:globe_with_meridians: Domains** | 16 | 623 | 2606 | 37288 |
 | **:triangular_flag_on_post: IPs** | 1 | 235 | 1220 | 8748 |
 | **:1234: SHA256** | 2 | 170 | 964 | 3924 |
 | **:1234: MD5** | 0 | 25 | 198 | 2081 |
@@ -230,12 +230,12 @@ These are the busiest 10 of <!-- TAG_COUNT_START -->95<!-- TAG_COUNT_END --> tag
 | Number | User | IOCs |
 | :--- | :---: | :---: |
 | **#1** | [skocherhan](https://x.com/skocherhan) | 8 |
-| **#2** | [PhishStats](https://x.com/PhishStats) | 5 |
-| **#3** | [harugasumi](https://x.com/harugasumi) | 5 |
-| **#4** | [masaomi346](https://x.com/masaomi346) | 3 |
-| **#5** | [TKemmerling](https://x.com/TKemmerling) | 2 |
-| **#6** | [-](https://x.com/-) | 0 |
-| **#7** | [-](https://x.com/-) | 0 |
+| **#2** | [TheM3gatr0n](https://x.com/TheM3gatr0n) | 6 |
+| **#3** | [AlvieriD](https://x.com/AlvieriD) | 6 |
+| **#4** | [PhishStats](https://x.com/PhishStats) | 5 |
+| **#5** | [harugasumi](https://x.com/harugasumi) | 5 |
+| **#6** | [masaomi346](https://x.com/masaomi346) | 3 |
+| **#7** | [TKemmerling](https://x.com/TKemmerling) | 2 |
 | **#8** | [-](https://x.com/-) | 0 |
 | **#9** | [-](https://x.com/-) | 0 |
 | **#10** | [-](https://x.com/-) | 0 |
