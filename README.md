@@ -54,7 +54,7 @@ If you like the project, please consider:
     </thead>
     <tbody>
     <tr>
-        <th colspan=4>2026-12-04 00:30:36 (UTC)</th>
+        <th colspan=4>2026-12-04 00:45:35 (UTC)</th>
     </tr>
     <tr>
             <th>Today</th>
@@ -187,8 +187,8 @@ Full request/response shapes live in the <a href="https://tweetfeed.live/openapi
 
 | Type | Today | Week | Month | Year |
 | :--- | :---: | :---: | :---: | :---: |
-| **:link: URLs** | 1 | 808 | 3487 | 43789 |
-| **:globe_with_meridians: Domains** | 1 | 605 | 2588 | 37270 |
+| **:link: URLs** | 3 | 810 | 3489 | 43791 |
+| **:globe_with_meridians: Domains** | 3 | 607 | 2590 | 37272 |
 | **:triangular_flag_on_post: IPs** | 0 | 229 | 1214 | 8742 |
 | **:1234: SHA256** | 0 | 168 | 962 | 3922 |
 | **:1234: MD5** | 0 | 25 | 198 | 2081 |
@@ -229,8 +229,8 @@ These are the busiest 10 of <!-- TAG_COUNT_START -->95<!-- TAG_COUNT_END --> tag
 <!-- TOP_REPORTERS_START -->
 | Number | User | IOCs |
 | :--- | :---: | :---: |
-| **#1** | [TKemmerling](https://x.com/TKemmerling) | 2 |
-| **#2** | [-](https://x.com/-) | 0 |
+| **#1** | [skocherhan](https://x.com/skocherhan) | 4 |
+| **#2** | [TKemmerling](https://x.com/TKemmerling) | 2 |
 | **#3** | [-](https://x.com/-) | 0 |
 | **#4** | [-](https://x.com/-) | 0 |
 | **#5** | [-](https://x.com/-) | 0 |
