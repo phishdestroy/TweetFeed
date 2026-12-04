@@ -1,7 +1,7 @@
 ; TweetFeed blocklist - Response Policy Zone (BIND/Unbound/PowerDNS Recursor)
 ; Window: 30 days
-; Entries: 2352
-; Updated: 2026-12-04T04:30:35Z
+; Entries: 2353
+; Updated: 2026-12-04T06:15:32Z
 ; Regenerated every 15 min - poll at most every 15 min
 ; Send If-None-Match (ETag) or If-Modified-Since to receive 304 Not Modified
 ; License: CC0
@@ -10,7 +10,7 @@
 ; Community-reported IOCs. Use at your own risk.
 
 $TTL 300
-@ IN SOA localhost. root.localhost. (1796358635 43200 3600 259200 300)
+@ IN SOA localhost. root.localhost. (1796364932 43200 3600 259200 300)
 @ IN NS localhost.
 
 ; == entries ==
@@ -420,6 +420,8 @@ allegrolokalnie.oplackoszyk.sbs CNAME .
 *.allegrolokalnie.oplackoszyk.sbs CNAME .
 allegrolokalnie.pl-124387a76.sbs CNAME .
 *.allegrolokalnie.pl-124387a76.sbs CNAME .
+allegrolokalnie.pl-ogloszezenie1248911.shop CNAME .
+*.allegrolokalnie.pl-ogloszezenie1248911.shop CNAME .
 allegrolokalnie.prod24.top CNAME .
 *.allegrolokalnie.prod24.top CNAME .
 alpha-sense.app CNAME .
