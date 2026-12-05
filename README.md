@@ -54,7 +54,7 @@ If you like the project, please consider:
     </thead>
     <tbody>
     <tr>
-        <th colspan=4>2026-12-05 20:15:30 (UTC)</th>
+        <th colspan=4>2026-12-05 20:30:33 (UTC)</th>
     </tr>
     <tr>
             <th>Today</th>
@@ -187,9 +187,9 @@ Full request/response shapes live in the <a href="https://tweetfeed.live/openapi
 
 | Type | Today | Week | Month | Year |
 | :--- | :---: | :---: | :---: | :---: |
-| **:link: URLs** | 135 | 1063 | 3702 | 43821 |
+| **:link: URLs** | 136 | 1064 | 3703 | 43822 |
 | **:globe_with_meridians: Domains** | 112 | 797 | 2753 | 37248 |
-| **:triangular_flag_on_post: IPs** | 18 | 259 | 1223 | 8754 |
+| **:triangular_flag_on_post: IPs** | 19 | 260 | 1224 | 8755 |
 | **:1234: SHA256** | 74 | 261 | 991 | 4033 |
 | **:1234: MD5** | 0 | 47 | 218 | 2101 |
 
@@ -235,9 +235,9 @@ These are the busiest 10 of <!-- TAG_COUNT_START -->95<!-- TAG_COUNT_END --> tag
 | **#4** | [PhishStats](https://x.com/PhishStats) | 13 |
 | **#5** | [Malwarehunterr](https://x.com/Malwarehunterr) | 13 |
 | **#6** | [masaomi346](https://x.com/masaomi346) | 7 |
-| **#7** | [phishunt_io](https://x.com/phishunt_io) | 5 |
-| **#8** | [fbgwls245](https://x.com/fbgwls245) | 4 |
-| **#9** | [malwrhunterteam](https://x.com/malwrhunterteam) | 4 |
+| **#7** | [malwrhunterteam](https://x.com/malwrhunterteam) | 6 |
+| **#8** | [phishunt_io](https://x.com/phishunt_io) | 5 |
+| **#9** | [fbgwls245](https://x.com/fbgwls245) | 4 |
 | **#10** | [SquiblydooBlog](https://x.com/SquiblydooBlog) | 2 |
 <!-- TOP_REPORTERS_END -->
 
