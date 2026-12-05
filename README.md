@@ -54,7 +54,7 @@ If you like the project, please consider:
     </thead>
     <tbody>
     <tr>
-        <th colspan=4>2026-12-05 18:45:32 (UTC)</th>
+        <th colspan=4>2026-12-05 19:00:33 (UTC)</th>
     </tr>
     <tr>
             <th>Today</th>
@@ -187,10 +187,10 @@ Full request/response shapes live in the <a href="https://tweetfeed.live/openapi
 
 | Type | Today | Week | Month | Year |
 | :--- | :---: | :---: | :---: | :---: |
-| **:link: URLs** | 131 | 1059 | 3698 | 43817 |
-| **:globe_with_meridians: Domains** | 109 | 794 | 2750 | 37245 |
+| **:link: URLs** | 133 | 1061 | 3700 | 43819 |
+| **:globe_with_meridians: Domains** | 111 | 796 | 2752 | 37247 |
 | **:triangular_flag_on_post: IPs** | 17 | 258 | 1222 | 8753 |
-| **:1234: SHA256** | 71 | 258 | 988 | 4030 |
+| **:1234: SHA256** | 72 | 259 | 989 | 4031 |
 | **:1234: MD5** | 0 | 47 | 218 | 2101 |
 
 </div>
@@ -231,9 +231,9 @@ These are the busiest 10 of <!-- TAG_COUNT_START -->95<!-- TAG_COUNT_END --> tag
 | :--- | :---: | :---: |
 | **#1** | [LandscapeThreat](https://x.com/LandscapeThreat) | 246 |
 | **#2** | [harugasumi](https://x.com/harugasumi) | 21 |
-| **#3** | [Malwarehunterr](https://x.com/Malwarehunterr) | 13 |
-| **#4** | [PhishStats](https://x.com/PhishStats) | 11 |
-| **#5** | [skocherhan](https://x.com/skocherhan) | 10 |
+| **#3** | [skocherhan](https://x.com/skocherhan) | 14 |
+| **#4** | [Malwarehunterr](https://x.com/Malwarehunterr) | 13 |
+| **#5** | [PhishStats](https://x.com/PhishStats) | 11 |
 | **#6** | [masaomi346](https://x.com/masaomi346) | 7 |
 | **#7** | [phishunt_io](https://x.com/phishunt_io) | 5 |
 | **#8** | [fbgwls245](https://x.com/fbgwls245) | 4 |
