@@ -54,7 +54,7 @@ If you like the project, please consider:
     </thead>
     <tbody>
     <tr>
-        <th colspan=4>2026-12-05 20:00:32 (UTC)</th>
+        <th colspan=4>2026-12-05 20:15:30 (UTC)</th>
     </tr>
     <tr>
             <th>Today</th>
@@ -187,9 +187,9 @@ Full request/response shapes live in the <a href="https://tweetfeed.live/openapi
 
 | Type | Today | Week | Month | Year |
 | :--- | :---: | :---: | :---: | :---: |
-| **:link: URLs** | 133 | 1061 | 3700 | 43819 |
-| **:globe_with_meridians: Domains** | 111 | 796 | 2752 | 37247 |
-| **:triangular_flag_on_post: IPs** | 17 | 258 | 1222 | 8753 |
+| **:link: URLs** | 135 | 1063 | 3702 | 43821 |
+| **:globe_with_meridians: Domains** | 112 | 797 | 2753 | 37248 |
+| **:triangular_flag_on_post: IPs** | 18 | 259 | 1223 | 8754 |
 | **:1234: SHA256** | 74 | 261 | 991 | 4033 |
 | **:1234: MD5** | 0 | 47 | 218 | 2101 |
 
@@ -204,7 +204,7 @@ Full request/response shapes live in the <a href="https://tweetfeed.live/openapi
 <!-- TAG_TABLE_START -->
 | Tag | Today | Week | Month | Year |
 | :--- | :---: | :---: | :---: | :---: |
-| **#phishing** | 32 | 765 | 2904 | 30713 |
+| **#phishing** | 34 | 767 | 2906 | 30715 |
 | **#Kimsuky** | 0 | 0 | 101 | 13404 |
 | **#DPRK** | 0 | 0 | 0 | 11687 |
 | **#malware** | 216 | 463 | 1557 | 5551 |
@@ -232,13 +232,13 @@ These are the busiest 10 of <!-- TAG_COUNT_START -->95<!-- TAG_COUNT_END --> tag
 | **#1** | [LandscapeThreat](https://x.com/LandscapeThreat) | 246 |
 | **#2** | [harugasumi](https://x.com/harugasumi) | 21 |
 | **#3** | [skocherhan](https://x.com/skocherhan) | 15 |
-| **#4** | [Malwarehunterr](https://x.com/Malwarehunterr) | 13 |
-| **#5** | [PhishStats](https://x.com/PhishStats) | 11 |
+| **#4** | [PhishStats](https://x.com/PhishStats) | 13 |
+| **#5** | [Malwarehunterr](https://x.com/Malwarehunterr) | 13 |
 | **#6** | [masaomi346](https://x.com/masaomi346) | 7 |
 | **#7** | [phishunt_io](https://x.com/phishunt_io) | 5 |
 | **#8** | [fbgwls245](https://x.com/fbgwls245) | 4 |
-| **#9** | [SquiblydooBlog](https://x.com/SquiblydooBlog) | 2 |
-| **#10** | [userlolxxl](https://x.com/userlolxxl) | 2 |
+| **#9** | [malwrhunterteam](https://x.com/malwrhunterteam) | 4 |
+| **#10** | [SquiblydooBlog](https://x.com/SquiblydooBlog) | 2 |
 <!-- TOP_REPORTERS_END -->
 
 </div>
