@@ -1,7 +1,7 @@
 ; TweetFeed blocklist - Response Policy Zone (BIND/Unbound/PowerDNS Recursor)
 ; Window: 30 days
-; Entries: 2495
-; Updated: 2026-12-05T21:45:30Z
+; Entries: 2496
+; Updated: 2026-12-05T22:00:30Z
 ; Regenerated every 15 min - poll at most every 15 min
 ; Send If-None-Match (ETag) or If-Modified-Since to receive 304 Not Modified
 ; License: CC0
@@ -10,7 +10,7 @@
 ; Community-reported IOCs. Use at your own risk.
 
 $TTL 300
-@ IN SOA localhost. root.localhost. (1796507130 43200 3600 259200 300)
+@ IN SOA localhost. root.localhost. (1796508030 43200 3600 259200 300)
 @ IN NS localhost.
 
 ; == entries ==
@@ -538,6 +538,8 @@ anymeetex.com CNAME .
 *.anymeetex.com CNAME .
 anymeethub.com CNAME .
 *.anymeethub.com CNAME .
+anythinggdm.com CNAME .
+*.anythinggdm.com CNAME .
 aouhewo.cfd CNAME .
 *.aouhewo.cfd CNAME .
 apapg.com CNAME .
