@@ -54,7 +54,7 @@ If you like the project, please consider:
     </thead>
     <tbody>
     <tr>
-        <th colspan=4>2026-12-05 22:30:31 (UTC)</th>
+        <th colspan=4>2026-12-05 22:45:33 (UTC)</th>
     </tr>
     <tr>
             <th>Today</th>
@@ -187,10 +187,10 @@ Full request/response shapes live in the <a href="https://tweetfeed.live/openapi
 
 | Type | Today | Week | Month | Year |
 | :--- | :---: | :---: | :---: | :---: |
-| **:link: URLs** | 152 | 1080 | 3719 | 43838 |
-| **:globe_with_meridians: Domains** | 120 | 805 | 2761 | 37256 |
-| **:triangular_flag_on_post: IPs** | 23 | 264 | 1228 | 8759 |
-| **:1234: SHA256** | 82 | 269 | 999 | 4041 |
+| **:link: URLs** | 156 | 1084 | 3723 | 43842 |
+| **:globe_with_meridians: Domains** | 123 | 808 | 2764 | 37259 |
+| **:triangular_flag_on_post: IPs** | 24 | 265 | 1229 | 8760 |
+| **:1234: SHA256** | 86 | 273 | 1003 | 4045 |
 | **:1234: MD5** | 0 | 47 | 218 | 2101 |
 
 </div>
@@ -230,13 +230,13 @@ These are the busiest 10 of <!-- TAG_COUNT_START -->95<!-- TAG_COUNT_END --> tag
 | Number | User | IOCs |
 | :--- | :---: | :---: |
 | **#1** | [LandscapeThreat](https://x.com/LandscapeThreat) | 246 |
-| **#2** | [smica83](https://x.com/smica83) | 26 |
+| **#2** | [smica83](https://x.com/smica83) | 34 |
 | **#3** | [harugasumi](https://x.com/harugasumi) | 21 |
 | **#4** | [skocherhan](https://x.com/skocherhan) | 19 |
 | **#5** | [PhishStats](https://x.com/PhishStats) | 16 |
 | **#6** | [Malwarehunterr](https://x.com/Malwarehunterr) | 13 |
-| **#7** | [masaomi346](https://x.com/masaomi346) | 7 |
-| **#8** | [malwrhunterteam](https://x.com/malwrhunterteam) | 6 |
+| **#7** | [malwrhunterteam](https://x.com/malwrhunterteam) | 10 |
+| **#8** | [masaomi346](https://x.com/masaomi346) | 7 |
 | **#9** | [phishunt_io](https://x.com/phishunt_io) | 5 |
 | **#10** | [fbgwls245](https://x.com/fbgwls245) | 4 |
 <!-- TOP_REPORTERS_END -->
