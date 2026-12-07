@@ -54,7 +54,7 @@ If you like the project, please consider:
     </thead>
     <tbody>
     <tr>
-        <th colspan=4>2026-12-07 09:45:31 (UTC)</th>
+        <th colspan=4>2026-12-07 10:00:32 (UTC)</th>
     </tr>
     <tr>
             <th>Today</th>
@@ -187,10 +187,10 @@ Full request/response shapes live in the <a href="https://tweetfeed.live/openapi
 
 | Type | Today | Week | Month | Year |
 | :--- | :---: | :---: | :---: | :---: |
-| **:link: URLs** | 25 | 935 | 3421 | 43651 |
-| **:globe_with_meridians: Domains** | 19 | 759 | 2474 | 37055 |
+| **:link: URLs** | 27 | 937 | 3423 | 43653 |
+| **:globe_with_meridians: Domains** | 21 | 761 | 2476 | 37057 |
 | **:triangular_flag_on_post: IPs** | 8 | 165 | 1182 | 8769 |
-| **:1234: SHA256** | 10 | 236 | 971 | 4062 |
+| **:1234: SHA256** | 11 | 237 | 972 | 4063 |
 | **:1234: MD5** | 3 | 42 | 204 | 2100 |
 
 </div>
@@ -204,10 +204,10 @@ Full request/response shapes live in the <a href="https://tweetfeed.live/openapi
 <!-- TAG_TABLE_START -->
 | Tag | Today | Week | Month | Year |
 | :--- | :---: | :---: | :---: | :---: |
-| **#phishing** | 36 | 687 | 2363 | 30756 |
+| **#phishing** | 39 | 690 | 2366 | 30759 |
 | **#Kimsuky** | 0 | 0 | 91 | 13404 |
 | **#DPRK** | 0 | 0 | 0 | 11687 |
-| **#malware** | 9 | 400 | 1526 | 5561 |
+| **#malware** | 12 | 403 | 1529 | 5564 |
 | **#C2** | 0 | 12 | 149 | 2102 |
 | **#scam** | 0 | 19 | 78 | 2086 |
 | **#ClickFix** | 0 | 39 | 469 | 1654 |
@@ -229,7 +229,7 @@ These are the busiest 10 of <!-- TAG_COUNT_START -->95<!-- TAG_COUNT_END --> tag
 <!-- TOP_REPORTERS_START -->
 | Number | User | IOCs |
 | :--- | :---: | :---: |
-| **#1** | [masaomi346](https://x.com/masaomi346) | 11 |
+| **#1** | [masaomi346](https://x.com/masaomi346) | 14 |
 | **#2** | [harugasumi](https://x.com/harugasumi) | 11 |
 | **#3** | [smica83](https://x.com/smica83) | 11 |
 | **#4** | [Kostastsale](https://x.com/Kostastsale) | 10 |
@@ -237,8 +237,8 @@ These are the busiest 10 of <!-- TAG_COUNT_START -->95<!-- TAG_COUNT_END --> tag
 | **#6** | [skocherhan](https://x.com/skocherhan) | 5 |
 | **#7** | [PhishStats](https://x.com/PhishStats) | 3 |
 | **#8** | [phishunt_io](https://x.com/phishunt_io) | 3 |
-| **#9** | [Tuxxin](https://x.com/Tuxxin) | 1 |
-| **#10** | [suyog41](https://x.com/suyog41) | 1 |
+| **#9** | [Ransom_DB](https://x.com/Ransom_DB) | 2 |
+| **#10** | [Tuxxin](https://x.com/Tuxxin) | 1 |
 <!-- TOP_REPORTERS_END -->
 
 </div>
