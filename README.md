@@ -54,7 +54,7 @@ If you like the project, please consider:
     </thead>
     <tbody>
     <tr>
-        <th colspan=4>2026-12-07 09:00:34 (UTC)</th>
+        <th colspan=4>2026-12-07 09:15:33 (UTC)</th>
     </tr>
     <tr>
             <th>Today</th>
@@ -187,11 +187,11 @@ Full request/response shapes live in the <a href="https://tweetfeed.live/openapi
 
 | Type | Today | Week | Month | Year |
 | :--- | :---: | :---: | :---: | :---: |
-| **:link: URLs** | 21 | 931 | 3417 | 43647 |
-| **:globe_with_meridians: Domains** | 17 | 757 | 2472 | 37053 |
-| **:triangular_flag_on_post: IPs** | 6 | 163 | 1180 | 8767 |
-| **:1234: SHA256** | 5 | 231 | 966 | 4057 |
-| **:1234: MD5** | 2 | 41 | 203 | 2099 |
+| **:link: URLs** | 24 | 934 | 3420 | 43650 |
+| **:globe_with_meridians: Domains** | 19 | 759 | 2474 | 37055 |
+| **:triangular_flag_on_post: IPs** | 7 | 164 | 1181 | 8768 |
+| **:1234: SHA256** | 9 | 235 | 970 | 4061 |
+| **:1234: MD5** | 3 | 42 | 204 | 2100 |
 
 </div>
 
@@ -233,12 +233,12 @@ These are the busiest 10 of <!-- TAG_COUNT_START -->95<!-- TAG_COUNT_END --> tag
 | **#2** | [harugasumi](https://x.com/harugasumi) | 11 |
 | **#3** | [Kostastsale](https://x.com/Kostastsale) | 10 |
 | **#4** | [Metemcyber](https://x.com/Metemcyber) | 8 |
-| **#5** | [skocherhan](https://x.com/skocherhan) | 3 |
-| **#6** | [PhishStats](https://x.com/PhishStats) | 3 |
-| **#7** | [phishunt_io](https://x.com/phishunt_io) | 3 |
-| **#8** | [Tuxxin](https://x.com/Tuxxin) | 1 |
-| **#9** | [suyog41](https://x.com/suyog41) | 1 |
-| **#10** | [-](https://x.com/-) | 0 |
+| **#5** | [smica83](https://x.com/smica83) | 8 |
+| **#6** | [skocherhan](https://x.com/skocherhan) | 5 |
+| **#7** | [PhishStats](https://x.com/PhishStats) | 3 |
+| **#8** | [phishunt_io](https://x.com/phishunt_io) | 3 |
+| **#9** | [Tuxxin](https://x.com/Tuxxin) | 1 |
+| **#10** | [suyog41](https://x.com/suyog41) | 1 |
 <!-- TOP_REPORTERS_END -->
 
 </div>
