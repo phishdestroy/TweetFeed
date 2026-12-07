@@ -54,7 +54,7 @@ If you like the project, please consider:
     </thead>
     <tbody>
     <tr>
-        <th colspan=4>2026-12-07 14:30:34 (UTC)</th>
+        <th colspan=4>2026-12-07 14:45:33 (UTC)</th>
     </tr>
     <tr>
             <th>Today</th>
@@ -189,8 +189,8 @@ Full request/response shapes live in the <a href="https://tweetfeed.live/openapi
 | :--- | :---: | :---: | :---: | :---: |
 | **:link: URLs** | 48 | 958 | 3444 | 43674 |
 | **:globe_with_meridians: Domains** | 33 | 773 | 2488 | 37069 |
-| **:triangular_flag_on_post: IPs** | 17 | 174 | 1191 | 8778 |
-| **:1234: SHA256** | 24 | 250 | 985 | 4076 |
+| **:triangular_flag_on_post: IPs** | 19 | 176 | 1193 | 8780 |
+| **:1234: SHA256** | 29 | 255 | 990 | 4081 |
 | **:1234: MD5** | 3 | 42 | 204 | 2100 |
 
 </div>
@@ -235,10 +235,10 @@ These are the busiest 10 of <!-- TAG_COUNT_START -->95<!-- TAG_COUNT_END --> tag
 | **#4** | [masaomi346](https://x.com/masaomi346) | 14 |
 | **#5** | [Kostastsale](https://x.com/Kostastsale) | 10 |
 | **#6** | [Metemcyber](https://x.com/Metemcyber) | 8 |
-| **#7** | [PhishStats](https://x.com/PhishStats) | 6 |
-| **#8** | [phishunt_io](https://x.com/phishunt_io) | 5 |
-| **#9** | [byrne_emmy12099](https://x.com/byrne_emmy12099) | 3 |
-| **#10** | [Ransom_DB](https://x.com/Ransom_DB) | 2 |
+| **#7** | [LandscapeThreat](https://x.com/LandscapeThreat) | 7 |
+| **#8** | [PhishStats](https://x.com/PhishStats) | 6 |
+| **#9** | [phishunt_io](https://x.com/phishunt_io) | 5 |
+| **#10** | [byrne_emmy12099](https://x.com/byrne_emmy12099) | 3 |
 <!-- TOP_REPORTERS_END -->
 
 </div>
