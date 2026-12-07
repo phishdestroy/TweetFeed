@@ -54,7 +54,7 @@ If you like the project, please consider:
     </thead>
     <tbody>
     <tr>
-        <th colspan=4>2026-12-07 13:30:30 (UTC)</th>
+        <th colspan=4>2026-12-07 13:45:31 (UTC)</th>
     </tr>
     <tr>
             <th>Today</th>
@@ -187,10 +187,10 @@ Full request/response shapes live in the <a href="https://tweetfeed.live/openapi
 
 | Type | Today | Week | Month | Year |
 | :--- | :---: | :---: | :---: | :---: |
-| **:link: URLs** | 44 | 954 | 3440 | 43670 |
-| **:globe_with_meridians: Domains** | 30 | 770 | 2485 | 37066 |
+| **:link: URLs** | 46 | 956 | 3442 | 43672 |
+| **:globe_with_meridians: Domains** | 32 | 772 | 2487 | 37068 |
 | **:triangular_flag_on_post: IPs** | 16 | 173 | 1190 | 8777 |
-| **:1234: SHA256** | 20 | 246 | 981 | 4072 |
+| **:1234: SHA256** | 22 | 248 | 983 | 4074 |
 | **:1234: MD5** | 3 | 42 | 204 | 2100 |
 
 </div>
@@ -231,7 +231,7 @@ These are the busiest 10 of <!-- TAG_COUNT_START -->95<!-- TAG_COUNT_END --> tag
 | :--- | :---: | :---: |
 | **#1** | [smica83](https://x.com/smica83) | 25 |
 | **#2** | [skocherhan](https://x.com/skocherhan) | 24 |
-| **#3** | [harugasumi](https://x.com/harugasumi) | 15 |
+| **#3** | [harugasumi](https://x.com/harugasumi) | 21 |
 | **#4** | [masaomi346](https://x.com/masaomi346) | 14 |
 | **#5** | [Kostastsale](https://x.com/Kostastsale) | 10 |
 | **#6** | [Metemcyber](https://x.com/Metemcyber) | 8 |
