@@ -1,7 +1,7 @@
 ; TweetFeed blocklist - Response Policy Zone (BIND/Unbound/PowerDNS Recursor)
 ; Window: 30 days
-; Entries: 2227
-; Updated: 2026-12-07T16:30:31Z
+; Entries: 2228
+; Updated: 2026-12-07T17:45:28Z
 ; Regenerated every 15 min - poll at most every 15 min
 ; Send If-None-Match (ETag) or If-Modified-Since to receive 304 Not Modified
 ; License: CC0
@@ -10,7 +10,7 @@
 ; Community-reported IOCs. Use at your own risk.
 
 $TTL 300
-@ IN SOA localhost. root.localhost. (1796661031 43200 3600 259200 300)
+@ IN SOA localhost. root.localhost. (1796665528 43200 3600 259200 300)
 @ IN NS localhost.
 
 ; == entries ==
@@ -1982,6 +1982,8 @@ incomestonefield.com CNAME .
 *.incomestonefield.com CNAME .
 incptbug3ziqym4rhgsj7h7hbpzt3v4ympcf42gsdb5haqq237fziaad.onion CNAME .
 *.incptbug3ziqym4rhgsj7h7hbpzt3v4ympcf42gsdb5haqq237fziaad.onion CNAME .
+index.md CNAME .
+*.index.md CNAME .
 indivior.mountmykey.com CNAME .
 *.indivior.mountmykey.com CNAME .
 infinitynikki-jp.com CNAME .
