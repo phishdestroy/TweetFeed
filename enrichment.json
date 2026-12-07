@@ -1,5 +1,5 @@
 {
-  "count": 5229,
+  "count": 5215,
   "dead_tweets": {
     "2123505733123588277": {
       "attempts": 2,
@@ -970,21 +970,6 @@
       "tweet_id": "2122253163453661689",
       "type": "sha256",
       "value": "0b8753fa976ff44f5063a06dc3ca9052e5681bfbefb70a006000864a36385b52"
-    },
-    "0b95167676069a859a7535ce88e2b9f82520485d0102400d6d3e38a21f7c1f72": {
-      "confidence": 0.55,
-      "date": "2026-11-06 23:56:47",
-      "enriched_at": "2026-11-07T06:40:04Z",
-      "family": "ScreenConnect",
-      "suggested_tags": [
-        "rat",
-        "malware"
-      ],
-      "summary": "File hash associated with ScreenConnect, a remote access tool, reported via abuse.ch community; likely abused remote management software.",
-      "threat_type": "malware",
-      "tweet_id": "2118855144498696426",
-      "type": "sha256",
-      "value": "0b95167676069a859a7535ce88e2b9f82520485d0102400d6d3e38a21f7c1f72"
     },
     "0bf7b3b810314418394c2bed1f14c76f": {
       "confidence": 0.85,
@@ -2212,6 +2197,21 @@
       "tweet_id": "2129150538088337415",
       "type": "sha256",
       "value": "1038528cedb3743533bb56544346261694e6f7fa4b1d10c0c731748e04d256a9"
+    },
+    "104.145.210.107": {
+      "confidence": 0.8,
+      "date": "2026-12-06 19:59:41",
+      "enriched_at": "2026-12-07T00:40:05Z",
+      "family": "CryptoCore",
+      "suggested_tags": [
+        "c2",
+        "apt"
+      ],
+      "summary": "Reused certificates link CryptoCore C2 servers across PetroSky and Ultahost hosting: 83.136.209.22, 104.145.210.107 and 163.5.254.207.",
+      "threat_type": "c2",
+      "tweet_id": "2129667110322254090",
+      "type": "url",
+      "value": "http://104.145.210.107"
     },
     "104.153.82.91": {
       "confidence": 0.65,
@@ -4185,23 +4185,6 @@
       "tweet_id": "2125579874718908568",
       "type": "ip",
       "value": "129.80.215.35"
-    },
-    "12fe62717843afe2db77c31085f1c6984ec9aa76c8a517e0c91c02e00ae6fa33": {
-      "confidence": 0.85,
-      "date": "2026-11-06 20:58:37",
-      "enriched_at": "2026-11-07T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "android",
-        "malware",
-        "phishing",
-        "trojan"
-      ],
-      "summary": "Fake Zoom meeting sites show a forced update prompt and deliver a malicious Android APK (Zoom_Update_5.17.11.apk) while simulating install progress.",
-      "threat_type": "malware",
-      "tweet_id": "2118810305870655976",
-      "type": "sha256",
-      "value": "12fe62717843afe2db77c31085f1c6984ec9aa76c8a517e0c91c02e00ae6fa33"
     },
     "13.140.43.225": {
       "confidence": 0.3,
@@ -7637,6 +7620,36 @@
       "type": "ip",
       "value": "163.181.214.22"
     },
+    "163.5.254.207": {
+      "confidence": 0.8,
+      "date": "2026-12-06 19:59:41",
+      "enriched_at": "2026-12-07T00:40:05Z",
+      "family": "CryptoCore",
+      "suggested_tags": [
+        "c2",
+        "apt"
+      ],
+      "summary": "Reused certificates link CryptoCore C2 servers across PetroSky and Ultahost hosting: 83.136.209.22, 104.145.210.107 and 163.5.254.207.",
+      "threat_type": "c2",
+      "tweet_id": "2129667110322254090",
+      "type": "ip",
+      "value": "163.5.254.207"
+    },
+    "163.5.254.246": {
+      "confidence": 0.6,
+      "date": "2026-12-06 19:59:42",
+      "enriched_at": "2026-12-07T00:40:05Z",
+      "family": "CryptoCore",
+      "suggested_tags": [
+        "c2",
+        "apt"
+      ],
+      "summary": "IP 163.5.254.246 linked via DNS history to a PowerShell C2 domain and domains in a Teams-themed macOS file's upload URLs.",
+      "threat_type": "c2",
+      "tweet_id": "2129667116798505345",
+      "type": "url",
+      "value": "http://163.5.254.246"
+    },
     "163.52.135.137": {
       "confidence": 0.9,
       "date": "2026-11-26 14:50:07",
@@ -10114,6 +10127,21 @@
       "type": "ip",
       "value": "188.137.247.26"
     },
+    "188.227.197.136": {
+      "confidence": 0.6,
+      "date": "2026-12-06 19:59:41",
+      "enriched_at": "2026-12-07T00:40:05Z",
+      "family": "CryptoCore",
+      "suggested_tags": [
+        "c2",
+        "apt"
+      ],
+      "summary": "Known Teams staging server 188.227.197.136 shared a JARM and identical 404 response with 163.5.254.207, linking infrastructure.",
+      "threat_type": "c2",
+      "tweet_id": "2129667112671285328",
+      "type": "url",
+      "value": "http://188.227.197.136"
+    },
     "188.235.71.205": {
       "confidence": 0.6,
       "date": "2026-11-24 08:01:48",
@@ -10307,20 +10335,6 @@
       "tweet_id": "2127141805498024191",
       "type": "url",
       "value": "http://191.44.37.115"
-    },
-    "191.96.25.24": {
-      "confidence": 0.4,
-      "date": "2026-11-06 23:12:18",
-      "enriched_at": "2026-11-07T06:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "c2"
-      ],
-      "summary": "List of IP addresses and ports, likely server or C2 infrastructure, with one HTTP endpoint; no family named.",
-      "threat_type": "c2",
-      "tweet_id": "2118843947858747417",
-      "type": "ip",
-      "value": "191.96.25.24"
     },
     "192.109.200.199": {
       "confidence": 0.4,
@@ -12418,23 +12432,6 @@
       "type": "url",
       "value": "http://200.234.120.24"
     },
-    "201.3.225.56": {
-      "confidence": 0.85,
-      "date": "2026-11-06 20:58:37",
-      "enriched_at": "2026-11-07T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "android",
-        "malware",
-        "phishing",
-        "trojan"
-      ],
-      "summary": "Fake Zoom meeting sites show a forced update prompt and deliver a malicious Android APK (Zoom_Update_5.17.11.apk) while simulating install progress.",
-      "threat_type": "malware",
-      "tweet_id": "2118810305870655976",
-      "type": "url",
-      "value": "http://201.3.225.56"
-    },
     "201.79.41.80": {
       "confidence": 0.9,
       "date": "2026-11-25 14:50:21",
@@ -13271,6 +13268,22 @@
       "tweet_id": "2129167277220413934",
       "type": "sha256",
       "value": "2087eeb678aacf040ad1a6221516b32a56e1dfdf87a46bafc871eb32b9995e34"
+    },
+    "209.127.228.106": {
+      "confidence": 0.85,
+      "date": "2026-11-09 05:43:33",
+      "enriched_at": "2026-12-07T00:40:05Z",
+      "family": "Odyssey Stealer",
+      "suggested_tags": [
+        "stealer",
+        "infostealer",
+        "c2"
+      ],
+      "summary": "Odyssey macOS stealer infrastructure: C2/in-the-wild server at 209.127.228.106 with associated sample hashes.",
+      "threat_type": "malware",
+      "tweet_id": "2119667186419814628",
+      "type": "url",
+      "value": "http://209.127.228.106"
     },
     "209.250.254.15": {
       "confidence": 0.55,
@@ -15788,20 +15801,6 @@
       "tweet_id": "2125517856762671267",
       "type": "ip",
       "value": "31.56.209.48"
-    },
-    "31.57.147.90": {
-      "confidence": 0.3,
-      "date": "2026-11-06 21:27:22",
-      "enriched_at": "2026-11-07T06:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "android"
-      ],
-      "summary": "IP address shared as VirusTotal reference in reply, likely related to an Android malware sample; no family stated.",
-      "threat_type": "malware",
-      "tweet_id": "2118817543247020437",
-      "type": "ip",
-      "value": "31.57.147.90"
     },
     "31.57.216.102": {
       "confidence": 0.6,
@@ -18452,6 +18451,22 @@
       "tweet_id": "2122041659718565919",
       "type": "md5",
       "value": "43a7078411a39ba9d798496104c448a8"
+    },
+    "440b78c2cfaebd8be9308a605b4cf775d28bf8d76e12a9a535a8a8cac7eded20": {
+      "confidence": 0.7,
+      "date": "2026-12-06 21:15:45",
+      "enriched_at": "2026-12-07T00:40:05Z",
+      "family": null,
+      "suggested_tags": [
+        "android",
+        "malware",
+        "trojan"
+      ],
+      "summary": "Malicious Android APK posing as 'Mparivahan NextGen' with embedded hidden package com.veltrix.documents, targeting Indian transport app users.",
+      "threat_type": "malware",
+      "tweet_id": "2129686254531063914",
+      "type": "sha256",
+      "value": "440b78c2cfaebd8be9308a605b4cf775d28bf8d76e12a9a535a8a8cac7eded20"
     },
     "443ab10fb712eaef54eda4d773ac4eafa12f68aab411899075592b1e8676ded9": {
       "confidence": 0.5,
@@ -21828,34 +21843,6 @@
       "type": "url",
       "value": "http://5.39.253.206"
     },
-    "50.114.179.29": {
-      "confidence": 0.3,
-      "date": "2026-11-06 23:12:18",
-      "enriched_at": "2026-12-04T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "c2"
-      ],
-      "summary": "List of IP:port endpoints and a URL shared without context, likely C2 or malicious infrastructure.",
-      "threat_type": "c2",
-      "tweet_id": "2118843947858747417",
-      "type": "ip",
-      "value": "50.114.179.29"
-    },
-    "50.114.179.94": {
-      "confidence": 0.4,
-      "date": "2026-11-06 23:12:18",
-      "enriched_at": "2026-11-07T06:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "c2"
-      ],
-      "summary": "List of IP addresses and ports, likely server or C2 infrastructure, with one HTTP endpoint; no family named.",
-      "threat_type": "c2",
-      "tweet_id": "2118843947858747417",
-      "type": "ip",
-      "value": "50.114.179.94"
-    },
     "50607e110490edf797760463f5b827cf806582b70a89bf4e2c812e575bd80a8c": {
       "confidence": 0.7,
       "date": "2026-11-29 12:16:38",
@@ -24799,23 +24786,6 @@
       "type": "sha256",
       "value": "6ca4d28f7456055f0317c72cff0bbd3d8b9329ded1ea61538816bac1ca0fcb95"
     },
-    "6cbec82d1344e9d602b38c7a3330964cb359791cae031bc264c255c41374c4e7": {
-      "confidence": 0.85,
-      "date": "2026-11-06 20:58:37",
-      "enriched_at": "2026-11-07T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "android",
-        "malware",
-        "phishing",
-        "trojan"
-      ],
-      "summary": "Fake Zoom meeting sites show a forced update prompt and deliver a malicious Android APK (Zoom_Update_5.17.11.apk) while simulating install progress.",
-      "threat_type": "malware",
-      "tweet_id": "2118810305870655976",
-      "type": "sha256",
-      "value": "6cbec82d1344e9d602b38c7a3330964cb359791cae031bc264c255c41374c4e7"
-    },
     "6d150500fda6d8138a47a10b3fb5af5d991722547e712adac1cb329662de5a96": {
       "confidence": 0.55,
       "date": "2026-11-26 02:16:10",
@@ -25997,23 +25967,6 @@
       "tweet_id": "2129345925151658081",
       "type": "sha256",
       "value": "78907d30aea1130358dfd2b69b8efcbddb1aa2af2c1adc4006e1ab344c6e0b1b"
-    },
-    "78b61346111e80eef8f06bd674b52cec5ced17a43b46b317865a83c8ee579a44": {
-      "confidence": 0.85,
-      "date": "2026-11-06 20:58:37",
-      "enriched_at": "2026-11-07T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "android",
-        "malware",
-        "phishing",
-        "trojan"
-      ],
-      "summary": "Fake Zoom meeting sites show a forced update prompt and deliver a malicious Android APK (Zoom_Update_5.17.11.apk) while simulating install progress.",
-      "threat_type": "malware",
-      "tweet_id": "2118810305870655976",
-      "type": "sha256",
-      "value": "78b61346111e80eef8f06bd674b52cec5ced17a43b46b317865a83c8ee579a44"
     },
     "78d0dcec876573f0f34988613904ea250873332872bef434523a76f460e78696": {
       "confidence": 0.6,
@@ -27425,20 +27378,6 @@
       "type": "ip",
       "value": "80.66.72.111"
     },
-    "80.76.49.203": {
-      "confidence": 0.4,
-      "date": "2026-11-06 23:12:18",
-      "enriched_at": "2026-11-07T06:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "c2"
-      ],
-      "summary": "List of IP addresses and ports, likely server or C2 infrastructure, with one HTTP endpoint; no family named.",
-      "threat_type": "c2",
-      "tweet_id": "2118843947858747417",
-      "type": "url",
-      "value": "http://80.76.49.203"
-    },
     "80.79.6.92": {
       "confidence": 0.6,
       "date": "2026-11-16 17:15:34",
@@ -27784,6 +27723,21 @@
       "tweet_id": "2123531618216271958",
       "type": "sha256",
       "value": "82d3718c9afd821aa8202f85ad694f0c008c6dffdb8d5e4bd34c1c2344cee366"
+    },
+    "83.136.209.22": {
+      "confidence": 0.8,
+      "date": "2026-12-06 19:59:41",
+      "enriched_at": "2026-12-07T00:40:05Z",
+      "family": "CryptoCore",
+      "suggested_tags": [
+        "c2",
+        "apt"
+      ],
+      "summary": "Reused certificates link CryptoCore C2 servers across PetroSky and Ultahost hosting: 83.136.209.22, 104.145.210.107 and 163.5.254.207.",
+      "threat_type": "c2",
+      "tweet_id": "2129667110322254090",
+      "type": "url",
+      "value": "http://83.136.209.22"
     },
     "83.136.211.208": {
       "confidence": 0.7,
@@ -28739,23 +28693,6 @@
       "type": "sha256",
       "value": "89f0a42704db46de0340c13413de81b59830fa6727cb79cb6d3b1d28b2b74a2d"
     },
-    "8a69c24b1eb03a0df3c0a277109bf9d2bb35d3492f301dbdb831476a45e647d9": {
-      "confidence": 0.85,
-      "date": "2026-11-06 20:58:37",
-      "enriched_at": "2026-11-07T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "android",
-        "malware",
-        "phishing",
-        "trojan"
-      ],
-      "summary": "Fake Zoom meeting sites show a forced update prompt and deliver a malicious Android APK (Zoom_Update_5.17.11.apk) while simulating install progress.",
-      "threat_type": "malware",
-      "tweet_id": "2118810305870655976",
-      "type": "sha256",
-      "value": "8a69c24b1eb03a0df3c0a277109bf9d2bb35d3492f301dbdb831476a45e647d9"
-    },
     "8a7e85ac6f02a2d3cf8a4a0ba83a905c2cec0d2b23c8b4122183fc9b9398c6f6": {
       "confidence": 0.65,
       "date": "2026-11-26 20:26:31",
@@ -29085,21 +29022,6 @@
       "tweet_id": "2125855211801674182",
       "type": "md5",
       "value": "8d9a0eecb40c1b857918aaa63fd05278"
-    },
-    "8e1df54237448c7cb541f5b3def932f4adf06474b00f82e6f197f0de00a2f134": {
-      "confidence": 0.6,
-      "date": "2026-11-06 21:45:15",
-      "enriched_at": "2026-11-07T06:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "android",
-        "malware"
-      ],
-      "summary": "Decrypted stage 2 DEX payload sample, indicating Android malware with a multi-stage loader.",
-      "threat_type": "malware",
-      "tweet_id": "2118822043148046776",
-      "type": "sha256",
-      "value": "8e1df54237448c7cb541f5b3def932f4adf06474b00f82e6f197f0de00a2f134"
     },
     "8echa.cam": {
       "confidence": 0.9,
@@ -32477,6 +32399,22 @@
       "type": "domain",
       "value": "adobeofficial-patch.net"
     },
+    "adorefashionaccessories.com": {
+      "confidence": 0.85,
+      "date": "2026-12-06 23:32:45",
+      "enriched_at": "2026-12-07T00:40:05Z",
+      "family": "Bitter",
+      "suggested_tags": [
+        "apt",
+        "c2",
+        "malware"
+      ],
+      "summary": "Bitter (TA397) APT reused a VHDX lure image; deleted Recycle Bin shortcuts exposed older C2 domains adorefashionaccessories.com and florabrocuisine.com.",
+      "threat_type": "c2",
+      "tweet_id": "2129720733748085002",
+      "type": "domain",
+      "value": "adorefashionaccessories.com"
+    },
     "ads-edge.com": {
       "confidence": 0.7,
       "date": "2026-11-19 19:12:54",
@@ -35796,22 +35734,6 @@
       "type": "domain",
       "value": "ask.shurimaster.com"
     },
-    "askthedocto-jp.com": {
-      "confidence": 0.85,
-      "date": "2026-11-06 23:53:05",
-      "enriched_at": "2026-11-07T06:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing",
-        "android",
-        "malware"
-      ],
-      "summary": "Fake Amazon Japan site at askthedocto-jp.com distributing an Android malware sample.",
-      "threat_type": "malware",
-      "tweet_id": "2118854211526177175",
-      "type": "domain",
-      "value": "askthedocto-jp.com"
-    },
     "aspentech.mountmykey.com": {
       "confidence": 0.7,
       "date": "2026-12-03 08:16:46",
@@ -37987,20 +37909,6 @@
       "tweet_id": "2126466472906314157",
       "type": "url",
       "value": "https://bjwchyy.com/ALWzhBkH/"
-    },
-    "blackfalconcorex.com": {
-      "confidence": 0.8,
-      "date": "2026-11-06 23:12:17",
-      "enriched_at": "2026-11-07T06:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "c2"
-      ],
-      "summary": "C2 panels titled 'WHisKEY - Remote Device Management' hosted on several domains, found via Hunt.io search.",
-      "threat_type": "c2",
-      "tweet_id": "2118843944834572415",
-      "type": "domain",
-      "value": "blackfalconcorex.com"
     },
     "bloonspace.com": {
       "confidence": 0.6,
@@ -40938,22 +40846,6 @@
       "type": "domain",
       "value": "cinchhomeservices.mountmykey.com"
     },
-    "cinemaclassics-jp.com": {
-      "confidence": 0.85,
-      "date": "2026-11-06 23:50:35",
-      "enriched_at": "2026-11-07T06:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing",
-        "android",
-        "malware"
-      ],
-      "summary": "Fake Amazon Japan site at cinemaclassics-jp.com distributing an Android malware sample.",
-      "threat_type": "malware",
-      "tweet_id": "2118853582091059375",
-      "type": "domain",
-      "value": "cinemaclassics-jp.com"
-    },
     "cineva.online": {
       "confidence": 0.9,
       "date": "2026-11-27 21:22:17",
@@ -42992,6 +42884,22 @@
       "tweet_id": "2120106972112445605",
       "type": "sha256",
       "value": "d4f891f349710d0b36218a6c7dd3f72d1dc554c6207c81a142cc1c2bca155ba1"
+    },
+    "d50a3f4d731e89a87a56039151e38c42c5fa9027c57f32bd3c06895d7038c2fb": {
+      "confidence": 0.85,
+      "date": "2026-12-06 20:38:08",
+      "enriched_at": "2026-12-07T00:40:05Z",
+      "family": null,
+      "suggested_tags": [
+        "android",
+        "malware",
+        "trojan"
+      ],
+      "summary": "Fake Google Play page for 'NextGen mParivahan' distributes an Android dropper APK with encrypted payload blob and anti-analysis archive tricks.",
+      "threat_type": "malware",
+      "tweet_id": "2129648386521358840",
+      "type": "sha256",
+      "value": "d50a3f4d731e89a87a56039151e38c42c5fa9027c57f32bd3c06895d7038c2fb"
     },
     "d55c5dd2286d669b3efb690ca9adcd5488e50b114c472589eaf1fccdfab17e71": {
       "confidence": 0.7,
@@ -46406,22 +46314,6 @@
       "type": "md5",
       "value": "ec206ccec93e688424ccb1fde5dbbaab"
     },
-    "ec207dcd44b9916b13c92b6f6db73d0f4afb43533ff1144cf9870d0464d92997": {
-      "confidence": 0.85,
-      "date": "2026-11-06 23:50:35",
-      "enriched_at": "2026-11-07T06:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing",
-        "android",
-        "malware"
-      ],
-      "summary": "Fake Amazon Japan site at cinemaclassics-jp.com distributing an Android malware sample.",
-      "threat_type": "malware",
-      "tweet_id": "2118853582091059375",
-      "type": "sha256",
-      "value": "ec207dcd44b9916b13c92b6f6db73d0f4afb43533ff1144cf9870d0464d92997"
-    },
     "ec72c8d491fefaa794640e4ae0e67a5f765d54c84cf2c33606ca5e2505decfe9": {
       "confidence": 0.7,
       "date": "2026-11-11 11:22:17",
@@ -47918,6 +47810,20 @@
       "type": "domain",
       "value": "esora.top"
     },
+    "estiahealth.com.au": {
+      "confidence": 0.85,
+      "date": "2026-12-06 18:33:40",
+      "enriched_at": "2026-12-07T00:40:05Z",
+      "family": null,
+      "suggested_tags": [
+        "ransomware"
+      ],
+      "summary": "Ransom group '2027 Dataleaks' lists Estia Health, an Australian residential aged care provider, on its leak site.",
+      "threat_type": "ransomware",
+      "tweet_id": "2129645467201876322",
+      "type": "domain",
+      "value": "estiahealth.com.au"
+    },
     "esyaccess.sectornm.net": {
       "confidence": 0.85,
       "date": "2026-11-24 18:19:45",
@@ -48092,22 +47998,6 @@
       "tweet_id": "2120288690178306511",
       "type": "url",
       "value": "https://f006.backblazeb2.com/file/nlptntpx/zra091jn.jpg"
-    },
-    "f01a48c8331ab1b0f6be762e172d5469887190e526b87a90defff0c4d14f0365": {
-      "confidence": 0.85,
-      "date": "2026-11-06 23:53:05",
-      "enriched_at": "2026-11-07T06:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing",
-        "android",
-        "malware"
-      ],
-      "summary": "Fake Amazon Japan site at askthedocto-jp.com distributing an Android malware sample.",
-      "threat_type": "malware",
-      "tweet_id": "2118854211526177175",
-      "type": "sha256",
-      "value": "f01a48c8331ab1b0f6be762e172d5469887190e526b87a90defff0c4d14f0365"
     },
     "f05d33fd35e0192670b93f1748888b9c9f3538704aa75ada0949bfc132989873": {
       "confidence": 0.5,
@@ -49804,6 +49694,22 @@
       "tweet_id": "2121550531688579413",
       "type": "domain",
       "value": "flhealthlicense-nu.vercel.app"
+    },
+    "florabrocuisine.com": {
+      "confidence": 0.85,
+      "date": "2026-12-06 23:32:45",
+      "enriched_at": "2026-12-07T00:40:05Z",
+      "family": "Bitter",
+      "suggested_tags": [
+        "apt",
+        "c2",
+        "malware"
+      ],
+      "summary": "Bitter (TA397) APT reused a VHDX lure image; deleted Recycle Bin shortcuts exposed older C2 domains adorefashionaccessories.com and florabrocuisine.com.",
+      "threat_type": "c2",
+      "tweet_id": "2129720733748085002",
+      "type": "domain",
+      "value": "florabrocuisine.com"
     },
     "fnaxmwp.com": {
       "confidence": 0.85,
@@ -52289,20 +52195,6 @@
       "tweet_id": "2129065893737136260",
       "type": "url",
       "value": "https://happycamperevents.com/Qya4Y68l/"
-    },
-    "harborstonegroup.shop": {
-      "confidence": 0.7,
-      "date": "2026-11-07 00:04:14",
-      "enriched_at": "2026-12-05T12:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Phishing alert: Nuvia and cloud lures use the domain harborstonegroup[.]shop.",
-      "threat_type": "phishing",
-      "tweet_id": "2118857018819883124",
-      "type": "domain",
-      "value": "harborstonegroup.shop"
     },
     "hardener33.opik.net": {
       "confidence": 0.4,
@@ -55092,23 +54984,6 @@
       "type": "domain",
       "value": "joinmotus.site"
     },
-    "joinzoommeeting.online": {
-      "confidence": 0.85,
-      "date": "2026-11-06 20:58:37",
-      "enriched_at": "2026-11-07T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "android",
-        "malware",
-        "phishing",
-        "trojan"
-      ],
-      "summary": "Fake Zoom meeting sites show a forced update prompt and deliver a malicious Android APK (Zoom_Update_5.17.11.apk) while simulating install progress.",
-      "threat_type": "malware",
-      "tweet_id": "2118810305870655976",
-      "type": "domain",
-      "value": "joinzoommeeting.online"
-    },
     "jollyphonics-jp.com": {
       "confidence": 0.8,
       "date": "2026-11-16 06:39:18",
@@ -57087,6 +56962,20 @@
       "tweet_id": "2123140815266701444",
       "type": "url",
       "value": "https://lifeofarebel.com/postback?cid=tgrot4b4i&subid=vg91077bb4"
+    },
+    "lifestance.com": {
+      "confidence": 0.85,
+      "date": "2026-12-06 22:47:54",
+      "enriched_at": "2026-12-07T00:40:05Z",
+      "family": null,
+      "suggested_tags": [
+        "ransomware"
+      ],
+      "summary": "Ransom group Redwire lists LifeStance Health, a US outpatient mental health provider in Scottsdale, Arizona, on its leak site.",
+      "threat_type": "ransomware",
+      "tweet_id": "2128184080449597520",
+      "type": "domain",
+      "value": "lifestance.com"
     },
     "lifestylevaluepoint.info": {
       "confidence": 0.85,
@@ -59780,6 +59669,20 @@
       "type": "domain",
       "value": "msteamsmeetings.online"
     },
+    "mu.tl1ic.shop": {
+      "confidence": 0.95,
+      "date": "2026-12-06 21:01:17",
+      "enriched_at": "2026-12-07T00:40:05Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Phishing site impersonating MUFG Card (Japan) hosted behind Cloudflare at mu.tl1ic.shop.",
+      "threat_type": "phishing",
+      "tweet_id": "2129682613531193491",
+      "type": "domain",
+      "value": "mu.tl1ic.shop"
+    },
     "mu4lkdtjszjvio9g.public.blob.vercel-storage.com": {
       "confidence": 0.95,
       "date": "2026-11-08 17:39:16",
@@ -61869,6 +61772,21 @@
       "type": "url",
       "value": "https://nuvexalora.cfd/drgsdfbdr/#/index"
     },
+    "nycers.org": {
+      "confidence": 0.92,
+      "date": "2026-12-06 22:21:02",
+      "enriched_at": "2026-12-07T00:40:05Z",
+      "family": "INC Ransom",
+      "suggested_tags": [
+        "incransom",
+        "ransomware"
+      ],
+      "summary": "INC Ransom lists NYCERS, the New York City employee pension fund in Brooklyn, USA, on its leak site.",
+      "threat_type": "ransomware",
+      "tweet_id": "2129702683842134141",
+      "type": "domain",
+      "value": "nycers.org"
+    },
     "nzsis.ru": {
       "confidence": 0.75,
       "date": "2026-11-30 10:39:00",
@@ -62266,20 +62184,6 @@
       "tweet_id": "2122217930972873117",
       "type": "domain",
       "value": "onlineminecraft-jp.com"
-    },
-    "only1mafia.net": {
-      "confidence": 0.45,
-      "date": "2026-11-06 23:12:17",
-      "enriched_at": "2026-11-20T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "c2"
-      ],
-      "summary": "Panel for 'WHisKEY - Remote Device Management' hosted at only1mafia.net.",
-      "threat_type": "c2",
-      "tweet_id": "2112541327334539719",
-      "type": "domain",
-      "value": "only1mafia.net"
     },
     "oob.jlns.site": {
       "confidence": 0.6,
@@ -65582,18 +65486,6 @@
       "tweet_id": "2123520689915445369",
       "type": "domain",
       "value": "qlests.com"
-    },
-    "qorexa-labs.com": {
-      "confidence": 0.25,
-      "date": "2026-11-06 23:36:12",
-      "enriched_at": "2026-11-07T06:40:04Z",
-      "family": null,
-      "suggested_tags": [],
-      "summary": "Reply stating the domain Qorexa-labs.com is active with the same infrastructure as a previously discussed campaign; context limited.",
-      "threat_type": "other",
-      "tweet_id": "2118849964017434669",
-      "type": "domain",
-      "value": "qorexa-labs.com"
     },
     "qrptnfjltch.com": {
       "confidence": 0.75,
@@ -69466,6 +69358,21 @@
       "type": "domain",
       "value": "sierrapacificmortgage.mountmykey.com"
     },
+    "signsafe.xyz": {
+      "confidence": 0.7,
+      "date": "2026-12-06 19:59:42",
+      "enriched_at": "2026-12-07T00:40:05Z",
+      "family": "CryptoCore",
+      "suggested_tags": [
+        "c2",
+        "apt"
+      ],
+      "summary": "Servers sharing HTTPS/RDP certificates matched the signsafe.xyz C2 profile, linked to a reported CryptoCore server.",
+      "threat_type": "c2",
+      "tweet_id": "2129667114285891992",
+      "type": "domain",
+      "value": "signsafe.xyz"
+    },
     "silent-courier.ru": {
       "confidence": 0.75,
       "date": "2026-11-30 10:39:00",
@@ -71687,20 +71594,6 @@
       "type": "url",
       "value": "https://t2dqni.top/o/ob8hd/oferta/7356287734976512#product"
     },
-    "ta8bounconnectfhn.ink": {
-      "confidence": 0.8,
-      "date": "2026-11-06 23:12:17",
-      "enriched_at": "2026-11-07T06:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "c2"
-      ],
-      "summary": "C2 panels titled 'WHisKEY - Remote Device Management' hosted on several domains, found via Hunt.io search.",
-      "threat_type": "c2",
-      "tweet_id": "2118843944834572415",
-      "type": "domain",
-      "value": "ta8bounconnectfhn.ink"
-    },
     "tacada-base.paperleaftest.com": {
       "confidence": 0.2,
       "date": "2026-11-21 12:35:14",
@@ -71837,34 +71730,6 @@
       "tweet_id": "2128403055179956707",
       "type": "domain",
       "value": "tandemdiabetes.mountmykey.com"
-    },
-    "tarboun65nnect.store": {
-      "confidence": 0.8,
-      "date": "2026-11-06 23:12:17",
-      "enriched_at": "2026-11-07T06:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "c2"
-      ],
-      "summary": "C2 panels titled 'WHisKEY - Remote Device Management' hosted on several domains, found via Hunt.io search.",
-      "threat_type": "c2",
-      "tweet_id": "2118843944834572415",
-      "type": "domain",
-      "value": "tarboun65nnect.store"
-    },
-    "tarbounconnect66.shop": {
-      "confidence": 0.8,
-      "date": "2026-11-06 23:12:17",
-      "enriched_at": "2026-11-07T06:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "c2"
-      ],
-      "summary": "C2 panels titled 'WHisKEY - Remote Device Management' hosted on several domains, found via Hunt.io search.",
-      "threat_type": "c2",
-      "tweet_id": "2118843944834572415",
-      "type": "domain",
-      "value": "tarbounconnect66.shop"
     },
     "taxationmaipij.com": {
       "confidence": 0.6,
@@ -72639,21 +72504,6 @@
       "tweet_id": "2123520689915445369",
       "type": "domain",
       "value": "trirme.com"
-    },
-    "truenorthworks.fun": {
-      "confidence": 0.85,
-      "date": "2026-11-06 23:02:43",
-      "enriched_at": "2026-12-04T12:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing",
-        "scam"
-      ],
-      "summary": "Phishing lure using Indigo and loan offers hosted on truenorthworks.fun, flagged by public threat intelligence providers.",
-      "threat_type": "phishing",
-      "tweet_id": "2118841539678118184",
-      "type": "domain",
-      "value": "truenorthworks.fun"
     },
     "trustwallet.com-users.vip": {
       "confidence": 0.9,
@@ -77562,57 +77412,6 @@
       "type": "domain",
       "value": "zoom03z.us"
     },
-    "zoommeet.live": {
-      "confidence": 0.85,
-      "date": "2026-11-06 20:58:37",
-      "enriched_at": "2026-11-07T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "android",
-        "malware",
-        "phishing",
-        "trojan"
-      ],
-      "summary": "Fake Zoom meeting sites show a forced update prompt and deliver a malicious Android APK (Zoom_Update_5.17.11.apk) while simulating install progress.",
-      "threat_type": "malware",
-      "tweet_id": "2118810305870655976",
-      "type": "domain",
-      "value": "zoommeet.live"
-    },
-    "zoommeetcall.live": {
-      "confidence": 0.85,
-      "date": "2026-11-06 20:58:37",
-      "enriched_at": "2026-11-07T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "android",
-        "malware",
-        "phishing",
-        "trojan"
-      ],
-      "summary": "Fake Zoom meeting sites show a forced update prompt and deliver a malicious Android APK (Zoom_Update_5.17.11.apk) while simulating install progress.",
-      "threat_type": "malware",
-      "tweet_id": "2118810305870655976",
-      "type": "domain",
-      "value": "zoommeetcall.live"
-    },
-    "zoommeetcall.live/zoom_update.apk": {
-      "confidence": 0.85,
-      "date": "2026-11-06 20:58:37",
-      "enriched_at": "2026-11-07T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "android",
-        "malware",
-        "phishing",
-        "trojan"
-      ],
-      "summary": "Fake Zoom meeting sites show a forced update prompt and deliver a malicious Android APK (Zoom_Update_5.17.11.apk) while simulating install progress.",
-      "threat_type": "malware",
-      "tweet_id": "2118810305870655976",
-      "type": "url",
-      "value": "http://zoommeetcall.live/zoom_update.apk"
-    },
     "zoomroomjoin.live": {
       "confidence": 0.8,
       "date": "2026-11-20 03:56:28",
@@ -77640,23 +77439,6 @@
       "tweet_id": "2123626504873742575",
       "type": "domain",
       "value": "zoomroomjoin.online"
-    },
-    "zoomworkplace.sbs": {
-      "confidence": 0.85,
-      "date": "2026-11-06 20:58:37",
-      "enriched_at": "2026-11-07T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "android",
-        "malware",
-        "phishing",
-        "trojan"
-      ],
-      "summary": "Fake Zoom meeting sites show a forced update prompt and deliver a malicious Android APK (Zoom_Update_5.17.11.apk) while simulating install progress.",
-      "threat_type": "malware",
-      "tweet_id": "2118810305870655976",
-      "type": "domain",
-      "value": "zoomworkplace.sbs"
     },
     "zoomworkplaces.com": {
       "confidence": 0.75,
@@ -77843,6 +77625,6 @@
       "value": "\u8acb\u6c42\u66f8\u660e\u7d30\u66f8.pdf.zip"
     }
   },
-  "generated_at": "2026-12-06T18:40:05Z",
+  "generated_at": "2026-12-07T00:40:05Z",
   "window_days": 30
 }

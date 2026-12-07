@@ -1,7 +1,7 @@
 ; TweetFeed blocklist - Response Policy Zone (BIND/Unbound/PowerDNS Recursor)
 ; Window: 30 days
-; Entries: 2188
-; Updated: 2026-12-07T00:00:35Z
+; Entries: 2189
+; Updated: 2026-12-07T00:45:27Z
 ; Regenerated every 15 min - poll at most every 15 min
 ; Send If-None-Match (ETag) or If-Modified-Since to receive 304 Not Modified
 ; License: CC0
@@ -10,7 +10,7 @@
 ; Community-reported IOCs. Use at your own risk.
 
 $TTL 300
-@ IN SOA localhost. root.localhost. (1796601635 43200 3600 259200 300)
+@ IN SOA localhost. root.localhost. (1796604327 43200 3600 259200 300)
 @ IN NS localhost.
 
 ; == entries ==
@@ -3016,6 +3016,8 @@ plex.aibora.org CNAME .
 *.plex.aibora.org CNAME .
 plmh0-bqa-37gz-nsdzn-15-10-2026-aa.pages.dev CNAME .
 *.plmh0-bqa-37gz-nsdzn-15-10-2026-aa.pages.dev CNAME .
+plotzytv.eu.cc CNAME .
+*.plotzytv.eu.cc CNAME .
 plume-compass.com CNAME .
 *.plume-compass.com CNAME .
 pm6892.craftum.io CNAME .
