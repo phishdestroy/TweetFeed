@@ -54,7 +54,7 @@ If you like the project, please consider:
     </thead>
     <tbody>
     <tr>
-        <th colspan=4>2026-12-07 11:30:34 (UTC)</th>
+        <th colspan=4>2026-12-07 11:45:33 (UTC)</th>
     </tr>
     <tr>
             <th>Today</th>
@@ -187,8 +187,8 @@ Full request/response shapes live in the <a href="https://tweetfeed.live/openapi
 
 | Type | Today | Week | Month | Year |
 | :--- | :---: | :---: | :---: | :---: |
-| **:link: URLs** | 33 | 943 | 3429 | 43659 |
-| **:globe_with_meridians: Domains** | 23 | 763 | 2478 | 37059 |
+| **:link: URLs** | 34 | 944 | 3430 | 43660 |
+| **:globe_with_meridians: Domains** | 24 | 764 | 2479 | 37060 |
 | **:triangular_flag_on_post: IPs** | 12 | 169 | 1186 | 8773 |
 | **:1234: SHA256** | 14 | 240 | 975 | 4066 |
 | **:1234: MD5** | 3 | 42 | 204 | 2100 |
@@ -229,7 +229,7 @@ These are the busiest 10 of <!-- TAG_COUNT_START -->95<!-- TAG_COUNT_END --> tag
 <!-- TOP_REPORTERS_START -->
 | Number | User | IOCs |
 | :--- | :---: | :---: |
-| **#1** | [skocherhan](https://x.com/skocherhan) | 19 |
+| **#1** | [skocherhan](https://x.com/skocherhan) | 21 |
 | **#2** | [masaomi346](https://x.com/masaomi346) | 14 |
 | **#3** | [smica83](https://x.com/smica83) | 12 |
 | **#4** | [harugasumi](https://x.com/harugasumi) | 11 |
