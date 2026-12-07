@@ -54,7 +54,7 @@ If you like the project, please consider:
     </thead>
     <tbody>
     <tr>
-        <th colspan=4>2026-12-07 11:15:32 (UTC)</th>
+        <th colspan=4>2026-12-07 11:30:34 (UTC)</th>
     </tr>
     <tr>
             <th>Today</th>
@@ -187,10 +187,10 @@ Full request/response shapes live in the <a href="https://tweetfeed.live/openapi
 
 | Type | Today | Week | Month | Year |
 | :--- | :---: | :---: | :---: | :---: |
-| **:link: URLs** | 29 | 939 | 3425 | 43655 |
+| **:link: URLs** | 33 | 943 | 3429 | 43659 |
 | **:globe_with_meridians: Domains** | 23 | 763 | 2478 | 37059 |
-| **:triangular_flag_on_post: IPs** | 8 | 165 | 1182 | 8769 |
-| **:1234: SHA256** | 13 | 239 | 974 | 4065 |
+| **:triangular_flag_on_post: IPs** | 12 | 169 | 1186 | 8773 |
+| **:1234: SHA256** | 14 | 240 | 975 | 4066 |
 | **:1234: MD5** | 3 | 42 | 204 | 2100 |
 
 </div>
@@ -207,7 +207,7 @@ Full request/response shapes live in the <a href="https://tweetfeed.live/openapi
 | **#phishing** | 39 | 690 | 2366 | 30759 |
 | **#Kimsuky** | 0 | 0 | 91 | 13404 |
 | **#DPRK** | 0 | 0 | 0 | 11687 |
-| **#malware** | 12 | 403 | 1529 | 5564 |
+| **#malware** | 20 | 411 | 1537 | 5572 |
 | **#C2** | 0 | 12 | 149 | 2102 |
 | **#scam** | 0 | 19 | 78 | 2086 |
 | **#ClickFix** | 0 | 39 | 469 | 1654 |
@@ -229,10 +229,10 @@ These are the busiest 10 of <!-- TAG_COUNT_START -->95<!-- TAG_COUNT_END --> tag
 <!-- TOP_REPORTERS_START -->
 | Number | User | IOCs |
 | :--- | :---: | :---: |
-| **#1** | [masaomi346](https://x.com/masaomi346) | 14 |
-| **#2** | [skocherhan](https://x.com/skocherhan) | 11 |
-| **#3** | [harugasumi](https://x.com/harugasumi) | 11 |
-| **#4** | [smica83](https://x.com/smica83) | 11 |
+| **#1** | [skocherhan](https://x.com/skocherhan) | 19 |
+| **#2** | [masaomi346](https://x.com/masaomi346) | 14 |
+| **#3** | [smica83](https://x.com/smica83) | 12 |
+| **#4** | [harugasumi](https://x.com/harugasumi) | 11 |
 | **#5** | [Kostastsale](https://x.com/Kostastsale) | 10 |
 | **#6** | [Metemcyber](https://x.com/Metemcyber) | 8 |
 | **#7** | [PhishStats](https://x.com/PhishStats) | 3 |
