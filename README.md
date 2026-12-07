@@ -54,7 +54,7 @@ If you like the project, please consider:
     </thead>
     <tbody>
     <tr>
-        <th colspan=4>2026-12-07 01:00:31 (UTC)</th>
+        <th colspan=4>2026-12-07 01:15:28 (UTC)</th>
     </tr>
     <tr>
             <th>Today</th>
@@ -187,9 +187,9 @@ Full request/response shapes live in the <a href="https://tweetfeed.live/openapi
 
 | Type | Today | Week | Month | Year |
 | :--- | :---: | :---: | :---: | :---: |
-| **:link: URLs** | 1 | 906 | 3392 | 43622 |
-| **:globe_with_meridians: Domains** | 1 | 738 | 2453 | 37034 |
-| **:triangular_flag_on_post: IPs** | 0 | 155 | 1172 | 8759 |
+| **:link: URLs** | 6 | 916 | 3402 | 43632 |
+| **:globe_with_meridians: Domains** | 4 | 744 | 2459 | 37040 |
+| **:triangular_flag_on_post: IPs** | 2 | 159 | 1176 | 8763 |
 | **:1234: SHA256** | 1 | 227 | 962 | 4053 |
 | **:1234: MD5** | 1 | 40 | 202 | 2098 |
 
@@ -229,9 +229,9 @@ These are the busiest 10 of <!-- TAG_COUNT_START -->95<!-- TAG_COUNT_END --> tag
 <!-- TOP_REPORTERS_START -->
 | Number | User | IOCs |
 | :--- | :---: | :---: |
-| **#1** | [masaomi346](https://x.com/masaomi346) | 3 |
-| **#2** | [skocherhan](https://x.com/skocherhan) | 1 |
-| **#3** | [-](https://x.com/-) | 0 |
+| **#1** | [Kostastsale](https://x.com/Kostastsale) | 10 |
+| **#2** | [masaomi346](https://x.com/masaomi346) | 3 |
+| **#3** | [skocherhan](https://x.com/skocherhan) | 1 |
 | **#4** | [-](https://x.com/-) | 0 |
 | **#5** | [-](https://x.com/-) | 0 |
 | **#6** | [-](https://x.com/-) | 0 |
