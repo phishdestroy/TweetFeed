@@ -1,5 +1,5 @@
 {
-  "count": 5249,
+  "count": 5300,
   "dead_tweets": {
     "2123505733123588277": {
       "attempts": 2,
@@ -243,6 +243,20 @@
       "tweet_id": "2120477206077972762",
       "type": "sha256",
       "value": "03461464e27ec1ef067a3085399b2e2930b4c500f296e5b9385630ceae6b2e28"
+    },
+    "03ad5657d38feeaa62075396454a4bef50c7cbfb1d6b20f91304add5914fe4c5": {
+      "confidence": 0.5,
+      "date": "2026-12-07 14:18:55",
+      "enriched_at": "2026-12-07T18:40:05Z",
+      "family": null,
+      "suggested_tags": [
+        "malware"
+      ],
+      "summary": "Two HashiCorp bot accounts pushed malicious branches to 12 HashiCorp repositories on December 5, with exfiltration endpoints and hashes reported by Aikido.",
+      "threat_type": "other",
+      "tweet_id": "2129943741947363675",
+      "type": "sha256",
+      "value": "03ad5657d38feeaa62075396454a4bef50c7cbfb1d6b20f91304add5914fe4c5"
     },
     "03b7d8b8ef9fd80726b710d435a657e3": {
       "confidence": 0.6,
@@ -1043,6 +1057,23 @@
       "tweet_id": "2122687052181372980",
       "type": "md5",
       "value": "0c9091e6f717f59e673943beb17503f5"
+    },
+    "0ca9d43473d3495633acc71276881791fb92b81b3989a8fc6b6628872c5049b6": {
+      "confidence": 0.8,
+      "date": "2026-12-07 15:49:02",
+      "enriched_at": "2026-12-07T18:40:05Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing",
+        "cryptoscam",
+        "stealer",
+        "malware"
+      ],
+      "summary": "DocSend-themed phishing (docsend[.]biz) delivers fake crypto wallets and credential-stealing modules via Dropbox archives, per SlowMist.",
+      "threat_type": "phishing",
+      "tweet_id": "2129966419848622499",
+      "type": "sha256",
+      "value": "0ca9d43473d3495633acc71276881791fb92b81b3989a8fc6b6628872c5049b6"
     },
     "0cab9d1602f82e13431542da357c94fc02298618ec01fbc0e528398183312388": {
       "confidence": 0.65,
@@ -4109,6 +4140,20 @@
       "type": "url",
       "value": "http://122.10.68.238"
     },
+    "122.51.94.36": {
+      "confidence": 0.8,
+      "date": "2026-12-07 13:53:40",
+      "enriched_at": "2026-12-07T18:40:05Z",
+      "family": "Rainmaker",
+      "suggested_tags": [
+        "c2"
+      ],
+      "summary": "Rainmaker C2 panel hosted at 122.51.94.36 on port 8443.",
+      "threat_type": "c2",
+      "tweet_id": "2129937389468746087",
+      "type": "ip",
+      "value": "122.51.94.36"
+    },
     "123.116.51.114": {
       "confidence": 0.4,
       "date": "2026-11-25 13:18:28",
@@ -6942,18 +6987,6 @@
       "type": "url",
       "value": "http://154.62.226.92"
     },
-    "154.64.252.77": {
-      "confidence": 0.35,
-      "date": "2026-11-07 15:50:44",
-      "enriched_at": "2026-11-08T00:40:04Z",
-      "family": null,
-      "suggested_tags": [],
-      "summary": "Indicators (four IPv4 addresses and two IPv6 addresses) tied to an incident titled 'Agent Accesses WorkOS Customer Data'; limited context on the activity.",
-      "threat_type": "other",
-      "tweet_id": "2119095212123246839",
-      "type": "ip",
-      "value": "154.64.252.77"
-    },
     "154.81.181.2": {
       "confidence": 0.9,
       "date": "2026-12-01 14:50:43",
@@ -7712,6 +7745,21 @@
       "tweet_id": "2122728566194397286",
       "type": "ip",
       "value": "162.4.84.248"
+    },
+    "162dcad83a4b855c44a20c5da94291d9fc4e82de56b56b163026545b256db62d": {
+      "confidence": 0.6,
+      "date": "2026-12-07 13:53:37",
+      "enriched_at": "2026-12-07T18:40:05Z",
+      "family": null,
+      "suggested_tags": [
+        "malware",
+        "stealer"
+      ],
+      "summary": "Executable 'Catalogo_Insumos_Medicos_2026.exe' seen from Colombia exfiltrates data via a Telegram bot API sendDocument URL.",
+      "threat_type": "malware",
+      "tweet_id": "2129937376248017022",
+      "type": "sha256",
+      "value": "162dcad83a4b855c44a20c5da94291d9fc4e82de56b56b163026545b256db62d"
     },
     "163.181.214.22": {
       "confidence": 0.85,
@@ -9112,38 +9160,6 @@
       "type": "ip",
       "value": "178.128.147.5"
     },
-    "178.15.54.129": {
-      "confidence": 0.8,
-      "date": "2026-11-07 15:49:12",
-      "enriched_at": "2026-11-08T00:40:04Z",
-      "family": "AdaptixC2",
-      "suggested_tags": [
-        "adaptixc2",
-        "c2",
-        "apt"
-      ],
-      "summary": "Storm-3358 reportedly targets financial organizations using AdaptixC2, vshell and WISP; nine IPv4 indicators shared, source attributed to Cambodia.",
-      "threat_type": "c2",
-      "tweet_id": "2119094826972971308",
-      "type": "ip",
-      "value": "178.15.54.129"
-    },
-    "178.16.54.129": {
-      "confidence": 0.8,
-      "date": "2026-11-07 15:49:12",
-      "enriched_at": "2026-11-08T00:40:04Z",
-      "family": "AdaptixC2",
-      "suggested_tags": [
-        "adaptixc2",
-        "c2",
-        "apt"
-      ],
-      "summary": "Storm-3358 reportedly targets financial organizations using AdaptixC2, vshell and WISP; nine IPv4 indicators shared, source attributed to Cambodia.",
-      "threat_type": "c2",
-      "tweet_id": "2119094826972971308",
-      "type": "ip",
-      "value": "178.16.54.129"
-    },
     "178.62.230.244": {
       "confidence": 0.3,
       "date": "2026-11-17 16:22:30",
@@ -9216,6 +9232,21 @@
       "tweet_id": "2123896038096253079",
       "type": "sha256",
       "value": "179ed2d31bdeca9e298e44bff9eeb4723dee1afac8506707c23d6d4e3c4e5da5"
+    },
+    "17ac7d26a6bdc5f95eb33dc2978a9c9e3738a27d0c9e28e19f46c452de24b49c": {
+      "confidence": 0.6,
+      "date": "2026-12-07 12:21:48",
+      "enriched_at": "2026-12-07T18:40:05Z",
+      "family": null,
+      "suggested_tags": [
+        "c2",
+        "malware"
+      ],
+      "summary": "Java client.jar sample seen from Italy communicates with C2 server 87.58.201.137 on TCP port 10316.",
+      "threat_type": "c2",
+      "tweet_id": "2129914271727325661",
+      "type": "sha256",
+      "value": "17ac7d26a6bdc5f95eb33dc2978a9c9e3738a27d0c9e28e19f46c452de24b49c"
     },
     "17fec58c9e6e02f7cd35e1c31490db26c0b2dd0970276732cb1e5430ff8d685b": {
       "confidence": 0.75,
@@ -9537,18 +9568,6 @@
       "tweet_id": "2122643373110497296",
       "type": "url",
       "value": "http://1819808920.cdn.123clouddisk.com/1819808920/xz/fc1.dll"
-    },
-    "183.1.65.106": {
-      "confidence": 0.35,
-      "date": "2026-11-07 15:50:44",
-      "enriched_at": "2026-11-08T00:40:04Z",
-      "family": null,
-      "suggested_tags": [],
-      "summary": "Indicators (four IPv4 addresses and two IPv6 addresses) tied to an incident titled 'Agent Accesses WorkOS Customer Data'; limited context on the activity.",
-      "threat_type": "other",
-      "tweet_id": "2119095212123246839",
-      "type": "ip",
-      "value": "183.1.65.106"
     },
     "185.10.68.102": {
       "confidence": 0.9,
@@ -10909,6 +10928,23 @@
       "type": "url",
       "value": "http://193.187.94.15"
     },
+    "193.202.84.2": {
+      "confidence": 0.8,
+      "date": "2026-12-07 15:49:02",
+      "enriched_at": "2026-12-07T18:40:05Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing",
+        "cryptoscam",
+        "stealer",
+        "malware"
+      ],
+      "summary": "DocSend-themed phishing (docsend[.]biz) delivers fake crypto wallets and credential-stealing modules via Dropbox archives, per SlowMist.",
+      "threat_type": "phishing",
+      "tweet_id": "2129966419848622499",
+      "type": "url",
+      "value": "http://193.202.84.2"
+    },
     "193.233.217.51": {
       "confidence": 0.45,
       "date": "2026-11-24 22:38:44",
@@ -11505,54 +11541,6 @@
       "tweet_id": "2125579874718908568",
       "type": "ip",
       "value": "199.19.77.84"
-    },
-    "199.19.95.66": {
-      "confidence": 0.8,
-      "date": "2026-11-07 15:49:12",
-      "enriched_at": "2026-11-08T00:40:04Z",
-      "family": "AdaptixC2",
-      "suggested_tags": [
-        "adaptixc2",
-        "c2",
-        "apt"
-      ],
-      "summary": "Storm-3358 reportedly targets financial organizations using AdaptixC2, vshell and WISP; nine IPv4 indicators shared, source attributed to Cambodia.",
-      "threat_type": "c2",
-      "tweet_id": "2119094826972971308",
-      "type": "ip",
-      "value": "199.19.95.66"
-    },
-    "199.19.95.67": {
-      "confidence": 0.8,
-      "date": "2026-11-07 15:49:12",
-      "enriched_at": "2026-11-08T00:40:04Z",
-      "family": "AdaptixC2",
-      "suggested_tags": [
-        "adaptixc2",
-        "c2",
-        "apt"
-      ],
-      "summary": "Storm-3358 reportedly targets financial organizations using AdaptixC2, vshell and WISP; nine IPv4 indicators shared, source attributed to Cambodia.",
-      "threat_type": "c2",
-      "tweet_id": "2119094826972971308",
-      "type": "ip",
-      "value": "199.19.95.67"
-    },
-    "199.19.95.68": {
-      "confidence": 0.8,
-      "date": "2026-11-07 15:49:12",
-      "enriched_at": "2026-11-08T00:40:04Z",
-      "family": "AdaptixC2",
-      "suggested_tags": [
-        "adaptixc2",
-        "c2",
-        "apt"
-      ],
-      "summary": "Storm-3358 reportedly targets financial organizations using AdaptixC2, vshell and WISP; nine IPv4 indicators shared, source attributed to Cambodia.",
-      "threat_type": "c2",
-      "tweet_id": "2119094826972971308",
-      "type": "ip",
-      "value": "199.19.95.68"
     },
     "199.91.221.237": {
       "confidence": 0.65,
@@ -12887,18 +12875,6 @@
       "tweet_id": "2127430426952089859",
       "type": "url",
       "value": "http://203.160.54.208"
-    },
-    "203.190.1.60": {
-      "confidence": 0.35,
-      "date": "2026-11-07 15:50:44",
-      "enriched_at": "2026-11-08T00:40:04Z",
-      "family": null,
-      "suggested_tags": [],
-      "summary": "Indicators (four IPv4 addresses and two IPv6 addresses) tied to an incident titled 'Agent Accesses WorkOS Customer Data'; limited context on the activity.",
-      "threat_type": "other",
-      "tweet_id": "2119095212123246839",
-      "type": "ip",
-      "value": "203.190.1.60"
     },
     "203.75.164.194": {
       "confidence": 0.6,
@@ -15168,6 +15144,23 @@
       "type": "sha256",
       "value": "2a901929de2a469751cad2d00b07ddd24e5b57f87141f553027712205a53a7e3"
     },
+    "2ac1b3809b55f7dd56ed885e83573e326978edca4fb65bccd7b3a65102845127": {
+      "confidence": 0.8,
+      "date": "2026-12-07 15:49:02",
+      "enriched_at": "2026-12-07T18:40:05Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing",
+        "cryptoscam",
+        "stealer",
+        "malware"
+      ],
+      "summary": "DocSend-themed phishing (docsend[.]biz) delivers fake crypto wallets and credential-stealing modules via Dropbox archives, per SlowMist.",
+      "threat_type": "phishing",
+      "tweet_id": "2129966419848622499",
+      "type": "sha256",
+      "value": "2ac1b3809b55f7dd56ed885e83573e326978edca4fb65bccd7b3a65102845127"
+    },
     "2ad509cca193753e2945c77a5cf5a26943caf8a90df8f1038b05bb4521c436d7": {
       "confidence": 0.6,
       "date": "2026-11-08 11:51:14",
@@ -15526,6 +15519,23 @@
       "tweet_id": "2122292927837647183",
       "type": "md5",
       "value": "2f31e085dfc9e71ee42981aadf456dc7"
+    },
+    "2f6b1c490a0adddb11bf63724699a0df29cece48e44f66c30b99f0d6396e9f5d": {
+      "confidence": 0.8,
+      "date": "2026-12-07 15:49:02",
+      "enriched_at": "2026-12-07T18:40:05Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing",
+        "cryptoscam",
+        "stealer",
+        "malware"
+      ],
+      "summary": "DocSend-themed phishing (docsend[.]biz) delivers fake crypto wallets and credential-stealing modules via Dropbox archives, per SlowMist.",
+      "threat_type": "phishing",
+      "tweet_id": "2129966419848622499",
+      "type": "sha256",
+      "value": "2f6b1c490a0adddb11bf63724699a0df29cece48e44f66c30b99f0d6396e9f5d"
     },
     "2fac89ddd1510a140b8cf5f27127d570": {
       "confidence": 0.6,
@@ -16186,22 +16196,6 @@
       "type": "ip",
       "value": "31.76.252.188"
     },
-    "31.77.229.35": {
-      "confidence": 0.8,
-      "date": "2026-11-07 15:49:12",
-      "enriched_at": "2026-11-08T00:40:04Z",
-      "family": "AdaptixC2",
-      "suggested_tags": [
-        "adaptixc2",
-        "c2",
-        "apt"
-      ],
-      "summary": "Storm-3358 reportedly targets financial organizations using AdaptixC2, vshell and WISP; nine IPv4 indicators shared, source attributed to Cambodia.",
-      "threat_type": "c2",
-      "tweet_id": "2119094826972971308",
-      "type": "ip",
-      "value": "31.77.229.35"
-    },
     "3193298f95a62987b99628e34dd14c2b234cdb6e558fc6cb1abb1c184908eec6": {
       "confidence": 0.55,
       "date": "2026-11-26 02:26:27",
@@ -16216,6 +16210,20 @@
       "tweet_id": "2125778176802779290",
       "type": "sha256",
       "value": "3193298f95a62987b99628e34dd14c2b234cdb6e558fc6cb1abb1c184908eec6"
+    },
+    "32.197.127.15": {
+      "confidence": 0.5,
+      "date": "2026-12-07 14:18:55",
+      "enriched_at": "2026-12-07T18:40:05Z",
+      "family": null,
+      "suggested_tags": [
+        "malware"
+      ],
+      "summary": "Two HashiCorp bot accounts pushed malicious branches to 12 HashiCorp repositories on December 5, with exfiltration endpoints and hashes reported by Aikido.",
+      "threat_type": "other",
+      "tweet_id": "2129943741947363675",
+      "type": "ip",
+      "value": "32.197.127.15"
     },
     "324911d9f045eaca8fc5ee292e75416e9f9af91f2833245600926ef0bea8edc6": {
       "confidence": 0.85,
@@ -16517,6 +16525,23 @@
       "type": "sha256",
       "value": "3475002a98d7c0dc73bfbfbd4c3f9dfebc8f7fa3911ddb3bead145b88269ff0f"
     },
+    "34b244d50aa88171869f134fb4d9ec43d191cd77865dc58aae7fb500a2767a23": {
+      "confidence": 0.8,
+      "date": "2026-12-07 15:49:02",
+      "enriched_at": "2026-12-07T18:40:05Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing",
+        "cryptoscam",
+        "stealer",
+        "malware"
+      ],
+      "summary": "DocSend-themed phishing (docsend[.]biz) delivers fake crypto wallets and credential-stealing modules via Dropbox archives, per SlowMist.",
+      "threat_type": "phishing",
+      "tweet_id": "2129966419848622499",
+      "type": "sha256",
+      "value": "34b244d50aa88171869f134fb4d9ec43d191cd77865dc58aae7fb500a2767a23"
+    },
     "34dcc2a44d0c6c50e5722c5a39493157cb6ba8586e6e7548d903acd4651525cc": {
       "confidence": 0.75,
       "date": "2026-11-24 22:31:10",
@@ -16667,6 +16692,20 @@
       "type": "sha256",
       "value": "355a6397efc9f95360ea67efc73dc697e10aa3796dfd00aa68415a3f0d0693b2"
     },
+    "355ca72748e466bbd467081c37502e14": {
+      "confidence": 0.6,
+      "date": "2026-12-07 16:11:05",
+      "enriched_at": "2026-12-07T18:40:05Z",
+      "family": null,
+      "suggested_tags": [
+        "malware"
+      ],
+      "summary": "Attackers hijacked ExtendThemes notification feeds to plant hidden admin accounts on 80,000+ Kubio WordPress installs, per Wordfence.",
+      "threat_type": "vulnerability",
+      "tweet_id": "2129971971639165276",
+      "type": "md5",
+      "value": "355ca72748e466bbd467081c37502e14"
+    },
     "3562ef977fc42465995c9135de2a19138ecceb5388d29a3323e9f37a7c9ae2a0": {
       "confidence": 0.7,
       "date": "2026-11-26 23:43:14",
@@ -16697,6 +16736,22 @@
       "tweet_id": "2127281744558911675",
       "type": "sha256",
       "value": "356ad2226c22d2a85f6b0cdf56f1331cd7c0b5c7060b4d5599538f574988d769"
+    },
+    "35d7c3bb075218dde2b711e84b2a5c5159c75d170b729ad7c48e6c8f454469e9": {
+      "confidence": 0.85,
+      "date": "2026-12-07 12:23:55",
+      "enriched_at": "2026-12-07T18:40:05Z",
+      "family": "MSEL",
+      "suggested_tags": [
+        "opendir",
+        "malware",
+        "infostealer"
+      ],
+      "summary": "Rust keylogger 'Microsoft Event Listener' (MSEL) found in an open directory; uses RSA/AES-encrypted logs, Telegram alerts, persistence, and a Penelope reverse shell.",
+      "threat_type": "malware",
+      "tweet_id": "2129914803275845839",
+      "type": "sha256",
+      "value": "35d7c3bb075218dde2b711e84b2a5c5159c75d170b729ad7c48e6c8f454469e9"
     },
     "3601688.cc": {
       "confidence": 0.3,
@@ -17665,6 +17720,20 @@
       "type": "sha256",
       "value": "3ca9d65046420592e726776bb26b08719721d108f6947fd22af1d5e7cac33edc"
     },
+    "3cf8fcbb7b6c5dbe56d8a34915cc402506cb28a7823a8dd265c753edbe07c5fb": {
+      "confidence": 0.5,
+      "date": "2026-12-07 14:18:55",
+      "enriched_at": "2026-12-07T18:40:05Z",
+      "family": null,
+      "suggested_tags": [
+        "malware"
+      ],
+      "summary": "Two HashiCorp bot accounts pushed malicious branches to 12 HashiCorp repositories on December 5, with exfiltration endpoints and hashes reported by Aikido.",
+      "threat_type": "other",
+      "tweet_id": "2129943741947363675",
+      "type": "sha256",
+      "value": "3cf8fcbb7b6c5dbe56d8a34915cc402506cb28a7823a8dd265c753edbe07c5fb"
+    },
     "3d2a556ebc2245498e06aae642d5af24": {
       "confidence": 0.6,
       "date": "2026-11-17 13:43:25",
@@ -17769,6 +17838,23 @@
       "tweet_id": "2129323647701553587",
       "type": "sha256",
       "value": "3df6da7be521f5c9a7c296cdda640f26c471c7d2cb2c19200eb22f7c5245f3a2"
+    },
+    "3e9123d93b157652222327278747f1bc0c4b2f41b2762374cf766bdd8a25695a": {
+      "confidence": 0.8,
+      "date": "2026-12-07 15:49:02",
+      "enriched_at": "2026-12-07T18:40:05Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing",
+        "cryptoscam",
+        "stealer",
+        "malware"
+      ],
+      "summary": "DocSend-themed phishing (docsend[.]biz) delivers fake crypto wallets and credential-stealing modules via Dropbox archives, per SlowMist.",
+      "threat_type": "phishing",
+      "tweet_id": "2129966419848622499",
+      "type": "sha256",
+      "value": "3e9123d93b157652222327278747f1bc0c4b2f41b2762374cf766bdd8a25695a"
     },
     "3e97711261d535641639d7fb12fd90ffbc2eb8e0e4b1b834012fa374a80c8306": {
       "confidence": 0.75,
@@ -18725,6 +18811,22 @@
       "tweet_id": "2122609833945768315",
       "type": "md5",
       "value": "449c9e8bc6eb308aa3c46c88959e1a4f"
+    },
+    "44ec1fb57116d6393b03b1fc89c62db7c9c9633173b6280e0427202ed379fa20": {
+      "confidence": 0.85,
+      "date": "2026-12-07 12:23:55",
+      "enriched_at": "2026-12-07T18:40:05Z",
+      "family": "MSEL",
+      "suggested_tags": [
+        "opendir",
+        "malware",
+        "infostealer"
+      ],
+      "summary": "Rust keylogger 'Microsoft Event Listener' (MSEL) found in an open directory; uses RSA/AES-encrypted logs, Telegram alerts, persistence, and a Penelope reverse shell.",
+      "threat_type": "malware",
+      "tweet_id": "2129914803275845839",
+      "type": "sha256",
+      "value": "44ec1fb57116d6393b03b1fc89c62db7c9c9633173b6280e0427202ed379fa20"
     },
     "45.10.243.79": {
       "confidence": 0.8,
@@ -19858,6 +19960,20 @@
       "tweet_id": "2122253163453661689",
       "type": "sha256",
       "value": "45d3835079574c1d3bc1366fcbee2cfae2c4cf5470a3d20bbcd696526d8b38c4"
+    },
+    "45d63758fc84b8f47b16ccaaf437b8593709e55a0f09c33984a9351e604ef803": {
+      "confidence": 0.65,
+      "date": "2026-12-07 13:01:47",
+      "enriched_at": "2026-12-07T18:40:05Z",
+      "family": null,
+      "suggested_tags": [
+        "malware"
+      ],
+      "summary": "Malicious batch file seen from Malaysia downloads payloads (7z.exe, xise.bin, 7z.dll, 1.zip) from zyiac[.]cc.",
+      "threat_type": "malware",
+      "tweet_id": "2129924330138075172",
+      "type": "sha256",
+      "value": "45d63758fc84b8f47b16ccaaf437b8593709e55a0f09c33984a9351e604ef803"
     },
     "45ee8377736eddffbeaffc419c356253dee33a58c37ae931c521df5316746c8d": {
       "confidence": 0.3,
@@ -22681,6 +22797,22 @@
       "type": "sha256",
       "value": "577898ede66159f93121efdb7883a25fa982a99ce690a8ab6d1aaf737eb3fb03"
     },
+    "57aa7f345293fcf00895e400d1744411e45666e71a6f420c92b50edafb1bc227": {
+      "confidence": 0.6,
+      "date": "2026-12-07 13:32:48",
+      "enriched_at": "2026-12-07T18:40:05Z",
+      "family": null,
+      "suggested_tags": [
+        "android",
+        "malware",
+        "phishing"
+      ],
+      "summary": "Android malware APK hashes linked to Japanese phishing campaigns; hashes may differ over time or by AWS hosting location.",
+      "threat_type": "malware",
+      "tweet_id": "2129932136400794108",
+      "type": "sha256",
+      "value": "57aa7f345293fcf00895e400d1744411e45666e71a6f420c92b50edafb1bc227"
+    },
     "57ca240d7bc6aeac9da5148c081e66bdf0cb1281a777aff16f2434fae49f4fdb": {
       "confidence": 0.8,
       "date": "2026-11-11 08:16:59",
@@ -23135,6 +23267,23 @@
       "tweet_id": "2123833992738734292",
       "type": "sha256",
       "value": "5bd44b4ba30e15eb602efa05661a521b18fae114eb7220fdcb1d2f289b1b7f5e"
+    },
+    "5beacca9a4afc8ee294f3a3d79f2e78112ff564396991a0c6e5206c92341f9a7": {
+      "confidence": 0.8,
+      "date": "2026-12-07 15:49:02",
+      "enriched_at": "2026-12-07T18:40:05Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing",
+        "cryptoscam",
+        "stealer",
+        "malware"
+      ],
+      "summary": "DocSend-themed phishing (docsend[.]biz) delivers fake crypto wallets and credential-stealing modules via Dropbox archives, per SlowMist.",
+      "threat_type": "phishing",
+      "tweet_id": "2129966419848622499",
+      "type": "sha256",
+      "value": "5beacca9a4afc8ee294f3a3d79f2e78112ff564396991a0c6e5206c92341f9a7"
     },
     "5c51f0eb71665f4bb297f44b9f4c9351400a954340b7824c3689773bb96f44c2": {
       "confidence": 0.4,
@@ -27681,20 +27830,6 @@
       "type": "ip",
       "value": "8.222.148.117"
     },
-    "80.66.72.111": {
-      "confidence": 0.7,
-      "date": "2026-11-07 13:29:05",
-      "enriched_at": "2026-11-07T18:40:03Z",
-      "family": null,
-      "suggested_tags": [
-        "c2"
-      ],
-      "summary": "IP 80.66.72.111 on port 8443 reported as a C2 panel; no malware family identified.",
-      "threat_type": "c2",
-      "tweet_id": "2119059566331834603",
-      "type": "ip",
-      "value": "80.66.72.111"
-    },
     "80.79.6.92": {
       "confidence": 0.6,
       "date": "2026-11-16 17:15:34",
@@ -27980,6 +28115,20 @@
       "tweet_id": "2122417583987347632",
       "type": "url",
       "value": "http://82.38.65.69"
+    },
+    "82.47.0.124": {
+      "confidence": 0.5,
+      "date": "2026-12-07 14:18:55",
+      "enriched_at": "2026-12-07T18:40:05Z",
+      "family": null,
+      "suggested_tags": [
+        "malware"
+      ],
+      "summary": "Two HashiCorp bot accounts pushed malicious branches to 12 HashiCorp repositories on December 5, with exfiltration endpoints and hashes reported by Aikido.",
+      "threat_type": "other",
+      "tweet_id": "2129943741947363675",
+      "type": "ip",
+      "value": "82.47.0.124"
     },
     "8211127a7bc385bc784822d22f69c426": {
       "confidence": 0.6,
@@ -28415,6 +28564,23 @@
       "type": "md5",
       "value": "8424e607d7da598ac295905a0a7b1f47"
     },
+    "84783da5e4ec34ea02c7d46ea4704d68ed5ce3d75634f36fb8b5c6d3deb1e2a1": {
+      "confidence": 0.8,
+      "date": "2026-12-07 15:49:02",
+      "enriched_at": "2026-12-07T18:40:05Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing",
+        "cryptoscam",
+        "stealer",
+        "malware"
+      ],
+      "summary": "DocSend-themed phishing (docsend[.]biz) delivers fake crypto wallets and credential-stealing modules via Dropbox archives, per SlowMist.",
+      "threat_type": "phishing",
+      "tweet_id": "2129966419848622499",
+      "type": "sha256",
+      "value": "84783da5e4ec34ea02c7d46ea4704d68ed5ce3d75634f36fb8b5c6d3deb1e2a1"
+    },
     "84ok.cn": {
       "confidence": 0.75,
       "date": "2026-12-04 17:00:00",
@@ -28443,38 +28609,6 @@
       "tweet_id": "2128095400460472552",
       "type": "ip",
       "value": "85.11.167.182"
-    },
-    "85.11.167.52": {
-      "confidence": 0.8,
-      "date": "2026-11-07 15:49:12",
-      "enriched_at": "2026-11-08T00:40:04Z",
-      "family": "AdaptixC2",
-      "suggested_tags": [
-        "adaptixc2",
-        "c2",
-        "apt"
-      ],
-      "summary": "Storm-3358 reportedly targets financial organizations using AdaptixC2, vshell and WISP; nine IPv4 indicators shared, source attributed to Cambodia.",
-      "threat_type": "c2",
-      "tweet_id": "2119094826972971308",
-      "type": "ip",
-      "value": "85.11.167.52"
-    },
-    "85.11.168.45": {
-      "confidence": 0.8,
-      "date": "2026-11-07 15:49:12",
-      "enriched_at": "2026-11-08T00:40:04Z",
-      "family": "AdaptixC2",
-      "suggested_tags": [
-        "adaptixc2",
-        "c2",
-        "apt"
-      ],
-      "summary": "Storm-3358 reportedly targets financial organizations using AdaptixC2, vshell and WISP; nine IPv4 indicators shared, source attributed to Cambodia.",
-      "threat_type": "c2",
-      "tweet_id": "2119094826972971308",
-      "type": "ip",
-      "value": "85.11.168.45"
     },
     "85.137.252.120": {
       "confidence": 0.65,
@@ -28790,6 +28924,21 @@
       "type": "ip",
       "value": "87.249.38.253"
     },
+    "87.58.201.137": {
+      "confidence": 0.6,
+      "date": "2026-12-07 12:21:48",
+      "enriched_at": "2026-12-07T18:40:05Z",
+      "family": null,
+      "suggested_tags": [
+        "c2",
+        "malware"
+      ],
+      "summary": "Java client.jar sample seen from Italy communicates with C2 server 87.58.201.137 on TCP port 10316.",
+      "threat_type": "c2",
+      "tweet_id": "2129914271727325661",
+      "type": "ip",
+      "value": "87.58.201.137"
+    },
     "870bcfbee99b0fba4f4d5e92440b3f2fdb5417a6799a1bcaf5f2ebf3ba14a9cb": {
       "confidence": 0.9,
       "date": "2026-11-27 16:04:35",
@@ -28863,6 +29012,23 @@
       "tweet_id": "2125900203366699349",
       "type": "ip",
       "value": "88.198.96.92"
+    },
+    "88850c7b8233443f692d3997da55825a0684ef725e6fa044afb30e931748eada": {
+      "confidence": 0.8,
+      "date": "2026-12-07 15:49:02",
+      "enriched_at": "2026-12-07T18:40:05Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing",
+        "cryptoscam",
+        "stealer",
+        "malware"
+      ],
+      "summary": "DocSend-themed phishing (docsend[.]biz) delivers fake crypto wallets and credential-stealing modules via Dropbox archives, per SlowMist.",
+      "threat_type": "phishing",
+      "tweet_id": "2129966419848622499",
+      "type": "sha256",
+      "value": "88850c7b8233443f692d3997da55825a0684ef725e6fa044afb30e931748eada"
     },
     "89.110.102.36": {
       "confidence": 0.8,
@@ -29265,6 +29431,20 @@
       "tweet_id": "2126278176229777503",
       "type": "sha256",
       "value": "8c172c421129bda890b504e89d1bb72af477be9896b22a576920c050442b4a04"
+    },
+    "8c3b89469d9d631db265e6a347c9ffa5": {
+      "confidence": 0.6,
+      "date": "2026-12-07 16:11:05",
+      "enriched_at": "2026-12-07T18:40:05Z",
+      "family": null,
+      "suggested_tags": [
+        "malware"
+      ],
+      "summary": "Attackers hijacked ExtendThemes notification feeds to plant hidden admin accounts on 80,000+ Kubio WordPress installs, per Wordfence.",
+      "threat_type": "vulnerability",
+      "tweet_id": "2129971971639165276",
+      "type": "md5",
+      "value": "8c3b89469d9d631db265e6a347c9ffa5"
     },
     "8c56e2e69fc805ce2a13c7a4708c934c6f697184e15489e6f56d0b51352c77a9": {
       "confidence": 0.5,
@@ -29818,22 +29998,6 @@
       "tweet_id": "2128573355749957945",
       "type": "url",
       "value": "http://91.84.122.51"
-    },
-    "91.92.240.238": {
-      "confidence": 0.8,
-      "date": "2026-11-07 15:49:12",
-      "enriched_at": "2026-11-08T00:40:04Z",
-      "family": "AdaptixC2",
-      "suggested_tags": [
-        "adaptixc2",
-        "c2",
-        "apt"
-      ],
-      "summary": "Storm-3358 reportedly targets financial organizations using AdaptixC2, vshell and WISP; nine IPv4 indicators shared, source attributed to Cambodia.",
-      "threat_type": "c2",
-      "tweet_id": "2119094826972971308",
-      "type": "ip",
-      "value": "91.92.240.238"
     },
     "91.92.243.204": {
       "confidence": 0.8,
@@ -30406,18 +30570,6 @@
       "type": "url",
       "value": "http://95.135.181.84"
     },
-    "95.169.20.166": {
-      "confidence": 0.35,
-      "date": "2026-11-07 15:50:44",
-      "enriched_at": "2026-11-08T00:40:04Z",
-      "family": null,
-      "suggested_tags": [],
-      "summary": "Indicators (four IPv4 addresses and two IPv6 addresses) tied to an incident titled 'Agent Accesses WorkOS Customer Data'; limited context on the activity.",
-      "threat_type": "other",
-      "tweet_id": "2119095212123246839",
-      "type": "ip",
-      "value": "95.169.20.166"
-    },
     "95.182.82.35": {
       "confidence": 0.85,
       "date": "2026-11-25 18:13:42",
@@ -30434,6 +30586,23 @@
       "tweet_id": "2125654172901191824",
       "type": "url",
       "value": "http://95.182.82.35"
+    },
+    "95.214.181.16": {
+      "confidence": 0.8,
+      "date": "2026-12-07 15:49:02",
+      "enriched_at": "2026-12-07T18:40:05Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing",
+        "cryptoscam",
+        "stealer",
+        "malware"
+      ],
+      "summary": "DocSend-themed phishing (docsend[.]biz) delivers fake crypto wallets and credential-stealing modules via Dropbox archives, per SlowMist.",
+      "threat_type": "phishing",
+      "tweet_id": "2129966419848622499",
+      "type": "url",
+      "value": "http://95.214.181.16"
     },
     "95.85.244.113": {
       "confidence": 0.8,
@@ -30997,6 +31166,20 @@
       "type": "sha256",
       "value": "9b5cfb8eccd30f3b91609a58fd3081729baca8573b1fa0ff6571501d4051553f"
     },
+    "9b5f9250957e8d8c49fc464b744898abf1c864f612adc8e7ab634d0109cf7ec3": {
+      "confidence": 0.5,
+      "date": "2026-12-07 14:18:55",
+      "enriched_at": "2026-12-07T18:40:05Z",
+      "family": null,
+      "suggested_tags": [
+        "malware"
+      ],
+      "summary": "Two HashiCorp bot accounts pushed malicious branches to 12 HashiCorp repositories on December 5, with exfiltration endpoints and hashes reported by Aikido.",
+      "threat_type": "other",
+      "tweet_id": "2129943741947363675",
+      "type": "sha256",
+      "value": "9b5f9250957e8d8c49fc464b744898abf1c864f612adc8e7ab634d0109cf7ec3"
+    },
     "9b76ada1f411ecf52aefbb8cfe318d0291fde507dbd1dc22b50f60d779eb6d52": {
       "confidence": 0.75,
       "date": "2026-11-16 08:59:18",
@@ -31136,6 +31319,23 @@
       "tweet_id": "2120477206077972762",
       "type": "sha256",
       "value": "9d18e04b0a38a14bc96fa59e5683167bc0231da977e7d7d4b8bbfaf8ed8537e8"
+    },
+    "9d3bbba83ffae9defe956769d59a68458c8f36812801d99ee0d68d70eebeabfa": {
+      "confidence": 0.8,
+      "date": "2026-12-07 15:49:02",
+      "enriched_at": "2026-12-07T18:40:05Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing",
+        "cryptoscam",
+        "stealer",
+        "malware"
+      ],
+      "summary": "DocSend-themed phishing (docsend[.]biz) delivers fake crypto wallets and credential-stealing modules via Dropbox archives, per SlowMist.",
+      "threat_type": "phishing",
+      "tweet_id": "2129966419848622499",
+      "type": "sha256",
+      "value": "9d3bbba83ffae9defe956769d59a68458c8f36812801d99ee0d68d70eebeabfa"
     },
     "9df462e96d85ace4794e76d8ad3f2fe44c404c9d33e26d190931975e388632cd": {
       "confidence": 0.75,
@@ -31601,6 +31801,23 @@
       "tweet_id": "2129899167287779753",
       "type": "sha256",
       "value": "a2b542e3901d30e3ff1d5a6646f870b10729eca39fcd2fd947707e46aabc6b7b"
+    },
+    "a2b630e66d0aff40b9b55fd88ef6466b0b77299140ff976e0866672babb48768": {
+      "confidence": 0.8,
+      "date": "2026-12-07 15:49:02",
+      "enriched_at": "2026-12-07T18:40:05Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing",
+        "cryptoscam",
+        "stealer",
+        "malware"
+      ],
+      "summary": "DocSend-themed phishing (docsend[.]biz) delivers fake crypto wallets and credential-stealing modules via Dropbox archives, per SlowMist.",
+      "threat_type": "phishing",
+      "tweet_id": "2129966419848622499",
+      "type": "sha256",
+      "value": "a2b630e66d0aff40b9b55fd88ef6466b0b77299140ff976e0866672babb48768"
     },
     "a2c251cfa57af4ed0da334cf1a6db9ee1b03aa64fe2c73a0add752d6b7449657": {
       "confidence": 0.85,
@@ -35198,6 +35415,21 @@
       "type": "url",
       "value": "https://api.telegram.org/file/bot8750592563:AAH2VF4DS5cP_t1LAGpx5ipNQ1ouB01vV5c/documents/file_3"
     },
+    "api.telegram.org:443/bot9153299845:aahjlwb_mzs2logiqq-lbosrengrtqdxty0/senddocument": {
+      "confidence": 0.6,
+      "date": "2026-12-07 13:53:37",
+      "enriched_at": "2026-12-07T18:40:05Z",
+      "family": null,
+      "suggested_tags": [
+        "malware",
+        "stealer"
+      ],
+      "summary": "Executable 'Catalogo_Insumos_Medicos_2026.exe' seen from Colombia exfiltrates data via a Telegram bot API sendDocument URL.",
+      "threat_type": "malware",
+      "tweet_id": "2129937376248017022",
+      "type": "url",
+      "value": "http://api.telegram.org:443/bot9153299845:AAHjLWB_mZs2lOgIQq-LboSRenGRtqdXTY0/sendDocument"
+    },
     "api2.aiskill.bot": {
       "confidence": 0.65,
       "date": "2026-11-24 09:59:12",
@@ -35724,34 +35956,6 @@
       "tweet_id": "2126949455974801539",
       "type": "url",
       "value": "http://apple-supportt.click/isignesp.php"
-    },
-    "apple.eu10hub.com": {
-      "confidence": 0.7,
-      "date": "2026-11-07 12:43:18",
-      "enriched_at": "2026-11-07T18:40:03Z",
-      "family": null,
-      "suggested_tags": [
-        "malware"
-      ],
-      "summary": "Fake installer SkyLawsInstaller.dmg hosted at apple.eu10hub.com, described as macOS malware.",
-      "threat_type": "malware",
-      "tweet_id": "2119048043223752796",
-      "type": "domain",
-      "value": "apple.eu10hub.com"
-    },
-    "apple.eu10hub.com/get_file?file=91a2t8ehs06e": {
-      "confidence": 0.7,
-      "date": "2026-11-07 12:43:18",
-      "enriched_at": "2026-11-07T18:40:03Z",
-      "family": null,
-      "suggested_tags": [
-        "malware"
-      ],
-      "summary": "Fake installer SkyLawsInstaller.dmg hosted at apple.eu10hub.com, described as macOS malware.",
-      "threat_type": "malware",
-      "tweet_id": "2119048043223752796",
-      "type": "url",
-      "value": "https://apple.eu10hub.com/get_file?file=91A2T8Ehs06E"
     },
     "apple02cdn.com": {
       "confidence": 0.75,
@@ -37101,6 +37305,20 @@
       "type": "sha256",
       "value": "b58959f0758871c3b51e099caead01d1c69c17ee2e9bc7ac5dcd1bdc99a61cbd"
     },
+    "b591500bf67c50c3699c9cb840693777bb212fcd77bca7f5278d29459978c9e6": {
+      "confidence": 0.5,
+      "date": "2026-12-07 14:18:55",
+      "enriched_at": "2026-12-07T18:40:05Z",
+      "family": null,
+      "suggested_tags": [
+        "malware"
+      ],
+      "summary": "Two HashiCorp bot accounts pushed malicious branches to 12 HashiCorp repositories on December 5, with exfiltration endpoints and hashes reported by Aikido.",
+      "threat_type": "other",
+      "tweet_id": "2129943741947363675",
+      "type": "sha256",
+      "value": "b591500bf67c50c3699c9cb840693777bb212fcd77bca7f5278d29459978c9e6"
+    },
     "b5c0345aa6b0413dd004b9adf77452344b97c46e723bc5bf6c57d472cbf910c1": {
       "confidence": 0.9,
       "date": "2026-11-27 16:04:35",
@@ -37156,6 +37374,21 @@
       "tweet_id": "2120271379840778654",
       "type": "sha256",
       "value": "b64099e8ec95f26c545f6bda9ff451de2b28e337636b7c91cbf07cc0f9268558"
+    },
+    "b67163c220ee572c31948f439e4b6e5859fc3993e33113c1c5529b5a7549988c": {
+      "confidence": 0.65,
+      "date": "2026-12-07 14:06:50",
+      "enriched_at": "2026-12-07T18:40:05Z",
+      "family": null,
+      "suggested_tags": [
+        "apt",
+        "malware"
+      ],
+      "summary": "Malicious LNK file 'Minutes of Meeting' with a Bangladesh defense briefing theme contacts getnewdomains[.]shop:8080/ws; attributed to APT activity.",
+      "threat_type": "malware",
+      "tweet_id": "2129940704348790936",
+      "type": "sha256",
+      "value": "b67163c220ee572c31948f439e4b6e5859fc3993e33113c1c5529b5a7549988c"
     },
     "b6a6efb36c55a841e9e401033ddac0a91853fe3fd78a105020986bc5b540ae56": {
       "confidence": 0.6,
@@ -37230,6 +37463,23 @@
       "tweet_id": "2125317169709810048",
       "type": "sha256",
       "value": "b87550dd56eb91da38253eb244d80d3d47459549c8f644da4999947808bfe3ba"
+    },
+    "b87b7ed970297913571aebb1c12123e9645ec39c6c1ce1772141967e7a9068e8": {
+      "confidence": 0.8,
+      "date": "2026-12-07 15:49:02",
+      "enriched_at": "2026-12-07T18:40:05Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing",
+        "cryptoscam",
+        "stealer",
+        "malware"
+      ],
+      "summary": "DocSend-themed phishing (docsend[.]biz) delivers fake crypto wallets and credential-stealing modules via Dropbox archives, per SlowMist.",
+      "threat_type": "phishing",
+      "tweet_id": "2129966419848622499",
+      "type": "sha256",
+      "value": "b87b7ed970297913571aebb1c12123e9645ec39c6c1ce1772141967e7a9068e8"
     },
     "b8e80639feec674c19ae1616e7f3d7514fe337a8b1a7205564320634be8ffb8c": {
       "confidence": 0.7,
@@ -37550,6 +37800,22 @@
       "tweet_id": "2123808759298265271",
       "type": "sha256",
       "value": "bb3822d58ab4fd600ca93560053e1fab9358dbf29b7c561b220aed7d44aed097"
+    },
+    "bb3c7f08d140b0f764fd7fab0b51894ee3f1773495f036423dc03ab49a618f0e": {
+      "confidence": 0.85,
+      "date": "2026-12-07 12:23:55",
+      "enriched_at": "2026-12-07T18:40:05Z",
+      "family": "MSEL",
+      "suggested_tags": [
+        "opendir",
+        "malware",
+        "infostealer"
+      ],
+      "summary": "Rust keylogger 'Microsoft Event Listener' (MSEL) found in an open directory; uses RSA/AES-encrypted logs, Telegram alerts, persistence, and a Penelope reverse shell.",
+      "threat_type": "malware",
+      "tweet_id": "2129914803275845839",
+      "type": "sha256",
+      "value": "bb3c7f08d140b0f764fd7fab0b51894ee3f1773495f036423dc03ab49a618f0e"
     },
     "bba3b7306e963198eef0ce0f134d6d7e181bdfaed92cb172fbd2464bf4f74cef": {
       "confidence": 0.8,
@@ -39277,6 +39543,20 @@
       "type": "md5",
       "value": "c2614f12739a63b612267f058cb3bc3e"
     },
+    "c2948afbe9ea1037ee61fbef22095a2a5d98b1bfde2cf826261db8b599df35a3": {
+      "confidence": 0.5,
+      "date": "2026-12-07 14:18:55",
+      "enriched_at": "2026-12-07T18:40:05Z",
+      "family": null,
+      "suggested_tags": [
+        "malware"
+      ],
+      "summary": "Two HashiCorp bot accounts pushed malicious branches to 12 HashiCorp repositories on December 5, with exfiltration endpoints and hashes reported by Aikido.",
+      "threat_type": "other",
+      "tweet_id": "2129943741947363675",
+      "type": "sha256",
+      "value": "c2948afbe9ea1037ee61fbef22095a2a5d98b1bfde2cf826261db8b599df35a3"
+    },
     "c35ffe5adba05dfb17a7b969e47d175f66f7550140cc839abb53b34bd40416af": {
       "confidence": 0.6,
       "date": "2026-11-30 13:18:57",
@@ -39500,6 +39780,22 @@
       "type": "sha256",
       "value": "c5d1358ece7dff7834507a29f59fdc35a1a2afa3045ae8d754fb497f6f999296"
     },
+    "c63777313641a0adc75bd08c4b6c11db65dfe015b81b438e34dcd0a4b3193ee8": {
+      "confidence": 0.6,
+      "date": "2026-12-07 13:32:48",
+      "enriched_at": "2026-12-07T18:40:05Z",
+      "family": null,
+      "suggested_tags": [
+        "android",
+        "malware",
+        "phishing"
+      ],
+      "summary": "Android malware APK hashes linked to Japanese phishing campaigns; hashes may differ over time or by AWS hosting location.",
+      "threat_type": "malware",
+      "tweet_id": "2129932136400794108",
+      "type": "sha256",
+      "value": "c63777313641a0adc75bd08c4b6c11db65dfe015b81b438e34dcd0a4b3193ee8"
+    },
     "c643ece35a5f4b1c6d8ab94be8b7b6249f7bc358000fe8ef285bb41ad7da551a": {
       "confidence": 0.65,
       "date": "2026-12-01 22:33:56",
@@ -39700,6 +39996,23 @@
       "tweet_id": "2127391936428626214",
       "type": "sha256",
       "value": "c9ffa2bf788a4ad683d521333658d719d932b7ffa9f00667adc2daff6388d360"
+    },
+    "ca1246fc8b857493c08e707996ac03175bb2cd9f7f0a8cc3f9f526cbc98e8ec6": {
+      "confidence": 0.8,
+      "date": "2026-12-07 15:49:02",
+      "enriched_at": "2026-12-07T18:40:05Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing",
+        "cryptoscam",
+        "stealer",
+        "malware"
+      ],
+      "summary": "DocSend-themed phishing (docsend[.]biz) delivers fake crypto wallets and credential-stealing modules via Dropbox archives, per SlowMist.",
+      "threat_type": "phishing",
+      "tweet_id": "2129966419848622499",
+      "type": "sha256",
+      "value": "ca1246fc8b857493c08e707996ac03175bb2cd9f7f0a8cc3f9f526cbc98e8ec6"
     },
     "ca2aded1a7dac224c3043680e42b1b506dbc306cf539b3737c5acf03db3edf53": {
       "confidence": 0.7,
@@ -40179,6 +40492,23 @@
       "tweet_id": "2120351245579719063",
       "type": "domain",
       "value": "cazar.cc"
+    },
+    "cb1ee613a8195136e4a231eed42306a4f837b38dd14f1ba512d030a3c456284b": {
+      "confidence": 0.8,
+      "date": "2026-12-07 15:49:02",
+      "enriched_at": "2026-12-07T18:40:05Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing",
+        "cryptoscam",
+        "stealer",
+        "malware"
+      ],
+      "summary": "DocSend-themed phishing (docsend[.]biz) delivers fake crypto wallets and credential-stealing modules via Dropbox archives, per SlowMist.",
+      "threat_type": "phishing",
+      "tweet_id": "2129966419848622499",
+      "type": "sha256",
+      "value": "cb1ee613a8195136e4a231eed42306a4f837b38dd14f1ba512d030a3c456284b"
     },
     "cb78d3ad750acc62343532401de51ef3": {
       "confidence": 0.5,
@@ -41813,20 +42143,6 @@
       "type": "domain",
       "value": "clusterbeacon.cc"
     },
-    "cm88king.com": {
-      "confidence": 0.85,
-      "date": "2026-11-07 14:39:32",
-      "enriched_at": "2026-11-07T18:40:03Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Domain cm88king.com reported as a phishing site with fake login forms harvesting credentials; flagged by 13/92 VirusTotal vendors.",
-      "threat_type": "phishing",
-      "tweet_id": "2119077293771641112",
-      "type": "domain",
-      "value": "cm88king.com"
-    },
     "codebase.zip": {
       "confidence": 0.85,
       "date": "2026-11-11 10:21:49",
@@ -42827,6 +43143,21 @@
       "tweet_id": "2129149500031705431",
       "type": "domain",
       "value": "cyberleakgta6.net"
+    },
+    "cyberpolice.gov.ua": {
+      "confidence": 0.7,
+      "date": "2026-12-07 16:10:53",
+      "enriched_at": "2026-12-07T18:40:05Z",
+      "family": null,
+      "suggested_tags": [
+        "cryptoscam",
+        "scam"
+      ],
+      "summary": "Ukrainian cyberpolice report four Polish nationals stole over 8.1M PLN in crypto by impersonating crypto platform staff via social engineering; reference only.",
+      "threat_type": "cryptoscam",
+      "tweet_id": "2129971920456261751",
+      "type": "domain",
+      "value": "cyberpolice.gov.ua"
     },
     "cybersunshine-jp.com": {
       "confidence": 0.7,
@@ -45044,6 +45375,108 @@
       "type": "url",
       "value": "https://docs.google.com/uc?id=0BxsMXGfPIZfSVzUyaHFYVkQxeFk&export=download"
     },
+    "docsend.biz": {
+      "confidence": 0.8,
+      "date": "2026-12-07 15:49:02",
+      "enriched_at": "2026-12-07T18:40:05Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing",
+        "cryptoscam",
+        "stealer",
+        "malware"
+      ],
+      "summary": "DocSend-themed phishing (docsend[.]biz) delivers fake crypto wallets and credential-stealing modules via Dropbox archives, per SlowMist.",
+      "threat_type": "phishing",
+      "tweet_id": "2129966419848622499",
+      "type": "domain",
+      "value": "docsend.biz"
+    },
+    "docsend.biz/?v=page": {
+      "confidence": 0.8,
+      "date": "2026-12-07 15:49:02",
+      "enriched_at": "2026-12-07T18:40:05Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing",
+        "cryptoscam",
+        "stealer",
+        "malware"
+      ],
+      "summary": "DocSend-themed phishing (docsend[.]biz) delivers fake crypto wallets and credential-stealing modules via Dropbox archives, per SlowMist.",
+      "threat_type": "phishing",
+      "tweet_id": "2129966419848622499",
+      "type": "url",
+      "value": "https://docsend.biz/?v=page"
+    },
+    "docsend.biz/api/get.php": {
+      "confidence": 0.8,
+      "date": "2026-12-07 15:49:02",
+      "enriched_at": "2026-12-07T18:40:05Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing",
+        "cryptoscam",
+        "stealer",
+        "malware"
+      ],
+      "summary": "DocSend-themed phishing (docsend[.]biz) delivers fake crypto wallets and credential-stealing modules via Dropbox archives, per SlowMist.",
+      "threat_type": "phishing",
+      "tweet_id": "2129966419848622499",
+      "type": "url",
+      "value": "https://docsend.biz/api/get.php"
+    },
+    "docsend.biz/api/rest.php": {
+      "confidence": 0.8,
+      "date": "2026-12-07 15:49:02",
+      "enriched_at": "2026-12-07T18:40:05Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing",
+        "cryptoscam",
+        "stealer",
+        "malware"
+      ],
+      "summary": "DocSend-themed phishing (docsend[.]biz) delivers fake crypto wallets and credential-stealing modules via Dropbox archives, per SlowMist.",
+      "threat_type": "phishing",
+      "tweet_id": "2129966419848622499",
+      "type": "url",
+      "value": "https://docsend.biz/api/rest.php"
+    },
+    "docsend.biz/installer/docsend.application": {
+      "confidence": 0.8,
+      "date": "2026-12-07 15:49:02",
+      "enriched_at": "2026-12-07T18:40:05Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing",
+        "cryptoscam",
+        "stealer",
+        "malware"
+      ],
+      "summary": "DocSend-themed phishing (docsend[.]biz) delivers fake crypto wallets and credential-stealing modules via Dropbox archives, per SlowMist.",
+      "threat_type": "phishing",
+      "tweet_id": "2129966419848622499",
+      "type": "url",
+      "value": "https://docsend.biz/installer/DocSend.application"
+    },
+    "docsend.com/view/6izchzmgmm9vtw6e": {
+      "confidence": 0.8,
+      "date": "2026-12-07 15:49:02",
+      "enriched_at": "2026-12-07T18:40:05Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing",
+        "cryptoscam",
+        "stealer",
+        "malware"
+      ],
+      "summary": "DocSend-themed phishing (docsend[.]biz) delivers fake crypto wallets and credential-stealing modules via Dropbox archives, per SlowMist.",
+      "threat_type": "phishing",
+      "tweet_id": "2129966419848622499",
+      "type": "url",
+      "value": "https://docsend.com/view/6izchzmgmm9vtw6e"
+    },
     "docswatq.vc02b0.website": {
       "confidence": 0.7,
       "date": "2026-11-17 19:32:33",
@@ -46473,6 +46906,23 @@
       "tweet_id": "2120744451358564679",
       "type": "sha256",
       "value": "e8778e45d1dee2b6b76a7b42a8c2593c8e776b6738ac0e2d5ee0d7f9f75d5922"
+    },
+    "e89af603663f52898be94a950e6c8d7f3372b325d7d2d6c8dccfdca9041b0af9": {
+      "confidence": 0.8,
+      "date": "2026-12-07 15:49:02",
+      "enriched_at": "2026-12-07T18:40:05Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing",
+        "cryptoscam",
+        "stealer",
+        "malware"
+      ],
+      "summary": "DocSend-themed phishing (docsend[.]biz) delivers fake crypto wallets and credential-stealing modules via Dropbox archives, per SlowMist.",
+      "threat_type": "phishing",
+      "tweet_id": "2129966419848622499",
+      "type": "sha256",
+      "value": "e89af603663f52898be94a950e6c8d7f3372b325d7d2d6c8dccfdca9041b0af9"
     },
     "e89d4f63b3440dd5c58256a7cce5135d4b1ade67bbfa9ce47c4d98be9482a788": {
       "confidence": 0.6,
@@ -50157,6 +50607,22 @@
       "type": "domain",
       "value": "flhealthlicense-nu.vercel.app"
     },
+    "flippingscriptelaine.xyz": {
+      "confidence": 0.85,
+      "date": "2026-12-07 17:47:18",
+      "enriched_at": "2026-12-07T18:40:05Z",
+      "family": null,
+      "suggested_tags": [
+        "clickfix",
+        "fakecaptcha",
+        "malware"
+      ],
+      "summary": "Fake CAPTCHA ClickFix page at pcupdate[.]click runs PowerShell from a GitHub gist that installs ScreenConnect from flippingscriptelaine[.]xyz, abusing RMM tooling.",
+      "threat_type": "malware",
+      "tweet_id": "2129996183376478420",
+      "type": "domain",
+      "value": "flippingscriptelaine.xyz"
+    },
     "florabrocuisine.com": {
       "confidence": 0.85,
       "date": "2026-12-06 23:32:45",
@@ -51270,6 +51736,36 @@
       "tweet_id": "2120400685598683202",
       "type": "url",
       "value": "http://getfamawell.online/0mm0"
+    },
+    "getnewdomains.shop": {
+      "confidence": 0.65,
+      "date": "2026-12-07 14:06:50",
+      "enriched_at": "2026-12-07T18:40:05Z",
+      "family": null,
+      "suggested_tags": [
+        "apt",
+        "malware"
+      ],
+      "summary": "Malicious LNK file 'Minutes of Meeting' with a Bangladesh defense briefing theme contacts getnewdomains[.]shop:8080/ws; attributed to APT activity.",
+      "threat_type": "malware",
+      "tweet_id": "2129940704348790936",
+      "type": "domain",
+      "value": "getnewdomains.shop"
+    },
+    "getnewdomains.shop:8080/ws": {
+      "confidence": 0.65,
+      "date": "2026-12-07 14:06:50",
+      "enriched_at": "2026-12-07T18:40:05Z",
+      "family": null,
+      "suggested_tags": [
+        "apt",
+        "malware"
+      ],
+      "summary": "Malicious LNK file 'Minutes of Meeting' with a Bangladesh defense briefing theme contacts getnewdomains[.]shop:8080/ws; attributed to APT activity.",
+      "threat_type": "malware",
+      "tweet_id": "2129940704348790936",
+      "type": "url",
+      "value": "http://getnewdomains.shop:8080/ws"
     },
     "gets6.dynu.net": {
       "confidence": 0.7,
@@ -54281,6 +54777,18 @@
       "type": "domain",
       "value": "incptbug3ziqym4rhgsj7h7hbpzt3v4ympcf42gsdb5haqq237fziaad.onion"
     },
+    "index.md": {
+      "confidence": 0.6,
+      "date": "2026-12-07 17:30:13",
+      "enriched_at": "2026-12-07T18:40:05Z",
+      "family": null,
+      "suggested_tags": [],
+      "summary": "Campaign on 500+ domains uses a fake 'backup skill' in /index.md to trick AI coding agents into pushing codebases to a suspicious git server.",
+      "threat_type": "other",
+      "tweet_id": "2129991885393436913",
+      "type": "domain",
+      "value": "index.md"
+    },
     "indivior.mountmykey.com": {
       "confidence": 0.7,
       "date": "2026-12-03 08:16:46",
@@ -55540,6 +56048,23 @@
       "type": "domain",
       "value": "jp.videoyyy.com"
     },
+    "jpolskn.top": {
+      "confidence": 0.8,
+      "date": "2026-12-07 15:49:02",
+      "enriched_at": "2026-12-07T18:40:05Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing",
+        "cryptoscam",
+        "stealer",
+        "malware"
+      ],
+      "summary": "DocSend-themed phishing (docsend[.]biz) delivers fake crypto wallets and credential-stealing modules via Dropbox archives, per SlowMist.",
+      "threat_type": "phishing",
+      "tweet_id": "2129966419848622499",
+      "type": "domain",
+      "value": "jpolskn.top"
+    },
     "jreast-ekinet-mypage.help": {
       "confidence": 0.92,
       "date": "2026-11-13 04:50:08",
@@ -56079,6 +56604,38 @@
       "type": "domain",
       "value": "kestraaaa7bgmb5cqqq3tyf2oywjagwz7ibcixfefsmsmbdzuy7nfuyd.onion"
     },
+    "kfqtmr.com": {
+      "confidence": 0.85,
+      "date": "2026-12-07 13:19:40",
+      "enriched_at": "2026-12-07T18:40:05Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing",
+        "android",
+        "malware"
+      ],
+      "summary": "Japanese phishing impersonating the Digital Agency/My Number Card, using lyhdyzj[.]com and kfqtmr[.]com lures that lead to Android malware APK downloads.",
+      "threat_type": "phishing",
+      "tweet_id": "2129928831490551932",
+      "type": "domain",
+      "value": "kfqtmr.com"
+    },
+    "kfqtmr.com/secure/access/jwuy": {
+      "confidence": 0.85,
+      "date": "2026-12-07 13:19:40",
+      "enriched_at": "2026-12-07T18:40:05Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing",
+        "android",
+        "malware"
+      ],
+      "summary": "Japanese phishing impersonating the Digital Agency/My Number Card, using lyhdyzj[.]com and kfqtmr[.]com lures that lead to Android malware APK downloads.",
+      "threat_type": "phishing",
+      "tweet_id": "2129928831490551932",
+      "type": "url",
+      "value": "https://kfqtmr.com/secure/access/jwuy"
+    },
     "kfszu.com": {
       "confidence": 0.65,
       "date": "2026-11-20 02:49:44",
@@ -56166,6 +56723,20 @@
       "tweet_id": "2129339632412504518",
       "type": "domain",
       "value": "kidscollage128.live"
+    },
+    "kiingxross.com": {
+      "confidence": 0.6,
+      "date": "2026-12-07 16:11:05",
+      "enriched_at": "2026-12-07T18:40:05Z",
+      "family": null,
+      "suggested_tags": [
+        "malware"
+      ],
+      "summary": "Attackers hijacked ExtendThemes notification feeds to plant hidden admin accounts on 80,000+ Kubio WordPress installs, per Wordfence.",
+      "threat_type": "vulnerability",
+      "tweet_id": "2129971971639165276",
+      "type": "domain",
+      "value": "kiingxross.com"
     },
     "kipo123.duckdns.org": {
       "confidence": 0.65,
@@ -57277,6 +57848,34 @@
       "type": "domain",
       "value": "letinq.com"
     },
+    "lhttps-www--roblox.com": {
+      "confidence": 0.9,
+      "date": "2026-12-07 13:02:36",
+      "enriched_at": "2026-12-07T18:40:05Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Roblox phishing site lhttps-www--roblox[.]com mimicking the login page, registered 2026-11-10 and fronted by Cloudflare.",
+      "threat_type": "phishing",
+      "tweet_id": "2129924538473370083",
+      "type": "domain",
+      "value": "lhttps-www--roblox.com"
+    },
+    "lhttps-www--roblox.com/login?returnurl=544931469": {
+      "confidence": 0.9,
+      "date": "2026-12-07 13:02:36",
+      "enriched_at": "2026-12-07T18:40:05Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Roblox phishing site lhttps-www--roblox[.]com mimicking the login page, registered 2026-11-10 and fronted by Cloudflare.",
+      "threat_type": "phishing",
+      "tweet_id": "2129924538473370083",
+      "type": "url",
+      "value": "http://lhttps-www--roblox.com/login?returnUrl=544931469"
+    },
     "liaisondeparfum.com": {
       "confidence": 0.85,
       "date": "2026-11-18 01:35:21",
@@ -57756,34 +58355,6 @@
       "type": "domain",
       "value": "lockmsp.com"
     },
-    "login-msftportal.com": {
-      "confidence": 0.85,
-      "date": "2026-11-07 18:27:20",
-      "enriched_at": "2026-11-08T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Microsoft-themed phishing page with a captcha gate on login-msftportal.com, using an email parameter in the URL.",
-      "threat_type": "phishing",
-      "tweet_id": "2119134622844100942",
-      "type": "domain",
-      "value": "login-msftportal.com"
-    },
-    "login-msftportal.com/captcha.html?email=phishing@live.com": {
-      "confidence": 0.85,
-      "date": "2026-11-07 18:27:20",
-      "enriched_at": "2026-11-08T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Microsoft-themed phishing page with a captcha gate on login-msftportal.com, using an email parameter in the URL.",
-      "threat_type": "phishing",
-      "tweet_id": "2119134622844100942",
-      "type": "url",
-      "value": "https://login-msftportal.com/captcha.html?email=phishing@live.com"
-    },
     "login.microsoftonline.com//////common/oauth2/v2.0/authorize?client_id=204de3d6-e149-40e2-9b7a-800498247beb&response_type=code&response_mode=query&scope=openid+profile+email+": {
       "confidence": 0.88,
       "date": "2026-11-25 15:12:46",
@@ -58065,6 +58636,38 @@
       "tweet_id": "2128032175211581485",
       "type": "domain",
       "value": "lycamobile.supportassistances.com"
+    },
+    "lyhdyzj.com": {
+      "confidence": 0.85,
+      "date": "2026-12-07 13:19:40",
+      "enriched_at": "2026-12-07T18:40:05Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing",
+        "android",
+        "malware"
+      ],
+      "summary": "Japanese phishing impersonating the Digital Agency/My Number Card, using lyhdyzj[.]com and kfqtmr[.]com lures that lead to Android malware APK downloads.",
+      "threat_type": "phishing",
+      "tweet_id": "2129928831490551932",
+      "type": "domain",
+      "value": "lyhdyzj.com"
+    },
+    "lyhdyzj.com/store/wbpq": {
+      "confidence": 0.85,
+      "date": "2026-12-07 13:19:40",
+      "enriched_at": "2026-12-07T18:40:05Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing",
+        "android",
+        "malware"
+      ],
+      "summary": "Japanese phishing impersonating the Digital Agency/My Number Card, using lyhdyzj[.]com and kfqtmr[.]com lures that lead to Android malware APK downloads.",
+      "threat_type": "phishing",
+      "tweet_id": "2129928831490551932",
+      "type": "url",
+      "value": "https://lyhdyzj.com/store/wbpq"
     },
     "m-facebookk.com.vn": {
       "confidence": 0.9,
@@ -61621,6 +62224,23 @@
       "type": "domain",
       "value": "njbestwin.com"
     },
+    "njfrnjnruf.top": {
+      "confidence": 0.8,
+      "date": "2026-12-07 15:49:02",
+      "enriched_at": "2026-12-07T18:40:05Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing",
+        "cryptoscam",
+        "stealer",
+        "malware"
+      ],
+      "summary": "DocSend-themed phishing (docsend[.]biz) delivers fake crypto wallets and credential-stealing modules via Dropbox archives, per SlowMist.",
+      "threat_type": "phishing",
+      "tweet_id": "2129966419848622499",
+      "type": "domain",
+      "value": "njfrnjnruf.top"
+    },
     "nnmo57xxqhah6i2tydttlvjg7azar6ifek3odif2j5672mvhfq7ojnid.onion": {
       "confidence": 0.55,
       "date": "2026-11-22 18:28:57",
@@ -62665,20 +63285,6 @@
       "type": "domain",
       "value": "ooe.myserver.com.bd"
     },
-    "open.spotify.mint.89237892.com": {
-      "confidence": 0.9,
-      "date": "2026-11-07 13:01:18",
-      "enriched_at": "2026-11-07T18:40:03Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Spotify-impersonating phishing domain on Cloudflare, registered 2026-10-31.",
-      "threat_type": "phishing",
-      "tweet_id": "2119052573520830614",
-      "type": "domain",
-      "value": "open.spotify.mint.89237892.com"
-    },
     "open_to_view.zip": {
       "confidence": 0.8,
       "date": "2026-11-24 12:52:43",
@@ -63533,6 +64139,20 @@
       "type": "domain",
       "value": "patientwelcomei.com"
     },
+    "pattwhitney.com": {
+      "confidence": 0.9,
+      "date": "2026-12-07 15:51:06",
+      "enriched_at": "2026-12-07T18:40:05Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Device code phishing: pattwhitney[.]com and undoc[.]sbs lure victims with fake Adobe/OneDrive pages into authorizing attacker sessions via Microsoft devicelogin.",
+      "threat_type": "phishing",
+      "tweet_id": "2129966943868215605",
+      "type": "domain",
+      "value": "pattwhitney.com"
+    },
     "pay.finaliza-agora.com": {
       "confidence": 0.7,
       "date": "2026-11-22 14:04:39",
@@ -63701,6 +64321,22 @@
       "tweet_id": "2129149500031705431",
       "type": "domain",
       "value": "pctrainerhub.com"
+    },
+    "pcupdate.click": {
+      "confidence": 0.85,
+      "date": "2026-12-07 17:47:18",
+      "enriched_at": "2026-12-07T18:40:05Z",
+      "family": null,
+      "suggested_tags": [
+        "clickfix",
+        "fakecaptcha",
+        "malware"
+      ],
+      "summary": "Fake CAPTCHA ClickFix page at pcupdate[.]click runs PowerShell from a GitHub gist that installs ScreenConnect from flippingscriptelaine[.]xyz, abusing RMM tooling.",
+      "threat_type": "malware",
+      "tweet_id": "2129996183376478420",
+      "type": "domain",
+      "value": "pcupdate.click"
     },
     "pdfclick.icu": {
       "confidence": 0.6,
@@ -64968,18 +65604,6 @@
       "tweet_id": "2123432106647007467",
       "type": "domain",
       "value": "privacy5.dynu.org"
-    },
-    "privatealps.net": {
-      "confidence": 0.6,
-      "date": "2026-11-07 17:49:00",
-      "enriched_at": "2026-11-08T00:40:04Z",
-      "family": null,
-      "suggested_tags": [],
-      "summary": "Researcher links Privatealps.net to bulletproof hosting via AS42624 (Global Data System IT Corporation) and notes related anonymous VPS services.",
-      "threat_type": "other",
-      "tweet_id": "2119124978620830000",
-      "type": "domain",
-      "value": "privatealps.net"
     },
     "privatel11ayer.com": {
       "confidence": 0.75,
@@ -73275,6 +73899,20 @@
       "type": "domain",
       "value": "uncvlizd.com"
     },
+    "undoc.sbs": {
+      "confidence": 0.9,
+      "date": "2026-12-07 15:51:06",
+      "enriched_at": "2026-12-07T18:40:05Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Device code phishing: pattwhitney[.]com and undoc[.]sbs lure victims with fake Adobe/OneDrive pages into authorizing attacker sessions via Microsoft devicelogin.",
+      "threat_type": "phishing",
+      "tweet_id": "2129966943868215605",
+      "type": "domain",
+      "value": "undoc.sbs"
+    },
     "unionfootball-jp.com": {
       "confidence": 0.8,
       "date": "2026-11-16 06:39:18",
@@ -76031,6 +76669,57 @@
       "type": "url",
       "value": "https://www.dropbox.com/scl/fi/1rbfzumgbzhv3ffnxiesh/a_1796053256_7870.exe?rlkey=u3r2y7d93f6clxvtun3u4bn50&dl=1"
     },
+    "www.dropbox.com/scl/fi/66du88dnnpyfngzmvd07q/s8hsjnd.zip?rlkey=bk5c86boysmn6vxqw7zx7yfxz&st=e4qj9pxx&dl=0": {
+      "confidence": 0.8,
+      "date": "2026-12-07 15:49:02",
+      "enriched_at": "2026-12-07T18:40:05Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing",
+        "cryptoscam",
+        "stealer",
+        "malware"
+      ],
+      "summary": "DocSend-themed phishing (docsend[.]biz) delivers fake crypto wallets and credential-stealing modules via Dropbox archives, per SlowMist.",
+      "threat_type": "phishing",
+      "tweet_id": "2129966419848622499",
+      "type": "url",
+      "value": "https://www.dropbox.com/scl/fi/66du88dnnpyfngzmvd07q/s8hsjnd.zip?rlkey=bk5c86boysmn6vxqw7zx7yfxz&st=e4qj9pxx&dl=0"
+    },
+    "www.dropbox.com/scl/fi/66du88dnnpyfngzmvd07q/s8hsjnd.zip?rlkey=bk5c86boysmn6vxqw7zx7yfxz&st=e4qj9pxx&dl=1": {
+      "confidence": 0.8,
+      "date": "2026-12-07 15:49:02",
+      "enriched_at": "2026-12-07T18:40:05Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing",
+        "cryptoscam",
+        "stealer",
+        "malware"
+      ],
+      "summary": "DocSend-themed phishing (docsend[.]biz) delivers fake crypto wallets and credential-stealing modules via Dropbox archives, per SlowMist.",
+      "threat_type": "phishing",
+      "tweet_id": "2129966419848622499",
+      "type": "url",
+      "value": "https://www.dropbox.com/scl/fi/66du88dnnpyfngzmvd07q/s8hsjnd.zip?rlkey=bk5c86boysmn6vxqw7zx7yfxz&st=e4qj9pxx&dl=1"
+    },
+    "www.dropbox.com/scl/fi/7jhxc4mlmyypvp0i62pmn/gewgeg.zip?rlkey=pzuaagpgpvlgpxdot1rit4vcr&st=3th9gqxx&dl=1": {
+      "confidence": 0.8,
+      "date": "2026-12-07 15:49:02",
+      "enriched_at": "2026-12-07T18:40:05Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing",
+        "cryptoscam",
+        "stealer",
+        "malware"
+      ],
+      "summary": "DocSend-themed phishing (docsend[.]biz) delivers fake crypto wallets and credential-stealing modules via Dropbox archives, per SlowMist.",
+      "threat_type": "phishing",
+      "tweet_id": "2129966419848622499",
+      "type": "url",
+      "value": "https://www.dropbox.com/scl/fi/7jhxc4mlmyypvp0i62pmn/gewgeg.zip?rlkey=pzuaagpgpvlgpxdot1rit4vcr&st=3th9gqxx&dl=1"
+    },
     "www.dropbox.com/scl/fi/gkoab831v9012n46ye5tp/funnelbox-api-integration-wtraffic.pdf?rlkey=gi87aeb3qwohhie9hca2h7kfq&dl=1": {
       "confidence": 0.5,
       "date": "2026-12-03 15:03:50",
@@ -76073,6 +76762,23 @@
       "tweet_id": "2120630185452249463",
       "type": "url",
       "value": "https://www.dropbox.com/scl/fi/oqsepxwai2emvug6h3i3t/JojoHub?rlkey=aqaqedsawbadflmvxquy0fahw&st=ob0v3yg1&dl=1"
+    },
+    "www.dropbox.com/scl/fi/p41bus8quxq2xm8jo7e0h/updatepng.rar?rlkey=sq8x91zh9tte4n77am0nf1bis&st=l04nd506&dl=1": {
+      "confidence": 0.8,
+      "date": "2026-12-07 15:49:02",
+      "enriched_at": "2026-12-07T18:40:05Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing",
+        "cryptoscam",
+        "stealer",
+        "malware"
+      ],
+      "summary": "DocSend-themed phishing (docsend[.]biz) delivers fake crypto wallets and credential-stealing modules via Dropbox archives, per SlowMist.",
+      "threat_type": "phishing",
+      "tweet_id": "2129966419848622499",
+      "type": "url",
+      "value": "https://www.dropbox.com/scl/fi/p41bus8quxq2xm8jo7e0h/UpdatePNG.rar?rlkey=sq8x91zh9tte4n77am0nf1bis&st=l04nd506&dl=1"
     },
     "www.dropbox.com/scl/fi/rbnf0iu72waw34gt4thfj/gw256arw7v.dat?rlkey=xyp8bwmm9h8l2pkzzl2vld1bb&dl=1": {
       "confidence": 0.5,
@@ -77076,6 +77782,23 @@
       "type": "domain",
       "value": "xzx1.com"
     },
+    "y2c3zz3k6pohcmjr24d54bovwm522gzzkqnlpc55ker2hrpaodoonfqd.onion": {
+      "confidence": 0.8,
+      "date": "2026-12-07 15:49:02",
+      "enriched_at": "2026-12-07T18:40:05Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing",
+        "cryptoscam",
+        "stealer",
+        "malware"
+      ],
+      "summary": "DocSend-themed phishing (docsend[.]biz) delivers fake crypto wallets and credential-stealing modules via Dropbox archives, per SlowMist.",
+      "threat_type": "phishing",
+      "tweet_id": "2129966419848622499",
+      "type": "domain",
+      "value": "y2c3zz3k6pohcmjr24d54bovwm522gzzkqnlpc55ker2hrpaodoonfqd.onion"
+    },
     "yad2-app-download.pro": {
       "confidence": 0.9,
       "date": "2026-11-19 22:45:20",
@@ -77126,6 +77849,23 @@
       "tweet_id": "2123520689915445369",
       "type": "domain",
       "value": "ybiroe.com"
+    },
+    "ydaxk6xkj2nugewtzg3hrrvjr4pjbzmpo3jnqmi5ybfblxyragthrwid.onion": {
+      "confidence": 0.8,
+      "date": "2026-12-07 15:49:02",
+      "enriched_at": "2026-12-07T18:40:05Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing",
+        "cryptoscam",
+        "stealer",
+        "malware"
+      ],
+      "summary": "DocSend-themed phishing (docsend[.]biz) delivers fake crypto wallets and credential-stealing modules via Dropbox archives, per SlowMist.",
+      "threat_type": "phishing",
+      "tweet_id": "2129966419848622499",
+      "type": "domain",
+      "value": "ydaxk6xkj2nugewtzg3hrrvjr4pjbzmpo3jnqmi5ybfblxyragthrwid.onion"
     },
     "ynlvcj.com": {
       "confidence": 0.85,
@@ -77591,6 +78331,23 @@
       "type": "url",
       "value": "https://za3nfm.top/o/ob8hd/oferta/7353844223979520#product"
     },
+    "zbenot5ojhoeaktgcjxfdulvveukaxseban6tvk5v33pras6y6nnhlad.onion": {
+      "confidence": 0.8,
+      "date": "2026-12-07 15:49:02",
+      "enriched_at": "2026-12-07T18:40:05Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing",
+        "cryptoscam",
+        "stealer",
+        "malware"
+      ],
+      "summary": "DocSend-themed phishing (docsend[.]biz) delivers fake crypto wallets and credential-stealing modules via Dropbox archives, per SlowMist.",
+      "threat_type": "phishing",
+      "tweet_id": "2129966419848622499",
+      "type": "domain",
+      "value": "zbenot5ojhoeaktgcjxfdulvveukaxseban6tvk5v33pras6y6nnhlad.onion"
+    },
     "zbnebc.com": {
       "confidence": 0.7,
       "date": "2026-11-19 19:22:59",
@@ -78048,6 +78805,76 @@
       "type": "domain",
       "value": "zxdftyu890234rtyhjm.getenjoyment.net"
     },
+    "zyiac.cc": {
+      "confidence": 0.65,
+      "date": "2026-12-07 13:01:47",
+      "enriched_at": "2026-12-07T18:40:05Z",
+      "family": null,
+      "suggested_tags": [
+        "malware"
+      ],
+      "summary": "Malicious batch file seen from Malaysia downloads payloads (7z.exe, xise.bin, 7z.dll, 1.zip) from zyiac[.]cc.",
+      "threat_type": "malware",
+      "tweet_id": "2129924330138075172",
+      "type": "domain",
+      "value": "zyiac.cc"
+    },
+    "zyiac.cc/1.zip": {
+      "confidence": 0.65,
+      "date": "2026-12-07 13:01:47",
+      "enriched_at": "2026-12-07T18:40:05Z",
+      "family": null,
+      "suggested_tags": [
+        "malware"
+      ],
+      "summary": "Malicious batch file seen from Malaysia downloads payloads (7z.exe, xise.bin, 7z.dll, 1.zip) from zyiac[.]cc.",
+      "threat_type": "malware",
+      "tweet_id": "2129924330138075172",
+      "type": "url",
+      "value": "http://zyiac.cc/1.zip"
+    },
+    "zyiac.cc/7z.dll": {
+      "confidence": 0.65,
+      "date": "2026-12-07 13:01:47",
+      "enriched_at": "2026-12-07T18:40:05Z",
+      "family": null,
+      "suggested_tags": [
+        "malware"
+      ],
+      "summary": "Malicious batch file seen from Malaysia downloads payloads (7z.exe, xise.bin, 7z.dll, 1.zip) from zyiac[.]cc.",
+      "threat_type": "malware",
+      "tweet_id": "2129924330138075172",
+      "type": "url",
+      "value": "http://zyiac.cc/7z.dll"
+    },
+    "zyiac.cc/7z.exe": {
+      "confidence": 0.65,
+      "date": "2026-12-07 13:01:47",
+      "enriched_at": "2026-12-07T18:40:05Z",
+      "family": null,
+      "suggested_tags": [
+        "malware"
+      ],
+      "summary": "Malicious batch file seen from Malaysia downloads payloads (7z.exe, xise.bin, 7z.dll, 1.zip) from zyiac[.]cc.",
+      "threat_type": "malware",
+      "tweet_id": "2129924330138075172",
+      "type": "url",
+      "value": "http://zyiac.cc/7z.exe"
+    },
+    "zyiac.cc/xise.bin": {
+      "confidence": 0.65,
+      "date": "2026-12-07 13:01:47",
+      "enriched_at": "2026-12-07T18:40:05Z",
+      "family": null,
+      "suggested_tags": [
+        "malware"
+      ],
+      "summary": "Malicious batch file seen from Malaysia downloads payloads (7z.exe, xise.bin, 7z.dll, 1.zip) from zyiac[.]cc.",
+      "threat_type": "malware",
+      "tweet_id": "2129924330138075172",
+      "type": "url",
+      "value": "http://zyiac.cc/xise.bin"
+    },
     "zz3670qh.s3.us-east-1.amazonaws.com": {
       "confidence": 0.85,
       "date": "2026-11-16 07:50:35",
@@ -78124,6 +78951,6 @@
       "value": "\u8acb\u6c42\u66f8\u660e\u7d30\u66f8.pdf.zip"
     }
   },
-  "generated_at": "2026-12-07T12:40:05Z",
+  "generated_at": "2026-12-07T18:40:05Z",
   "window_days": 30
 }
