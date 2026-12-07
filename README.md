@@ -54,7 +54,7 @@ If you like the project, please consider:
     </thead>
     <tbody>
     <tr>
-        <th colspan=4>2026-12-07 08:15:33 (UTC)</th>
+        <th colspan=4>2026-12-07 08:30:32 (UTC)</th>
     </tr>
     <tr>
             <th>Today</th>
@@ -187,10 +187,10 @@ Full request/response shapes live in the <a href="https://tweetfeed.live/openapi
 
 | Type | Today | Week | Month | Year |
 | :--- | :---: | :---: | :---: | :---: |
-| **:link: URLs** | 14 | 924 | 3410 | 43640 |
-| **:globe_with_meridians: Domains** | 12 | 752 | 2467 | 37048 |
-| **:triangular_flag_on_post: IPs** | 4 | 161 | 1178 | 8765 |
-| **:1234: SHA256** | 4 | 230 | 965 | 4056 |
+| **:link: URLs** | 17 | 927 | 3413 | 43643 |
+| **:globe_with_meridians: Domains** | 14 | 754 | 2469 | 37050 |
+| **:triangular_flag_on_post: IPs** | 5 | 162 | 1179 | 8766 |
+| **:1234: SHA256** | 5 | 231 | 966 | 4057 |
 | **:1234: MD5** | 2 | 41 | 203 | 2099 |
 
 </div>
@@ -204,10 +204,10 @@ Full request/response shapes live in the <a href="https://tweetfeed.live/openapi
 <!-- TAG_TABLE_START -->
 | Tag | Today | Week | Month | Year |
 | :--- | :---: | :---: | :---: | :---: |
-| **#phishing** | 21 | 672 | 2348 | 30741 |
+| **#phishing** | 28 | 679 | 2355 | 30748 |
 | **#Kimsuky** | 0 | 0 | 91 | 13404 |
 | **#DPRK** | 0 | 0 | 0 | 11687 |
-| **#malware** | 6 | 397 | 1523 | 5558 |
+| **#malware** | 9 | 400 | 1526 | 5561 |
 | **#C2** | 0 | 12 | 149 | 2102 |
 | **#scam** | 0 | 19 | 78 | 2086 |
 | **#ClickFix** | 0 | 39 | 469 | 1654 |
@@ -229,15 +229,15 @@ These are the busiest 10 of <!-- TAG_COUNT_START -->95<!-- TAG_COUNT_END --> tag
 <!-- TOP_REPORTERS_START -->
 | Number | User | IOCs |
 | :--- | :---: | :---: |
-| **#1** | [Kostastsale](https://x.com/Kostastsale) | 10 |
-| **#2** | [masaomi346](https://x.com/masaomi346) | 8 |
+| **#1** | [masaomi346](https://x.com/masaomi346) | 11 |
+| **#2** | [Kostastsale](https://x.com/Kostastsale) | 10 |
 | **#3** | [harugasumi](https://x.com/harugasumi) | 7 |
-| **#4** | [skocherhan](https://x.com/skocherhan) | 3 |
-| **#5** | [PhishStats](https://x.com/PhishStats) | 3 |
-| **#6** | [phishunt_io](https://x.com/phishunt_io) | 3 |
-| **#7** | [Tuxxin](https://x.com/Tuxxin) | 1 |
-| **#8** | [suyog41](https://x.com/suyog41) | 1 |
-| **#9** | [-](https://x.com/-) | 0 |
+| **#4** | [Metemcyber](https://x.com/Metemcyber) | 4 |
+| **#5** | [skocherhan](https://x.com/skocherhan) | 3 |
+| **#6** | [PhishStats](https://x.com/PhishStats) | 3 |
+| **#7** | [phishunt_io](https://x.com/phishunt_io) | 3 |
+| **#8** | [Tuxxin](https://x.com/Tuxxin) | 1 |
+| **#9** | [suyog41](https://x.com/suyog41) | 1 |
 | **#10** | [-](https://x.com/-) | 0 |
 <!-- TOP_REPORTERS_END -->
 
