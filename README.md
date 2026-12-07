@@ -54,7 +54,7 @@ If you like the project, please consider:
     </thead>
     <tbody>
     <tr>
-        <th colspan=4>2026-12-07 10:15:30 (UTC)</th>
+        <th colspan=4>2026-12-07 10:30:34 (UTC)</th>
     </tr>
     <tr>
             <th>Today</th>
@@ -187,8 +187,8 @@ Full request/response shapes live in the <a href="https://tweetfeed.live/openapi
 
 | Type | Today | Week | Month | Year |
 | :--- | :---: | :---: | :---: | :---: |
-| **:link: URLs** | 27 | 937 | 3423 | 43653 |
-| **:globe_with_meridians: Domains** | 21 | 761 | 2476 | 37057 |
+| **:link: URLs** | 28 | 938 | 3424 | 43654 |
+| **:globe_with_meridians: Domains** | 22 | 762 | 2477 | 37058 |
 | **:triangular_flag_on_post: IPs** | 8 | 165 | 1182 | 8769 |
 | **:1234: SHA256** | 11 | 237 | 972 | 4063 |
 | **:1234: MD5** | 3 | 42 | 204 | 2100 |
@@ -234,7 +234,7 @@ These are the busiest 10 of <!-- TAG_COUNT_START -->95<!-- TAG_COUNT_END --> tag
 | **#3** | [smica83](https://x.com/smica83) | 11 |
 | **#4** | [Kostastsale](https://x.com/Kostastsale) | 10 |
 | **#5** | [Metemcyber](https://x.com/Metemcyber) | 8 |
-| **#6** | [skocherhan](https://x.com/skocherhan) | 5 |
+| **#6** | [skocherhan](https://x.com/skocherhan) | 7 |
 | **#7** | [PhishStats](https://x.com/PhishStats) | 3 |
 | **#8** | [phishunt_io](https://x.com/phishunt_io) | 3 |
 | **#9** | [Ransom_DB](https://x.com/Ransom_DB) | 2 |
