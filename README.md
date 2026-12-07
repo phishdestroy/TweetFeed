@@ -54,7 +54,7 @@ If you like the project, please consider:
     </thead>
     <tbody>
     <tr>
-        <th colspan=4>2026-12-07 13:45:31 (UTC)</th>
+        <th colspan=4>2026-12-07 14:00:33 (UTC)</th>
     </tr>
     <tr>
             <th>Today</th>
@@ -189,7 +189,7 @@ Full request/response shapes live in the <a href="https://tweetfeed.live/openapi
 | :--- | :---: | :---: | :---: | :---: |
 | **:link: URLs** | 46 | 956 | 3442 | 43672 |
 | **:globe_with_meridians: Domains** | 32 | 772 | 2487 | 37068 |
-| **:triangular_flag_on_post: IPs** | 16 | 173 | 1190 | 8777 |
+| **:triangular_flag_on_post: IPs** | 17 | 174 | 1191 | 8778 |
 | **:1234: SHA256** | 22 | 248 | 983 | 4074 |
 | **:1234: MD5** | 3 | 42 | 204 | 2100 |
 
@@ -208,7 +208,7 @@ Full request/response shapes live in the <a href="https://tweetfeed.live/openapi
 | **#Kimsuky** | 0 | 0 | 91 | 13404 |
 | **#DPRK** | 0 | 0 | 0 | 11687 |
 | **#malware** | 20 | 411 | 1537 | 5572 |
-| **#C2** | 1 | 13 | 150 | 2103 |
+| **#C2** | 2 | 14 | 151 | 2104 |
 | **#scam** | 0 | 19 | 78 | 2086 |
 | **#ClickFix** | 0 | 39 | 469 | 1654 |
 | **#APT** | 0 | 10 | 152 | 1513 |
@@ -238,7 +238,7 @@ These are the busiest 10 of <!-- TAG_COUNT_START -->95<!-- TAG_COUNT_END --> tag
 | **#7** | [PhishStats](https://x.com/PhishStats) | 6 |
 | **#8** | [phishunt_io](https://x.com/phishunt_io) | 5 |
 | **#9** | [Ransom_DB](https://x.com/Ransom_DB) | 2 |
-| **#10** | [Tuxxin](https://x.com/Tuxxin) | 1 |
+| **#10** | [Fact_Finder03](https://x.com/Fact_Finder03) | 2 |
 <!-- TOP_REPORTERS_END -->
 
 </div>
