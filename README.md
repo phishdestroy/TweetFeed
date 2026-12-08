@@ -54,7 +54,7 @@ If you like the project, please consider:
     </thead>
     <tbody>
     <tr>
-        <th colspan=4>2026-12-08 05:00:31 (UTC)</th>
+        <th colspan=4>2026-12-08 05:15:28 (UTC)</th>
     </tr>
     <tr>
             <th>Today</th>
@@ -187,11 +187,11 @@ Full request/response shapes live in the <a href="https://tweetfeed.live/openapi
 
 | Type | Today | Week | Month | Year |
 | :--- | :---: | :---: | :---: | :---: |
-| **:link: URLs** | 14 | 891 | 3481 | 43512 |
-| **:globe_with_meridians: Domains** | 10 | 705 | 2503 | 36934 |
-| **:triangular_flag_on_post: IPs** | 4 | 171 | 1192 | 8756 |
-| **:1234: SHA256** | 4 | 258 | 1016 | 4102 |
-| **:1234: MD5** | 0 | 38 | 206 | 2088 |
+| **:link: URLs** | 16 | 893 | 3483 | 43514 |
+| **:globe_with_meridians: Domains** | 12 | 707 | 2505 | 36936 |
+| **:triangular_flag_on_post: IPs** | 5 | 172 | 1193 | 8757 |
+| **:1234: SHA256** | 5 | 259 | 1017 | 4103 |
+| **:1234: MD5** | 1 | 39 | 207 | 2089 |
 
 </div>
 
@@ -204,10 +204,10 @@ Full request/response shapes live in the <a href="https://tweetfeed.live/openapi
 <!-- TAG_TABLE_START -->
 | Tag | Today | Week | Month | Year |
 | :--- | :---: | :---: | :---: | :---: |
-| **#phishing** | 18 | 673 | 2341 | 30642 |
+| **#phishing** | 23 | 678 | 2346 | 30647 |
 | **#Kimsuky** | 0 | 0 | 91 | 13404 |
 | **#DPRK** | 0 | 0 | 0 | 11687 |
-| **#malware** | 3 | 379 | 1503 | 5577 |
+| **#malware** | 6 | 382 | 1506 | 5580 |
 | **#C2** | 10 | 26 | 164 | 2118 |
 | **#scam** | 0 | 19 | 78 | 2076 |
 | **#ClickFix** | 0 | 43 | 473 | 1658 |
@@ -231,10 +231,10 @@ These are the busiest 10 of <!-- TAG_COUNT_START -->95<!-- TAG_COUNT_END --> tag
 | :--- | :---: | :---: |
 | **#1** | [skocherhan](https://x.com/skocherhan) | 12 |
 | **#2** | [harugasumi](https://x.com/harugasumi) | 12 |
-| **#3** | [PhishStats](https://x.com/PhishStats) | 3 |
-| **#4** | [masaomi346](https://x.com/masaomi346) | 3 |
+| **#3** | [masaomi346](https://x.com/masaomi346) | 8 |
+| **#4** | [PhishStats](https://x.com/PhishStats) | 3 |
 | **#5** | [Malwarehunterr](https://x.com/Malwarehunterr) | 2 |
-| **#6** | [-](https://x.com/-) | 0 |
+| **#6** | [suyog41](https://x.com/suyog41) | 2 |
 | **#7** | [-](https://x.com/-) | 0 |
 | **#8** | [-](https://x.com/-) | 0 |
 | **#9** | [-](https://x.com/-) | 0 |
