@@ -54,7 +54,7 @@ If you like the project, please consider:
     </thead>
     <tbody>
     <tr>
-        <th colspan=4>2026-12-08 01:00:31 (UTC)</th>
+        <th colspan=4>2026-12-08 01:15:30 (UTC)</th>
     </tr>
     <tr>
             <th>Today</th>
@@ -187,10 +187,10 @@ Full request/response shapes live in the <a href="https://tweetfeed.live/openapi
 
 | Type | Today | Week | Month | Year |
 | :--- | :---: | :---: | :---: | :---: |
-| **:link: URLs** | 4 | 881 | 3471 | 43502 |
-| **:globe_with_meridians: Domains** | 2 | 697 | 2495 | 36926 |
-| **:triangular_flag_on_post: IPs** | 2 | 169 | 1190 | 8754 |
-| **:1234: SHA256** | 1 | 255 | 1013 | 4099 |
+| **:link: URLs** | 8 | 885 | 3475 | 43506 |
+| **:globe_with_meridians: Domains** | 4 | 699 | 2497 | 36928 |
+| **:triangular_flag_on_post: IPs** | 4 | 171 | 1192 | 8756 |
+| **:1234: SHA256** | 2 | 256 | 1014 | 4100 |
 | **:1234: MD5** | 0 | 38 | 206 | 2088 |
 
 </div>
@@ -204,11 +204,11 @@ Full request/response shapes live in the <a href="https://tweetfeed.live/openapi
 <!-- TAG_TABLE_START -->
 | Tag | Today | Week | Month | Year |
 | :--- | :---: | :---: | :---: | :---: |
-| **#phishing** | 3 | 658 | 2326 | 30627 |
+| **#phishing** | 6 | 661 | 2329 | 30630 |
 | **#Kimsuky** | 0 | 0 | 91 | 13404 |
 | **#DPRK** | 0 | 0 | 0 | 11687 |
-| **#malware** | 0 | 376 | 1500 | 5574 |
-| **#C2** | 4 | 20 | 158 | 2112 |
+| **#malware** | 3 | 379 | 1503 | 5577 |
+| **#C2** | 10 | 26 | 164 | 2118 |
 | **#scam** | 0 | 19 | 78 | 2076 |
 | **#ClickFix** | 0 | 43 | 473 | 1658 |
 | **#APT** | 0 | 13 | 153 | 1514 |
@@ -229,10 +229,10 @@ These are the busiest 10 of <!-- TAG_COUNT_START -->95<!-- TAG_COUNT_END --> tag
 <!-- TOP_REPORTERS_START -->
 | Number | User | IOCs |
 | :--- | :---: | :---: |
-| **#1** | [skocherhan](https://x.com/skocherhan) | 4 |
+| **#1** | [skocherhan](https://x.com/skocherhan) | 10 |
 | **#2** | [PhishStats](https://x.com/PhishStats) | 3 |
-| **#3** | [Malwarehunterr](https://x.com/Malwarehunterr) | 2 |
-| **#4** | [-](https://x.com/-) | 0 |
+| **#3** | [masaomi346](https://x.com/masaomi346) | 3 |
+| **#4** | [Malwarehunterr](https://x.com/Malwarehunterr) | 2 |
 | **#5** | [-](https://x.com/-) | 0 |
 | **#6** | [-](https://x.com/-) | 0 |
 | **#7** | [-](https://x.com/-) | 0 |
