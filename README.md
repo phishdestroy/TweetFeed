@@ -54,7 +54,7 @@ If you like the project, please consider:
     </thead>
     <tbody>
     <tr>
-        <th colspan=4>2026-12-08 03:15:29 (UTC)</th>
+        <th colspan=4>2026-12-08 03:30:36 (UTC)</th>
     </tr>
     <tr>
             <th>Today</th>
@@ -187,10 +187,10 @@ Full request/response shapes live in the <a href="https://tweetfeed.live/openapi
 
 | Type | Today | Week | Month | Year |
 | :--- | :---: | :---: | :---: | :---: |
-| **:link: URLs** | 9 | 886 | 3476 | 43507 |
-| **:globe_with_meridians: Domains** | 5 | 700 | 2498 | 36929 |
+| **:link: URLs** | 11 | 888 | 3478 | 43509 |
+| **:globe_with_meridians: Domains** | 7 | 702 | 2500 | 36931 |
 | **:triangular_flag_on_post: IPs** | 4 | 171 | 1192 | 8756 |
-| **:1234: SHA256** | 2 | 256 | 1014 | 4100 |
+| **:1234: SHA256** | 3 | 257 | 1015 | 4101 |
 | **:1234: MD5** | 0 | 38 | 206 | 2088 |
 
 </div>
@@ -204,7 +204,7 @@ Full request/response shapes live in the <a href="https://tweetfeed.live/openapi
 <!-- TAG_TABLE_START -->
 | Tag | Today | Week | Month | Year |
 | :--- | :---: | :---: | :---: | :---: |
-| **#phishing** | 6 | 661 | 2329 | 30630 |
+| **#phishing** | 11 | 666 | 2334 | 30635 |
 | **#Kimsuky** | 0 | 0 | 91 | 13404 |
 | **#DPRK** | 0 | 0 | 0 | 11687 |
 | **#malware** | 3 | 379 | 1503 | 5577 |
@@ -230,10 +230,10 @@ These are the busiest 10 of <!-- TAG_COUNT_START -->95<!-- TAG_COUNT_END --> tag
 | Number | User | IOCs |
 | :--- | :---: | :---: |
 | **#1** | [skocherhan](https://x.com/skocherhan) | 12 |
-| **#2** | [PhishStats](https://x.com/PhishStats) | 3 |
-| **#3** | [masaomi346](https://x.com/masaomi346) | 3 |
-| **#4** | [Malwarehunterr](https://x.com/Malwarehunterr) | 2 |
-| **#5** | [-](https://x.com/-) | 0 |
+| **#2** | [harugasumi](https://x.com/harugasumi) | 5 |
+| **#3** | [PhishStats](https://x.com/PhishStats) | 3 |
+| **#4** | [masaomi346](https://x.com/masaomi346) | 3 |
+| **#5** | [Malwarehunterr](https://x.com/Malwarehunterr) | 2 |
 | **#6** | [-](https://x.com/-) | 0 |
 | **#7** | [-](https://x.com/-) | 0 |
 | **#8** | [-](https://x.com/-) | 0 |
