@@ -54,7 +54,7 @@ If you like the project, please consider:
     </thead>
     <tbody>
     <tr>
-        <th colspan=4>2026-12-08 14:00:34 (UTC)</th>
+        <th colspan=4>2026-12-08 14:15:30 (UTC)</th>
     </tr>
     <tr>
             <th>Today</th>
@@ -187,10 +187,10 @@ Full request/response shapes live in the <a href="https://tweetfeed.live/openapi
 
 | Type | Today | Week | Month | Year |
 | :--- | :---: | :---: | :---: | :---: |
-| **:link: URLs** | 58 | 935 | 3525 | 43556 |
-| **:globe_with_meridians: Domains** | 42 | 737 | 2535 | 36966 |
-| **:triangular_flag_on_post: IPs** | 20 | 187 | 1208 | 8772 |
-| **:1234: SHA256** | 24 | 278 | 1036 | 4122 |
+| **:link: URLs** | 92 | 969 | 3559 | 43590 |
+| **:globe_with_meridians: Domains** | 69 | 764 | 2562 | 36993 |
+| **:triangular_flag_on_post: IPs** | 27 | 194 | 1215 | 8779 |
+| **:1234: SHA256** | 25 | 279 | 1037 | 4123 |
 | **:1234: MD5** | 20 | 58 | 226 | 2108 |
 
 </div>
@@ -204,7 +204,7 @@ Full request/response shapes live in the <a href="https://tweetfeed.live/openapi
 <!-- TAG_TABLE_START -->
 | Tag | Today | Week | Month | Year |
 | :--- | :---: | :---: | :---: | :---: |
-| **#phishing** | 39 | 694 | 2362 | 30663 |
+| **#phishing** | 46 | 701 | 2369 | 30670 |
 | **#Kimsuky** | 0 | 0 | 91 | 13404 |
 | **#DPRK** | 0 | 0 | 0 | 11687 |
 | **#malware** | 43 | 419 | 1543 | 5617 |
@@ -229,16 +229,16 @@ These are the busiest 10 of <!-- TAG_COUNT_START -->95<!-- TAG_COUNT_END --> tag
 <!-- TOP_REPORTERS_START -->
 | Number | User | IOCs |
 | :--- | :---: | :---: |
-| **#1** | [skocherhan](https://x.com/skocherhan) | 35 |
-| **#2** | [LandscapeThreat](https://x.com/LandscapeThreat) | 24 |
-| **#3** | [JAMESWT_WT](https://x.com/JAMESWT_WT) | 21 |
-| **#4** | [harugasumi](https://x.com/harugasumi) | 16 |
-| **#5** | [smica83](https://x.com/smica83) | 14 |
-| **#6** | [masaomi346](https://x.com/masaomi346) | 13 |
-| **#7** | [cyberwar_15](https://x.com/cyberwar_15) | 12 |
-| **#8** | [PhishStats](https://x.com/PhishStats) | 11 |
-| **#9** | [nextronresearch](https://x.com/nextronresearch) | 4 |
-| **#10** | [suyog41](https://x.com/suyog41) | 3 |
+| **#1** | [sdcyberresearch](https://x.com/sdcyberresearch) | 62 |
+| **#2** | [skocherhan](https://x.com/skocherhan) | 35 |
+| **#3** | [LandscapeThreat](https://x.com/LandscapeThreat) | 24 |
+| **#4** | [harugasumi](https://x.com/harugasumi) | 23 |
+| **#5** | [JAMESWT_WT](https://x.com/JAMESWT_WT) | 21 |
+| **#6** | [smica83](https://x.com/smica83) | 14 |
+| **#7** | [masaomi346](https://x.com/masaomi346) | 13 |
+| **#8** | [cyberwar_15](https://x.com/cyberwar_15) | 12 |
+| **#9** | [PhishStats](https://x.com/PhishStats) | 11 |
+| **#10** | [nextronresearch](https://x.com/nextronresearch) | 4 |
 <!-- TOP_REPORTERS_END -->
 
 </div>
