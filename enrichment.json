@@ -1,5 +1,5 @@
 {
-  "count": 5300,
+  "count": 5337,
   "dead_tweets": {
     "2123505733123588277": {
       "attempts": 2,
@@ -836,6 +836,20 @@
       "type": "md5",
       "value": "09aac3c1a3c252a9f7d6b3053d4ff640"
     },
+    "09cc9504f8323fb87c271bebe1f6b3b454635146adcdcbcc8bff30bef29123ef": {
+      "confidence": 0.5,
+      "date": "2026-12-07 20:23:36",
+      "enriched_at": "2026-12-08T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Domain hello.dubsado.com and a file hash extracted from a malicious email observed at work; analysis in progress.",
+      "threat_type": "phishing",
+      "tweet_id": "2130035518654022049",
+      "type": "sha256",
+      "value": "09cc9504f8323fb87c271bebe1f6b3b454635146adcdcbcc8bff30bef29123ef"
+    },
     "09rzc45a.s3.us-east-1.amazonaws.com": {
       "confidence": 0.8,
       "date": "2026-11-16 06:25:40",
@@ -1105,22 +1119,6 @@
       "tweet_id": "2120820210064146566",
       "type": "md5",
       "value": "0cc8e383efcb290a5678a3337519e5ec"
-    },
-    "0d42cc34c2eefed99a65f9a979adad55e2927be14cc94b26a657b5808fa39614": {
-      "confidence": 0.8,
-      "date": "2026-11-07 22:50:09",
-      "enriched_at": "2026-11-08T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "android",
-        "phishing",
-        "malware"
-      ],
-      "summary": "Android malware masquerading as Amazon, distributed via a Japanese-targeted phishing site; a related sample hash was shared on VirusTotal.",
-      "threat_type": "malware",
-      "tweet_id": "2119200763557917071",
-      "type": "sha256",
-      "value": "0d42cc34c2eefed99a65f9a979adad55e2927be14cc94b26a657b5808fa39614"
     },
     "0d82d27c1d60b8855d933ef7b247804d2926c26e61f3c1edc8b89a9bf86a57a1": {
       "confidence": 0.4,
@@ -7047,6 +7045,36 @@
       "type": "ip",
       "value": "154.94.225.217"
     },
+    "155.103.71.34": {
+      "confidence": 0.55,
+      "date": "2026-12-07 21:00:15",
+      "enriched_at": "2026-12-08T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware",
+        "c2"
+      ],
+      "summary": "Malicious CMD script posing as an invoice, connecting to keyauth.win and IP 155.103.71.34:3215 over TCP.",
+      "threat_type": "malware",
+      "tweet_id": "2130044741743980755",
+      "type": "ip",
+      "value": "155.103.71.34"
+    },
+    "155.103.71.34:3215": {
+      "confidence": 0.55,
+      "date": "2026-12-07 21:00:15",
+      "enriched_at": "2026-12-08T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware",
+        "c2"
+      ],
+      "summary": "Malicious CMD script posing as an invoice, connecting to keyauth.win and IP 155.103.71.34:3215 over TCP.",
+      "threat_type": "malware",
+      "tweet_id": "2130044741743980755",
+      "type": "url",
+      "value": "http://155.103.71.34:3215"
+    },
     "156.225.25.222": {
       "confidence": 0.5,
       "date": "2026-11-30 15:51:54",
@@ -7317,6 +7345,60 @@
       "tweet_id": "2128414151043420665",
       "type": "md5",
       "value": "1570dd317fbd6427bbeb3f6bdfbabf5d"
+    },
+    "159.194.196.38": {
+      "confidence": 0.85,
+      "date": "2026-12-07 21:20:05",
+      "enriched_at": "2026-12-08T00:40:04Z",
+      "family": "13TEAM",
+      "suggested_tags": [
+        "c2",
+        "infostealer",
+        "rat",
+        "stealer",
+        "cryptoscam"
+      ],
+      "summary": "C2 panel branded '13TEAM' with infostealer, RAT, Steam account takeover and crypto theft features; payload served at /p.bin on 159.194.196.38:8443.",
+      "threat_type": "c2",
+      "tweet_id": "2130049732458185105",
+      "type": "ip",
+      "value": "159.194.196.38"
+    },
+    "159.194.196.38:8443": {
+      "confidence": 0.85,
+      "date": "2026-12-07 21:20:05",
+      "enriched_at": "2026-12-08T00:40:04Z",
+      "family": "13TEAM",
+      "suggested_tags": [
+        "c2",
+        "infostealer",
+        "rat",
+        "stealer",
+        "cryptoscam"
+      ],
+      "summary": "C2 panel branded '13TEAM' with infostealer, RAT, Steam account takeover and crypto theft features; payload served at /p.bin on 159.194.196.38:8443.",
+      "threat_type": "c2",
+      "tweet_id": "2130049732458185105",
+      "type": "url",
+      "value": "http://159.194.196.38:8443"
+    },
+    "159.194.196.38:8443/p.bin": {
+      "confidence": 0.85,
+      "date": "2026-12-07 21:20:05",
+      "enriched_at": "2026-12-08T00:40:04Z",
+      "family": "13TEAM",
+      "suggested_tags": [
+        "c2",
+        "infostealer",
+        "rat",
+        "stealer",
+        "cryptoscam"
+      ],
+      "summary": "C2 panel branded '13TEAM' with infostealer, RAT, Steam account takeover and crypto theft features; payload served at /p.bin on 159.194.196.38:8443.",
+      "threat_type": "c2",
+      "tweet_id": "2130049732458185105",
+      "type": "url",
+      "value": "https://159.194.196.38:8443/p.bin"
     },
     "159.195.215.68": {
       "confidence": 0.9,
@@ -11542,6 +11624,20 @@
       "type": "ip",
       "value": "199.19.77.84"
     },
+    "199.19.95.68": {
+      "confidence": 0.6,
+      "date": "2026-11-17 06:35:17",
+      "enriched_at": "2026-12-08T00:40:04Z",
+      "family": "ARTEX",
+      "suggested_tags": [
+        "apt"
+      ],
+      "summary": "Storm-3358 uses the Hermes agent alongside the ARTEX AI framework to compromise organizations, with instructions to evade SOC alerting.",
+      "threat_type": "other",
+      "tweet_id": "2122579310469173405",
+      "type": "url",
+      "value": "http://199.19.95.68"
+    },
     "199.91.221.237": {
       "confidence": 0.65,
       "date": "2026-11-10 10:57:03",
@@ -12145,6 +12241,20 @@
       "type": "sha256",
       "value": "1ef2e535c82e77f516b931bf2eb9ebd9cf81b17236d89d2c57d078ee19a7ddb5"
     },
+    "1f06cecf4e1216592db27bc6b6b7cc9cb916fc82f5b13527aade11c866272933": {
+      "confidence": 0.4,
+      "date": "2026-12-07 20:57:18",
+      "enriched_at": "2026-12-08T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware"
+      ],
+      "summary": "ISO file sample seen from Singapore, uploaded to MalwareBazaar; no family or further details given.",
+      "threat_type": "malware",
+      "tweet_id": "2130043997917974720",
+      "type": "sha256",
+      "value": "1f06cecf4e1216592db27bc6b6b7cc9cb916fc82f5b13527aade11c866272933"
+    },
     "1f275ffeb6c40bef02b21e3c2a41003e861d0d05ca37ff12ad67f5612d6f90f3": {
       "confidence": 0.5,
       "date": "2026-11-28 12:55:15",
@@ -12739,6 +12849,36 @@
       "tweet_id": "2127855895249899531",
       "type": "url",
       "value": "http://202.79.164.6"
+    },
+    "202.79.166.26": {
+      "confidence": 0.7,
+      "date": "2026-12-07 22:14:30",
+      "enriched_at": "2026-12-08T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware",
+        "c2"
+      ],
+      "summary": "Malicious LNK sample with payload URLs on 82.23.246.180 (error.rtf, geiwoliliang.zip) and a TCP C2 at 202.79.166.26:6666.",
+      "threat_type": "c2",
+      "tweet_id": "2130063425841618998",
+      "type": "ip",
+      "value": "202.79.166.26"
+    },
+    "202.79.166.26:6666": {
+      "confidence": 0.7,
+      "date": "2026-12-07 22:14:30",
+      "enriched_at": "2026-12-08T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware",
+        "c2"
+      ],
+      "summary": "Malicious LNK sample with payload URLs on 82.23.246.180 (error.rtf, geiwoliliang.zip) and a TCP C2 at 202.79.166.26:6666.",
+      "threat_type": "c2",
+      "tweet_id": "2130063425841618998",
+      "type": "url",
+      "value": "http://202.79.166.26:6666"
     },
     "202.95.9.28": {
       "confidence": 0.5,
@@ -14160,6 +14300,21 @@
       "type": "sha256",
       "value": "22dea422c8056e58e315f926da1d131619c2638da9a550b31cb1d24242c689e4"
     },
+    "22ff0a8728ed39aab4303efbdf91f29993356eaf51e1436a52e56c5840fc9e33": {
+      "confidence": 0.5,
+      "date": "2026-12-07 21:49:44",
+      "enriched_at": "2026-12-08T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware",
+        "infostealer"
+      ],
+      "summary": "Binary likely a Swift-based keylogger/wallet checker, possibly a test or project app, analyzed in Binary Ninja.",
+      "threat_type": "malware",
+      "tweet_id": "2130057193328201851",
+      "type": "sha256",
+      "value": "22ff0a8728ed39aab4303efbdf91f29993356eaf51e1436a52e56c5840fc9e33"
+    },
     "22ok.cn": {
       "confidence": 0.75,
       "date": "2026-12-04 17:00:00",
@@ -15308,6 +15463,20 @@
       "type": "sha256",
       "value": "2c1e082f759d3140edf39afef832526681a7cebf802d00a64ea17c2ad92e3335"
     },
+    "2c1f70062b799d7ff682d896724cc5f71dbe8ed1a5e83162862df0ce5cabdff5": {
+      "confidence": 0.6,
+      "date": "2026-12-07 22:29:13",
+      "enriched_at": "2026-12-08T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware"
+      ],
+      "summary": "MSI file (DefenderUpdate.msi) hosted on Azure blob storage, uploaded to MalwareBazaar and described as likely malware.",
+      "threat_type": "malware",
+      "tweet_id": "2130067020293005730",
+      "type": "sha256",
+      "value": "2c1f70062b799d7ff682d896724cc5f71dbe8ed1a5e83162862df0ce5cabdff5"
+    },
     "2c7674380229c62caa7f43c3f8a7aacece3397ea91d490f90980bd037c4af069": {
       "confidence": 0.75,
       "date": "2026-11-16 08:59:18",
@@ -15519,6 +15688,21 @@
       "tweet_id": "2122292927837647183",
       "type": "md5",
       "value": "2f31e085dfc9e71ee42981aadf456dc7"
+    },
+    "2f673e8e727853436afbc1ab91c8d9c58e53a0fcea91266cf07e94c77780f0fd": {
+      "confidence": 0.7,
+      "date": "2026-12-07 22:14:30",
+      "enriched_at": "2026-12-08T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware",
+        "c2"
+      ],
+      "summary": "Malicious LNK sample with payload URLs on 82.23.246.180 (error.rtf, geiwoliliang.zip) and a TCP C2 at 202.79.166.26:6666.",
+      "threat_type": "c2",
+      "tweet_id": "2130063425841618998",
+      "type": "sha256",
+      "value": "2f673e8e727853436afbc1ab91c8d9c58e53a0fcea91266cf07e94c77780f0fd"
     },
     "2f6b1c490a0adddb11bf63724699a0df29cece48e44f66c30b99f0d6396e9f5d": {
       "confidence": 0.8,
@@ -23237,22 +23421,6 @@
       "type": "sha256",
       "value": "5b87ca235725dd506213fdc0e1d2cc8ccc62bd319493b2bd873391d73b4638d3"
     },
-    "5bb41baf3b0f8491a80e913c3c328974f9de5840580e3f59dbf3521460e6453d": {
-      "confidence": 0.8,
-      "date": "2026-11-07 22:46:36",
-      "enriched_at": "2026-11-08T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "android",
-        "phishing",
-        "malware"
-      ],
-      "summary": "Android malware disguised as a Sumitomo Mitsui card app, distributed via a Japanese-targeted phishing site; a related sample hash was shared on VirusTotal.",
-      "threat_type": "malware",
-      "tweet_id": "2119199872075395467",
-      "type": "sha256",
-      "value": "5bb41baf3b0f8491a80e913c3c328974f9de5840580e3f59dbf3521460e6453d"
-    },
     "5bd44b4ba30e15eb602efa05661a521b18fae114eb7220fdcb1d2f289b1b7f5e": {
       "confidence": 0.6,
       "date": "2026-11-20 17:40:57",
@@ -24521,6 +24689,20 @@
       "tweet_id": "2125778176802779290",
       "type": "md5",
       "value": "65ff3d6cec8692123956aac3c4fce257"
+    },
+    "66.165.226.43": {
+      "confidence": 0.45,
+      "date": "2026-12-07 23:00:56",
+      "enriched_at": "2026-12-08T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "apt"
+      ],
+      "summary": "Threat actor exploited an Nvidia GPU driver flaw to breach the NHN Cloud Gwangju facility; two IPs shared as IOCs.",
+      "threat_type": "vulnerability",
+      "tweet_id": "2130075114347917577",
+      "type": "ip",
+      "value": "66.165.226.43"
     },
     "66.179.31.32": {
       "confidence": 0.85,
@@ -25885,6 +26067,24 @@
       "tweet_id": "2119932762010644537",
       "type": "sha256",
       "value": "73c0f45d7d10d3184f0fe17dfc1c855e264bd995c771d90aea5fbeb8dddd07bd"
+    },
+    "73e29f6272c60532d93009297fd1ac1365548f0da53f399ea4f12cbfc6bb27e3": {
+      "confidence": 0.85,
+      "date": "2026-12-07 21:20:05",
+      "enriched_at": "2026-12-08T00:40:04Z",
+      "family": "13TEAM",
+      "suggested_tags": [
+        "c2",
+        "infostealer",
+        "rat",
+        "stealer",
+        "cryptoscam"
+      ],
+      "summary": "C2 panel branded '13TEAM' with infostealer, RAT, Steam account takeover and crypto theft features; payload served at /p.bin on 159.194.196.38:8443.",
+      "threat_type": "c2",
+      "tweet_id": "2130049732458185105",
+      "type": "sha256",
+      "value": "73e29f6272c60532d93009297fd1ac1365548f0da53f399ea4f12cbfc6bb27e3"
     },
     "73e9d01712aad280a03b16a0dc38728b86cac9f0e6f4a601a6af77ea8b5d974a": {
       "confidence": 0.5,
@@ -28063,6 +28263,51 @@
       "type": "ip",
       "value": "82.22.146.177"
     },
+    "82.23.246.180": {
+      "confidence": 0.7,
+      "date": "2026-12-07 22:14:30",
+      "enriched_at": "2026-12-08T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware",
+        "c2"
+      ],
+      "summary": "Malicious LNK sample with payload URLs on 82.23.246.180 (error.rtf, geiwoliliang.zip) and a TCP C2 at 202.79.166.26:6666.",
+      "threat_type": "c2",
+      "tweet_id": "2130063425841618998",
+      "type": "ip",
+      "value": "82.23.246.180"
+    },
+    "82.23.246.180/error.rtf": {
+      "confidence": 0.7,
+      "date": "2026-12-07 22:14:30",
+      "enriched_at": "2026-12-08T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware",
+        "c2"
+      ],
+      "summary": "Malicious LNK sample with payload URLs on 82.23.246.180 (error.rtf, geiwoliliang.zip) and a TCP C2 at 202.79.166.26:6666.",
+      "threat_type": "c2",
+      "tweet_id": "2130063425841618998",
+      "type": "url",
+      "value": "http://82.23.246.180/error.rtf"
+    },
+    "82.23.246.180/geiwoliliang.zip": {
+      "confidence": 0.7,
+      "date": "2026-12-07 22:14:30",
+      "enriched_at": "2026-12-08T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware",
+        "c2"
+      ],
+      "summary": "Malicious LNK sample with payload URLs on 82.23.246.180 (error.rtf, geiwoliliang.zip) and a TCP C2 at 202.79.166.26:6666.",
+      "threat_type": "c2",
+      "tweet_id": "2130063425841618998",
+      "type": "url",
+      "value": "http://82.23.246.180/geiwoliliang.zip"
+    },
     "82.26.104.192": {
       "confidence": 0.8,
       "date": "2026-11-25 09:12:01",
@@ -28497,6 +28742,20 @@
       "type": "url",
       "value": "http://84.32.51.80"
     },
+    "84.32.70.155": {
+      "confidence": 0.45,
+      "date": "2026-12-07 23:00:56",
+      "enriched_at": "2026-12-08T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "apt"
+      ],
+      "summary": "Threat actor exploited an Nvidia GPU driver flaw to breach the NHN Cloud Gwangju facility; two IPs shared as IOCs.",
+      "threat_type": "vulnerability",
+      "tweet_id": "2130075114347917577",
+      "type": "ip",
+      "value": "84.32.70.155"
+    },
     "84.38.129.107": {
       "confidence": 0.85,
       "date": "2026-11-26 01:36:23",
@@ -28546,6 +28805,18 @@
       "tweet_id": "2123365014207906209",
       "type": "ip",
       "value": "84.75.130.60"
+    },
+    "84.75.40.95": {
+      "confidence": 0.6,
+      "date": "2026-12-07 18:29:13",
+      "enriched_at": "2026-12-08T00:40:04Z",
+      "family": null,
+      "suggested_tags": [],
+      "summary": "LLM-assisted campaign against Apereo CAS reported by CrowdStrike, showing iterative AI use; IP and file hash shared as IOCs.",
+      "threat_type": "vulnerability",
+      "tweet_id": "2130006732785287267",
+      "type": "url",
+      "value": "http://84.75.40.95"
     },
     "8424e607d7da598ac295905a0a7b1f47": {
       "confidence": 0.7,
@@ -29959,6 +30230,20 @@
       "type": "url",
       "value": "http://91.108.189.67"
     },
+    "91.204.209.39": {
+      "confidence": 0.85,
+      "date": "2026-12-07 20:01:29",
+      "enriched_at": "2026-12-08T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Phishing site mgmagaji.com hosted on Enix Ltd infrastructure in the UK, reported via PhishStats.",
+      "threat_type": "phishing",
+      "tweet_id": "2130029952716124446",
+      "type": "ip",
+      "value": "91.204.209.39"
+    },
     "91.210.146.185": {
       "confidence": 0.7,
       "date": "2026-11-24 08:40:35",
@@ -30192,6 +30477,20 @@
       "tweet_id": "2129150538088337415",
       "type": "sha256",
       "value": "92efd6332267515e7cc0ae74b3a128839ecffea856a2ca3df48be049a93cdaed"
+    },
+    "93.127.192.236": {
+      "confidence": 0.85,
+      "date": "2026-12-08 00:00:47",
+      "enriched_at": "2026-12-08T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Phishing site haritrade.rs hosted on Hostinger infrastructure (AS47583) in the Netherlands, reported via PhishStats.",
+      "threat_type": "phishing",
+      "tweet_id": "2130090176802144462",
+      "type": "ip",
+      "value": "93.127.192.236"
     },
     "93.152.220.219": {
       "confidence": 0.9,
@@ -32007,6 +32306,21 @@
       "type": "sha256",
       "value": "a51e7a9d2e32eaf091fc7de11d3dbfacd2d9c898ab8130129f59ac54f24f0285"
     },
+    "a618413a19dbe803e28dede8c3ff5bb5cbb47220e2756014eeee388b562a0aba": {
+      "confidence": 0.55,
+      "date": "2026-12-07 21:00:15",
+      "enriched_at": "2026-12-08T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware",
+        "c2"
+      ],
+      "summary": "Malicious CMD script posing as an invoice, connecting to keyauth.win and IP 155.103.71.34:3215 over TCP.",
+      "threat_type": "malware",
+      "tweet_id": "2130044741743980755",
+      "type": "sha256",
+      "value": "a618413a19dbe803e28dede8c3ff5bb5cbb47220e2756014eeee388b562a0aba"
+    },
     "a62a80d85acb7fad7b3fbc1051babede63abd190e5efd3cd4a5022d262e40659": {
       "confidence": 0.3,
       "date": "2026-11-27 17:14:37",
@@ -32067,6 +32381,18 @@
       "tweet_id": "2121398249370313052",
       "type": "sha256",
       "value": "a69452e56c7ec55b99e5b5ea24a35b299689c959ea4db02a435f304373b1c34e"
+    },
+    "a69d65015a03d12c92875baf311ff000f7937089aeda55165d17fc1208dacc6b": {
+      "confidence": 0.6,
+      "date": "2026-12-07 18:29:13",
+      "enriched_at": "2026-12-08T00:40:04Z",
+      "family": null,
+      "suggested_tags": [],
+      "summary": "LLM-assisted campaign against Apereo CAS reported by CrowdStrike, showing iterative AI use; IP and file hash shared as IOCs.",
+      "threat_type": "vulnerability",
+      "tweet_id": "2130006732785287267",
+      "type": "sha256",
+      "value": "a69d65015a03d12c92875baf311ff000f7937089aeda55165d17fc1208dacc6b"
     },
     "a7b30cf600d474f35a302370b4c6d220687e88d48e7c37f9482f3a0ebb111288": {
       "confidence": 0.85,
@@ -32263,6 +32589,20 @@
       "tweet_id": "2125213931664736342",
       "type": "md5",
       "value": "a937a4dd6e133305ee532bcd65bf1fc2"
+    },
+    "a98c3d0ac6dbf11fba674158f244515652e4e08c74d5ad5090044bd358767a9b": {
+      "confidence": 0.5,
+      "date": "2026-12-07 21:03:50",
+      "enriched_at": "2026-12-08T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware"
+      ],
+      "summary": "Zip sample downloaded from eyy2026.cn:8790 and associated with domain china11.eyy2026.cn, reported on MalwareBazaar.",
+      "threat_type": "malware",
+      "tweet_id": "2130045643284746604",
+      "type": "sha256",
+      "value": "a98c3d0ac6dbf11fba674158f244515652e4e08c74d5ad5090044bd358767a9b"
     },
     "a9d620b690f84d552986a4872d57849e": {
       "confidence": 0.8,
@@ -34131,6 +34471,20 @@
       "tweet_id": "2128520075980288120",
       "type": "domain",
       "value": "allegrolokalnie.prod24.top"
+    },
+    "allianzlife.com": {
+      "confidence": 0.85,
+      "date": "2026-12-07 20:09:42",
+      "enriched_at": "2026-12-08T00:40:04Z",
+      "family": "The Gentlemen",
+      "suggested_tags": [
+        "ransomware"
+      ],
+      "summary": "Ransom group 'The Gentlemen' listed Allianz Life Insurance Company of North America (US insurance) on its leak site.",
+      "threat_type": "ransomware",
+      "tweet_id": "2130032020604498325",
+      "type": "domain",
+      "value": "allianzlife.com"
     },
     "alpha-sense.app": {
       "confidence": 0.8,
@@ -41477,6 +41831,20 @@
       "type": "domain",
       "value": "chefstablehub.com"
     },
+    "china11.eyy2026.cn": {
+      "confidence": 0.5,
+      "date": "2026-12-07 21:03:50",
+      "enriched_at": "2026-12-08T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware"
+      ],
+      "summary": "Zip sample downloaded from eyy2026.cn:8790 and associated with domain china11.eyy2026.cn, reported on MalwareBazaar.",
+      "threat_type": "malware",
+      "tweet_id": "2130045643284746604",
+      "type": "domain",
+      "value": "china11.eyy2026.cn"
+    },
     "chromesex64.oss-cn-hongkong.aliyuncs.com": {
       "confidence": 0.85,
       "date": "2026-12-03 14:54:44",
@@ -43457,6 +43825,20 @@
       "type": "md5",
       "value": "d253c7899377b9583ef806a17f559c3c"
     },
+    "d2cb163707d417140c87a03652398d8d19d1a9390f8458f87f4d47e55d00466f": {
+      "confidence": 0.4,
+      "date": "2026-12-07 23:10:07",
+      "enriched_at": "2026-12-08T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware"
+      ],
+      "summary": "Malware sample (syscache_new.exe) shared by a researcher, analyzed in FileScan.io and Tria.ge; no family identified.",
+      "threat_type": "malware",
+      "tweet_id": "2130077422624137295",
+      "type": "sha256",
+      "value": "d2cb163707d417140c87a03652398d8d19d1a9390f8458f87f4d47e55d00466f"
+    },
     "d2d570b973851eac6a23633059fc48119c28ef312228722d3cc79cf5af40fe8a": {
       "confidence": 0.75,
       "date": "2026-11-16 08:59:18",
@@ -44491,22 +44873,6 @@
       "type": "sha256",
       "value": "de578e29c96f49bdc72756fce941b5c6c6814748a0cc9395e47a7d2aec354380"
     },
-    "deadmansdrawz-jp.com": {
-      "confidence": 0.8,
-      "date": "2026-11-07 22:50:09",
-      "enriched_at": "2026-11-08T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "android",
-        "phishing",
-        "malware"
-      ],
-      "summary": "Android malware masquerading as Amazon, distributed via a Japanese-targeted phishing site; a related sample hash was shared on VirusTotal.",
-      "threat_type": "malware",
-      "tweet_id": "2119200763557917071",
-      "type": "domain",
-      "value": "deadmansdrawz-jp.com"
-    },
     "deamas.eu.cc": {
       "confidence": 0.7,
       "date": "2026-11-18 04:54:23",
@@ -44716,22 +45082,6 @@
       "tweet_id": "2122217930972873117",
       "type": "domain",
       "value": "demarcoenergy-jp.com"
-    },
-    "desertautoin-jp.com": {
-      "confidence": 0.8,
-      "date": "2026-11-07 22:46:36",
-      "enriched_at": "2026-11-08T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "android",
-        "phishing",
-        "malware"
-      ],
-      "summary": "Android malware disguised as a Sumitomo Mitsui card app, distributed via a Japanese-targeted phishing site; a related sample hash was shared on VirusTotal.",
-      "threat_type": "malware",
-      "tweet_id": "2119199872075395467",
-      "type": "domain",
-      "value": "desertautoin-jp.com"
     },
     "deskslink.com": {
       "confidence": 0.3,
@@ -48176,6 +48526,20 @@
       "type": "domain",
       "value": "eil786npto9u5bq.icu"
     },
+    "einstein.br": {
+      "confidence": 0.85,
+      "date": "2026-12-07 19:06:00",
+      "enriched_at": "2026-12-08T00:40:04Z",
+      "family": "WhiteArmor",
+      "suggested_tags": [
+        "ransomware"
+      ],
+      "summary": "Ransom group 'WhiteArmor' listed Hospital Albert Einstein (Brazil healthcare) on its leak site.",
+      "threat_type": "ransomware",
+      "tweet_id": "2128180053976436951",
+      "type": "domain",
+      "value": "einstein.br"
+    },
     "ekmt.tw": {
       "confidence": 0.8,
       "date": "2026-11-17 13:45:03",
@@ -48867,6 +49231,34 @@
       "tweet_id": "2129284906773868628",
       "type": "domain",
       "value": "exrmm.com"
+    },
+    "eyy2026.cn": {
+      "confidence": 0.5,
+      "date": "2026-12-07 21:03:50",
+      "enriched_at": "2026-12-08T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware"
+      ],
+      "summary": "Zip sample downloaded from eyy2026.cn:8790 and associated with domain china11.eyy2026.cn, reported on MalwareBazaar.",
+      "threat_type": "malware",
+      "tweet_id": "2130045643284746604",
+      "type": "domain",
+      "value": "eyy2026.cn"
+    },
+    "eyy2026.cn:8790/t/bsoj5anc": {
+      "confidence": 0.5,
+      "date": "2026-12-07 21:03:50",
+      "enriched_at": "2026-12-08T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware"
+      ],
+      "summary": "Zip sample downloaded from eyy2026.cn:8790 and associated with domain china11.eyy2026.cn, reported on MalwareBazaar.",
+      "threat_type": "malware",
+      "tweet_id": "2130045643284746604",
+      "type": "url",
+      "value": "http://eyy2026.cn:8790/t/Bsoj5ANc"
     },
     "f005.backblazeb2.com/file/0000055/signintoxfinity.html": {
       "confidence": 0.9,
@@ -51528,6 +51920,34 @@
       "type": "url",
       "value": "https://gayhrd.top/Bin/ScreenConnect.ClientSetup.msi?e=Access&y=Guest"
     },
+    "gearstechlow.blob.core.windows.net": {
+      "confidence": 0.55,
+      "date": "2026-12-07 22:25:20",
+      "enriched_at": "2026-12-08T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware"
+      ],
+      "summary": "Suspicious DefenderUpdate.msi hosted on Azure blob storage domain, suspected of malware distribution abusing a trusted cloud provider.",
+      "threat_type": "malware",
+      "tweet_id": "2130066154416709846",
+      "type": "domain",
+      "value": "gearstechlow.blob.core.windows.net"
+    },
+    "gearstechlow.blob.core.windows.net/scalability-defenderupdate/defenderupdate.msi": {
+      "confidence": 0.55,
+      "date": "2026-12-07 22:25:20",
+      "enriched_at": "2026-12-08T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware"
+      ],
+      "summary": "Suspicious DefenderUpdate.msi hosted on Azure blob storage domain, suspected of malware distribution abusing a trusted cloud provider.",
+      "threat_type": "malware",
+      "tweet_id": "2130066154416709846",
+      "type": "url",
+      "value": "https://gearstechlow.blob.core.windows.net/scalability-defenderupdate/DefenderUpdate.msi"
+    },
     "geils.eu.cc": {
       "confidence": 0.75,
       "date": "2026-11-10 23:32:02",
@@ -52511,6 +52931,20 @@
       "type": "url",
       "value": "https://graph.microsoft.com/User.Read&prompt=none&state=ZGlzY2xvc3VyZXNwZWNpYWxpc3RzQHdpbmRzb3Jtb3J0Z2FnZS5jb20=&ref=19abfed84333957a090cc50bf33eba17&X-Forwarded-For=213.75.139.15&User-Agent=Mozilla/5.0"
     },
+    "graphicpkg.com": {
+      "confidence": 0.85,
+      "date": "2026-12-07 19:06:06",
+      "enriched_at": "2026-12-08T00:40:04Z",
+      "family": "Takahashi",
+      "suggested_tags": [
+        "ransomware"
+      ],
+      "summary": "Ransom group 'Takahashi' listed Graphic Packaging International (US packaging manufacturer) on its leak site.",
+      "threat_type": "ransomware",
+      "tweet_id": "2129058599334748330",
+      "type": "domain",
+      "value": "graphicpkg.com"
+    },
     "gray.mountmykey.com": {
       "confidence": 0.7,
       "date": "2026-12-03 08:16:46",
@@ -53181,6 +53615,20 @@
       "type": "domain",
       "value": "hardener33.opik.net"
     },
+    "haritrade.rs": {
+      "confidence": 0.85,
+      "date": "2026-12-08 00:00:47",
+      "enriched_at": "2026-12-08T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Phishing site haritrade.rs hosted on Hostinger infrastructure (AS47583) in the Netherlands, reported via PhishStats.",
+      "threat_type": "phishing",
+      "tweet_id": "2130090176802144462",
+      "type": "domain",
+      "value": "haritrade.rs"
+    },
     "harmonycares.mountmykey.com": {
       "confidence": 0.7,
       "date": "2026-12-03 08:16:46",
@@ -53348,6 +53796,20 @@
       "tweet_id": "2129275742395527497",
       "type": "domain",
       "value": "hekrondal.sbs"
+    },
+    "hello.dubsado.com": {
+      "confidence": 0.5,
+      "date": "2026-12-07 20:23:36",
+      "enriched_at": "2026-12-08T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Domain hello.dubsado.com and a file hash extracted from a malicious email observed at work; analysis in progress.",
+      "threat_type": "phishing",
+      "tweet_id": "2130035518654022049",
+      "type": "domain",
+      "value": "hello.dubsado.com"
     },
     "help-aws-login.zhcflow.com": {
       "confidence": 0.55,
@@ -54748,20 +55210,6 @@
       "tweet_id": "2113884905268826384",
       "type": "domain",
       "value": "in-echallan.win"
-    },
-    "incomestonefield.com": {
-      "confidence": 0.8,
-      "date": "2026-11-08 00:03:40",
-      "enriched_at": "2026-11-08T06:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Phishing alert: a fake Nuvia quiz lure links to the unrelated domain incomestonefield[.]com.",
-      "threat_type": "phishing",
-      "tweet_id": "2119219264062369794",
-      "type": "domain",
-      "value": "incomestonefield.com"
     },
     "incptbug3ziqym4rhgsj7h7hbpzt3v4ympcf42gsdb5haqq237fziaad.onion": {
       "confidence": 0.8,
@@ -56604,6 +57052,21 @@
       "type": "domain",
       "value": "kestraaaa7bgmb5cqqq3tyf2oywjagwz7ibcixfefsmsmbdzuy7nfuyd.onion"
     },
+    "keyauth.win": {
+      "confidence": 0.55,
+      "date": "2026-12-07 21:00:15",
+      "enriched_at": "2026-12-08T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware",
+        "c2"
+      ],
+      "summary": "Malicious CMD script posing as an invoice, connecting to keyauth.win and IP 155.103.71.34:3215 over TCP.",
+      "threat_type": "malware",
+      "tweet_id": "2130044741743980755",
+      "type": "domain",
+      "value": "keyauth.win"
+    },
     "kfqtmr.com": {
       "confidence": 0.85,
       "date": "2026-12-07 13:19:40",
@@ -58311,20 +58774,6 @@
       "type": "domain",
       "value": "loaderyodclick.com"
     },
-    "loanfairfield.com": {
-      "confidence": 0.7,
-      "date": "2026-11-07 22:55:57",
-      "enriched_at": "2026-12-06T06:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Globe Life/Pennie offers linking to unrelated phishing host loanfairfield.com.",
-      "threat_type": "phishing",
-      "tweet_id": "2119202222961758620",
-      "type": "domain",
-      "value": "loanfairfield.com"
-    },
     "location.pansy.pw": {
       "confidence": 0.8,
       "date": "2026-11-30 09:04:30",
@@ -59572,6 +60021,20 @@
       "tweet_id": "2128403055179956707",
       "type": "domain",
       "value": "mgic.mountmykey.com"
+    },
+    "mgmagaji.com": {
+      "confidence": 0.85,
+      "date": "2026-12-07 20:01:29",
+      "enriched_at": "2026-12-08T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Phishing site mgmagaji.com hosted on Enix Ltd infrastructure in the UK, reported via PhishStats.",
+      "threat_type": "phishing",
+      "tweet_id": "2130029952716124446",
+      "type": "domain",
+      "value": "mgmagaji.com"
     },
     "mhb22la2zkfwi3psfc34vp7ydy0xjqhv.lambda-url.ap-northeast-1.on.aws": {
       "confidence": 0.8,
@@ -65605,6 +66068,18 @@
       "type": "domain",
       "value": "privacy5.dynu.org"
     },
+    "privatealps.net": {
+      "confidence": 0.35,
+      "date": "2026-11-08 10:26:16",
+      "enriched_at": "2026-12-08T00:40:04Z",
+      "family": null,
+      "suggested_tags": [],
+      "summary": "Discussion linking privatealps.net to a bulletproof hosting provider (AS42624, aurologic GmbH) per Recorded Future research.",
+      "threat_type": "other",
+      "tweet_id": "2119375946633646280",
+      "type": "domain",
+      "value": "privatealps.net"
+    },
     "privatel11ayer.com": {
       "confidence": 0.75,
       "date": "2026-12-06 23:25:58",
@@ -68383,6 +68858,18 @@
       "tweet_id": "2123520689915445369",
       "type": "domain",
       "value": "rojiko.com"
+    },
+    "rolemanagement.readwrite.directory": {
+      "confidence": 0.5,
+      "date": "2026-12-07 20:54:16",
+      "enriched_at": "2026-12-08T00:40:04Z",
+      "family": null,
+      "suggested_tags": [],
+      "summary": "Cloud app granted high-privilege Microsoft Graph scopes (including RoleManagement.ReadWrite.Directory), a possible privilege escalation path to global admin.",
+      "threat_type": "other",
+      "tweet_id": "2130043234307178692",
+      "type": "domain",
+      "value": "rolemanagement.readwrite.directory"
     },
     "romulti.app": {
       "confidence": 0.85,
@@ -74101,6 +74588,20 @@
       "type": "domain",
       "value": "urlto.me"
     },
+    "urmc.rochester.edu": {
+      "confidence": 0.85,
+      "date": "2026-12-07 22:47:19",
+      "enriched_at": "2026-12-08T00:40:04Z",
+      "family": "Redwire",
+      "suggested_tags": [
+        "ransomware"
+      ],
+      "summary": "Ransom group 'Redwire' listed University of Rochester Medical Center (US healthcare) on its leak site.",
+      "threat_type": "ransomware",
+      "tweet_id": "2128342120675054018",
+      "type": "domain",
+      "value": "urmc.rochester.edu"
+    },
     "us.figma-asso.services": {
       "confidence": 0.45,
       "date": "2026-11-17 14:28:18",
@@ -78805,6 +79306,34 @@
       "type": "domain",
       "value": "zxdftyu890234rtyhjm.getenjoyment.net"
     },
+    "zycryth.ahxyxc.asia": {
+      "confidence": 0.9,
+      "date": "2026-12-07 23:45:39",
+      "enriched_at": "2026-12-08T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Phishing site impersonating JCB (Japanese card brand) hosted at zycryth.ahxyxc.asia/myjcb.",
+      "threat_type": "phishing",
+      "tweet_id": "2130086365052428703",
+      "type": "domain",
+      "value": "zycryth.ahxyxc.asia"
+    },
+    "zycryth.ahxyxc.asia/myjcb": {
+      "confidence": 0.9,
+      "date": "2026-12-07 23:45:39",
+      "enriched_at": "2026-12-08T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Phishing site impersonating JCB (Japanese card brand) hosted at zycryth.ahxyxc.asia/myjcb.",
+      "threat_type": "phishing",
+      "tweet_id": "2130086365052428703",
+      "type": "url",
+      "value": "https://zycryth.ahxyxc.asia/myjcb"
+    },
     "zyiac.cc": {
       "confidence": 0.65,
       "date": "2026-12-07 13:01:47",
@@ -78951,6 +79480,6 @@
       "value": "\u8acb\u6c42\u66f8\u660e\u7d30\u66f8.pdf.zip"
     }
   },
-  "generated_at": "2026-12-07T18:40:05Z",
+  "generated_at": "2026-12-08T00:40:04Z",
   "window_days": 30
 }
