@@ -54,7 +54,7 @@ If you like the project, please consider:
     </thead>
     <tbody>
     <tr>
-        <th colspan=4>2026-12-08 11:15:29 (UTC)</th>
+        <th colspan=4>2026-12-08 11:30:32 (UTC)</th>
     </tr>
     <tr>
             <th>Today</th>
@@ -187,10 +187,10 @@ Full request/response shapes live in the <a href="https://tweetfeed.live/openapi
 
 | Type | Today | Week | Month | Year |
 | :--- | :---: | :---: | :---: | :---: |
-| **:link: URLs** | 50 | 927 | 3517 | 43548 |
-| **:globe_with_meridians: Domains** | 34 | 729 | 2527 | 36958 |
+| **:link: URLs** | 52 | 929 | 3519 | 43550 |
+| **:globe_with_meridians: Domains** | 36 | 731 | 2529 | 36960 |
 | **:triangular_flag_on_post: IPs** | 17 | 184 | 1205 | 8769 |
-| **:1234: SHA256** | 21 | 275 | 1033 | 4119 |
+| **:1234: SHA256** | 22 | 276 | 1034 | 4120 |
 | **:1234: MD5** | 20 | 58 | 226 | 2108 |
 
 </div>
@@ -233,10 +233,10 @@ These are the busiest 10 of <!-- TAG_COUNT_START -->95<!-- TAG_COUNT_END --> tag
 | **#2** | [LandscapeThreat](https://x.com/LandscapeThreat) | 24 |
 | **#3** | [JAMESWT_WT](https://x.com/JAMESWT_WT) | 21 |
 | **#4** | [harugasumi](https://x.com/harugasumi) | 16 |
-| **#5** | [cyberwar_15](https://x.com/cyberwar_15) | 12 |
-| **#6** | [masaomi346](https://x.com/masaomi346) | 11 |
-| **#7** | [PhishStats](https://x.com/PhishStats) | 9 |
-| **#8** | [smica83](https://x.com/smica83) | 7 |
+| **#5** | [smica83](https://x.com/smica83) | 12 |
+| **#6** | [cyberwar_15](https://x.com/cyberwar_15) | 12 |
+| **#7** | [masaomi346](https://x.com/masaomi346) | 11 |
+| **#8** | [PhishStats](https://x.com/PhishStats) | 9 |
 | **#9** | [nextronresearch](https://x.com/nextronresearch) | 4 |
 | **#10** | [suyog41](https://x.com/suyog41) | 3 |
 <!-- TOP_REPORTERS_END -->
