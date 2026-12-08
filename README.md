@@ -54,7 +54,7 @@ If you like the project, please consider:
     </thead>
     <tbody>
     <tr>
-        <th colspan=4>2026-12-08 15:00:35 (UTC)</th>
+        <th colspan=4>2026-12-08 15:15:35 (UTC)</th>
     </tr>
     <tr>
             <th>Today</th>
@@ -187,10 +187,10 @@ Full request/response shapes live in the <a href="https://tweetfeed.live/openapi
 
 | Type | Today | Week | Month | Year |
 | :--- | :---: | :---: | :---: | :---: |
-| **:link: URLs** | 97 | 974 | 3564 | 43595 |
-| **:globe_with_meridians: Domains** | 70 | 765 | 2563 | 36994 |
+| **:link: URLs** | 98 | 975 | 3565 | 43596 |
+| **:globe_with_meridians: Domains** | 71 | 766 | 2564 | 36995 |
 | **:triangular_flag_on_post: IPs** | 30 | 197 | 1218 | 8782 |
-| **:1234: SHA256** | 29 | 283 | 1041 | 4127 |
+| **:1234: SHA256** | 30 | 284 | 1042 | 4128 |
 | **:1234: MD5** | 20 | 58 | 226 | 2108 |
 
 </div>
@@ -230,7 +230,7 @@ These are the busiest 10 of <!-- TAG_COUNT_START -->95<!-- TAG_COUNT_END --> tag
 | Number | User | IOCs |
 | :--- | :---: | :---: |
 | **#1** | [sdcyberresearch](https://x.com/sdcyberresearch) | 62 |
-| **#2** | [skocherhan](https://x.com/skocherhan) | 41 |
+| **#2** | [skocherhan](https://x.com/skocherhan) | 44 |
 | **#3** | [LandscapeThreat](https://x.com/LandscapeThreat) | 24 |
 | **#4** | [harugasumi](https://x.com/harugasumi) | 23 |
 | **#5** | [JAMESWT_WT](https://x.com/JAMESWT_WT) | 21 |
