@@ -54,7 +54,7 @@ If you like the project, please consider:
     </thead>
     <tbody>
     <tr>
-        <th colspan=4>2026-12-08 08:00:32 (UTC)</th>
+        <th colspan=4>2026-12-08 08:15:29 (UTC)</th>
     </tr>
     <tr>
             <th>Today</th>
@@ -187,8 +187,8 @@ Full request/response shapes live in the <a href="https://tweetfeed.live/openapi
 
 | Type | Today | Week | Month | Year |
 | :--- | :---: | :---: | :---: | :---: |
-| **:link: URLs** | 26 | 903 | 3493 | 43524 |
-| **:globe_with_meridians: Domains** | 20 | 715 | 2513 | 36944 |
+| **:link: URLs** | 29 | 906 | 3496 | 43527 |
+| **:globe_with_meridians: Domains** | 23 | 718 | 2516 | 36947 |
 | **:triangular_flag_on_post: IPs** | 8 | 175 | 1196 | 8760 |
 | **:1234: SHA256** | 17 | 271 | 1029 | 4115 |
 | **:1234: MD5** | 2 | 40 | 208 | 2090 |
@@ -230,8 +230,8 @@ These are the busiest 10 of <!-- TAG_COUNT_START -->95<!-- TAG_COUNT_END --> tag
 | Number | User | IOCs |
 | :--- | :---: | :---: |
 | **#1** | [LandscapeThreat](https://x.com/LandscapeThreat) | 24 |
-| **#2** | [skocherhan](https://x.com/skocherhan) | 12 |
-| **#3** | [harugasumi](https://x.com/harugasumi) | 12 |
+| **#2** | [harugasumi](https://x.com/harugasumi) | 16 |
+| **#3** | [skocherhan](https://x.com/skocherhan) | 14 |
 | **#4** | [masaomi346](https://x.com/masaomi346) | 11 |
 | **#5** | [PhishStats](https://x.com/PhishStats) | 6 |
 | **#6** | [suyog41](https://x.com/suyog41) | 3 |
