@@ -1,7 +1,7 @@
 ; TweetFeed blocklist - Response Policy Zone (BIND/Unbound/PowerDNS Recursor)
 ; Window: 30 days
-; Entries: 2221
-; Updated: 2026-12-08T03:30:34Z
+; Entries: 2223
+; Updated: 2026-12-08T04:00:31Z
 ; Regenerated every 15 min - poll at most every 15 min
 ; Send If-None-Match (ETag) or If-Modified-Since to receive 304 Not Modified
 ; License: CC0
@@ -10,7 +10,7 @@
 ; Community-reported IOCs. Use at your own risk.
 
 $TTL 300
-@ IN SOA localhost. root.localhost. (1796700634 43200 3600 259200 300)
+@ IN SOA localhost. root.localhost. (1796702431 43200 3600 259200 300)
 @ IN NS localhost.
 
 ; == entries ==
@@ -204,6 +204,8 @@ $TTL 300
 *.7k-838.online CNAME .
 7okx.cn CNAME .
 *.7okx.cn CNAME .
+7sb5ygowkggxwi4foynm2jrn5u0ucdxu.lambda-url.ap-northeast-1.on.aws CNAME .
+*.7sb5ygowkggxwi4foynm2jrn5u0ucdxu.lambda-url.ap-northeast-1.on.aws CNAME .
 7vqintzesluik6z7wmn74gzhwdq4pihom5yfxpbm3sle72qjz424q2yd.onion CNAME .
 *.7vqintzesluik6z7wmn74gzhwdq4pihom5yfxpbm3sle72qjz424q2yd.onion CNAME .
 84ok.cn CNAME .
@@ -1116,6 +1118,8 @@ cupidmy.cyou CNAME .
 *.cupidmy.cyou CNAME .
 customer-paypal-services.com CNAME .
 *.customer-paypal-services.com CNAME .
+cxcatbox.com CNAME .
+*.cxcatbox.com CNAME .
 cyberleakgta6.net CNAME .
 *.cyberleakgta6.net CNAME .
 cyberpolice.gov.ua CNAME .
