@@ -1,7 +1,7 @@
 ; TweetFeed blocklist - Response Policy Zone (BIND/Unbound/PowerDNS Recursor)
 ; Window: 30 days
-; Entries: 2217
-; Updated: 2026-12-08T00:15:31Z
+; Entries: 2218
+; Updated: 2026-12-08T00:30:32Z
 ; Regenerated every 15 min - poll at most every 15 min
 ; Send If-None-Match (ETag) or If-Modified-Since to receive 304 Not Modified
 ; License: CC0
@@ -10,7 +10,7 @@
 ; Community-reported IOCs. Use at your own risk.
 
 $TTL 300
-@ IN SOA localhost. root.localhost. (1796688931 43200 3600 259200 300)
+@ IN SOA localhost. root.localhost. (1796689832 43200 3600 259200 300)
 @ IN NS localhost.
 
 ; == entries ==
@@ -784,6 +784,8 @@ boxzcv6.vc02b0.website CNAME .
 *.boxzcv6.vc02b0.website CNAME .
 bravechat.org CNAME .
 *.bravechat.org CNAME .
+breached.st CNAME .
+*.breached.st CNAME .
 breeze.gscahf.cn CNAME .
 *.breeze.gscahf.cn CNAME .
 bricsdepositoryl.com CNAME .
