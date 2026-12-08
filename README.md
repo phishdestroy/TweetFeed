@@ -54,7 +54,7 @@ If you like the project, please consider:
     </thead>
     <tbody>
     <tr>
-        <th colspan=4>2026-12-08 08:45:29 (UTC)</th>
+        <th colspan=4>2026-12-08 09:00:31 (UTC)</th>
     </tr>
     <tr>
             <th>Today</th>
@@ -187,10 +187,10 @@ Full request/response shapes live in the <a href="https://tweetfeed.live/openapi
 
 | Type | Today | Week | Month | Year |
 | :--- | :---: | :---: | :---: | :---: |
-| **:link: URLs** | 30 | 907 | 3497 | 43528 |
+| **:link: URLs** | 31 | 908 | 3498 | 43529 |
 | **:globe_with_meridians: Domains** | 24 | 719 | 2517 | 36948 |
-| **:triangular_flag_on_post: IPs** | 8 | 175 | 1196 | 8760 |
-| **:1234: SHA256** | 17 | 271 | 1029 | 4115 |
+| **:triangular_flag_on_post: IPs** | 9 | 176 | 1197 | 8761 |
+| **:1234: SHA256** | 19 | 273 | 1031 | 4117 |
 | **:1234: MD5** | 2 | 40 | 208 | 2090 |
 
 </div>
@@ -234,11 +234,11 @@ These are the busiest 10 of <!-- TAG_COUNT_START -->95<!-- TAG_COUNT_END --> tag
 | **#3** | [skocherhan](https://x.com/skocherhan) | 14 |
 | **#4** | [masaomi346](https://x.com/masaomi346) | 11 |
 | **#5** | [PhishStats](https://x.com/PhishStats) | 6 |
-| **#6** | [suyog41](https://x.com/suyog41) | 3 |
-| **#7** | [smica83](https://x.com/smica83) | 3 |
-| **#8** | [Malwarehunterr](https://x.com/Malwarehunterr) | 2 |
-| **#9** | [Gi7w0rm](https://x.com/Gi7w0rm) | 2 |
-| **#10** | [-](https://x.com/-) | 0 |
+| **#6** | [nextronresearch](https://x.com/nextronresearch) | 4 |
+| **#7** | [suyog41](https://x.com/suyog41) | 3 |
+| **#8** | [smica83](https://x.com/smica83) | 3 |
+| **#9** | [Malwarehunterr](https://x.com/Malwarehunterr) | 2 |
+| **#10** | [Gi7w0rm](https://x.com/Gi7w0rm) | 2 |
 <!-- TOP_REPORTERS_END -->
 
 </div>
