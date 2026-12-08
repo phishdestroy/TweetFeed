@@ -1,7 +1,7 @@
 ; TweetFeed blocklist - Response Policy Zone (BIND/Unbound/PowerDNS Recursor)
 ; Window: 30 days
-; Entries: 2282
-; Updated: 2026-12-08T15:15:34Z
+; Entries: 2283
+; Updated: 2026-12-08T17:30:31Z
 ; Regenerated every 15 min - poll at most every 15 min
 ; Send If-None-Match (ETag) or If-Modified-Since to receive 304 Not Modified
 ; License: CC0
@@ -10,7 +10,7 @@
 ; Community-reported IOCs. Use at your own risk.
 
 $TTL 300
-@ IN SOA localhost. root.localhost. (1796742934 43200 3600 259200 300)
+@ IN SOA localhost. root.localhost. (1796751031 43200 3600 259200 300)
 @ IN NS localhost.
 
 ; == entries ==
@@ -1174,6 +1174,8 @@ danielleloraellen.com CNAME .
 *.danielleloraellen.com CNAME .
 danoam334iqjo0ap2scg6ofosjxfgqhsa.oast.pro CNAME .
 *.danoam334iqjo0ap2scg6ofosjxfgqhsa.oast.pro CNAME .
+darkforums.ru CNAME .
+*.darkforums.ru CNAME .
 dasge.eu.cc CNAME .
 *.dasge.eu.cc CNAME .
 dashboardkraken.com CNAME .
