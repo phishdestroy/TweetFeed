@@ -54,7 +54,7 @@ If you like the project, please consider:
     </thead>
     <tbody>
     <tr>
-        <th colspan=4>2026-12-08 13:00:35 (UTC)</th>
+        <th colspan=4>2026-12-08 13:15:31 (UTC)</th>
     </tr>
     <tr>
             <th>Today</th>
@@ -187,10 +187,10 @@ Full request/response shapes live in the <a href="https://tweetfeed.live/openapi
 
 | Type | Today | Week | Month | Year |
 | :--- | :---: | :---: | :---: | :---: |
-| **:link: URLs** | 56 | 933 | 3523 | 43554 |
-| **:globe_with_meridians: Domains** | 40 | 735 | 2533 | 36964 |
-| **:triangular_flag_on_post: IPs** | 17 | 184 | 1205 | 8769 |
-| **:1234: SHA256** | 23 | 277 | 1035 | 4121 |
+| **:link: URLs** | 57 | 934 | 3524 | 43555 |
+| **:globe_with_meridians: Domains** | 41 | 736 | 2534 | 36965 |
+| **:triangular_flag_on_post: IPs** | 18 | 185 | 1206 | 8770 |
+| **:1234: SHA256** | 24 | 278 | 1036 | 4122 |
 | **:1234: MD5** | 20 | 58 | 226 | 2108 |
 
 </div>
@@ -204,7 +204,7 @@ Full request/response shapes live in the <a href="https://tweetfeed.live/openapi
 <!-- TAG_TABLE_START -->
 | Tag | Today | Week | Month | Year |
 | :--- | :---: | :---: | :---: | :---: |
-| **#phishing** | 36 | 691 | 2359 | 30660 |
+| **#phishing** | 39 | 694 | 2362 | 30663 |
 | **#Kimsuky** | 0 | 0 | 91 | 13404 |
 | **#DPRK** | 0 | 0 | 0 | 11687 |
 | **#malware** | 43 | 419 | 1543 | 5617 |
@@ -233,8 +233,8 @@ These are the busiest 10 of <!-- TAG_COUNT_START -->95<!-- TAG_COUNT_END --> tag
 | **#2** | [LandscapeThreat](https://x.com/LandscapeThreat) | 24 |
 | **#3** | [JAMESWT_WT](https://x.com/JAMESWT_WT) | 21 |
 | **#4** | [harugasumi](https://x.com/harugasumi) | 16 |
-| **#5** | [masaomi346](https://x.com/masaomi346) | 13 |
-| **#6** | [smica83](https://x.com/smica83) | 13 |
+| **#5** | [smica83](https://x.com/smica83) | 14 |
+| **#6** | [masaomi346](https://x.com/masaomi346) | 13 |
 | **#7** | [cyberwar_15](https://x.com/cyberwar_15) | 12 |
 | **#8** | [PhishStats](https://x.com/PhishStats) | 11 |
 | **#9** | [nextronresearch](https://x.com/nextronresearch) | 4 |
