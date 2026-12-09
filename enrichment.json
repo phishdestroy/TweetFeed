@@ -1,17 +1,21 @@
 {
-  "count": 5450,
+  "count": 5452,
   "dead_tweets": {
     "2123505733123588277": {
       "attempts": 2,
       "last_attempt": "2026-12-05T06:40:04Z"
     },
-    "2125172475893817721": {
-      "attempts": 2,
-      "last_attempt": "2026-12-02T06:40:05Z"
-    },
     "2125635575982293258": {
       "attempts": 2,
       "last_attempt": "2026-12-03T12:40:05Z"
+    },
+    "2127633087324668119": {
+      "attempts": 1,
+      "last_attempt": "2026-12-09T06:40:05Z"
+    },
+    "2127675604287860751": {
+      "attempts": 1,
+      "last_attempt": "2026-12-09T06:40:05Z"
     },
     "2129022707195052401": {
       "attempts": 2,
@@ -5160,21 +5164,6 @@
       "type": "url",
       "value": "http://137.175.93.86:10004/logo.png"
     },
-    "137.184.152.117": {
-      "confidence": 0.6,
-      "date": "2026-11-09 04:00:55",
-      "enriched_at": "2026-11-09T06:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "c2",
-        "stealer"
-      ],
-      "summary": "IP and port reported as a stealer C2 panel; specific family not identified.",
-      "threat_type": "c2",
-      "tweet_id": "2119641359204356137",
-      "type": "ip",
-      "value": "137.184.152.117"
-    },
     "137.220.202.200": {
       "confidence": 0.4,
       "date": "2026-11-25 13:18:28",
@@ -6770,20 +6759,6 @@
       "tweet_id": "2129256949183365377",
       "type": "ip",
       "value": "151.243.208.177"
-    },
-    "151.243.218.245": {
-      "confidence": 0.5,
-      "date": "2026-11-09 04:10:19",
-      "enriched_at": "2026-11-09T06:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "c2"
-      ],
-      "summary": "IP and port reported as a C2 panel, tagged ADB; malware family not identified.",
-      "threat_type": "c2",
-      "tweet_id": "2119643724900937983",
-      "type": "ip",
-      "value": "151.243.218.245"
     },
     "152.32.188.175": {
       "confidence": 0.7,
@@ -8571,6 +8546,24 @@
       "type": "url",
       "value": "http://170.205.28.162"
     },
+    "170.205.28.251": {
+      "confidence": 0.85,
+      "date": "2026-11-17 10:49:55",
+      "enriched_at": "2026-12-09T06:40:05Z",
+      "family": null,
+      "suggested_tags": [
+        "clickfix",
+        "malware",
+        "phishing",
+        "c2",
+        "fakecaptcha"
+      ],
+      "summary": "Fake Aztec Network recruitment site uses a ClickFix lure to deliver a multi-stage JavaScript loader (botchk.js) with a GitLab dead drop and HMAC-authenticated C2; final payload unconfirmed.",
+      "threat_type": "malware",
+      "tweet_id": "2122373053925703697",
+      "type": "url",
+      "value": "http://170.205.28.251"
+    },
     "170.205.29.83": {
       "confidence": 0.8,
       "date": "2026-11-17 07:04:49",
@@ -9335,22 +9328,6 @@
       "tweet_id": "2128414836035821957",
       "type": "url",
       "value": "http://176.53.158.13"
-    },
-    "176.65.132.181": {
-      "confidence": 0.7,
-      "date": "2026-11-09 04:19:51",
-      "enriched_at": "2026-11-09T06:40:04Z",
-      "family": "Amethyst Stealer",
-      "suggested_tags": [
-        "c2",
-        "stealer",
-        "infostealer"
-      ],
-      "summary": "IP address reported as a C2 panel for Amethyst Stealer.",
-      "threat_type": "c2",
-      "tweet_id": "2119646123543724117",
-      "type": "ip",
-      "value": "176.65.132.181"
     },
     "176.65.139.18": {
       "confidence": 0.4,
@@ -10532,6 +10509,20 @@
       "type": "url",
       "value": "http://186.244.226.18"
     },
+    "186.64.114.225": {
+      "confidence": 0.85,
+      "date": "2026-12-09 02:04:45",
+      "enriched_at": "2026-12-09T06:40:05Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Phishing page on emailpaseoquilin[.]cl hosted in Chile (AS52368), reported by PhishStats.",
+      "threat_type": "phishing",
+      "tweet_id": "2130483761955348703",
+      "type": "ip",
+      "value": "186.64.114.225"
+    },
     "18605be3463079c914ca5e81220d3b9a33a5290e71fb8cd44f93740d089012e5": {
       "confidence": 0.65,
       "date": "2026-11-26 20:19:53",
@@ -11521,20 +11512,6 @@
       "tweet_id": "2127430426952089859",
       "type": "url",
       "value": "http://195.128.248.38"
-    },
-    "195.178.110.78": {
-      "confidence": 0.7,
-      "date": "2026-11-09 02:22:16",
-      "enriched_at": "2026-11-09T06:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "malware"
-      ],
-      "summary": "RCE attempt against HNAP1 devices from a Bulgarian source IP, downloading and executing a malicious payload from a Netherlands-hosted server.",
-      "threat_type": "vulnerability",
-      "tweet_id": "2119616530849874087",
-      "type": "ip",
-      "value": "195.178.110.78"
     },
     "195.20.115.102": {
       "confidence": 0.6,
@@ -13790,22 +13767,6 @@
       "tweet_id": "2129167277220413934",
       "type": "sha256",
       "value": "2087eeb678aacf040ad1a6221516b32a56e1dfdf87a46bafc871eb32b9995e34"
-    },
-    "209.127.228.106": {
-      "confidence": 0.85,
-      "date": "2026-11-09 05:43:33",
-      "enriched_at": "2026-12-07T00:40:05Z",
-      "family": "Odyssey Stealer",
-      "suggested_tags": [
-        "stealer",
-        "infostealer",
-        "c2"
-      ],
-      "summary": "Odyssey macOS stealer infrastructure: C2/in-the-wild server at 209.127.228.106 with associated sample hashes.",
-      "threat_type": "malware",
-      "tweet_id": "2119667186419814628",
-      "type": "url",
-      "value": "http://209.127.228.106"
     },
     "209.250.254.15": {
       "confidence": 0.55,
@@ -24486,18 +24447,6 @@
       "type": "url",
       "value": "http://62.60.226.113"
     },
-    "6228b781c231fe290da7147e3b3b29ee81ecc79465cc3c6b0e72d66abb8ea156": {
-      "confidence": 0.4,
-      "date": "2026-11-09 02:16:10",
-      "enriched_at": "2026-11-09T06:40:04Z",
-      "family": "ARTEX",
-      "suggested_tags": [],
-      "summary": "Publication of an IP address list associated with ARTEX, with a VirusTotal collection reference; no specific malware family named.",
-      "threat_type": "other",
-      "tweet_id": "2119614998661992693",
-      "type": "sha256",
-      "value": "6228b781c231fe290da7147e3b3b29ee81ecc79465cc3c6b0e72d66abb8ea156"
-    },
     "62bdb2cd59af038dcddfc8f24fdd40aa": {
       "confidence": 0.8,
       "date": "2026-11-25 08:31:09",
@@ -27035,34 +26984,6 @@
       "type": "md5",
       "value": "7675b38aabebc8427171447edd484b5b"
     },
-    "77.239.124.167": {
-      "confidence": 0.7,
-      "date": "2026-11-09 02:22:16",
-      "enriched_at": "2026-11-09T06:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "malware"
-      ],
-      "summary": "RCE attempt against HNAP1 devices from a Bulgarian source IP, downloading and executing a malicious payload from a Netherlands-hosted server.",
-      "threat_type": "vulnerability",
-      "tweet_id": "2119616530849874087",
-      "type": "ip",
-      "value": "77.239.124.167"
-    },
-    "77.239.124.167/s": {
-      "confidence": 0.7,
-      "date": "2026-11-09 02:22:16",
-      "enriched_at": "2026-11-09T06:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "malware"
-      ],
-      "summary": "RCE attempt against HNAP1 devices from a Bulgarian source IP, downloading and executing a malicious payload from a Netherlands-hosted server.",
-      "threat_type": "vulnerability",
-      "tweet_id": "2119616530849874087",
-      "type": "url",
-      "value": "http://77.239.124.167/s"
-    },
     "77.65.212.167": {
       "confidence": 0.15,
       "date": "2026-11-11 05:03:04",
@@ -27410,20 +27331,6 @@
       "tweet_id": "2122253163453661689",
       "type": "sha256",
       "value": "79a18a83309cc534d2884b7e1cfcd17f64bc6d4dcd3a6652842d6d703ee9a455"
-    },
-    "79f121fced18f5d1d425024842ed79dc": {
-      "confidence": 0.7,
-      "date": "2026-11-09 02:22:16",
-      "enriched_at": "2026-11-09T06:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "malware"
-      ],
-      "summary": "RCE attempt against HNAP1 devices from a Bulgarian source IP, downloading and executing a malicious payload from a Netherlands-hosted server.",
-      "threat_type": "vulnerability",
-      "tweet_id": "2119616530849874087",
-      "type": "md5",
-      "value": "79f121fced18f5d1d425024842ed79dc"
     },
     "7a4611eee7b318af475e2f52ffd0eea39d2cd48acb905fe202a8f125c556ec34": {
       "confidence": 0.85,
@@ -31177,6 +31084,22 @@
       "type": "sha256",
       "value": "926eaa3176b9403cf16a7038cb7de7cee62419c0945bbd92ac4451d6f79e967f"
     },
+    "9271398b9c751c39470ec5a40af58d97962ddd1b73a1342ffc4ae4a8cfe46251": {
+      "confidence": 0.8,
+      "date": "2026-12-09 02:12:51",
+      "enriched_at": "2026-12-09T06:40:05Z",
+      "family": null,
+      "suggested_tags": [
+        "android",
+        "malware",
+        "phishing"
+      ],
+      "summary": "Android malware masquerading as Amazon, distributed via adfsgv.eu[.]cc, with an associated sample hash reported on VirusTotal.",
+      "threat_type": "malware",
+      "tweet_id": "2130485797308784762",
+      "type": "sha256",
+      "value": "9271398b9c751c39470ec5a40af58d97962ddd1b73a1342ffc4ae4a8cfe46251"
+    },
     "92ae988fa6fe4c6e0f91f8331168ad91e2d86bc34a8eb5d214094d01003fc8fa": {
       "confidence": 0.75,
       "date": "2026-11-16 08:59:18",
@@ -34120,6 +34043,22 @@
       "type": "sha256",
       "value": "adf0957559b8914b125ef263959f2882481df3b5dd0472888bf07e4e455a5d34"
     },
+    "adfsgv.eu.cc": {
+      "confidence": 0.8,
+      "date": "2026-12-09 02:12:51",
+      "enriched_at": "2026-12-09T06:40:05Z",
+      "family": null,
+      "suggested_tags": [
+        "android",
+        "malware",
+        "phishing"
+      ],
+      "summary": "Android malware masquerading as Amazon, distributed via adfsgv.eu[.]cc, with an associated sample hash reported on VirusTotal.",
+      "threat_type": "malware",
+      "tweet_id": "2130485797308784762",
+      "type": "domain",
+      "value": "adfsgv.eu.cc"
+    },
     "adidas-group.careers": {
       "confidence": 0.8,
       "date": "2026-12-02 14:01:47",
@@ -35605,34 +35544,6 @@
       "tweet_id": "2125897725938127296",
       "type": "url",
       "value": "https://americanemthulotr.cqhhxx.com/2ymmlo/hepe"
-    },
-    "americanexmissionit.jgenkr.asia": {
-      "confidence": 0.85,
-      "date": "2026-11-09 03:14:07",
-      "enriched_at": "2026-11-09T06:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Phishing site impersonating American Express (Japanese-language report).",
-      "threat_type": "phishing",
-      "tweet_id": "2119629579522585046",
-      "type": "domain",
-      "value": "americanexmissionit.jgenkr.asia"
-    },
-    "americanexmissionit.jgenkr.asia/yxhzxla": {
-      "confidence": 0.85,
-      "date": "2026-11-09 03:14:07",
-      "enriched_at": "2026-11-09T06:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Phishing site impersonating American Express (Japanese-language report).",
-      "threat_type": "phishing",
-      "tweet_id": "2119629579522585046",
-      "type": "url",
-      "value": "https://americanexmissionit.jgenkr.asia/yxhZxla"
     },
     "americasnexparesafesocryd.613cgr-download.cyou": {
       "confidence": 0.85,
@@ -42895,6 +42806,18 @@
       "type": "domain",
       "value": "cineva.online"
     },
+    "cirg.cloud": {
+      "confidence": 0.3,
+      "date": "2026-12-09 00:33:48",
+      "enriched_at": "2026-12-09T06:40:05Z",
+      "family": null,
+      "suggested_tags": [],
+      "summary": "Post names a 'Cloudflare Incident Response Group' linking to cirg[.]cloud; no malicious behavior described and the domain's nature is unclear.",
+      "threat_type": "other",
+      "tweet_id": "2130460870060777626",
+      "type": "domain",
+      "value": "cirg.cloud"
+    },
     "citas.sre.gob.mx.requisi.to": {
       "confidence": 0.9,
       "date": "2026-11-24 22:02:02",
@@ -45615,22 +45538,6 @@
       "type": "domain",
       "value": "date.now.to"
     },
-    "db2a3d7f0aedb9a627aaed7274b07eab79eaa0fe590488c4c93d7baed716adae": {
-      "confidence": 0.8,
-      "date": "2026-11-09 04:51:53",
-      "enriched_at": "2026-11-09T06:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing",
-        "android",
-        "malware"
-      ],
-      "summary": "Android APK malware delivered via a phishing site impersonating a Japanese Cabinet Office public opinion survey; non-Android user agents are redirected to the legitimate site.",
-      "threat_type": "phishing",
-      "tweet_id": "2119654184010338308",
-      "type": "sha256",
-      "value": "db2a3d7f0aedb9a627aaed7274b07eab79eaa0fe590488c4c93d7baed716adae"
-    },
     "db962f92c09dd6733b7b77fe987b02fac9a61d5d598ed77f9b86b94ee6a86623": {
       "confidence": 0.8,
       "date": "2026-11-26 04:42:31",
@@ -46128,18 +46035,6 @@
       "type": "domain",
       "value": "demarcoenergy-jp.com"
     },
-    "deskslink.com": {
-      "confidence": 0.3,
-      "date": "2026-11-09 02:28:46",
-      "enriched_at": "2026-11-09T18:40:04Z",
-      "family": null,
-      "suggested_tags": [],
-      "summary": "Domain deskslink.com reported as related to another domain in a reply to a malware researcher; the threat type is not stated.",
-      "threat_type": "other",
-      "tweet_id": "2119618168255828155",
-      "type": "domain",
-      "value": "deskslink.com"
-    },
     "destin.co.uk": {
       "confidence": 0.85,
       "date": "2026-12-07 02:51:21",
@@ -46167,20 +46062,6 @@
       "tweet_id": "2122236911984988598",
       "type": "domain",
       "value": "detan2go.firebaseapp.com"
-    },
-    "detan2go.web.app": {
-      "confidence": 0.5,
-      "date": "2026-11-09 03:20:02",
-      "enriched_at": "2026-11-09T06:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "scam"
-      ],
-      "summary": "Website flagged by an automated scanner as a confirmed scam; no further details on the threat.",
-      "threat_type": "scam",
-      "tweet_id": "2119631069527900496",
-      "type": "domain",
-      "value": "detan2go.web.app"
     },
     "deutz-diagnose.de": {
       "confidence": 0.8,
@@ -46602,6 +46483,36 @@
       "tweet_id": "2128897118563909990",
       "type": "domain",
       "value": "dkgwpqxvfnr.com"
+    },
+    "dl.deployreport.io": {
+      "confidence": 0.7,
+      "date": "2026-12-09 02:59:53",
+      "enriched_at": "2026-12-09T06:40:05Z",
+      "family": null,
+      "suggested_tags": [
+        "malware",
+        "stealer"
+      ],
+      "summary": "IOCs for the trojanized pyxcp PyPI release: dl.deployreport[.]io over plain HTTP on TCP 8897, dropped files, a python3-config process, and a STEALER_BASE_H include guard.",
+      "threat_type": "malware",
+      "tweet_id": "2130497634934882593",
+      "type": "url",
+      "value": "http://dl.deployreport.io"
+    },
+    "dl.deployreport.io:8897": {
+      "confidence": 0.8,
+      "date": "2026-12-09 03:03:10",
+      "enriched_at": "2026-12-09T06:40:05Z",
+      "family": null,
+      "suggested_tags": [
+        "malware",
+        "trojan"
+      ],
+      "summary": "Malicious PyPI package pyxcp 0.31.1 contains a dropper that forks on import and fetches and runs a binary from dl.deployreport[.]io:8897 as python3-config.",
+      "threat_type": "malware",
+      "tweet_id": "2130498462311485589",
+      "type": "url",
+      "value": "http://dl.deployreport.io:8897"
     },
     "dmatter.mountmykey.com": {
       "confidence": 0.7,
@@ -48686,6 +48597,90 @@
       "type": "domain",
       "value": "echall66.click"
     },
+    "echalla.bar": {
+      "confidence": 0.9,
+      "date": "2026-11-15 18:36:31",
+      "enriched_at": "2026-12-09T06:40:05Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Phishing domains impersonating the Indian government eChallan traffic fine service (echalla[.] xyz, cfd, cam, shop, com, bar).",
+      "threat_type": "phishing",
+      "tweet_id": "2119525983783149672",
+      "type": "domain",
+      "value": "echalla.bar"
+    },
+    "echalla.cam": {
+      "confidence": 0.9,
+      "date": "2026-11-15 18:36:31",
+      "enriched_at": "2026-12-09T06:40:05Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Phishing domains impersonating the Indian government eChallan traffic fine service (echalla[.] xyz, cfd, cam, shop, com, bar).",
+      "threat_type": "phishing",
+      "tweet_id": "2119525983783149672",
+      "type": "domain",
+      "value": "echalla.cam"
+    },
+    "echalla.cfd": {
+      "confidence": 0.9,
+      "date": "2026-11-15 18:36:31",
+      "enriched_at": "2026-12-09T06:40:05Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Phishing domains impersonating the Indian government eChallan traffic fine service (echalla[.] xyz, cfd, cam, shop, com, bar).",
+      "threat_type": "phishing",
+      "tweet_id": "2119525983783149672",
+      "type": "domain",
+      "value": "echalla.cfd"
+    },
+    "echalla.com": {
+      "confidence": 0.9,
+      "date": "2026-11-15 18:36:31",
+      "enriched_at": "2026-12-09T06:40:05Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Phishing domains impersonating the Indian government eChallan traffic fine service (echalla[.] xyz, cfd, cam, shop, com, bar).",
+      "threat_type": "phishing",
+      "tweet_id": "2119525983783149672",
+      "type": "domain",
+      "value": "echalla.com"
+    },
+    "echalla.shop": {
+      "confidence": 0.9,
+      "date": "2026-11-15 18:36:31",
+      "enriched_at": "2026-12-09T06:40:05Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Phishing domains impersonating the Indian government eChallan traffic fine service (echalla[.] xyz, cfd, cam, shop, com, bar).",
+      "threat_type": "phishing",
+      "tweet_id": "2119525983783149672",
+      "type": "domain",
+      "value": "echalla.shop"
+    },
+    "echalla.xyz": {
+      "confidence": 0.9,
+      "date": "2026-11-15 18:36:31",
+      "enriched_at": "2026-12-09T06:40:05Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Phishing domains impersonating the Indian government eChallan traffic fine service (echalla[.] xyz, cfd, cam, shop, com, bar).",
+      "threat_type": "phishing",
+      "tweet_id": "2119525983783149672",
+      "type": "domain",
+      "value": "echalla.xyz"
+    },
     "echallaa.cam": {
       "confidence": 0.8,
       "date": "2026-11-15 18:36:31",
@@ -49520,20 +49515,6 @@
       "type": "domain",
       "value": "elitemods.shop"
     },
-    "elitewealthdaily.com": {
-      "confidence": 0.6,
-      "date": "2026-11-09 01:01:27",
-      "enriched_at": "2026-12-07T12:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Phishing alert tweet flagging elitewealthdaily.com linked from a Window Nation offer.",
-      "threat_type": "phishing",
-      "tweet_id": "2119596192229412956",
-      "type": "domain",
-      "value": "elitewealthdaily.com"
-    },
     "elloryai.com": {
       "confidence": 0.3,
       "date": "2026-11-30 21:41:28",
@@ -49592,6 +49573,20 @@
       "tweet_id": "2128818465448271912",
       "type": "domain",
       "value": "elwqelwqele.duckdns.org"
+    },
+    "emailpaseoquilin.cl": {
+      "confidence": 0.85,
+      "date": "2026-12-09 02:04:45",
+      "enriched_at": "2026-12-09T06:40:05Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Phishing page on emailpaseoquilin[.]cl hosted in Chile (AS52368), reported by PhishStats.",
+      "threat_type": "phishing",
+      "tweet_id": "2130483761955348703",
+      "type": "domain",
+      "value": "emailpaseoquilin.cl"
     },
     "emqx.supbox.net": {
       "confidence": 0.8,
@@ -59110,6 +59105,20 @@
       "type": "url",
       "value": "https://lavanex.cfd/drgsdfbdr/"
     },
+    "lawsolutiondirect.info": {
+      "confidence": 0.75,
+      "date": "2026-11-10 01:59:39",
+      "enriched_at": "2026-12-09T06:40:05Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Phishing alert: an Indigo offer lure links to the unrelated domain lawsolutiondirect[.]info, which threat intelligence providers flag.",
+      "threat_type": "phishing",
+      "tweet_id": "2119973227590230460",
+      "type": "domain",
+      "value": "lawsolutiondirect.info"
+    },
     "layua.click": {
       "confidence": 0.7,
       "date": "2026-11-23 18:50:58",
@@ -60360,6 +60369,20 @@
       "tweet_id": "2130245090723647789",
       "type": "domain",
       "value": "luabakcuopnew2026.blogspot.com"
+    },
+    "lucinova.com": {
+      "confidence": 0.85,
+      "date": "2026-12-09 01:50:58",
+      "enriched_at": "2026-12-09T06:40:05Z",
+      "family": "Gunra",
+      "suggested_tags": [
+        "ransomware"
+      ],
+      "summary": "Ransomware group Gunra listed South Korean automotive interior lighting maker Lucinova (lucinova[.]com) as a victim on its leak site.",
+      "threat_type": "ransomware",
+      "tweet_id": "2130480292519399725",
+      "type": "domain",
+      "value": "lucinova.com"
     },
     "lumakentolorizeranexo.digital": {
       "confidence": 0.25,
@@ -66311,22 +66334,6 @@
       "tweet_id": "2106293721159582168",
       "type": "domain",
       "value": "perfectpitmaster.com"
-    },
-    "perlyperlygi-jp.com": {
-      "confidence": 0.7,
-      "date": "2026-11-09 04:44:48",
-      "enriched_at": "2026-12-08T12:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "android",
-        "malware",
-        "phishing"
-      ],
-      "summary": "Japanese scam email impersonating Cabinet Office public opinion survey leads Android users to a malicious APK download.",
-      "threat_type": "malware",
-      "tweet_id": "2119652401976357155",
-      "type": "domain",
-      "value": "perlyperlygi-jp.com"
     },
     "personalinjurylawyerchicago.org": {
       "confidence": 0.3,
@@ -74400,38 +74407,6 @@
       "type": "url",
       "value": "http://syzcmkufikcjbb.com/download.php?slug=p-hingycmshopclotjppwqijp"
     },
-    "szghrl.com": {
-      "confidence": 0.8,
-      "date": "2026-11-09 04:44:48",
-      "enriched_at": "2026-11-09T06:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing",
-        "android",
-        "malware"
-      ],
-      "summary": "Phishing/scam emails impersonating the Japanese Cabinet Office survey lead Android users to a site that drops a malicious APK.",
-      "threat_type": "phishing",
-      "tweet_id": "2119652401976357155",
-      "type": "domain",
-      "value": "szghrl.com"
-    },
-    "szghrl.com/site/hpggh.shtml": {
-      "confidence": 0.8,
-      "date": "2026-11-09 04:44:48",
-      "enriched_at": "2026-11-09T06:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing",
-        "android",
-        "malware"
-      ],
-      "summary": "Phishing/scam emails impersonating the Japanese Cabinet Office survey lead Android users to a site that drops a malicious APK.",
-      "threat_type": "phishing",
-      "tweet_id": "2119652401976357155",
-      "type": "url",
-      "value": "https://szghrl.com/site/hpggh.shtml"
-    },
     "szzhenhaowei.com": {
       "confidence": 0.85,
       "date": "2026-12-05 01:04:41",
@@ -75489,6 +75464,20 @@
       "tweet_id": "2123520689915445369",
       "type": "domain",
       "value": "trirme.com"
+    },
+    "truenorthworks.fun": {
+      "confidence": 0.75,
+      "date": "2026-11-10 23:56:44",
+      "enriched_at": "2026-12-09T06:40:05Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Phishing alert: a loan confirmation lure links to the unrelated domain truenorthworks[.]fun, which threat intelligence providers flag.",
+      "threat_type": "phishing",
+      "tweet_id": "2120304681545314412",
+      "type": "domain",
+      "value": "truenorthworks.fun"
     },
     "trustwallet.com-users.vip": {
       "confidence": 0.9,
@@ -78897,6 +78886,20 @@
       "type": "url",
       "value": "https://www.dropbox.com/scl/fi/rbnf0iu72waw34gt4thfj/GW256arW7V.dat?rlkey=xyp8bwmm9h8l2pkzzl2vld1bb&dl=1"
     },
+    "www.emailpaseoquilin.cl/aq/es/auth/cancel.php": {
+      "confidence": 0.85,
+      "date": "2026-12-09 02:04:45",
+      "enriched_at": "2026-12-09T06:40:05Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Phishing page on emailpaseoquilin[.]cl hosted in Chile (AS52368), reported by PhishStats.",
+      "threat_type": "phishing",
+      "tweet_id": "2130483761955348703",
+      "type": "url",
+      "value": "https://www.emailpaseoquilin.cl/aq/es/auth/cancel.php"
+    },
     "www.gglchrome.com.cn/chromesetup-bz64.32.zip": {
       "confidence": 0.85,
       "date": "2026-12-03 14:54:44",
@@ -80726,6 +80729,34 @@
       "type": "url",
       "value": "http://zillow.com/homeloans/"
     },
+    "ziticawamego.fun": {
+      "confidence": 0.55,
+      "date": "2026-12-09 04:32:05",
+      "enriched_at": "2026-12-09T06:40:05Z",
+      "family": null,
+      "suggested_tags": [
+        "scam"
+      ],
+      "summary": "Page polls ziticawamego[.]fun and receives a 22-word phrase that the actor's wordlist encoding decodes into a callback phone number, consistent with a scam lure.",
+      "threat_type": "scam",
+      "tweet_id": "2130520838189232555",
+      "type": "domain",
+      "value": "ziticawamego.fun"
+    },
+    "ziticawamego.fun/uvyutomw": {
+      "confidence": 0.55,
+      "date": "2026-12-09 04:32:05",
+      "enriched_at": "2026-12-09T06:40:05Z",
+      "family": null,
+      "suggested_tags": [
+        "scam"
+      ],
+      "summary": "Page polls ziticawamego[.]fun and receives a 22-word phrase that the actor's wordlist encoding decodes into a callback phone number, consistent with a scam lure.",
+      "threat_type": "scam",
+      "tweet_id": "2130520838189232555",
+      "type": "url",
+      "value": "https://ziticawamego.fun/uvyutomw"
+    },
     "zm420.vip": {
       "confidence": 0.65,
       "date": "2026-11-22 13:57:17",
@@ -81144,6 +81175,6 @@
       "value": "\u8acb\u6c42\u66f8\u660e\u7d30\u66f8.pdf.zip"
     }
   },
-  "generated_at": "2026-12-09T00:40:05Z",
+  "generated_at": "2026-12-09T06:40:05Z",
   "window_days": 30
 }
