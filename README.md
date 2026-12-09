@@ -54,7 +54,7 @@ If you like the project, please consider:
     </thead>
     <tbody>
     <tr>
-        <th colspan=4>2026-12-09 20:00:33 (UTC)</th>
+        <th colspan=4>2026-12-09 20:15:33 (UTC)</th>
     </tr>
     <tr>
             <th>Today</th>
@@ -187,9 +187,9 @@ Full request/response shapes live in the <a href="https://tweetfeed.live/openapi
 
 | Type | Today | Week | Month | Year |
 | :--- | :---: | :---: | :---: | :---: |
-| **:link: URLs** | 80 | 985 | 3605 | 43601 |
-| **:globe_with_meridians: Domains** | 52 | 754 | 2583 | 36978 |
-| **:triangular_flag_on_post: IPs** | 25 | 201 | 1242 | 8802 |
+| **:link: URLs** | 86 | 991 | 3611 | 43607 |
+| **:globe_with_meridians: Domains** | 57 | 759 | 2588 | 36983 |
+| **:triangular_flag_on_post: IPs** | 37 | 213 | 1254 | 8814 |
 | **:1234: SHA256** | 38 | 314 | 1078 | 4173 |
 | **:1234: MD5** | 5 | 62 | 230 | 2104 |
 
@@ -204,7 +204,7 @@ Full request/response shapes live in the <a href="https://tweetfeed.live/openapi
 <!-- TAG_TABLE_START -->
 | Tag | Today | Week | Month | Year |
 | :--- | :---: | :---: | :---: | :---: |
-| **#phishing** | 27 | 635 | 2334 | 30682 |
+| **#phishing** | 34 | 642 | 2341 | 30689 |
 | **#Kimsuky** | 22 | 44 | 135 | 13448 |
 | **#DPRK** | 0 | 0 | 0 | 11687 |
 | **#malware** | 34 | 448 | 1539 | 5663 |
@@ -229,11 +229,11 @@ These are the busiest 10 of <!-- TAG_COUNT_START -->95<!-- TAG_COUNT_END --> tag
 <!-- TOP_REPORTERS_START -->
 | Number | User | IOCs |
 | :--- | :---: | :---: |
-| **#1** | [skocherhan](https://x.com/skocherhan) | 28 |
+| **#1** | [skocherhan](https://x.com/skocherhan) | 42 |
 | **#2** | [Cryptolaemus1](https://x.com/Cryptolaemus1) | 22 |
 | **#3** | [smica83](https://x.com/smica83) | 20 |
-| **#4** | [LandscapeThreat](https://x.com/LandscapeThreat) | 16 |
-| **#5** | [PhishStats](https://x.com/PhishStats) | 14 |
+| **#4** | [PhishStats](https://x.com/PhishStats) | 17 |
+| **#5** | [LandscapeThreat](https://x.com/LandscapeThreat) | 16 |
 | **#6** | [harugasumi](https://x.com/harugasumi) | 11 |
 | **#7** | [anyrun_app](https://x.com/anyrun_app) | 11 |
 | **#8** | [AaronCTI](https://x.com/AaronCTI) | 10 |
