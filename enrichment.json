@@ -1,13 +1,13 @@
 {
-  "count": 5473,
+  "count": 5511,
   "dead_tweets": {
     "2123505733123588277": {
       "attempts": 2,
       "last_attempt": "2026-12-05T06:40:04Z"
     },
     "2125172475893817721": {
-      "attempts": 1,
-      "last_attempt": "2026-12-09T12:40:05Z"
+      "attempts": 2,
+      "last_attempt": "2026-12-09T18:40:05Z"
     },
     "2125635575982293258": {
       "attempts": 2,
@@ -715,6 +715,22 @@
       "tweet_id": "2124844859773112661",
       "type": "sha256",
       "value": "0847830e2423cd6e72c60818cfe2944ed21e4601d06249e312422d99a16f80fb"
+    },
+    "084c4786a5c89d6f6bb2b637d1a3a1676fdbc5e3e42086ebb835a34bd29eff38": {
+      "confidence": 0.8,
+      "date": "2026-12-09 17:50:40",
+      "enriched_at": "2026-12-09T18:40:05Z",
+      "family": null,
+      "suggested_tags": [
+        "c2",
+        "rat",
+        "malware"
+      ],
+      "summary": "C2 panel (v3) with RAT features: remote desktop, keylogging, command execution, persistence. Uses Broadway.js; 3rdmini.dll payload talks to same server on port 8182.",
+      "threat_type": "c2",
+      "tweet_id": "2130721808873914534",
+      "type": "sha256",
+      "value": "084c4786a5c89d6f6bb2b637d1a3a1676fdbc5e3e42086ebb835a34bd29eff38"
     },
     "08508c6cffa68f9f40f28a74333f8559d64aa67efb50b9ee05d25d13bed0877d": {
       "confidence": 0.7,
@@ -2326,6 +2342,22 @@
       "type": "ip",
       "value": "103.83.87.191"
     },
+    "103.87.10.216": {
+      "confidence": 0.9,
+      "date": "2026-12-09 14:57:26",
+      "enriched_at": "2026-12-09T18:40:05Z",
+      "family": "Sliver",
+      "suggested_tags": [
+        "sliver",
+        "c2",
+        "malware"
+      ],
+      "summary": "Four IP addresses identified via Shodan as Sliver C2 servers, reported with high confidence.",
+      "threat_type": "c2",
+      "tweet_id": "2130678211067760974",
+      "type": "url",
+      "value": "http://103.87.10.216"
+    },
     "1038528cedb3743533bb56544346261694e6f7fa4b1d10c0c731748e04d256a9": {
       "confidence": 0.85,
       "date": "2026-12-05 09:47:00",
@@ -3908,6 +3940,22 @@
       "type": "url",
       "value": "http://112.74.61.119"
     },
+    "113.44.201.75": {
+      "confidence": 0.9,
+      "date": "2026-12-09 14:57:26",
+      "enriched_at": "2026-12-09T18:40:05Z",
+      "family": "Sliver",
+      "suggested_tags": [
+        "sliver",
+        "c2",
+        "malware"
+      ],
+      "summary": "Four IP addresses identified via Shodan as Sliver C2 servers, reported with high confidence.",
+      "threat_type": "c2",
+      "tweet_id": "2130678211067760974",
+      "type": "url",
+      "value": "http://113.44.201.75"
+    },
     "114.55.151.60": {
       "confidence": 0.85,
       "date": "2026-11-17 14:50:22",
@@ -5387,6 +5435,66 @@
       "type": "ip",
       "value": "138.68.251.161"
     },
+    "139.155.15.230": {
+      "confidence": 0.55,
+      "date": "2026-12-09 14:51:30",
+      "enriched_at": "2026-12-09T18:40:05Z",
+      "family": null,
+      "suggested_tags": [
+        "malware",
+        "opendir"
+      ],
+      "summary": "Malicious MSI installer (Cons-1.0.0-x64.msi) fetching msys-2.0.dll, logo.png and MicrosoftUpdate.exe from a server at 139.155.15.230:10004.",
+      "threat_type": "malware",
+      "tweet_id": "2130676720629923908",
+      "type": "ip",
+      "value": "139.155.15.230"
+    },
+    "139.155.15.230:10004/qwoiruoiusafllqwrou/logo.png": {
+      "confidence": 0.55,
+      "date": "2026-12-09 14:51:30",
+      "enriched_at": "2026-12-09T18:40:05Z",
+      "family": null,
+      "suggested_tags": [
+        "malware",
+        "opendir"
+      ],
+      "summary": "Malicious MSI installer (Cons-1.0.0-x64.msi) fetching msys-2.0.dll, logo.png and MicrosoftUpdate.exe from a server at 139.155.15.230:10004.",
+      "threat_type": "malware",
+      "tweet_id": "2130676720629923908",
+      "type": "url",
+      "value": "http://139.155.15.230:10004/qwoiruoiusafllqwrou/logo.png"
+    },
+    "139.155.15.230:10004/qwoiruoiusafllqwrou/microsoftupdate.exe": {
+      "confidence": 0.55,
+      "date": "2026-12-09 14:51:30",
+      "enriched_at": "2026-12-09T18:40:05Z",
+      "family": null,
+      "suggested_tags": [
+        "malware",
+        "opendir"
+      ],
+      "summary": "Malicious MSI installer (Cons-1.0.0-x64.msi) fetching msys-2.0.dll, logo.png and MicrosoftUpdate.exe from a server at 139.155.15.230:10004.",
+      "threat_type": "malware",
+      "tweet_id": "2130676720629923908",
+      "type": "url",
+      "value": "http://139.155.15.230:10004/qwoiruoiusafllqwrou/MicrosoftUpdate.exe"
+    },
+    "139.155.15.230:10004/qwoiruoiusafllqwrou/msys-2.0.dll": {
+      "confidence": 0.55,
+      "date": "2026-12-09 14:51:30",
+      "enriched_at": "2026-12-09T18:40:05Z",
+      "family": null,
+      "suggested_tags": [
+        "malware",
+        "opendir"
+      ],
+      "summary": "Malicious MSI installer (Cons-1.0.0-x64.msi) fetching msys-2.0.dll, logo.png and MicrosoftUpdate.exe from a server at 139.155.15.230:10004.",
+      "threat_type": "malware",
+      "tweet_id": "2130676720629923908",
+      "type": "url",
+      "value": "http://139.155.15.230:10004/qwoiruoiusafllqwrou/msys-2.0.dll"
+    },
     "139.162.164.87": {
       "confidence": 0.7,
       "date": "2026-11-19 13:05:23",
@@ -5876,6 +5984,34 @@
       "tweet_id": "2127399079294771612",
       "type": "ip",
       "value": "144.217.107.25"
+    },
+    "144.31.149.244": {
+      "confidence": 0.4,
+      "date": "2026-12-09 12:47:58",
+      "enriched_at": "2026-12-09T18:40:05Z",
+      "family": null,
+      "suggested_tags": [
+        "c2"
+      ],
+      "summary": "Web panel titled 'Login - Painel' found at 144.31.149.244:8001, likely malware-related infrastructure.",
+      "threat_type": "c2",
+      "tweet_id": "2130645628950843787",
+      "type": "ip",
+      "value": "144.31.149.244"
+    },
+    "144.31.149.244:8001/login": {
+      "confidence": 0.4,
+      "date": "2026-12-09 12:47:58",
+      "enriched_at": "2026-12-09T18:40:05Z",
+      "family": null,
+      "suggested_tags": [
+        "c2"
+      ],
+      "summary": "Web panel titled 'Login - Painel' found at 144.31.149.244:8001, likely malware-related infrastructure.",
+      "threat_type": "c2",
+      "tweet_id": "2130645628950843787",
+      "type": "url",
+      "value": "http://144.31.149.244:8001/login"
     },
     "145.63.138.47": {
       "confidence": 0.9,
@@ -7646,21 +7782,21 @@
       "type": "url",
       "value": "https://159.194.196.38:8443/p.bin"
     },
-    "159.195.215.68": {
+    "159.198.40.209": {
       "confidence": 0.9,
-      "date": "2026-11-09 17:32:26",
-      "enriched_at": "2026-11-09T18:40:04Z",
+      "date": "2026-12-09 14:57:26",
+      "enriched_at": "2026-12-09T18:40:05Z",
       "family": "Sliver",
       "suggested_tags": [
         "sliver",
         "c2",
         "malware"
       ],
-      "summary": "Sliver C2 server IPs identified via Shodan, with 17 IPs in total; four are listed in the tweet and the rest are in a linked GitHub list.",
+      "summary": "Four IP addresses identified via Shodan as Sliver C2 servers, reported with high confidence.",
       "threat_type": "c2",
-      "tweet_id": "2119845581166457185",
+      "tweet_id": "2130678211067760974",
       "type": "url",
-      "value": "http://159.195.215.68"
+      "value": "http://159.198.40.209"
     },
     "159.198.42.127": {
       "confidence": 0.75,
@@ -7971,24 +8107,6 @@
       "type": "url",
       "value": "http://162.33.178.5"
     },
-    "162.35.123.185": {
-      "confidence": 0.8,
-      "date": "2026-11-09 13:52:21",
-      "enriched_at": "2026-11-09T18:40:04Z",
-      "family": "Remcos",
-      "suggested_tags": [
-        "remcos",
-        "remcosrat",
-        "rat",
-        "c2",
-        "malware"
-      ],
-      "summary": "'cveil loader' v4 hosted in GitHub repos, delivering Remcos among its payloads; Remcos C2 at 162.35.123.185.",
-      "threat_type": "malware",
-      "tweet_id": "2119790196032258336",
-      "type": "ip",
-      "value": "162.35.123.185"
-    },
     "162.35.160.34": {
       "confidence": 0.8,
       "date": "2026-11-27 06:44:59",
@@ -8150,6 +8268,34 @@
       "tweet_id": "2125965329524531685",
       "type": "url",
       "value": "http://163.52.135.137"
+    },
+    "164.152.26.73": {
+      "confidence": 0.35,
+      "date": "2026-12-09 13:33:29",
+      "enriched_at": "2026-12-09T18:40:05Z",
+      "family": null,
+      "suggested_tags": [
+        "malware"
+      ],
+      "summary": "IOC list with two trycloudflare.com tunnel domains, an IP:port 164.152.26.73:2020 and five file hashes; no malware family or context given.",
+      "threat_type": "malware",
+      "tweet_id": "2130657086442733916",
+      "type": "ip",
+      "value": "164.152.26.73"
+    },
+    "164.152.26.73:2020": {
+      "confidence": 0.35,
+      "date": "2026-12-09 13:33:29",
+      "enriched_at": "2026-12-09T18:40:05Z",
+      "family": null,
+      "suggested_tags": [
+        "malware"
+      ],
+      "summary": "IOC list with two trycloudflare.com tunnel domains, an IP:port 164.152.26.73:2020 and five file hashes; no malware family or context given.",
+      "threat_type": "malware",
+      "tweet_id": "2130657086442733916",
+      "type": "url",
+      "value": "http://164.152.26.73:2020"
     },
     "165.154.235.118": {
       "confidence": 0.9,
@@ -8395,21 +8541,37 @@
       "type": "url",
       "value": "http://167.86.115.137"
     },
-    "167.99.146.146": {
-      "confidence": 0.9,
-      "date": "2026-11-09 17:32:26",
-      "enriched_at": "2026-11-09T18:40:04Z",
-      "family": "Sliver",
+    "168.100.11.158": {
+      "confidence": 0.8,
+      "date": "2026-12-09 17:50:40",
+      "enriched_at": "2026-12-09T18:40:05Z",
+      "family": null,
       "suggested_tags": [
-        "sliver",
         "c2",
+        "rat",
         "malware"
       ],
-      "summary": "Sliver C2 server IPs identified via Shodan, with 17 IPs in total; four are listed in the tweet and the rest are in a linked GitHub list.",
+      "summary": "C2 panel (v3) with RAT features: remote desktop, keylogging, command execution, persistence. Uses Broadway.js; 3rdmini.dll payload talks to same server on port 8182.",
       "threat_type": "c2",
-      "tweet_id": "2119845581166457185",
+      "tweet_id": "2130721808873914534",
       "type": "url",
-      "value": "http://167.99.146.146"
+      "value": "http://168.100.11.158"
+    },
+    "168.100.11.158:8182": {
+      "confidence": 0.8,
+      "date": "2026-12-09 17:50:40",
+      "enriched_at": "2026-12-09T18:40:05Z",
+      "family": null,
+      "suggested_tags": [
+        "c2",
+        "rat",
+        "malware"
+      ],
+      "summary": "C2 panel (v3) with RAT features: remote desktop, keylogging, command execution, persistence. Uses Broadway.js; 3rdmini.dll payload talks to same server on port 8182.",
+      "threat_type": "c2",
+      "tweet_id": "2130721808873914534",
+      "type": "url",
+      "value": "http://168.100.11.158:8182"
     },
     "168.143.104.44": {
       "confidence": 0.4,
@@ -10733,6 +10895,18 @@
       "type": "url",
       "value": "http://189.24.105.234:8787"
     },
+    "18aa9ed1c28930a013a52ce36a1b0c48057b78b3a2c1c94e7d29b217f7b0492a": {
+      "confidence": 0.1,
+      "date": "2026-12-09 10:54:33",
+      "enriched_at": "2026-12-09T18:40:05Z",
+      "family": null,
+      "suggested_tags": [],
+      "summary": "Single file hash posted with no context; nature of the threat is unknown.",
+      "threat_type": "other",
+      "tweet_id": "2130617086674182396",
+      "type": "sha256",
+      "value": "18aa9ed1c28930a013a52ce36a1b0c48057b78b3a2c1c94e7d29b217f7b0492a"
+    },
     "18dd64270e540a52db41bf77e357df709cbecab88e160bd66c23b63f9240ab38": {
       "confidence": 0.3,
       "date": "2026-11-21 15:47:16",
@@ -11076,22 +11250,6 @@
       "tweet_id": "2122371580479344707",
       "type": "ip",
       "value": "193.111.117.36"
-    },
-    "193.124.46.95": {
-      "confidence": 0.9,
-      "date": "2026-11-09 17:32:26",
-      "enriched_at": "2026-11-09T18:40:04Z",
-      "family": "Sliver",
-      "suggested_tags": [
-        "sliver",
-        "c2",
-        "malware"
-      ],
-      "summary": "Sliver C2 server IPs identified via Shodan, with 17 IPs in total; four are listed in the tweet and the rest are in a linked GitHub list.",
-      "threat_type": "c2",
-      "tweet_id": "2119845581166457185",
-      "type": "url",
-      "value": "http://193.124.46.95"
     },
     "193.143.1.142": {
       "confidence": 0.6,
@@ -12284,22 +12442,6 @@
       "tweet_id": "2047242097460216172",
       "type": "sha256",
       "value": "1def54444cab1fd17fe5acb42dd0d2293bcb9ce72a8e955bf6796d10d662c4ff"
-    },
-    "1dfc9bd31fb20bcf4131351817cd3314": {
-      "confidence": 0.6,
-      "date": "2026-11-09 13:24:10",
-      "enriched_at": "2026-11-09T18:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "stealer",
-        "infostealer",
-        "malware"
-      ],
-      "summary": "macOS stealer distributed as a DMG installer named SkyLawsInstaller.dmg, labeled 'Sonoma Mac Stealer'.",
-      "threat_type": "malware",
-      "tweet_id": "2119783105468715233",
-      "type": "md5",
-      "value": "1dfc9bd31fb20bcf4131351817cd3314"
     },
     "1dhc8fuc.s3.us-east-1.amazonaws.com": {
       "confidence": 0.8,
@@ -13845,6 +13987,22 @@
       "type": "ip",
       "value": "209.59.190.236"
     },
+    "209.97.154.9": {
+      "confidence": 0.9,
+      "date": "2026-12-09 14:57:26",
+      "enriched_at": "2026-12-09T18:40:05Z",
+      "family": "Sliver",
+      "suggested_tags": [
+        "sliver",
+        "c2",
+        "malware"
+      ],
+      "summary": "Four IP addresses identified via Shodan as Sliver C2 servers, reported with high confidence.",
+      "threat_type": "c2",
+      "tweet_id": "2130678211067760974",
+      "type": "url",
+      "value": "http://209.97.154.9"
+    },
     "209.99.184.242": {
       "confidence": 0.6,
       "date": "2026-11-13 15:59:04",
@@ -14512,6 +14670,20 @@
       "type": "sha256",
       "value": "227c036b970e4d7a7897f4469374fb79635fa69573f923665950e793989e102f"
     },
+    "22c6a4440c764e594863c70b6097ecafd309fbd34fa6a9afd6eb616ea31fb957": {
+      "confidence": 0.35,
+      "date": "2026-12-09 13:33:29",
+      "enriched_at": "2026-12-09T18:40:05Z",
+      "family": null,
+      "suggested_tags": [
+        "malware"
+      ],
+      "summary": "IOC list with two trycloudflare.com tunnel domains, an IP:port 164.152.26.73:2020 and five file hashes; no malware family or context given.",
+      "threat_type": "malware",
+      "tweet_id": "2130657086442733916",
+      "type": "sha256",
+      "value": "22c6a4440c764e594863c70b6097ecafd309fbd34fa6a9afd6eb616ea31fb957"
+    },
     "22dea422c8056e58e315f926da1d131619c2638da9a550b31cb1d24242c689e4": {
       "confidence": 0.85,
       "date": "2026-11-22 22:41:06",
@@ -14658,22 +14830,6 @@
       "tweet_id": "2128817874529849648",
       "type": "url",
       "value": "http://23.81.42.159:8041"
-    },
-    "23.88.126.112": {
-      "confidence": 0.9,
-      "date": "2026-11-09 17:32:26",
-      "enriched_at": "2026-11-09T18:40:04Z",
-      "family": "Sliver",
-      "suggested_tags": [
-        "sliver",
-        "c2",
-        "malware"
-      ],
-      "summary": "Sliver C2 server IPs identified via Shodan, with 17 IPs in total; four are listed in the tweet and the rest are in a linked GitHub list.",
-      "threat_type": "c2",
-      "tweet_id": "2119845581166457185",
-      "type": "url",
-      "value": "http://23.88.126.112"
     },
     "23.94.252.153": {
       "confidence": 0.85,
@@ -15771,6 +15927,21 @@
       "tweet_id": "2120505664845832433",
       "type": "sha256",
       "value": "2c95be179f9b6a52043cbab4ba2524d66e05e0e1e762697f969474510ca79ac1"
+    },
+    "2cd576ba79da630da2bd9b1c869684a961e58a7a2d36d73897b5a3599ccb1cbd": {
+      "confidence": 0.6,
+      "date": "2026-12-09 15:06:11",
+      "enriched_at": "2026-12-09T18:40:05Z",
+      "family": null,
+      "suggested_tags": [
+        "apt",
+        "malware"
+      ],
+      "summary": "RTF sample uploaded to MalwareBazaar, seen from Uzbekistan and related to APT28 activity (Caspian Raven) targeting Caucasus/Caspian energy and defense sectors.",
+      "threat_type": "malware",
+      "tweet_id": "2130680413718724892",
+      "type": "sha256",
+      "value": "2cd576ba79da630da2bd9b1c869684a961e58a7a2d36d73897b5a3599ccb1cbd"
     },
     "2d860ff34d4d074002bb963832571ba37a09d30266dca224a6168d729ea9ce42": {
       "confidence": 0.9,
@@ -19046,6 +19217,20 @@
       "type": "ip",
       "value": "43.165.128.113"
     },
+    "43.165.128.22": {
+      "confidence": 0.9,
+      "date": "2026-11-16 11:24:04",
+      "enriched_at": "2026-12-09T18:40:05Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Japanese Amazon-impersonating phishing at aniv.dqtjvxa.cn hosted on 43.165.128.22 (AS132203).",
+      "threat_type": "phishing",
+      "tweet_id": "2122289593919865142",
+      "type": "url",
+      "value": "http://43.165.128.22"
+    },
     "43.165.130.83": {
       "confidence": 0.85,
       "date": "2026-11-16 02:29:41",
@@ -19713,21 +19898,6 @@
       "tweet_id": "2124567562596000187",
       "type": "url",
       "value": "http://45.150.10.89"
-    },
-    "45.153.34.169": {
-      "confidence": 0.8,
-      "date": "2026-11-09 13:06:34",
-      "enriched_at": "2026-11-26T18:40:04Z",
-      "family": "VenomC2",
-      "suggested_tags": [
-        "c2",
-        "malware"
-      ],
-      "summary": "VenomC2 botnet panel hosted at 45.153.34.169 with sslip.io hostnames.",
-      "threat_type": "c2",
-      "tweet_id": "2119778674182603243",
-      "type": "ip",
-      "value": "45.153.34.169"
     },
     "45.153.34.77": {
       "confidence": 0.4,
@@ -21876,6 +22046,20 @@
       "type": "sha256",
       "value": "4748571d98c6af34f4967a3886f73b4421239a1203f048140d3bfdaf8aa78937"
     },
+    "478ed7c1f029f317a6859f8b4fab54fc50a9cc72f5e55d772c27da26b1f1868f": {
+      "confidence": 0.45,
+      "date": "2026-12-09 16:12:41",
+      "enriched_at": "2026-12-09T18:40:05Z",
+      "family": null,
+      "suggested_tags": [
+        "malware"
+      ],
+      "summary": "IOCs for a multi-stage malicious script campaign using a fake 'deepfake_guard' shell script in /var/tmp and a C2 domain api.aavcareer.ink.",
+      "threat_type": "malware",
+      "tweet_id": "2130697150753624157",
+      "type": "sha256",
+      "value": "478ed7c1f029f317a6859f8b4fab54fc50a9cc72f5e55d772c27da26b1f1868f"
+    },
     "47bf36bcbb91fe8b103f574bb9b05eecdf2386b962df1a3291a0ccb7f69f66ba": {
       "confidence": 0.8,
       "date": "2026-11-21 15:39:03",
@@ -22328,6 +22512,20 @@
       "type": "sha256",
       "value": "4cffb5068950840571d20f1d6c24eb4b6b122cf8e471a961f5498eba2bd6f95c"
     },
+    "4cyte.com.au": {
+      "confidence": 0.8,
+      "date": "2026-12-09 14:17:54",
+      "enriched_at": "2026-12-09T18:40:05Z",
+      "family": null,
+      "suggested_tags": [
+        "ransomware"
+      ],
+      "summary": "Ransomware group '2027 Dataleaks' listed 4Cyte Pathology, an Australian healthcare pathology provider, on its leak site.",
+      "threat_type": "ransomware",
+      "tweet_id": "2130050376086811075",
+      "type": "domain",
+      "value": "4cyte.com.au"
+    },
     "4d2e880dfca581b31e5ac0b1f6c39b8369d8b2ccab0756c61b00658d24668ea2": {
       "confidence": 0.85,
       "date": "2026-12-05 09:47:00",
@@ -22452,6 +22650,20 @@
       "type": "md5",
       "value": "4e5d6663ff04354d9aa2c2bdc5507224"
     },
+    "4e6dac65cf86c0b301d02563c588068cc81f4a426a6dc7b6accbd84b85309452": {
+      "confidence": 0.45,
+      "date": "2026-12-09 16:12:41",
+      "enriched_at": "2026-12-09T18:40:05Z",
+      "family": null,
+      "suggested_tags": [
+        "malware"
+      ],
+      "summary": "IOCs for a multi-stage malicious script campaign using a fake 'deepfake_guard' shell script in /var/tmp and a C2 domain api.aavcareer.ink.",
+      "threat_type": "malware",
+      "tweet_id": "2130697150753624157",
+      "type": "sha256",
+      "value": "4e6dac65cf86c0b301d02563c588068cc81f4a426a6dc7b6accbd84b85309452"
+    },
     "4e8251ee669c8e99d01284cb9e71385f": {
       "confidence": 0.5,
       "date": "2026-12-04 07:06:27",
@@ -22465,6 +22677,21 @@
       "tweet_id": "2128747745074614331",
       "type": "md5",
       "value": "4e8251ee669c8e99d01284cb9e71385f"
+    },
+    "4e9ba83db236e875b3b736115f1d461689ef59f59f76a22ca6e4e1a485dc701c": {
+      "confidence": 0.75,
+      "date": "2026-12-09 12:57:40",
+      "enriched_at": "2026-12-09T18:40:05Z",
+      "family": null,
+      "suggested_tags": [
+        "malware",
+        "trojan"
+      ],
+      "summary": "Trojanized Audacity installer fetching a next-stage payload (stage.bin) from a trycloudflare.com tunnel domain; seen from Saudi Arabia.",
+      "threat_type": "malware",
+      "tweet_id": "2130648071637770407",
+      "type": "sha256",
+      "value": "4e9ba83db236e875b3b736115f1d461689ef59f59f76a22ca6e4e1a485dc701c"
     },
     "4ea38241bc07f5e647db6e75acba19a5": {
       "confidence": 0.65,
@@ -23017,6 +23244,20 @@
       "tweet_id": "2122154603156529242",
       "type": "ip",
       "value": "52.225.75.237"
+    },
+    "52.52.182.31": {
+      "confidence": 0.9,
+      "date": "2026-12-09 13:01:17",
+      "enriched_at": "2026-12-09T18:40:05Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Phishing domain anthropic-console.com impersonating Claude, registered 2026-12-07 and hosted on Amazon AWS.",
+      "threat_type": "phishing",
+      "tweet_id": "2130648981453603040",
+      "type": "ip",
+      "value": "52.52.182.31"
     },
     "52.77.231.59": {
       "confidence": 0.85,
@@ -25521,6 +25762,22 @@
       "type": "sha256",
       "value": "679729814dc2cc09be8f51cdeee767e67af924acff4790584ac77019a104a143"
     },
+    "67ba299fcb5920f84e9211f40132d1e43d62608c1d3667c431fdcb017c583520": {
+      "confidence": 0.8,
+      "date": "2026-12-09 17:50:40",
+      "enriched_at": "2026-12-09T18:40:05Z",
+      "family": null,
+      "suggested_tags": [
+        "c2",
+        "rat",
+        "malware"
+      ],
+      "summary": "C2 panel (v3) with RAT features: remote desktop, keylogging, command execution, persistence. Uses Broadway.js; 3rdmini.dll payload talks to same server on port 8182.",
+      "threat_type": "c2",
+      "tweet_id": "2130721808873914534",
+      "type": "sha256",
+      "value": "67ba299fcb5920f84e9211f40132d1e43d62608c1d3667c431fdcb017c583520"
+    },
     "67bf04460b177873bf52a5548df9c258f973ae9e41ab25a6fed26ae9b3790cd1": {
       "confidence": 0.7,
       "date": "2026-11-26 18:12:18",
@@ -25583,6 +25840,18 @@
       "tweet_id": "2122376626134790455",
       "type": "md5",
       "value": "67f9850f005b01732961a6af890092ad"
+    },
+    "68.164.16.50": {
+      "confidence": 0.15,
+      "date": "2026-12-09 14:12:13",
+      "enriched_at": "2026-12-09T18:40:05Z",
+      "family": null,
+      "suggested_tags": [],
+      "summary": "Bare IP address 68.164.16.50 posted with no context; nature of the threat is unclear.",
+      "threat_type": "other",
+      "tweet_id": "2130666833309270324",
+      "type": "url",
+      "value": "http://68.164.16.50"
     },
     "68.166.169.20": {
       "confidence": 0.4,
@@ -25822,6 +26091,20 @@
       "type": "md5",
       "value": "6985f297c03520a5852734a385322d8d"
     },
+    "69a6de558c0e3d9c43c5bd3151735b3913bffa1a84a8bd7b29f89bfd446e2bad": {
+      "confidence": 0.35,
+      "date": "2026-12-09 13:33:29",
+      "enriched_at": "2026-12-09T18:40:05Z",
+      "family": null,
+      "suggested_tags": [
+        "malware"
+      ],
+      "summary": "IOC list with two trycloudflare.com tunnel domains, an IP:port 164.152.26.73:2020 and five file hashes; no malware family or context given.",
+      "threat_type": "malware",
+      "tweet_id": "2130657086442733916",
+      "type": "sha256",
+      "value": "69a6de558c0e3d9c43c5bd3151735b3913bffa1a84a8bd7b29f89bfd446e2bad"
+    },
     "69aaadbc8c910501aff567446ea347164056c33722dbf7b1130674476528a3c4": {
       "confidence": 0.85,
       "date": "2026-12-05 09:47:00",
@@ -25973,6 +26256,20 @@
       "type": "sha256",
       "value": "6afa4283b2164247b05668c063698157f5af9a6449d7f2736758f3fd4d720152"
     },
+    "6afd499289a44f441d5353d4e02f7e1f95c274abf1e6c1a063c520f71ca8ea96": {
+      "confidence": 0.5,
+      "date": "2026-12-09 12:54:20",
+      "enriched_at": "2026-12-09T18:40:05Z",
+      "family": null,
+      "suggested_tags": [
+        "malware"
+      ],
+      "summary": "Zip sample (Brazilian invoice lure 'Faturamento-Nota') uploaded to MalwareBazaar, related to a 'Login - Painel' panel at 144.31.149.244:8001.",
+      "threat_type": "malware",
+      "tweet_id": "2130647231820632178",
+      "type": "sha256",
+      "value": "6afd499289a44f441d5353d4e02f7e1f95c274abf1e6c1a063c520f71ca8ea96"
+    },
     "6b48f46bfc3d8a5e6e1f581e85f6b6bae6d4231acd50c5c9e0c653c8e6e13ead": {
       "confidence": 0.65,
       "date": "2026-11-23 12:58:15",
@@ -26031,6 +26328,20 @@
       "tweet_id": "2123688698667844048",
       "type": "md5",
       "value": "6b7f7295d046602235cb0dba38197cd6"
+    },
+    "6b82bd49168fc43c2183653b58dd39b438e1cca380f2b81a4f7c18f5636807f3": {
+      "confidence": 0.5,
+      "date": "2026-12-09 13:31:55",
+      "enriched_at": "2026-12-09T18:40:05Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "VirusTotal result for a file linked to a Japanese phishing/fraud campaign.",
+      "threat_type": "phishing",
+      "tweet_id": "2130656691582828801",
+      "type": "sha256",
+      "value": "6b82bd49168fc43c2183653b58dd39b438e1cca380f2b81a4f7c18f5636807f3"
     },
     "6c57qobbbgvxjcmnf3lncl275l357vgrhlw5ogh7e63okozukoqpnjyd.onion": {
       "confidence": 0.85,
@@ -26303,6 +26614,20 @@
       "tweet_id": "2128505494826332570",
       "type": "sha256",
       "value": "6f9be2622281650f9e071831843d7c11dcc6f5cb9de383437c1db878d0614f85"
+    },
+    "6fbbae717180964496d762f3da42358ebde6a34554b24d9fa3aaf37c61ab6529": {
+      "confidence": 0.6,
+      "date": "2026-12-09 14:46:05",
+      "enriched_at": "2026-12-09T18:40:05Z",
+      "family": null,
+      "suggested_tags": [
+        "malware"
+      ],
+      "summary": "Malicious batch file 'E-Invitation.bat' that exfiltrates data via the Telegram Bot API sendMessage endpoint.",
+      "threat_type": "malware",
+      "tweet_id": "2130675355744624719",
+      "type": "sha256",
+      "value": "6fbbae717180964496d762f3da42358ebde6a34554b24d9fa3aaf37c61ab6529"
     },
     "6fd0f633163dff5ac97c3af64ffd881718d444882df070583c5d188036425fd0": {
       "confidence": 0.75,
@@ -27500,6 +27825,21 @@
       "tweet_id": "2122253163453661689",
       "type": "sha256",
       "value": "79a18a83309cc534d2884b7e1cfcd17f64bc6d4dcd3a6652842d6d703ee9a455"
+    },
+    "79ebfe5431810ff1c8dd68e2fcb9b0d4a79da2b3b3425f2ac17847bdf42c0715": {
+      "confidence": 0.55,
+      "date": "2026-12-09 14:51:30",
+      "enriched_at": "2026-12-09T18:40:05Z",
+      "family": null,
+      "suggested_tags": [
+        "malware",
+        "opendir"
+      ],
+      "summary": "Malicious MSI installer (Cons-1.0.0-x64.msi) fetching msys-2.0.dll, logo.png and MicrosoftUpdate.exe from a server at 139.155.15.230:10004.",
+      "threat_type": "malware",
+      "tweet_id": "2130676720629923908",
+      "type": "sha256",
+      "value": "79ebfe5431810ff1c8dd68e2fcb9b0d4a79da2b3b3425f2ac17847bdf42c0715"
     },
     "7a4611eee7b318af475e2f52ffd0eea39d2cd48acb905fe202a8f125c556ec34": {
       "confidence": 0.85,
@@ -29870,6 +30210,20 @@
       "type": "sha256",
       "value": "85979cd81142f80f8f84a12160e192760916ea3eaebee104be3db85e189c52e3"
     },
+    "85b877fd1345835ee274f1d06b1642878ef1e5b3447fba7daa628c20b287fb44": {
+      "confidence": 0.35,
+      "date": "2026-12-09 13:33:29",
+      "enriched_at": "2026-12-09T18:40:05Z",
+      "family": null,
+      "suggested_tags": [
+        "malware"
+      ],
+      "summary": "IOC list with two trycloudflare.com tunnel domains, an IP:port 164.152.26.73:2020 and five file hashes; no malware family or context given.",
+      "threat_type": "malware",
+      "tweet_id": "2130657086442733916",
+      "type": "sha256",
+      "value": "85b877fd1345835ee274f1d06b1642878ef1e5b3447fba7daa628c20b287fb44"
+    },
     "85bb4cb9fd9590ca3549a4897255c6f01ea0d9eff77b487d031381c86db6b3c3": {
       "confidence": 0.8,
       "date": "2026-11-19 00:58:08",
@@ -31698,6 +32052,36 @@
       "type": "sha256",
       "value": "94def44ceac19e86d348ea4900fb9c9d7219440cbef278cd131437172821b0f3"
     },
+    "95.133.161.154": {
+      "confidence": 0.8,
+      "date": "2026-12-09 16:53:22",
+      "enriched_at": "2026-12-09T18:40:05Z",
+      "family": null,
+      "suggested_tags": [
+        "c2",
+        "malware"
+      ],
+      "summary": "German-language DDoS botnet C2 panel supporting TCP-SYN, TCP-ACK, UDP and HTTP L7 attacks on port 7443; bot agents and malware family not yet identified.",
+      "threat_type": "c2",
+      "tweet_id": "2130707387439013977",
+      "type": "ip",
+      "value": "95.133.161.154"
+    },
+    "95.133.161.154:7443": {
+      "confidence": 0.8,
+      "date": "2026-12-09 16:53:22",
+      "enriched_at": "2026-12-09T18:40:05Z",
+      "family": null,
+      "suggested_tags": [
+        "c2",
+        "malware"
+      ],
+      "summary": "German-language DDoS botnet C2 panel supporting TCP-SYN, TCP-ACK, UDP and HTTP L7 attacks on port 7443; bot agents and malware family not yet identified.",
+      "threat_type": "c2",
+      "tweet_id": "2130707387439013977",
+      "type": "url",
+      "value": "http://95.133.161.154:7443"
+    },
     "95.133.167.162": {
       "confidence": 0.7,
       "date": "2026-11-22 06:36:33",
@@ -31711,6 +32095,20 @@
       "tweet_id": "2124391568945860880",
       "type": "ip",
       "value": "95.133.167.162"
+    },
+    "95.135.181.151": {
+      "confidence": 0.6,
+      "date": "2026-11-26 10:57:06",
+      "enriched_at": "2026-12-09T18:40:05Z",
+      "family": "PolinRider",
+      "suggested_tags": [
+        "malware"
+      ],
+      "summary": "PolinRider campaign hidden in force-pushed pull requests targeting open-source projects on GitHub, reported by StepSecurity, with associated IPs.",
+      "threat_type": "malware",
+      "tweet_id": "2125906689559789867",
+      "type": "ip",
+      "value": "95.135.181.151"
     },
     "95.135.181.84": {
       "confidence": 0.7,
@@ -32160,6 +32558,20 @@
       "tweet_id": "2122041557947691119",
       "type": "md5",
       "value": "98e71664f8321e4c064b8b688e08a83d"
+    },
+    "98f269ab1fd8581493487a06a29a0debd61f01ff023fc63792f3c989772fba05": {
+      "confidence": 0.5,
+      "date": "2026-12-09 13:00:20",
+      "enriched_at": "2026-12-09T18:40:05Z",
+      "family": null,
+      "suggested_tags": [
+        "malware"
+      ],
+      "summary": "Malicious executable 'WindowsUpdated.exe' that communicates with the Telegram API.",
+      "threat_type": "malware",
+      "tweet_id": "2130648741757505669",
+      "type": "sha256",
+      "value": "98f269ab1fd8581493487a06a29a0debd61f01ff023fc63792f3c989772fba05"
     },
     "9911a3452701797899b1ea65a6f1c85ad34f7f672abc3f0e43f87dae9e74ce82": {
       "confidence": 0.7,
@@ -34582,36 +34994,6 @@
       "type": "url",
       "value": "https://aeon.dawtwlb.cn/pki6ykdj09"
     },
-    "aepc.in": {
-      "confidence": 0.8,
-      "date": "2026-11-09 15:25:00",
-      "enriched_at": "2026-11-09T18:40:04Z",
-      "family": "SideCopy",
-      "suggested_tags": [
-        "apt",
-        "malware"
-      ],
-      "summary": "SideCopy APT downloader: HTA file hosted on aepc.in used for cyber-espionage, with an associated SHA256 hash.",
-      "threat_type": "malware",
-      "tweet_id": "2119813512331497664",
-      "type": "domain",
-      "value": "aepc.in"
-    },
-    "aepc.in/lib/files/db/emp/01.hta": {
-      "confidence": 0.8,
-      "date": "2026-11-09 15:25:00",
-      "enriched_at": "2026-11-09T18:40:04Z",
-      "family": "SideCopy",
-      "suggested_tags": [
-        "apt",
-        "malware"
-      ],
-      "summary": "SideCopy APT downloader: HTA file hosted on aepc.in used for cyber-espionage, with an associated SHA256 hash.",
-      "threat_type": "malware",
-      "tweet_id": "2119813512331497664",
-      "type": "url",
-      "value": "https://aepc.in/lib/files/db/emp/01.hta"
-    },
     "aexpresstrysive.a48qkso6.asia": {
       "confidence": 0.9,
       "date": "2026-11-15 13:28:44",
@@ -36068,6 +36450,20 @@
       "type": "url",
       "value": "https://aniv.dlnnbbz.cn/ap/signin"
     },
+    "aniv.dqtjvxa.cn": {
+      "confidence": 0.9,
+      "date": "2026-11-16 11:24:04",
+      "enriched_at": "2026-12-09T18:40:05Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Japanese Amazon-impersonating phishing at aniv.dqtjvxa.cn hosted on 43.165.128.22 (AS132203).",
+      "threat_type": "phishing",
+      "tweet_id": "2122289593919865142",
+      "type": "domain",
+      "value": "aniv.dqtjvxa.cn"
+    },
     "aniv.dqtjvxa.cn/ap/signin": {
       "confidence": 0.9,
       "date": "2026-11-16 11:24:04",
@@ -36081,21 +36477,6 @@
       "tweet_id": "2122289593919865142",
       "type": "url",
       "value": "https://aniv.dqtjvxa.cn/ap/signin"
-    },
-    "aniv.dqtjvxa.cn/api/captcha/page?site_key=amazon&redirect=/ap": {
-      "confidence": 0.85,
-      "date": "2026-11-09 17:04:00",
-      "enriched_at": "2026-11-09T18:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing",
-        "fakecaptcha"
-      ],
-      "summary": "Amazon-themed phishing page on aniv.dqtjvxa.cn using a fake captcha page, hosted on Tencent infrastructure (AS132203).",
-      "threat_type": "phishing",
-      "tweet_id": "2119838426371420495",
-      "type": "url",
-      "value": "https://aniv.dqtjvxa.cn/api/captcha/page?site_key=amazon&redirect=/ap/"
     },
     "aniv.dqtjvxa.cn/t10ijauryj": {
       "confidence": 0.9,
@@ -36124,6 +36505,20 @@
       "tweet_id": "2128889758684246383",
       "type": "domain",
       "value": "anondrop.net"
+    },
+    "anthropic-console.com": {
+      "confidence": 0.9,
+      "date": "2026-12-09 13:01:17",
+      "enriched_at": "2026-12-09T18:40:05Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Phishing domain anthropic-console.com impersonating Claude, registered 2026-12-07 and hosted on Amazon AWS.",
+      "threat_type": "phishing",
+      "tweet_id": "2130648981453603040",
+      "type": "domain",
+      "value": "anthropic-console.com"
     },
     "anthropic.rsvpconnect-events.com": {
       "confidence": 0.88,
@@ -36322,6 +36717,20 @@
       "tweet_id": "2123085680519852194",
       "type": "domain",
       "value": "api-google-docs.com"
+    },
+    "api.aavcareer.ink": {
+      "confidence": 0.45,
+      "date": "2026-12-09 16:12:41",
+      "enriched_at": "2026-12-09T18:40:05Z",
+      "family": null,
+      "suggested_tags": [
+        "malware"
+      ],
+      "summary": "IOCs for a multi-stage malicious script campaign using a fake 'deepfake_guard' shell script in /var/tmp and a C2 domain api.aavcareer.ink.",
+      "threat_type": "malware",
+      "tweet_id": "2130697150753624157",
+      "type": "domain",
+      "value": "api.aavcareer.ink"
     },
     "api.avonlo.com": {
       "confidence": 0.65,
@@ -36658,6 +37067,20 @@
       "tweet_id": "2126649075818782748",
       "type": "url",
       "value": "https://api.telegram.org/bot7933149964:AAEo8vkOcMbzak6LLb9TR3niyMo77_uNa6Q/sendMessage"
+    },
+    "api.telegram.org/bot8327441587:aagndatww02vssoit0df_x7uuypohvkhoao/sendmessage": {
+      "confidence": 0.6,
+      "date": "2026-12-09 14:46:05",
+      "enriched_at": "2026-12-09T18:40:05Z",
+      "family": null,
+      "suggested_tags": [
+        "malware"
+      ],
+      "summary": "Malicious batch file 'E-Invitation.bat' that exfiltrates data via the Telegram Bot API sendMessage endpoint.",
+      "threat_type": "malware",
+      "tweet_id": "2130675355744624719",
+      "type": "url",
+      "value": "https://api.telegram.org/bot8327441587:AAGNDatWW02vSSOIT0DF_x7uuypOHVkHOao/sendMessage"
     },
     "api.telegram.org/bot8461455704:aahcp6zaxzswpdfy7ci5j1soa-t5kpt7djc/sendmessage?chat_id=6289181981&text=%e2%9c%85%20online%3a%20desktop-et51ajo%20%2f%20bruno": {
       "confidence": 0.7,
@@ -37784,6 +38207,20 @@
       "type": "domain",
       "value": "ask.shurimaster.com"
     },
+    "asl2.liguria.it": {
+      "confidence": 0.8,
+      "date": "2026-12-09 13:34:08",
+      "enriched_at": "2026-12-09T18:40:05Z",
+      "family": null,
+      "suggested_tags": [
+        "ransomware"
+      ],
+      "summary": "Ransomware group Rhysida listed ASL 2 Savonese, an Italian public health authority in Liguria, on its leak site.",
+      "threat_type": "ransomware",
+      "tweet_id": "2130657249848684587",
+      "type": "domain",
+      "value": "asl2.liguria.it"
+    },
     "aspentech.mountmykey.com": {
       "confidence": 0.7,
       "date": "2026-12-03 08:16:46",
@@ -38302,6 +38739,22 @@
       "tweet_id": "2125211010068029781",
       "type": "sha256",
       "value": "b1073f7b9a8d5001047a84f0c3fbdabea4ac3ba58b7d4f82f847c27ff85b8e7a"
+    },
+    "b10d102266a4bb28b1662ed49dd862c23c8c81b620c1b23b120c699cc644020b": {
+      "confidence": 0.8,
+      "date": "2026-12-09 17:50:40",
+      "enriched_at": "2026-12-09T18:40:05Z",
+      "family": null,
+      "suggested_tags": [
+        "c2",
+        "rat",
+        "malware"
+      ],
+      "summary": "C2 panel (v3) with RAT features: remote desktop, keylogging, command execution, persistence. Uses Broadway.js; 3rdmini.dll payload talks to same server on port 8182.",
+      "threat_type": "c2",
+      "tweet_id": "2130721808873914534",
+      "type": "sha256",
+      "value": "b10d102266a4bb28b1662ed49dd862c23c8c81b620c1b23b120c699cc644020b"
     },
     "b17d440501982c3353790c33333b77f662e225a9c59a39295e4b9a8bbb8b692f": {
       "confidence": 0.8,
@@ -39817,6 +40270,36 @@
       "type": "url",
       "value": "http://biglobe.myartsonline.com/setting.php"
     },
+    "bikini-lee-adventure-bedroom.trycloudflare.com": {
+      "confidence": 0.75,
+      "date": "2026-12-09 12:57:40",
+      "enriched_at": "2026-12-09T18:40:05Z",
+      "family": null,
+      "suggested_tags": [
+        "malware",
+        "trojan"
+      ],
+      "summary": "Trojanized Audacity installer fetching a next-stage payload (stage.bin) from a trycloudflare.com tunnel domain; seen from Saudi Arabia.",
+      "threat_type": "malware",
+      "tweet_id": "2130648071637770407",
+      "type": "domain",
+      "value": "bikini-lee-adventure-bedroom.trycloudflare.com"
+    },
+    "bikini-lee-adventure-bedroom.trycloudflare.com/api/stage.bin": {
+      "confidence": 0.75,
+      "date": "2026-12-09 12:57:40",
+      "enriched_at": "2026-12-09T18:40:05Z",
+      "family": null,
+      "suggested_tags": [
+        "malware",
+        "trojan"
+      ],
+      "summary": "Trojanized Audacity installer fetching a next-stage payload (stage.bin) from a trycloudflare.com tunnel domain; seen from Saudi Arabia.",
+      "threat_type": "malware",
+      "tweet_id": "2130648071637770407",
+      "type": "url",
+      "value": "https://bikini-lee-adventure-bedroom.trycloudflare.com/api/stage.bin"
+    },
     "biklonasmain.net": {
       "confidence": 0.8,
       "date": "2026-11-23 17:17:05",
@@ -41000,6 +41483,22 @@
       "type": "sha256",
       "value": "c1398d51bfdd20e375cbc6f7931d8c996a174157b04286725b06486df2a3965b"
     },
+    "c18ef5ef3ee9361e240386fce570657c3b831370ab406a87a131861aa184e82e": {
+      "confidence": 0.8,
+      "date": "2026-12-09 17:50:40",
+      "enriched_at": "2026-12-09T18:40:05Z",
+      "family": null,
+      "suggested_tags": [
+        "c2",
+        "rat",
+        "malware"
+      ],
+      "summary": "C2 panel (v3) with RAT features: remote desktop, keylogging, command execution, persistence. Uses Broadway.js; 3rdmini.dll payload talks to same server on port 8182.",
+      "threat_type": "c2",
+      "tweet_id": "2130721808873914534",
+      "type": "sha256",
+      "value": "c18ef5ef3ee9361e240386fce570657c3b831370ab406a87a131861aa184e82e"
+    },
     "c2614f12739a63b612267f058cb3bc3e": {
       "confidence": 0.5,
       "date": "2026-11-15 18:58:48",
@@ -41606,51 +42105,6 @@
       "type": "domain",
       "value": "calcal.ru"
     },
-    "calendly.com/d/d4jf-gpc-ddy": {
-      "confidence": 0.85,
-      "date": "2026-11-09 14:50:04",
-      "enriched_at": "2026-11-09T18:40:04Z",
-      "family": "ScreenConnect",
-      "suggested_tags": [
-        "phishing",
-        "malware"
-      ],
-      "summary": "HireRight-themed phishing abusing Calendly forms to redirect victims to a ScreenConnect MSI installer, giving attackers remote access to the device.",
-      "threat_type": "phishing",
-      "tweet_id": "2119804721833615822",
-      "type": "url",
-      "value": "https://calendly.com/d/d4jf-gpc-ddy"
-    },
-    "calendly.com/d/dt89-7hh-5ww": {
-      "confidence": 0.85,
-      "date": "2026-11-09 14:50:04",
-      "enriched_at": "2026-11-09T18:40:04Z",
-      "family": "ScreenConnect",
-      "suggested_tags": [
-        "phishing",
-        "malware"
-      ],
-      "summary": "HireRight-themed phishing abusing Calendly forms to redirect victims to a ScreenConnect MSI installer, giving attackers remote access to the device.",
-      "threat_type": "phishing",
-      "tweet_id": "2119804721833615822",
-      "type": "url",
-      "value": "https://calendly.com/d/dt89-7hh-5ww"
-    },
-    "calendly.com/d/dvcz-23t-bf6": {
-      "confidence": 0.85,
-      "date": "2026-11-09 14:50:04",
-      "enriched_at": "2026-11-09T18:40:04Z",
-      "family": "ScreenConnect",
-      "suggested_tags": [
-        "phishing",
-        "malware"
-      ],
-      "summary": "HireRight-themed phishing abusing Calendly forms to redirect victims to a ScreenConnect MSI installer, giving attackers remote access to the device.",
-      "threat_type": "phishing",
-      "tweet_id": "2119804721833615822",
-      "type": "url",
-      "value": "https://calendly.com/d/dvcz-23t-bf6"
-    },
     "call-in.co": {
       "confidence": 0.8,
       "date": "2026-12-01 23:20:28",
@@ -42166,21 +42620,6 @@
       "tweet_id": "2128625889089073165",
       "type": "domain",
       "value": "cctv-update.top"
-    },
-    "cd067abf727655d1d82d16506cee51fda6c200e7fe67ebac21b07e3eb9fd67f7": {
-      "confidence": 0.8,
-      "date": "2026-11-09 15:25:00",
-      "enriched_at": "2026-11-09T18:40:04Z",
-      "family": "SideCopy",
-      "suggested_tags": [
-        "apt",
-        "malware"
-      ],
-      "summary": "SideCopy APT downloader: HTA file hosted on aepc.in used for cyber-espionage, with an associated SHA256 hash.",
-      "threat_type": "malware",
-      "tweet_id": "2119813512331497664",
-      "type": "sha256",
-      "value": "cd067abf727655d1d82d16506cee51fda6c200e7fe67ebac21b07e3eb9fd67f7"
     },
     "cd195ba1bc8aa690a37a0321ad46776a5321d79a1ba1a03b60313e5c79ff7d2d": {
       "confidence": 0.65,
@@ -43280,6 +43719,21 @@
       "tweet_id": "2125517856762671267",
       "type": "domain",
       "value": "cloaderx.sytes.net"
+    },
+    "cloflare-codes.beer": {
+      "confidence": 0.8,
+      "date": "2026-12-09 14:00:25",
+      "enriched_at": "2026-12-09T18:40:05Z",
+      "family": null,
+      "suggested_tags": [
+        "clickfix",
+        "malware"
+      ],
+      "summary": "Malicious domain cloflare-codes.beer, associated with a compromised site delivering a ClickFix lure.",
+      "threat_type": "malware",
+      "tweet_id": "2130663865084268784",
+      "type": "domain",
+      "value": "cloflare-codes.beer"
     },
     "cloludflare.com": {
       "confidence": 0.85,
@@ -44645,6 +45099,21 @@
       "type": "domain",
       "value": "ctl.it-bd.com"
     },
+    "culpablecommuting.info": {
+      "confidence": 0.85,
+      "date": "2026-12-09 13:10:23",
+      "enriched_at": "2026-12-09T18:40:05Z",
+      "family": null,
+      "suggested_tags": [
+        "magecart",
+        "malware"
+      ],
+      "summary": "Magecart campaign using 70 smart contracts on Base (EtherHiding) to show fake payment forms impersonating Redsys, Stripe, Elavon and others.",
+      "threat_type": "malware",
+      "tweet_id": "2130651270620803400",
+      "type": "domain",
+      "value": "culpablecommuting.info"
+    },
     "cupidmy.cyou": {
       "confidence": 0.5,
       "date": "2026-11-27 14:11:42",
@@ -45319,6 +45788,20 @@
       "tweet_id": "2120021237573574950",
       "type": "url",
       "value": "https://d5wxfxf731zi7t.s3.ap-northeast-1.amazonaws.com/survey-gov.apk"
+    },
+    "d6ecadaa5f63c3157ca2056703a3d11262913fba03b7b14805e8f5c7856b69c7": {
+      "confidence": 0.35,
+      "date": "2026-12-09 13:33:29",
+      "enriched_at": "2026-12-09T18:40:05Z",
+      "family": null,
+      "suggested_tags": [
+        "malware"
+      ],
+      "summary": "IOC list with two trycloudflare.com tunnel domains, an IP:port 164.152.26.73:2020 and five file hashes; no malware family or context given.",
+      "threat_type": "malware",
+      "tweet_id": "2130657086442733916",
+      "type": "sha256",
+      "value": "d6ecadaa5f63c3157ca2056703a3d11262913fba03b7b14805e8f5c7856b69c7"
     },
     "d72bfb85251e91338f508d0958df4a54929b248d2c6387cfc03efdf56b545aa8": {
       "confidence": 0.75,
@@ -46732,53 +47215,6 @@
       "type": "domain",
       "value": "dist-cdn.net"
     },
-    "diwali20.shop": {
-      "confidence": 0.85,
-      "date": "2026-11-09 16:46:05",
-      "enriched_at": "2026-11-09T18:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "scam",
-        "phishing"
-      ],
-      "summary": "Fake Flipkart Diwali shopping site on diwali20.shop collecting UPI payments and OTPs via send_otp.php and verify_otp.php.",
-      "threat_type": "scam",
-      "tweet_id": "2119833919315124270",
-      "type": "domain",
-      "value": "diwali20.shop"
-    },
-    "diwaliofer.com": {
-      "confidence": 0.85,
-      "date": "2026-11-09 16:20:34",
-      "enriched_at": "2026-11-09T18:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "scam",
-        "opendir",
-        "phishing"
-      ],
-      "summary": "Diwali UPI scam on diwaliofer.com with an open directory; fake scratch-card rewards trigger PhonePe payment requests, with a desktop redirect to festive.info/tm.",
-      "threat_type": "scam",
-      "tweet_id": "2119827498552926706",
-      "type": "domain",
-      "value": "diwaliofer.com"
-    },
-    "diwalioffers2026.shop": {
-      "confidence": 0.85,
-      "date": "2026-11-09 15:06:35",
-      "enriched_at": "2026-11-09T18:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "scam",
-        "phishing",
-        "opendir"
-      ],
-      "summary": "Fake Flipkart shopping site on diwalioffers2026.shop with an open directory, collecting UPI payments via a hardcoded UPI ID.",
-      "threat_type": "scam",
-      "tweet_id": "2119808880150724797",
-      "type": "domain",
-      "value": "diwalioffers2026.shop"
-    },
     "dkgwpqxvfnr.com": {
       "confidence": 0.75,
       "date": "2026-12-04 17:00:00",
@@ -48083,6 +48519,20 @@
       "tweet_id": "2122041644115480921",
       "type": "md5",
       "value": "e38a45e4a8079a21e2e51c45833add4d"
+    },
+    "e3a53ab5c3f4c889bb13edf07a62e1739075dc89c0f2866b356434ff2b46c526": {
+      "confidence": 0.35,
+      "date": "2026-12-09 13:33:29",
+      "enriched_at": "2026-12-09T18:40:05Z",
+      "family": null,
+      "suggested_tags": [
+        "malware"
+      ],
+      "summary": "IOC list with two trycloudflare.com tunnel domains, an IP:port 164.152.26.73:2020 and five file hashes; no malware family or context given.",
+      "threat_type": "malware",
+      "tweet_id": "2130657086442733916",
+      "type": "sha256",
+      "value": "e3a53ab5c3f4c889bb13edf07a62e1739075dc89c0f2866b356434ff2b46c526"
     },
     "e3b3599d9efcaea3fd2c4835c31144b883b4858a9d17d8c1b3bd9a65e31181c5": {
       "confidence": 0.5,
@@ -49679,6 +50129,22 @@
       "type": "md5",
       "value": "ef3aeef1767435d519071884edb6c05b"
     },
+    "ef5b26ded40cd6586eefa88c7a7339a28a419e255367e119e1df77dc4c983b0a": {
+      "confidence": 0.6,
+      "date": "2026-12-09 13:30:25",
+      "enriched_at": "2026-12-09T18:40:05Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing",
+        "android",
+        "malware"
+      ],
+      "summary": "Fake kenpo (Japanese health insurance) site distributing malware from an AWS Lambda URL; file hash on VirusTotal.",
+      "threat_type": "phishing",
+      "tweet_id": "2130656313629966636",
+      "type": "sha256",
+      "value": "ef5b26ded40cd6586eefa88c7a7339a28a419e255367e119e1df77dc4c983b0a"
+    },
     "ef70746f8028666e50f3f87fa4dcc72dccf131591d8ea0354a2c069b4a9a4c55": {
       "confidence": 0.4,
       "date": "2026-11-16 17:13:56",
@@ -49929,6 +50395,21 @@
       "tweet_id": "2130483761955348703",
       "type": "domain",
       "value": "emailpaseoquilin.cl"
+    },
+    "employeecapture.com": {
+      "confidence": 0.85,
+      "date": "2026-12-09 13:10:23",
+      "enriched_at": "2026-12-09T18:40:05Z",
+      "family": null,
+      "suggested_tags": [
+        "magecart",
+        "malware"
+      ],
+      "summary": "Magecart campaign using 70 smart contracts on Base (EtherHiding) to show fake payment forms impersonating Redsys, Stripe, Elavon and others.",
+      "threat_type": "malware",
+      "tweet_id": "2130651270620803400",
+      "type": "domain",
+      "value": "employeecapture.com"
     },
     "emqx.supbox.net": {
       "confidence": 0.8,
@@ -51747,6 +52228,38 @@
       "type": "domain",
       "value": "familywall.com"
     },
+    "fang57.com": {
+      "confidence": 0.8,
+      "date": "2026-12-09 13:26:23",
+      "enriched_at": "2026-12-09T18:40:05Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing",
+        "android",
+        "malware"
+      ],
+      "summary": "Japanese smishing impersonating Kenpo health insurance; Android users are redirected to download a malicious kenpo.apk.",
+      "threat_type": "phishing",
+      "tweet_id": "2130655299556282421",
+      "type": "domain",
+      "value": "fang57.com"
+    },
+    "fang57.com/iepkw5sjsl.co.jp.net": {
+      "confidence": 0.8,
+      "date": "2026-12-09 13:26:23",
+      "enriched_at": "2026-12-09T18:40:05Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing",
+        "android",
+        "malware"
+      ],
+      "summary": "Japanese smishing impersonating Kenpo health insurance; Android users are redirected to download a malicious kenpo.apk.",
+      "threat_type": "phishing",
+      "tweet_id": "2130655299556282421",
+      "type": "url",
+      "value": "https://fang57.com/IEpKw5SjSl.co.jp.net"
+    },
     "fatalpoint.didns.ru": {
       "confidence": 0.55,
       "date": "2026-11-30 10:32:11",
@@ -51823,6 +52336,21 @@
       "tweet_id": "2122253163453661689",
       "type": "sha256",
       "value": "fcb8b6304a623124ae537de769f8c8aaf319b092e7333fbb1a807e9c1fd0ff42"
+    },
+    "fcdnbovres.cc": {
+      "confidence": 0.8,
+      "date": "2026-12-04 09:03:52",
+      "enriched_at": "2026-12-09T18:40:05Z",
+      "family": null,
+      "suggested_tags": [
+        "clickfix",
+        "malware"
+      ],
+      "summary": "Malicious domain fcdnbovres.cc tied to a compromised site delivering a ClickFix lure.",
+      "threat_type": "malware",
+      "tweet_id": "2128777294668030117",
+      "type": "domain",
+      "value": "fcdnbovres.cc"
     },
     "fcef322875497851980a7a8241c4f1766f01ae110424c884785003cfabdba8cf": {
       "confidence": 0.8,
@@ -52016,38 +52544,6 @@
       "tweet_id": "2130546413075615955",
       "type": "url",
       "value": "https://feilong365.com/AqE3N3gpuN.ad.jp"
-    },
-    "festive.info": {
-      "confidence": 0.85,
-      "date": "2026-11-09 16:20:34",
-      "enriched_at": "2026-11-09T18:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "scam",
-        "opendir",
-        "phishing"
-      ],
-      "summary": "Diwali UPI scam on diwaliofer.com with an open directory; fake scratch-card rewards trigger PhonePe payment requests, with a desktop redirect to festive.info/tm.",
-      "threat_type": "scam",
-      "tweet_id": "2119827498552926706",
-      "type": "domain",
-      "value": "festive.info"
-    },
-    "festive.info/tm": {
-      "confidence": 0.85,
-      "date": "2026-11-09 16:20:34",
-      "enriched_at": "2026-11-09T18:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "scam",
-        "opendir",
-        "phishing"
-      ],
-      "summary": "Diwali UPI scam on diwaliofer.com with an open directory; fake scratch-card rewards trigger PhonePe payment requests, with a desktop redirect to festive.info/tm.",
-      "threat_type": "scam",
-      "tweet_id": "2119827498552926706",
-      "type": "url",
-      "value": "http://festive.info/tm"
     },
     "ff0cac8007f194c9ddf6e7577171347a8a9ac9053017b7b94dca54a08cfbc0bd": {
       "confidence": 0.6,
@@ -52976,6 +53472,23 @@
       "type": "url",
       "value": "http://ftp.vietnam852.com:88"
     },
+    "fudcomcheck.art": {
+      "confidence": 0.6,
+      "date": "2026-11-25 14:49:43",
+      "enriched_at": "2026-12-09T18:40:05Z",
+      "family": null,
+      "suggested_tags": [
+        "stealer",
+        "infostealer",
+        "malware",
+        "c2"
+      ],
+      "summary": "Unknown stealer using blockchain-based C2 and multi-stage loader with APC injection; domain fudcomcheck.art.",
+      "threat_type": "malware",
+      "tweet_id": "2125602841599287503",
+      "type": "domain",
+      "value": "fudcomcheck.art"
+    },
     "fullwork3e4.gamer.free": {
       "confidence": 0.8,
       "date": "2026-11-20 07:30:54",
@@ -53731,42 +54244,6 @@
       "tweet_id": "2129150538088337415",
       "type": "url",
       "value": "https://github.com/BoardCrawler/robloxteammate-loader/archive/refs/heads/main.zip"
-    },
-    "github.com/i25968627-ui/crispy-spoon": {
-      "confidence": 0.8,
-      "date": "2026-11-09 13:52:21",
-      "enriched_at": "2026-11-09T18:40:04Z",
-      "family": "Remcos",
-      "suggested_tags": [
-        "remcos",
-        "remcosrat",
-        "rat",
-        "c2",
-        "malware"
-      ],
-      "summary": "'cveil loader' v4 hosted in GitHub repos, delivering Remcos among its payloads; Remcos C2 at 162.35.123.185.",
-      "threat_type": "malware",
-      "tweet_id": "2119790196032258336",
-      "type": "url",
-      "value": "https://github.com/i25968627-ui/crispy-spoon"
-    },
-    "github.com/i25968627-ui/psychic-engine": {
-      "confidence": 0.8,
-      "date": "2026-11-09 13:52:21",
-      "enriched_at": "2026-11-09T18:40:04Z",
-      "family": "Remcos",
-      "suggested_tags": [
-        "remcos",
-        "remcosrat",
-        "rat",
-        "c2",
-        "malware"
-      ],
-      "summary": "'cveil loader' v4 hosted in GitHub repos, delivering Remcos among its payloads; Remcos C2 at 162.35.123.185.",
-      "threat_type": "malware",
-      "tweet_id": "2119790196032258336",
-      "type": "url",
-      "value": "https://github.com/i25968627-ui/psychic-engine/"
     },
     "github.com/meta1-911/11thh/raw/main/mt.zip": {
       "confidence": 0.6,
@@ -56791,6 +57268,20 @@
       "type": "domain",
       "value": "imprevisible-jp.com"
     },
+    "incident-hamilton-transmission-actors.trycloudflare.com": {
+      "confidence": 0.35,
+      "date": "2026-12-09 13:33:29",
+      "enriched_at": "2026-12-09T18:40:05Z",
+      "family": null,
+      "suggested_tags": [
+        "malware"
+      ],
+      "summary": "IOC list with two trycloudflare.com tunnel domains, an IP:port 164.152.26.73:2020 and five file hashes; no malware family or context given.",
+      "threat_type": "malware",
+      "tweet_id": "2130657086442733916",
+      "type": "domain",
+      "value": "incident-hamilton-transmission-actors.trycloudflare.com"
+    },
     "incomestonefield.com": {
       "confidence": 0.8,
       "date": "2026-11-11 03:02:20",
@@ -57456,21 +57947,6 @@
       "tweet_id": "2127715909687222558",
       "type": "domain",
       "value": "iranthorqelv.org"
-    },
-    "irmaosrodriguesparafusos.com": {
-      "confidence": 0.75,
-      "date": "2026-11-09 17:56:51",
-      "enriched_at": "2026-11-10T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing",
-        "scam"
-      ],
-      "summary": "Phishing/scam domain irmaosrodriguesparafusos.com reported as a golpe (scam), likely targeting Portuguese-speaking users.",
-      "threat_type": "phishing",
-      "tweet_id": "2119851726752850300",
-      "type": "domain",
-      "value": "irmaosrodriguesparafusos.com"
     },
     "irsgov.xyz": {
       "confidence": 0.85,
@@ -60696,6 +61172,20 @@
       "tweet_id": "2128803140711452966",
       "type": "domain",
       "value": "lorvexanthar.org"
+    },
+    "los-upgrading-gilbert-lone.trycloudflare.com": {
+      "confidence": 0.35,
+      "date": "2026-12-09 13:33:29",
+      "enriched_at": "2026-12-09T18:40:05Z",
+      "family": null,
+      "suggested_tags": [
+        "malware"
+      ],
+      "summary": "IOC list with two trycloudflare.com tunnel domains, an IP:port 164.152.26.73:2020 and five file hashes; no malware family or context given.",
+      "threat_type": "malware",
+      "tweet_id": "2130657086442733916",
+      "type": "domain",
+      "value": "los-upgrading-gilbert-lone.trycloudflare.com"
     },
     "lotto.supportassistances.com": {
       "confidence": 0.8,
@@ -67808,6 +68298,34 @@
       "type": "url",
       "value": "https://prime-factu-11.com/blog/"
     },
+    "prime-facture-traitement.com": {
+      "confidence": 0.85,
+      "date": "2026-12-09 16:01:43",
+      "enriched_at": "2026-12-09T18:40:05Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Phishing site hosted behind Cloudflare at prime-facture-traitement.com/blog/, reported via PhishStats.",
+      "threat_type": "phishing",
+      "tweet_id": "2130694388737053177",
+      "type": "domain",
+      "value": "prime-facture-traitement.com"
+    },
+    "prime-facture-traitement.com/blog": {
+      "confidence": 0.85,
+      "date": "2026-12-09 16:01:43",
+      "enriched_at": "2026-12-09T18:40:05Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Phishing site hosted behind Cloudflare at prime-facture-traitement.com/blog/, reported via PhishStats.",
+      "threat_type": "phishing",
+      "tweet_id": "2130694388737053177",
+      "type": "url",
+      "value": "https://prime-facture-traitement.com/blog/"
+    },
     "primelending.mountmykey.com": {
       "confidence": 0.7,
       "date": "2026-12-03 08:16:46",
@@ -71805,6 +72323,21 @@
       "type": "url",
       "value": "http://se0yfttvo0.whisperingmeadow.sbs/l/wKltsQeFC5w"
     },
+    "searchtag.top": {
+      "confidence": 0.85,
+      "date": "2026-12-09 13:10:23",
+      "enriched_at": "2026-12-09T18:40:05Z",
+      "family": null,
+      "suggested_tags": [
+        "magecart",
+        "malware"
+      ],
+      "summary": "Magecart campaign using 70 smart contracts on Base (EtherHiding) to show fake payment forms impersonating Redsys, Stripe, Elavon and others.",
+      "threat_type": "malware",
+      "tweet_id": "2130651270620803400",
+      "type": "domain",
+      "value": "searchtag.top"
+    },
     "searedrecipes.com": {
       "confidence": 0.85,
       "date": "2026-11-19 20:56:00",
@@ -75668,6 +76201,34 @@
       "type": "domain",
       "value": "tmessages2.firebaseio.com"
     },
+    "tmob-delivery365.pages.dev": {
+      "confidence": 0.9,
+      "date": "2026-12-09 13:00:29",
+      "enriched_at": "2026-12-09T18:40:05Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "T-Mobile-themed phishing page on Cloudflare Pages using a QR image to hide the redirect to a fake Microsoft login that sends credentials to a Telegram bot.",
+      "threat_type": "phishing",
+      "tweet_id": "2130648779737227743",
+      "type": "domain",
+      "value": "tmob-delivery365.pages.dev"
+    },
+    "tmob-delivery365.pages.dev/ac/rtr": {
+      "confidence": 0.9,
+      "date": "2026-12-09 13:00:29",
+      "enriched_at": "2026-12-09T18:40:05Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "T-Mobile-themed phishing page on Cloudflare Pages using a QR image to hide the redirect to a fake Microsoft login that sends credentials to a Telegram bot.",
+      "threat_type": "phishing",
+      "tweet_id": "2130648779737227743",
+      "type": "url",
+      "value": "http://tmob-delivery365.pages.dev/ac/rtr"
+    },
     "tofertilize.com": {
       "confidence": 0.7,
       "date": "2026-11-23 20:19:28",
@@ -75831,36 +76392,6 @@
       "type": "domain",
       "value": "treasury-database-innovation-ferry.trycloudflare.com"
     },
-    "treffert.screenconnect.com": {
-      "confidence": 0.85,
-      "date": "2026-11-09 14:50:04",
-      "enriched_at": "2026-11-09T18:40:04Z",
-      "family": "ScreenConnect",
-      "suggested_tags": [
-        "phishing",
-        "malware"
-      ],
-      "summary": "HireRight-themed phishing abusing Calendly forms to redirect victims to a ScreenConnect MSI installer, giving attackers remote access to the device.",
-      "threat_type": "phishing",
-      "tweet_id": "2119804721833615822",
-      "type": "domain",
-      "value": "treffert.screenconnect.com"
-    },
-    "treffert.screenconnect.com/bin/screenconnect.clientsetup.msi?e=access&y=guest": {
-      "confidence": 0.85,
-      "date": "2026-11-09 14:50:04",
-      "enriched_at": "2026-11-09T18:40:04Z",
-      "family": "ScreenConnect",
-      "suggested_tags": [
-        "phishing",
-        "malware"
-      ],
-      "summary": "HireRight-themed phishing abusing Calendly forms to redirect victims to a ScreenConnect MSI installer, giving attackers remote access to the device.",
-      "threat_type": "phishing",
-      "tweet_id": "2119804721833615822",
-      "type": "url",
-      "value": "https://treffert.screenconnect.com/Bin/ScreenConnect.ClientSetup.msi?e=Access&y=Guest"
-    },
     "trirme.com": {
       "confidence": 0.85,
       "date": "2026-11-19 20:56:00",
@@ -76006,6 +76537,21 @@
       "tweet_id": "2124443893693649156",
       "type": "domain",
       "value": "tupnlaf.top"
+    },
+    "turfchokehold.info": {
+      "confidence": 0.85,
+      "date": "2026-12-09 13:10:23",
+      "enriched_at": "2026-12-09T18:40:05Z",
+      "family": null,
+      "suggested_tags": [
+        "magecart",
+        "malware"
+      ],
+      "summary": "Magecart campaign using 70 smart contracts on Base (EtherHiding) to show fake payment forms impersonating Redsys, Stripe, Elavon and others.",
+      "threat_type": "malware",
+      "tweet_id": "2130651270620803400",
+      "type": "domain",
+      "value": "turfchokehold.info"
     },
     "twistedfears-jp.com": {
       "confidence": 0.85,
@@ -78323,20 +78869,6 @@
       "tweet_id": "2123415350314242342",
       "type": "domain",
       "value": "whatsapp.us.org"
-    },
-    "whatsappr.cc": {
-      "confidence": 0.85,
-      "date": "2026-11-09 13:01:34",
-      "enriched_at": "2026-11-09T18:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "WhatsApp-impersonating phishing domain whatsappr.cc, registered 2026-11-08 and fronted by Cloudflare.",
-      "threat_type": "phishing",
-      "tweet_id": "2119777417963208953",
-      "type": "domain",
-      "value": "whatsappr.cc"
     },
     "whatsappsdzuan.cfd": {
       "confidence": 0.9,
@@ -81515,6 +82047,6 @@
       "value": "\u8acb\u6c42\u66f8\u660e\u7d30\u66f8.pdf.zip"
     }
   },
-  "generated_at": "2026-12-09T12:40:05Z",
+  "generated_at": "2026-12-09T18:40:05Z",
   "window_days": 30
 }
