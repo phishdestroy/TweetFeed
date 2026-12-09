@@ -54,7 +54,7 @@ If you like the project, please consider:
     </thead>
     <tbody>
     <tr>
-        <th colspan=4>2026-12-09 19:45:31 (UTC)</th>
+        <th colspan=4>2026-12-09 20:00:33 (UTC)</th>
     </tr>
     <tr>
             <th>Today</th>
@@ -187,8 +187,8 @@ Full request/response shapes live in the <a href="https://tweetfeed.live/openapi
 
 | Type | Today | Week | Month | Year |
 | :--- | :---: | :---: | :---: | :---: |
-| **:link: URLs** | 79 | 984 | 3604 | 43600 |
-| **:globe_with_meridians: Domains** | 51 | 753 | 2582 | 36977 |
+| **:link: URLs** | 80 | 985 | 3605 | 43601 |
+| **:globe_with_meridians: Domains** | 52 | 754 | 2583 | 36978 |
 | **:triangular_flag_on_post: IPs** | 25 | 201 | 1242 | 8802 |
 | **:1234: SHA256** | 38 | 314 | 1078 | 4173 |
 | **:1234: MD5** | 5 | 62 | 230 | 2104 |
@@ -229,7 +229,7 @@ These are the busiest 10 of <!-- TAG_COUNT_START -->95<!-- TAG_COUNT_END --> tag
 <!-- TOP_REPORTERS_START -->
 | Number | User | IOCs |
 | :--- | :---: | :---: |
-| **#1** | [skocherhan](https://x.com/skocherhan) | 26 |
+| **#1** | [skocherhan](https://x.com/skocherhan) | 28 |
 | **#2** | [Cryptolaemus1](https://x.com/Cryptolaemus1) | 22 |
 | **#3** | [smica83](https://x.com/smica83) | 20 |
 | **#4** | [LandscapeThreat](https://x.com/LandscapeThreat) | 16 |
