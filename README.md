@@ -54,7 +54,7 @@ If you like the project, please consider:
     </thead>
     <tbody>
     <tr>
-        <th colspan=4>2026-12-09 08:45:30 (UTC)</th>
+        <th colspan=4>2026-12-09 09:00:33 (UTC)</th>
     </tr>
     <tr>
             <th>Today</th>
@@ -187,10 +187,10 @@ Full request/response shapes live in the <a href="https://tweetfeed.live/openapi
 
 | Type | Today | Week | Month | Year |
 | :--- | :---: | :---: | :---: | :---: |
-| **:link: URLs** | 29 | 934 | 3554 | 43550 |
-| **:globe_with_meridians: Domains** | 24 | 726 | 2555 | 36950 |
+| **:link: URLs** | 30 | 935 | 3555 | 43551 |
+| **:globe_with_meridians: Domains** | 25 | 727 | 2556 | 36951 |
 | **:triangular_flag_on_post: IPs** | 4 | 180 | 1221 | 8781 |
-| **:1234: SHA256** | 2 | 278 | 1042 | 4137 |
+| **:1234: SHA256** | 4 | 280 | 1044 | 4139 |
 | **:1234: MD5** | 5 | 62 | 230 | 2104 |
 
 </div>
@@ -204,7 +204,7 @@ Full request/response shapes live in the <a href="https://tweetfeed.live/openapi
 <!-- TAG_TABLE_START -->
 | Tag | Today | Week | Month | Year |
 | :--- | :---: | :---: | :---: | :---: |
-| **#phishing** | 12 | 620 | 2319 | 30667 |
+| **#phishing** | 14 | 622 | 2321 | 30669 |
 | **#Kimsuky** | 22 | 44 | 135 | 13448 |
 | **#DPRK** | 0 | 0 | 0 | 11687 |
 | **#malware** | 3 | 417 | 1508 | 5632 |
@@ -234,11 +234,11 @@ These are the busiest 10 of <!-- TAG_COUNT_START -->95<!-- TAG_COUNT_END --> tag
 | **#3** | [suyog41](https://x.com/suyog41) | 7 |
 | **#4** | [harugasumi](https://x.com/harugasumi) | 7 |
 | **#5** | [PhishStats](https://x.com/PhishStats) | 6 |
-| **#6** | [masaomi346](https://x.com/masaomi346) | 3 |
+| **#6** | [masaomi346](https://x.com/masaomi346) | 5 |
 | **#7** | [patialavii](https://x.com/patialavii) | 2 |
 | **#8** | [JRoosen](https://x.com/JRoosen) | 2 |
-| **#9** | [threatinsight](https://x.com/threatinsight) | 2 |
-| **#10** | [Fact_Finder03](https://x.com/Fact_Finder03) | 2 |
+| **#9** | [Tuxxin](https://x.com/Tuxxin) | 2 |
+| **#10** | [threatinsight](https://x.com/threatinsight) | 2 |
 <!-- TOP_REPORTERS_END -->
 
 </div>
