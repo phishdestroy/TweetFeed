@@ -54,7 +54,7 @@ If you like the project, please consider:
     </thead>
     <tbody>
     <tr>
-        <th colspan=4>2026-12-09 12:45:31 (UTC)</th>
+        <th colspan=4>2026-12-09 13:00:35 (UTC)</th>
     </tr>
     <tr>
             <th>Today</th>
@@ -187,10 +187,10 @@ Full request/response shapes live in the <a href="https://tweetfeed.live/openapi
 
 | Type | Today | Week | Month | Year |
 | :--- | :---: | :---: | :---: | :---: |
-| **:link: URLs** | 45 | 950 | 3570 | 43566 |
+| **:link: URLs** | 46 | 951 | 3571 | 43567 |
 | **:globe_with_meridians: Domains** | 35 | 737 | 2566 | 36961 |
-| **:triangular_flag_on_post: IPs** | 10 | 186 | 1227 | 8787 |
-| **:1234: SHA256** | 18 | 294 | 1058 | 4153 |
+| **:triangular_flag_on_post: IPs** | 11 | 187 | 1228 | 8788 |
+| **:1234: SHA256** | 20 | 296 | 1060 | 4155 |
 | **:1234: MD5** | 5 | 62 | 230 | 2104 |
 
 </div>
@@ -236,9 +236,9 @@ These are the busiest 10 of <!-- TAG_COUNT_START -->95<!-- TAG_COUNT_END --> tag
 | **#5** | [AaronCTI](https://x.com/AaronCTI) | 10 |
 | **#6** | [suyog41](https://x.com/suyog41) | 7 |
 | **#7** | [harugasumi](https://x.com/harugasumi) | 7 |
-| **#8** | [smica83](https://x.com/smica83) | 6 |
+| **#8** | [smica83](https://x.com/smica83) | 7 |
 | **#9** | [masaomi346](https://x.com/masaomi346) | 5 |
-| **#10** | [patialavii](https://x.com/patialavii) | 2 |
+| **#10** | [malwrhunterteam](https://x.com/malwrhunterteam) | 4 |
 <!-- TOP_REPORTERS_END -->
 
 </div>
