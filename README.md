@@ -54,7 +54,7 @@ If you like the project, please consider:
     </thead>
     <tbody>
     <tr>
-        <th colspan=4>2026-12-09 11:15:29 (UTC)</th>
+        <th colspan=4>2026-12-09 11:30:34 (UTC)</th>
     </tr>
     <tr>
             <th>Today</th>
@@ -187,8 +187,8 @@ Full request/response shapes live in the <a href="https://tweetfeed.live/openapi
 
 | Type | Today | Week | Month | Year |
 | :--- | :---: | :---: | :---: | :---: |
-| **:link: URLs** | 36 | 941 | 3561 | 43557 |
-| **:globe_with_meridians: Domains** | 27 | 729 | 2558 | 36953 |
+| **:link: URLs** | 41 | 946 | 3566 | 43562 |
+| **:globe_with_meridians: Domains** | 32 | 734 | 2563 | 36958 |
 | **:triangular_flag_on_post: IPs** | 8 | 184 | 1225 | 8785 |
 | **:1234: SHA256** | 15 | 291 | 1055 | 4150 |
 | **:1234: MD5** | 5 | 62 | 230 | 2104 |
@@ -207,7 +207,7 @@ Full request/response shapes live in the <a href="https://tweetfeed.live/openapi
 | **#phishing** | 17 | 625 | 2324 | 30672 |
 | **#Kimsuky** | 22 | 44 | 135 | 13448 |
 | **#DPRK** | 0 | 0 | 0 | 11687 |
-| **#malware** | 7 | 421 | 1512 | 5636 |
+| **#malware** | 17 | 431 | 1522 | 5646 |
 | **#C2** | 0 | 29 | 163 | 2120 |
 | **#scam** | 0 | 6 | 78 | 2060 |
 | **#ClickFix** | 2 | 49 | 447 | 1666 |
@@ -232,13 +232,13 @@ These are the busiest 10 of <!-- TAG_COUNT_START -->95<!-- TAG_COUNT_END --> tag
 | **#1** | [Cryptolaemus1](https://x.com/Cryptolaemus1) | 22 |
 | **#2** | [LandscapeThreat](https://x.com/LandscapeThreat) | 16 |
 | **#3** | [skocherhan](https://x.com/skocherhan) | 10 |
-| **#4** | [PhishStats](https://x.com/PhishStats) | 9 |
-| **#5** | [suyog41](https://x.com/suyog41) | 7 |
-| **#6** | [harugasumi](https://x.com/harugasumi) | 7 |
-| **#7** | [masaomi346](https://x.com/masaomi346) | 5 |
-| **#8** | [smica83](https://x.com/smica83) | 4 |
-| **#9** | [patialavii](https://x.com/patialavii) | 2 |
-| **#10** | [JRoosen](https://x.com/JRoosen) | 2 |
+| **#4** | [AaronCTI](https://x.com/AaronCTI) | 10 |
+| **#5** | [PhishStats](https://x.com/PhishStats) | 9 |
+| **#6** | [suyog41](https://x.com/suyog41) | 7 |
+| **#7** | [harugasumi](https://x.com/harugasumi) | 7 |
+| **#8** | [masaomi346](https://x.com/masaomi346) | 5 |
+| **#9** | [smica83](https://x.com/smica83) | 4 |
+| **#10** | [patialavii](https://x.com/patialavii) | 2 |
 <!-- TOP_REPORTERS_END -->
 
 </div>
