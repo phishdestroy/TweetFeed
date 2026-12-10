@@ -54,7 +54,7 @@ If you like the project, please consider:
     </thead>
     <tbody>
     <tr>
-        <th colspan=4>2026-12-10 15:15:30 (UTC)</th>
+        <th colspan=4>2026-12-10 15:30:32 (UTC)</th>
     </tr>
     <tr>
             <th>Today</th>
@@ -187,9 +187,9 @@ Full request/response shapes live in the <a href="https://tweetfeed.live/openapi
 
 | Type | Today | Week | Month | Year |
 | :--- | :---: | :---: | :---: | :---: |
-| **:link: URLs** | 78 | 986 | 3842 | 43683 |
-| **:globe_with_meridians: Domains** | 57 | 759 | 2802 | 37045 |
-| **:triangular_flag_on_post: IPs** | 26 | 227 | 1277 | 8839 |
+| **:link: URLs** | 83 | 991 | 3847 | 43688 |
+| **:globe_with_meridians: Domains** | 60 | 762 | 2805 | 37048 |
+| **:triangular_flag_on_post: IPs** | 27 | 228 | 1278 | 8840 |
 | **:1234: SHA256** | 14 | 295 | 1092 | 4188 |
 | **:1234: MD5** | 3 | 55 | 230 | 2101 |
 
@@ -236,9 +236,9 @@ These are the busiest 10 of <!-- TAG_COUNT_START -->95<!-- TAG_COUNT_END --> tag
 | **#5** | [smica83](https://x.com/smica83) | 11 |
 | **#6** | [masaomi346](https://x.com/masaomi346) | 9 |
 | **#7** | [500mk500](https://x.com/500mk500) | 9 |
-| **#8** | [PhishStats](https://x.com/PhishStats) | 8 |
-| **#9** | [suyog41](https://x.com/suyog41) | 7 |
-| **#10** | [James_inthe_box](https://x.com/James_inthe_box) | 7 |
+| **#8** | [0xb1lal](https://x.com/0xb1lal) | 9 |
+| **#9** | [PhishStats](https://x.com/PhishStats) | 8 |
+| **#10** | [suyog41](https://x.com/suyog41) | 7 |
 <!-- TOP_REPORTERS_END -->
 
 </div>

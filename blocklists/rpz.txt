@@ -1,7 +1,7 @@
 ; TweetFeed blocklist - Response Policy Zone (BIND/Unbound/PowerDNS Recursor)
 ; Window: 30 days
-; Entries: 2513
-; Updated: 2026-12-10T15:15:29Z
+; Entries: 2516
+; Updated: 2026-12-10T15:30:31Z
 ; Regenerated every 15 min - poll at most every 15 min
 ; Send If-None-Match (ETag) or If-Modified-Since to receive 304 Not Modified
 ; License: CC0
@@ -10,7 +10,7 @@
 ; Community-reported IOCs. Use at your own risk.
 
 $TTL 300
-@ IN SOA localhost. root.localhost. (1796915729 43200 3600 259200 300)
+@ IN SOA localhost. root.localhost. (1796916631 43200 3600 259200 300)
 @ IN NS localhost.
 
 ; == entries ==
@@ -4310,6 +4310,10 @@ storageimagedisplay.com CNAME .
 *.storageimagedisplay.com CNAME .
 storageprofiler.com CNAME .
 *.storageprofiler.com CNAME .
+store-eu-par-6.gofile.io CNAME .
+*.store-eu-par-6.gofile.io CNAME .
+store-eu-par-8.gofile.io CNAME .
+*.store-eu-par-8.gofile.io CNAME .
 store2.shop CNAME .
 *.store2.shop CNAME .
 streamyard.me CNAME .
@@ -4406,6 +4410,8 @@ swzlqtpdvxy44z7sgliqh54fai0vwylr.lambda-url.ap-northeast-1.on.aws CNAME .
 *.swzlqtpdvxy44z7sgliqh54fai0vwylr.lambda-url.ap-northeast-1.on.aws CNAME .
 symantec-deadline-particular-repeated.trycloudflare.com CNAME .
 *.symantec-deadline-particular-repeated.trycloudflare.com CNAME .
+synb5ygfhwvuth3po6jg24dd5ngbiftqftfea5phvv4yuqew2kqbebid.onion CNAME .
+*.synb5ygfhwvuth3po6jg24dd5ngbiftqftfea5phvv4yuqew2kqbebid.onion CNAME .
 sync-endpoint.azurewebsites.net CNAME .
 *.sync-endpoint.azurewebsites.net CNAME .
 syncfusion.mountmykey.com CNAME .
