@@ -54,7 +54,7 @@ If you like the project, please consider:
     </thead>
     <tbody>
     <tr>
-        <th colspan=4>2026-12-10 06:00:32 (UTC)</th>
+        <th colspan=4>2026-12-10 06:15:30 (UTC)</th>
     </tr>
     <tr>
             <th>Today</th>
@@ -189,9 +189,9 @@ Full request/response shapes live in the <a href="https://tweetfeed.live/openapi
 | :--- | :---: | :---: | :---: | :---: |
 | **:link: URLs** | 22 | 930 | 3786 | 43627 |
 | **:globe_with_meridians: Domains** | 18 | 720 | 2763 | 37006 |
-| **:triangular_flag_on_post: IPs** | 6 | 207 | 1257 | 8819 |
-| **:1234: SHA256** | 4 | 285 | 1082 | 4178 |
-| **:1234: MD5** | 1 | 53 | 228 | 2099 |
+| **:triangular_flag_on_post: IPs** | 8 | 209 | 1259 | 8821 |
+| **:1234: SHA256** | 5 | 286 | 1083 | 4179 |
+| **:1234: MD5** | 2 | 54 | 229 | 2100 |
 
 </div>
 
@@ -208,7 +208,7 @@ Full request/response shapes live in the <a href="https://tweetfeed.live/openapi
 | **#Kimsuky** | 0 | 44 | 135 | 13448 |
 | **#DPRK** | 0 | 0 | 0 | 11687 |
 | **#malware** | 6 | 418 | 1525 | 5670 |
-| **#C2** | 1 | 33 | 167 | 2126 |
+| **#C2** | 3 | 35 | 169 | 2128 |
 | **#scam** | 0 | 6 | 76 | 2033 |
 | **#ClickFix** | 0 | 42 | 437 | 1668 |
 | **#APT** | 0 | 4 | 142 | 1510 |
@@ -233,11 +233,11 @@ These are the busiest 10 of <!-- TAG_COUNT_START -->95<!-- TAG_COUNT_END --> tag
 | **#2** | [Metemcyber](https://x.com/Metemcyber) | 12 |
 | **#3** | [masaomi346](https://x.com/masaomi346) | 6 |
 | **#4** | [harugasumi](https://x.com/harugasumi) | 6 |
-| **#5** | [PhishStats](https://x.com/PhishStats) | 3 |
-| **#6** | [skocherhan](https://x.com/skocherhan) | 2 |
-| **#7** | [Cryptolaemus1](https://x.com/Cryptolaemus1) | 2 |
-| **#8** | [suyog41](https://x.com/suyog41) | 2 |
-| **#9** | [Fact_Finder03](https://x.com/Fact_Finder03) | 1 |
+| **#5** | [suyog41](https://x.com/suyog41) | 4 |
+| **#6** | [PhishStats](https://x.com/PhishStats) | 3 |
+| **#7** | [Fact_Finder03](https://x.com/Fact_Finder03) | 3 |
+| **#8** | [skocherhan](https://x.com/skocherhan) | 2 |
+| **#9** | [Cryptolaemus1](https://x.com/Cryptolaemus1) | 2 |
 | **#10** | [-](https://x.com/-) | 0 |
 <!-- TOP_REPORTERS_END -->
 
