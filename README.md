@@ -54,7 +54,7 @@ If you like the project, please consider:
     </thead>
     <tbody>
     <tr>
-        <th colspan=4>2026-12-10 05:30:31 (UTC)</th>
+        <th colspan=4>2026-12-10 05:45:30 (UTC)</th>
     </tr>
     <tr>
             <th>Today</th>
@@ -187,10 +187,10 @@ Full request/response shapes live in the <a href="https://tweetfeed.live/openapi
 
 | Type | Today | Week | Month | Year |
 | :--- | :---: | :---: | :---: | :---: |
-| **:link: URLs** | 14 | 922 | 3778 | 43619 |
-| **:globe_with_meridians: Domains** | 10 | 712 | 2755 | 36998 |
+| **:link: URLs** | 22 | 930 | 3786 | 43627 |
+| **:globe_with_meridians: Domains** | 18 | 720 | 2763 | 37006 |
 | **:triangular_flag_on_post: IPs** | 5 | 206 | 1256 | 8818 |
-| **:1234: SHA256** | 3 | 284 | 1081 | 4177 |
+| **:1234: SHA256** | 4 | 285 | 1082 | 4178 |
 | **:1234: MD5** | 1 | 53 | 228 | 2099 |
 
 </div>
@@ -229,14 +229,14 @@ These are the busiest 10 of <!-- TAG_COUNT_START -->95<!-- TAG_COUNT_END --> tag
 <!-- TOP_REPORTERS_START -->
 | Number | User | IOCs |
 | :--- | :---: | :---: |
-| **#1** | [Metemcyber](https://x.com/Metemcyber) | 12 |
-| **#2** | [masaomi346](https://x.com/masaomi346) | 6 |
-| **#3** | [harugasumi](https://x.com/harugasumi) | 6 |
-| **#4** | [PhishStats](https://x.com/PhishStats) | 3 |
-| **#5** | [skocherhan](https://x.com/skocherhan) | 2 |
-| **#6** | [Cryptolaemus1](https://x.com/Cryptolaemus1) | 2 |
-| **#7** | [suyog41](https://x.com/suyog41) | 2 |
-| **#8** | [-](https://x.com/-) | 0 |
+| **#1** | [Kb4Threatlabs](https://x.com/Kb4Threatlabs) | 17 |
+| **#2** | [Metemcyber](https://x.com/Metemcyber) | 12 |
+| **#3** | [masaomi346](https://x.com/masaomi346) | 6 |
+| **#4** | [harugasumi](https://x.com/harugasumi) | 6 |
+| **#5** | [PhishStats](https://x.com/PhishStats) | 3 |
+| **#6** | [skocherhan](https://x.com/skocherhan) | 2 |
+| **#7** | [Cryptolaemus1](https://x.com/Cryptolaemus1) | 2 |
+| **#8** | [suyog41](https://x.com/suyog41) | 2 |
 | **#9** | [-](https://x.com/-) | 0 |
 | **#10** | [-](https://x.com/-) | 0 |
 <!-- TOP_REPORTERS_END -->
