@@ -54,7 +54,7 @@ If you like the project, please consider:
     </thead>
     <tbody>
     <tr>
-        <th colspan=4>2026-12-10 07:00:32 (UTC)</th>
+        <th colspan=4>2026-12-10 07:15:32 (UTC)</th>
     </tr>
     <tr>
             <th>Today</th>
@@ -187,10 +187,10 @@ Full request/response shapes live in the <a href="https://tweetfeed.live/openapi
 
 | Type | Today | Week | Month | Year |
 | :--- | :---: | :---: | :---: | :---: |
-| **:link: URLs** | 22 | 930 | 3786 | 43627 |
-| **:globe_with_meridians: Domains** | 18 | 720 | 2763 | 37006 |
+| **:link: URLs** | 34 | 942 | 3798 | 43639 |
+| **:globe_with_meridians: Domains** | 29 | 731 | 2774 | 37017 |
 | **:triangular_flag_on_post: IPs** | 8 | 209 | 1259 | 8821 |
-| **:1234: SHA256** | 5 | 286 | 1083 | 4179 |
+| **:1234: SHA256** | 6 | 287 | 1084 | 4180 |
 | **:1234: MD5** | 2 | 54 | 229 | 2100 |
 
 </div>
@@ -204,7 +204,7 @@ Full request/response shapes live in the <a href="https://tweetfeed.live/openapi
 <!-- TAG_TABLE_START -->
 | Tag | Today | Week | Month | Year |
 | :--- | :---: | :---: | :---: | :---: |
-| **#phishing** | 24 | 315 | 2327 | 30704 |
+| **#phishing** | 27 | 318 | 2330 | 30707 |
 | **#Kimsuky** | 0 | 44 | 135 | 13448 |
 | **#DPRK** | 0 | 0 | 0 | 11687 |
 | **#malware** | 6 | 418 | 1525 | 5670 |
@@ -229,10 +229,10 @@ These are the busiest 10 of <!-- TAG_COUNT_START -->95<!-- TAG_COUNT_END --> tag
 <!-- TOP_REPORTERS_START -->
 | Number | User | IOCs |
 | :--- | :---: | :---: |
-| **#1** | [Kb4Threatlabs](https://x.com/Kb4Threatlabs) | 17 |
-| **#2** | [Metemcyber](https://x.com/Metemcyber) | 12 |
-| **#3** | [masaomi346](https://x.com/masaomi346) | 6 |
-| **#4** | [harugasumi](https://x.com/harugasumi) | 6 |
+| **#1** | [harugasumi](https://x.com/harugasumi) | 30 |
+| **#2** | [Kb4Threatlabs](https://x.com/Kb4Threatlabs) | 17 |
+| **#3** | [Metemcyber](https://x.com/Metemcyber) | 12 |
+| **#4** | [masaomi346](https://x.com/masaomi346) | 6 |
 | **#5** | [suyog41](https://x.com/suyog41) | 4 |
 | **#6** | [PhishStats](https://x.com/PhishStats) | 3 |
 | **#7** | [Fact_Finder03](https://x.com/Fact_Finder03) | 3 |
