@@ -54,7 +54,7 @@ If you like the project, please consider:
     </thead>
     <tbody>
     <tr>
-        <th colspan=4>2026-12-10 10:30:35 (UTC)</th>
+        <th colspan=4>2026-12-10 10:45:29 (UTC)</th>
     </tr>
     <tr>
             <th>Today</th>
@@ -187,8 +187,8 @@ Full request/response shapes live in the <a href="https://tweetfeed.live/openapi
 
 | Type | Today | Week | Month | Year |
 | :--- | :---: | :---: | :---: | :---: |
-| **:link: URLs** | 57 | 965 | 3821 | 43662 |
-| **:globe_with_meridians: Domains** | 41 | 743 | 2786 | 37029 |
+| **:link: URLs** | 58 | 966 | 3822 | 43663 |
+| **:globe_with_meridians: Domains** | 42 | 744 | 2787 | 37030 |
 | **:triangular_flag_on_post: IPs** | 21 | 222 | 1272 | 8834 |
 | **:1234: SHA256** | 9 | 290 | 1087 | 4183 |
 | **:1234: MD5** | 3 | 55 | 230 | 2101 |
@@ -236,9 +236,9 @@ These are the busiest 10 of <!-- TAG_COUNT_START -->95<!-- TAG_COUNT_END --> tag
 | **#5** | [PhishStats](https://x.com/PhishStats) | 7 |
 | **#6** | [masaomi346](https://x.com/masaomi346) | 7 |
 | **#7** | [suyog41](https://x.com/suyog41) | 7 |
-| **#8** | [Xlab_qax](https://x.com/Xlab_qax) | 4 |
-| **#9** | [Scott_Helme](https://x.com/Scott_Helme) | 4 |
-| **#10** | [Ransom_DB](https://x.com/Ransom_DB) | 4 |
+| **#8** | [Ransom_DB](https://x.com/Ransom_DB) | 6 |
+| **#9** | [Xlab_qax](https://x.com/Xlab_qax) | 4 |
+| **#10** | [Scott_Helme](https://x.com/Scott_Helme) | 4 |
 <!-- TOP_REPORTERS_END -->
 
 </div>
