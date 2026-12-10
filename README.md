@@ -54,7 +54,7 @@ If you like the project, please consider:
     </thead>
     <tbody>
     <tr>
-        <th colspan=4>2026-12-10 08:45:29 (UTC)</th>
+        <th colspan=4>2026-12-10 09:00:35 (UTC)</th>
     </tr>
     <tr>
             <th>Today</th>
@@ -187,8 +187,8 @@ Full request/response shapes live in the <a href="https://tweetfeed.live/openapi
 
 | Type | Today | Week | Month | Year |
 | :--- | :---: | :---: | :---: | :---: |
-| **:link: URLs** | 41 | 949 | 3805 | 43646 |
-| **:globe_with_meridians: Domains** | 34 | 736 | 2779 | 37022 |
+| **:link: URLs** | 43 | 951 | 3807 | 43648 |
+| **:globe_with_meridians: Domains** | 36 | 738 | 2781 | 37024 |
 | **:triangular_flag_on_post: IPs** | 13 | 214 | 1264 | 8826 |
 | **:1234: SHA256** | 8 | 289 | 1086 | 4182 |
 | **:1234: MD5** | 3 | 55 | 230 | 2101 |
@@ -235,10 +235,10 @@ These are the busiest 10 of <!-- TAG_COUNT_START -->95<!-- TAG_COUNT_END --> tag
 | **#4** | [masaomi346](https://x.com/masaomi346) | 7 |
 | **#5** | [suyog41](https://x.com/suyog41) | 7 |
 | **#6** | [PhishStats](https://x.com/PhishStats) | 6 |
-| **#7** | [Fact_Finder03](https://x.com/Fact_Finder03) | 3 |
-| **#8** | [JRoosen](https://x.com/JRoosen) | 3 |
-| **#9** | [phishunt_io](https://x.com/phishunt_io) | 3 |
-| **#10** | [skocherhan](https://x.com/skocherhan) | 2 |
+| **#7** | [Xlab_qax](https://x.com/Xlab_qax) | 4 |
+| **#8** | [Fact_Finder03](https://x.com/Fact_Finder03) | 3 |
+| **#9** | [JRoosen](https://x.com/JRoosen) | 3 |
+| **#10** | [phishunt_io](https://x.com/phishunt_io) | 3 |
 <!-- TOP_REPORTERS_END -->
 
 </div>
