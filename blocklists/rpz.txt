@@ -1,7 +1,7 @@
 ; TweetFeed blocklist - Response Policy Zone (BIND/Unbound/PowerDNS Recursor)
 ; Window: 30 days
-; Entries: 2469
-; Updated: 2026-12-10T01:30:35Z
+; Entries: 2471
+; Updated: 2026-12-10T02:15:30Z
 ; Regenerated every 15 min - poll at most every 15 min
 ; Send If-None-Match (ETag) or If-Modified-Since to receive 304 Not Modified
 ; License: CC0
@@ -10,7 +10,7 @@
 ; Community-reported IOCs. Use at your own risk.
 
 $TTL 300
-@ IN SOA localhost. root.localhost. (1796866235 43200 3600 259200 300)
+@ IN SOA localhost. root.localhost. (1796868930 43200 3600 259200 300)
 @ IN NS localhost.
 
 ; == entries ==
@@ -2294,6 +2294,8 @@ hlmtry.com CNAME .
 *.hlmtry.com CNAME .
 hms.mountmykey.com CNAME .
 *.hms.mountmykey.com CNAME .
+hngl3vnwwudlyyvo46ixyjwqii0eyhla.lambda-url.ap-northeast-1.on.aws CNAME .
+*.hngl3vnwwudlyyvo46ixyjwqii0eyhla.lambda-url.ap-northeast-1.on.aws CNAME .
 hnsdjt.com CNAME .
 *.hnsdjt.com CNAME .
 hof0fa9i.onlinewebshop.net CNAME .
@@ -3058,6 +3060,8 @@ mountaineering-jp.com CNAME .
 *.mountaineering-jp.com CNAME .
 movie-date.net CNAME .
 *.movie-date.net CNAME .
+moyanpro.com CNAME .
+*.moyanpro.com CNAME .
 mparivahanechallangov.info CNAME .
 *.mparivahanechallangov.info CNAME .
 mpegs-arrived-columns-vocal.trycloudflare.com CNAME .
