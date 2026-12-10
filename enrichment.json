@@ -1,5 +1,5 @@
 {
-  "count": 5511,
+  "count": 5749,
   "dead_tweets": {
     "2123505733123588277": {
       "attempts": 2,
@@ -178,6 +178,22 @@
       "tweet_id": "2128540981670932542",
       "type": "domain",
       "value": "01hdkasiihfn.vu"
+    },
+    "02ffab86036c1ba034e8b040f07728a27d2a3e8b554c73f47362a730d8a0cae4": {
+      "confidence": 0.9,
+      "date": "2026-12-09 20:12:45",
+      "enriched_at": "2026-12-10T00:40:04Z",
+      "family": "Cobalt Strike",
+      "suggested_tags": [
+        "cobaltstrike",
+        "c2",
+        "malware"
+      ],
+      "summary": "Cobalt Strike beacon IOCs from an incident response: HTTP C2 at 38.33.137.165:21053, watermark 987654321, staged payload hashes.",
+      "threat_type": "c2",
+      "tweet_id": "2130757564925444518",
+      "type": "sha256",
+      "value": "02ffab86036c1ba034e8b040f07728a27d2a3e8b554c73f47362a730d8a0cae4"
     },
     "0319739869e1aadb2d598152a0290215c057c8364257f3a84a42164cf863019f": {
       "confidence": 0.6,
@@ -2358,6 +2374,21 @@
       "type": "url",
       "value": "http://103.87.10.216"
     },
+    "103.96.1.40": {
+      "confidence": 0.9,
+      "date": "2026-12-09 18:55:23",
+      "enriched_at": "2026-12-10T00:40:04Z",
+      "family": "Cobalt Strike",
+      "suggested_tags": [
+        "cobaltstrike",
+        "c2"
+      ],
+      "summary": "Exploitation of NemesIIS (CVE-2026-142748) from 103.96.1.40 deploys Cobalt Strike from 38.33.137.165 with watermark 987654321.",
+      "threat_type": "c2",
+      "tweet_id": "2130738094496264604",
+      "type": "ip",
+      "value": "103.96.1.40"
+    },
     "1038528cedb3743533bb56544346261694e6f7fa4b1d10c0c731748e04d256a9": {
       "confidence": 0.85,
       "date": "2026-12-05 09:47:00",
@@ -2889,6 +2920,20 @@
       "tweet_id": "2121951717231063191",
       "type": "ip",
       "value": "104.250.165.186"
+    },
+    "104.250.165.233": {
+      "confidence": 0.85,
+      "date": "2026-12-09 20:01:31",
+      "enriched_at": "2026-12-10T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Phishing page at support-plateformevideoabo.com/login.php, reported by PhishStats and hosted on 104.250.165.233.",
+      "threat_type": "phishing",
+      "tweet_id": "2130754735225602527",
+      "type": "ip",
+      "value": "104.250.165.233"
     },
     "104.253.175.177": {
       "confidence": 0.5,
@@ -5032,6 +5077,18 @@
       "type": "ip",
       "value": "134.175.236.45"
     },
+    "134.195.220.125": {
+      "confidence": 0.7,
+      "date": "2026-12-09 19:52:09",
+      "enriched_at": "2026-12-10T00:40:04Z",
+      "family": "NemesIIS",
+      "suggested_tags": [],
+      "summary": "Top 10 source IPs scanning for NemesIIS-style exploitation, with scan volume spiking.",
+      "threat_type": "vulnerability",
+      "tweet_id": "2130752380715388981",
+      "type": "ip",
+      "value": "134.195.220.125"
+    },
     "134.199.219.57": {
       "confidence": 0.4,
       "date": "2026-12-02 11:54:16",
@@ -5694,6 +5751,18 @@
       "type": "url",
       "value": "http://14.128.53.155:21132"
     },
+    "14.199.17.81": {
+      "confidence": 0.7,
+      "date": "2026-12-09 19:52:09",
+      "enriched_at": "2026-12-10T00:40:04Z",
+      "family": "NemesIIS",
+      "suggested_tags": [],
+      "summary": "Top 10 source IPs scanning for NemesIIS-style exploitation, with scan volume spiking.",
+      "threat_type": "vulnerability",
+      "tweet_id": "2130752380715388981",
+      "type": "ip",
+      "value": "14.199.17.81"
+    },
     "14.241.111.182": {
       "confidence": 0.85,
       "date": "2026-11-17 14:50:22",
@@ -6059,6 +6128,18 @@
       "tweet_id": "2122341536436551718",
       "type": "url",
       "value": "http://146.103.42.94"
+    },
+    "146.190.126.167": {
+      "confidence": 0.7,
+      "date": "2026-12-09 19:52:09",
+      "enriched_at": "2026-12-10T00:40:04Z",
+      "family": "NemesIIS",
+      "suggested_tags": [],
+      "summary": "Top 10 source IPs scanning for NemesIIS-style exploitation, with scan volume spiking.",
+      "threat_type": "vulnerability",
+      "tweet_id": "2130752380715388981",
+      "type": "ip",
+      "value": "146.190.126.167"
     },
     "146.70.134.182": {
       "confidence": 0.7,
@@ -7601,6 +7682,90 @@
       "type": "url",
       "value": "http://156.246.94.183:443"
     },
+    "156.249.226.40": {
+      "confidence": 0.5,
+      "date": "2026-12-09 21:01:37",
+      "enriched_at": "2026-12-10T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Cluster of 194 newly registered github*.asia lookalike domains on shared infrastructure (AS139880); bulk registration suspicious, malicious use unconfirmed.",
+      "threat_type": "phishing",
+      "tweet_id": "2130769862204989813",
+      "type": "url",
+      "value": "http://156.249.226.40"
+    },
+    "156.249.226.41": {
+      "confidence": 0.5,
+      "date": "2026-12-09 21:01:37",
+      "enriched_at": "2026-12-10T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Cluster of 194 newly registered github*.asia lookalike domains on shared infrastructure (AS139880); bulk registration suspicious, malicious use unconfirmed.",
+      "threat_type": "phishing",
+      "tweet_id": "2130769862204989813",
+      "type": "url",
+      "value": "http://156.249.226.41"
+    },
+    "156.249.226.42": {
+      "confidence": 0.5,
+      "date": "2026-12-09 21:01:37",
+      "enriched_at": "2026-12-10T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Cluster of 194 newly registered github*.asia lookalike domains on shared infrastructure (AS139880); bulk registration suspicious, malicious use unconfirmed.",
+      "threat_type": "phishing",
+      "tweet_id": "2130769862204989813",
+      "type": "url",
+      "value": "http://156.249.226.42"
+    },
+    "156.249.226.43": {
+      "confidence": 0.5,
+      "date": "2026-12-09 21:01:37",
+      "enriched_at": "2026-12-10T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Cluster of 194 newly registered github*.asia lookalike domains on shared infrastructure (AS139880); bulk registration suspicious, malicious use unconfirmed.",
+      "threat_type": "phishing",
+      "tweet_id": "2130769862204989813",
+      "type": "url",
+      "value": "http://156.249.226.43"
+    },
+    "156.249.226.44": {
+      "confidence": 0.5,
+      "date": "2026-12-09 21:01:37",
+      "enriched_at": "2026-12-10T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Cluster of 194 newly registered github*.asia lookalike domains on shared infrastructure (AS139880); bulk registration suspicious, malicious use unconfirmed.",
+      "threat_type": "phishing",
+      "tweet_id": "2130769862204989813",
+      "type": "url",
+      "value": "http://156.249.226.44"
+    },
+    "156.249.226.45": {
+      "confidence": 0.5,
+      "date": "2026-12-09 21:01:37",
+      "enriched_at": "2026-12-10T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Cluster of 194 newly registered github*.asia lookalike domains on shared infrastructure (AS139880); bulk registration suspicious, malicious use unconfirmed.",
+      "threat_type": "phishing",
+      "tweet_id": "2130769862204989813",
+      "type": "url",
+      "value": "http://156.249.226.45"
+    },
     "156.254.6.60": {
       "confidence": 0.6,
       "date": "2026-11-13 13:58:29",
@@ -8297,6 +8462,18 @@
       "type": "url",
       "value": "http://164.152.26.73:2020"
     },
+    "164.92.109.79": {
+      "confidence": 0.7,
+      "date": "2026-12-09 19:52:09",
+      "enriched_at": "2026-12-10T00:40:04Z",
+      "family": "NemesIIS",
+      "suggested_tags": [],
+      "summary": "Top 10 source IPs scanning for NemesIIS-style exploitation, with scan volume spiking.",
+      "threat_type": "vulnerability",
+      "tweet_id": "2130752380715388981",
+      "type": "ip",
+      "value": "164.92.109.79"
+    },
     "165.154.235.118": {
       "confidence": 0.9,
       "date": "2026-12-01 13:01:34",
@@ -8638,6 +8815,18 @@
       "tweet_id": "2122378053875548227",
       "type": "url",
       "value": "http://169.150.218.23"
+    },
+    "169.197.142.15": {
+      "confidence": 0.85,
+      "date": "2026-12-09 20:42:37",
+      "enriched_at": "2026-12-10T00:40:04Z",
+      "family": "NemesIIS",
+      "suggested_tags": [],
+      "summary": "LevelBlue shares network IOCs for active exploitation of NemesIIS (CVE-2026-142748), a critical RCE in ASP.NET apps on Microsoft IIS.",
+      "threat_type": "vulnerability",
+      "tweet_id": "2130765082388996499",
+      "type": "url",
+      "value": "http://169.197.142.15"
     },
     "169.224.124.75": {
       "confidence": 0.6,
@@ -10275,6 +10464,21 @@
       "type": "ip",
       "value": "185.205.187.108"
     },
+    "185.215.151.182": {
+      "confidence": 0.8,
+      "date": "2026-12-09 19:30:56",
+      "enriched_at": "2026-12-10T00:40:04Z",
+      "family": "XMRig",
+      "suggested_tags": [
+        "opendir",
+        "malware"
+      ],
+      "summary": "NemesIIS (CVE-2026-142748) exploited via public PoC to drop XMRig cryptominer on US servers; open directory at 185.215.151.182.",
+      "threat_type": "vulnerability",
+      "tweet_id": "2130747041139548629",
+      "type": "ip",
+      "value": "185.215.151.182"
+    },
     "185.239.69.96": {
       "confidence": 0.8,
       "date": "2026-11-24 22:06:58",
@@ -10571,6 +10775,18 @@
       "type": "url",
       "value": "http://185.99.96.149/946?5UezZH"
     },
+    "186.190.215.154": {
+      "confidence": 0.85,
+      "date": "2026-12-09 20:42:37",
+      "enriched_at": "2026-12-10T00:40:04Z",
+      "family": "NemesIIS",
+      "suggested_tags": [],
+      "summary": "LevelBlue shares network IOCs for active exploitation of NemesIIS (CVE-2026-142748), a critical RCE in ASP.NET apps on Microsoft IIS.",
+      "threat_type": "vulnerability",
+      "tweet_id": "2130765082388996499",
+      "type": "url",
+      "value": "http://186.190.215.154"
+    },
     "186.240.200.16": {
       "confidence": 0.8,
       "date": "2026-11-24 22:06:58",
@@ -10719,6 +10935,18 @@
       "tweet_id": "2128436657972007172",
       "type": "sha256",
       "value": "186c18095ab72e7d4b95727a9163428da64ae983b49f34832129dedbc3379dd4"
+    },
+    "187.15.85.245": {
+      "confidence": 0.7,
+      "date": "2026-12-09 19:52:09",
+      "enriched_at": "2026-12-10T00:40:04Z",
+      "family": "NemesIIS",
+      "suggested_tags": [],
+      "summary": "Top 10 source IPs scanning for NemesIIS-style exploitation, with scan volume spiking.",
+      "threat_type": "vulnerability",
+      "tweet_id": "2130752380715388981",
+      "type": "ip",
+      "value": "187.15.85.245"
     },
     "187.52.40.55": {
       "confidence": 0.85,
@@ -11859,6 +12087,21 @@
       "tweet_id": "2126646897465004449",
       "type": "url",
       "value": "http://196.251.122.171"
+    },
+    "196.251.122.187": {
+      "confidence": 0.7,
+      "date": "2026-12-09 21:24:37",
+      "enriched_at": "2026-12-10T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware",
+        "c2"
+      ],
+      "summary": "Loader decrypts and runs an embedded dylib backdoor in memory that communicates with a C2 server over WebSocket.",
+      "threat_type": "malware",
+      "tweet_id": "2130775650965377029",
+      "type": "url",
+      "value": "http://196.251.122.187"
     },
     "196.251.122.52": {
       "confidence": 0.6,
@@ -13749,38 +13992,6 @@
       "type": "url",
       "value": "http://207.148.112.166"
     },
-    "207.148.8.12": {
-      "confidence": 0.9,
-      "date": "2026-11-09 20:56:17",
-      "enriched_at": "2026-11-10T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "cryptoscam",
-        "scam",
-        "phishing"
-      ],
-      "summary": "Fake BNB Smart Chain wallet verification page abusing WalletConnect/Trust Wallet to trick users into approving a 1,000,000 USDT spending allowance (wallet drainer).",
-      "threat_type": "cryptoscam",
-      "tweet_id": "2119896883133088133",
-      "type": "url",
-      "value": "http://207.148.8.12"
-    },
-    "207.148.8.12:5000": {
-      "confidence": 0.9,
-      "date": "2026-11-09 20:56:17",
-      "enriched_at": "2026-11-10T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "cryptoscam",
-        "scam",
-        "phishing"
-      ],
-      "summary": "Fake BNB Smart Chain wallet verification page abusing WalletConnect/Trust Wallet to trick users into approving a 1,000,000 USDT spending allowance (wallet drainer).",
-      "threat_type": "cryptoscam",
-      "tweet_id": "2119896883133088133",
-      "type": "url",
-      "value": "http://207.148.8.12:5000"
-    },
     "207.174.214.221": {
       "confidence": 0.9,
       "date": "2026-12-09 10:01:09",
@@ -14536,6 +14747,18 @@
       "type": "ip",
       "value": "217.69.174.96"
     },
+    "219.73.47.58": {
+      "confidence": 0.7,
+      "date": "2026-12-09 19:52:09",
+      "enriched_at": "2026-12-10T00:40:04Z",
+      "family": "NemesIIS",
+      "suggested_tags": [],
+      "summary": "Top 10 source IPs scanning for NemesIIS-style exploitation, with scan volume spiking.",
+      "threat_type": "vulnerability",
+      "tweet_id": "2130752380715388981",
+      "type": "ip",
+      "value": "219.73.47.58"
+    },
     "21ae6fefa1a398e83bb2bde92b1193a616a96a472ff92bd1585cfb38b592703f": {
       "confidence": 0.6,
       "date": "2026-12-02 12:42:58",
@@ -14746,6 +14969,18 @@
       "tweet_id": "2128942972628861156",
       "type": "url",
       "value": "http://23.137.104.210"
+    },
+    "23.166.88.228": {
+      "confidence": 0.85,
+      "date": "2026-12-09 20:42:37",
+      "enriched_at": "2026-12-10T00:40:04Z",
+      "family": "NemesIIS",
+      "suggested_tags": [],
+      "summary": "LevelBlue shares network IOCs for active exploitation of NemesIIS (CVE-2026-142748), a critical RCE in ASP.NET apps on Microsoft IIS.",
+      "threat_type": "vulnerability",
+      "tweet_id": "2130765082388996499",
+      "type": "url",
+      "value": "http://23.166.88.228"
     },
     "23.227.38.71": {
       "confidence": 0.93,
@@ -15243,6 +15478,21 @@
       "tweet_id": "2128851191744586009",
       "type": "md5",
       "value": "263c71f1c8404f7264b6f1c9d15a7607"
+    },
+    "2646172219515a647256f2d9a508614984e8d8ada242a503e88fd2ff531ff0cd": {
+      "confidence": 0.7,
+      "date": "2026-12-09 21:24:37",
+      "enriched_at": "2026-12-10T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware",
+        "c2"
+      ],
+      "summary": "Loader decrypts and runs an embedded dylib backdoor in memory that communicates with a C2 server over WebSocket.",
+      "threat_type": "malware",
+      "tweet_id": "2130775650965377029",
+      "type": "sha256",
+      "value": "2646172219515a647256f2d9a508614984e8d8ada242a503e88fd2ff531ff0cd"
     },
     "26b4699a7b9eeb16e76305d843d4ab05e94d43f3201436927e13b3ebafa90739": {
       "confidence": 0.85,
@@ -16300,18 +16550,6 @@
       "type": "ip",
       "value": "3.26.94.147"
     },
-    "3.74.48.121": {
-      "confidence": 0.85,
-      "date": "2026-11-09 22:43:55",
-      "enriched_at": "2026-11-10T06:40:05Z",
-      "family": null,
-      "suggested_tags": [],
-      "summary": "Lupovis honeypots saw PoC-aligned probing of N-able N-central SOAP interfaces (Able2Shell): information disclosure and XXE-to-RCE reconnaissance from two IPs.",
-      "threat_type": "vulnerability",
-      "tweet_id": "2119923970237403163",
-      "type": "url",
-      "value": "http://3.74.48.121"
-    },
     "300c044c558b07171ab127859d39ef45ee36db398ba1cfc14c02804afe19192c": {
       "confidence": 0.5,
       "date": "2026-11-19 11:17:00",
@@ -17233,6 +17471,22 @@
       "type": "sha256",
       "value": "3475002a98d7c0dc73bfbfbd4c3f9dfebc8f7fa3911ddb3bead145b88269ff0f"
     },
+    "347c00593f26ecbf99c108240ef0d97be75b199441cb0a3af1cff6b456283600": {
+      "confidence": 0.9,
+      "date": "2026-12-09 20:12:45",
+      "enriched_at": "2026-12-10T00:40:04Z",
+      "family": "Cobalt Strike",
+      "suggested_tags": [
+        "cobaltstrike",
+        "c2",
+        "malware"
+      ],
+      "summary": "Cobalt Strike beacon IOCs from an incident response: HTTP C2 at 38.33.137.165:21053, watermark 987654321, staged payload hashes.",
+      "threat_type": "c2",
+      "tweet_id": "2130757564925444518",
+      "type": "sha256",
+      "value": "347c00593f26ecbf99c108240ef0d97be75b199441cb0a3af1cff6b456283600"
+    },
     "34b244d50aa88171869f134fb4d9ec43d191cd77865dc58aae7fb500a2767a23": {
       "confidence": 0.8,
       "date": "2026-12-07 15:49:02",
@@ -17808,6 +18062,18 @@
       "type": "sha256",
       "value": "37e8eadad5e1f71fbc7b5de79be8df56ff93417374d567ba13cf05c007657bc5"
     },
+    "38.107.226.234": {
+      "confidence": 0.85,
+      "date": "2026-12-09 20:42:37",
+      "enriched_at": "2026-12-10T00:40:04Z",
+      "family": "NemesIIS",
+      "suggested_tags": [],
+      "summary": "LevelBlue shares network IOCs for active exploitation of NemesIIS (CVE-2026-142748), a critical RCE in ASP.NET apps on Microsoft IIS.",
+      "threat_type": "vulnerability",
+      "tweet_id": "2130765082388996499",
+      "type": "url",
+      "value": "http://38.107.226.234"
+    },
     "38.110.228.195": {
       "confidence": 0.85,
       "date": "2026-11-20 02:19:22",
@@ -17821,6 +18087,18 @@
       "tweet_id": "2123602069026230633",
       "type": "ip",
       "value": "38.110.228.195"
+    },
+    "38.143.66.60": {
+      "confidence": 0.85,
+      "date": "2026-12-09 20:42:37",
+      "enriched_at": "2026-12-10T00:40:04Z",
+      "family": "NemesIIS",
+      "suggested_tags": [],
+      "summary": "LevelBlue shares network IOCs for active exploitation of NemesIIS (CVE-2026-142748), a critical RCE in ASP.NET apps on Microsoft IIS.",
+      "threat_type": "vulnerability",
+      "tweet_id": "2130765082388996499",
+      "type": "url",
+      "value": "http://38.143.66.60"
     },
     "38.146.27.153": {
       "confidence": 0.65,
@@ -17923,6 +18201,52 @@
       "tweet_id": "2127728292627128583",
       "type": "url",
       "value": "http://38.22.89.117"
+    },
+    "38.33.137.165": {
+      "confidence": 0.9,
+      "date": "2026-12-09 18:55:23",
+      "enriched_at": "2026-12-10T00:40:04Z",
+      "family": "Cobalt Strike",
+      "suggested_tags": [
+        "cobaltstrike",
+        "c2"
+      ],
+      "summary": "Exploitation of NemesIIS (CVE-2026-142748) from 103.96.1.40 deploys Cobalt Strike from 38.33.137.165 with watermark 987654321.",
+      "threat_type": "c2",
+      "tweet_id": "2130738094496264604",
+      "type": "ip",
+      "value": "38.33.137.165"
+    },
+    "38.33.137.165:21053": {
+      "confidence": 0.9,
+      "date": "2026-12-09 20:12:45",
+      "enriched_at": "2026-12-10T00:40:04Z",
+      "family": "Cobalt Strike",
+      "suggested_tags": [
+        "cobaltstrike",
+        "c2",
+        "malware"
+      ],
+      "summary": "Cobalt Strike beacon IOCs from an incident response: HTTP C2 at 38.33.137.165:21053, watermark 987654321, staged payload hashes.",
+      "threat_type": "c2",
+      "tweet_id": "2130757564925444518",
+      "type": "url",
+      "value": "http://38.33.137.165:21053"
+    },
+    "38.33.137.165:30858/wmdrb": {
+      "confidence": 0.9,
+      "date": "2026-12-09 18:55:23",
+      "enriched_at": "2026-12-10T00:40:04Z",
+      "family": "Cobalt Strike",
+      "suggested_tags": [
+        "cobaltstrike",
+        "c2"
+      ],
+      "summary": "Exploitation of NemesIIS (CVE-2026-142748) from 103.96.1.40 deploys Cobalt Strike from 38.33.137.165 with watermark 987654321.",
+      "threat_type": "c2",
+      "tweet_id": "2130738094496264604",
+      "type": "url",
+      "value": "http://38.33.137.165:30858/Wmdrb"
     },
     "38.39.30.151": {
       "confidence": 0.5,
@@ -18077,6 +18401,18 @@
       "type": "ip",
       "value": "38.76.223.213"
     },
+    "38.91.106.108": {
+      "confidence": 0.85,
+      "date": "2026-12-09 20:42:37",
+      "enriched_at": "2026-12-10T00:40:04Z",
+      "family": "NemesIIS",
+      "suggested_tags": [],
+      "summary": "LevelBlue shares network IOCs for active exploitation of NemesIIS (CVE-2026-142748), a critical RCE in ASP.NET apps on Microsoft IIS.",
+      "threat_type": "vulnerability",
+      "tweet_id": "2130765082388996499",
+      "type": "url",
+      "value": "http://38.91.106.108"
+    },
     "38.92.47.167": {
       "confidence": 0.65,
       "date": "2026-11-30 13:18:56",
@@ -18213,23 +18549,6 @@
       "tweet_id": "2128931166660988992",
       "type": "sha256",
       "value": "399ae62af2b32aad831bf96775835856103c4115cbdbb9f21f1e655b4b5761e7"
-    },
-    "399cc61557f427e3e2712b5a2207dd4aadba90914f56563edc6dec61248cb15b": {
-      "confidence": 0.6,
-      "date": "2026-11-09 23:44:58",
-      "enriched_at": "2026-11-10T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "dprk",
-        "c2",
-        "malware",
-        "apt"
-      ],
-      "summary": "Korean-named LNK sample ('\uac74\uac15\uac80\uc9c4.lnk') attributed to a likely DPRK actor; it contacts a C2 at bnmjko07ygbn.getenjoyment.net/setting.php.",
-      "threat_type": "c2",
-      "tweet_id": "2119939335462269385",
-      "type": "sha256",
-      "value": "399cc61557f427e3e2712b5a2207dd4aadba90914f56563edc6dec61248cb15b"
     },
     "39a9a0f2a5f0963b0847e80104b1ccf9bef5cc9b8fce3b57896fba47224ef260": {
       "confidence": 0.85,
@@ -20801,6 +21120,18 @@
       "type": "url",
       "value": "http://46.166.162.7"
     },
+    "46.183.186.195": {
+      "confidence": 0.7,
+      "date": "2026-12-09 19:52:09",
+      "enriched_at": "2026-12-10T00:40:04Z",
+      "family": "NemesIIS",
+      "suggested_tags": [],
+      "summary": "Top 10 source IPs scanning for NemesIIS-style exploitation, with scan volume spiking.",
+      "threat_type": "vulnerability",
+      "tweet_id": "2130752380715388981",
+      "type": "ip",
+      "value": "46.183.186.195"
+    },
     "46.30.215.76": {
       "confidence": 0.8,
       "date": "2026-11-15 20:19:27",
@@ -23013,18 +23344,6 @@
       "type": "ip",
       "value": "5.230.250.203"
     },
-    "5.231.45.175": {
-      "confidence": 0.85,
-      "date": "2026-11-09 22:43:55",
-      "enriched_at": "2026-11-10T06:40:05Z",
-      "family": null,
-      "suggested_tags": [],
-      "summary": "Lupovis honeypots saw PoC-aligned probing of N-able N-central SOAP interfaces (Able2Shell): information disclosure and XXE-to-RCE reconnaissance from two IPs.",
-      "threat_type": "vulnerability",
-      "tweet_id": "2119923970237403163",
-      "type": "url",
-      "value": "http://5.231.45.175"
-    },
     "5.253.28.160": {
       "confidence": 0.5,
       "date": "2026-11-19 03:54:13",
@@ -23114,6 +23433,18 @@
       "tweet_id": "2123131899233345683",
       "type": "sha256",
       "value": "50fa68c5768283accdbb967de7df5fb5caf9a6113b6eca0693a5117de17e7eec"
+    },
+    "51.158.203.95": {
+      "confidence": 0.45,
+      "date": "2026-12-09 21:54:42",
+      "enriched_at": "2026-12-10T00:40:04Z",
+      "family": null,
+      "suggested_tags": [],
+      "summary": "IP address observed running reconnaissance attempts, trying to execute whoami.",
+      "threat_type": "other",
+      "tweet_id": "2130783221528895998",
+      "type": "ip",
+      "value": "51.158.203.95"
     },
     "51.250.112.153": {
       "confidence": 0.6,
@@ -23960,6 +24291,23 @@
       "type": "url",
       "value": "http://59.110.231.133"
     },
+    "590ab01503759a6e23f924d0812bb5e16e927561ba628f2761b6d55f72eee7c5": {
+      "confidence": 0.9,
+      "date": "2026-12-09 21:59:40",
+      "enriched_at": "2026-12-10T00:40:04Z",
+      "family": "LawfulRAT",
+      "suggested_tags": [
+        "rat",
+        "infostealer",
+        "malware",
+        "c2"
+      ],
+      "summary": "LawfulRAT, a Rust-based RAT with infostealer, keylogger and clipboard swapper, found also on Windows; C2 at ministryofsound2026.digital, posing as AnyDesk.",
+      "threat_type": "malware",
+      "tweet_id": "2130784472417120596",
+      "type": "sha256",
+      "value": "590ab01503759a6e23f924d0812bb5e16e927561ba628f2761b6d55f72eee7c5"
+    },
     "597ed061ac707ed539f7a30d5edca5149bfe50f4dcb736e34fec29e4f139f702": {
       "confidence": 0.85,
       "date": "2026-12-04 11:38:46",
@@ -24611,6 +24959,18 @@
       "tweet_id": "2122253163453661689",
       "type": "sha256",
       "value": "60d7fa0a074d86791bb2def1043985bca53b86fc945eb53cb3cb5f305ed1ca16"
+    },
+    "61.239.76.226": {
+      "confidence": 0.7,
+      "date": "2026-12-09 19:52:09",
+      "enriched_at": "2026-12-10T00:40:04Z",
+      "family": "NemesIIS",
+      "suggested_tags": [],
+      "summary": "Top 10 source IPs scanning for NemesIIS-style exploitation, with scan volume spiking.",
+      "threat_type": "vulnerability",
+      "tweet_id": "2130752380715388981",
+      "type": "ip",
+      "value": "61.239.76.226"
     },
     "611xzdda.cyou": {
       "confidence": 0.9,
@@ -25402,6 +25762,22 @@
       "type": "sha256",
       "value": "646ab5a2daa53868a6f37409b1275fc07c11dd4874be748bfebd82d71cb5d8a4"
     },
+    "648ac4311e9ccd70ebf9f7ee49b857ea410fd75327be6d9807d8119ca3db33f9": {
+      "confidence": 0.9,
+      "date": "2026-12-09 20:12:45",
+      "enriched_at": "2026-12-10T00:40:04Z",
+      "family": "Cobalt Strike",
+      "suggested_tags": [
+        "cobaltstrike",
+        "c2",
+        "malware"
+      ],
+      "summary": "Cobalt Strike beacon IOCs from an incident response: HTTP C2 at 38.33.137.165:21053, watermark 987654321, staged payload hashes.",
+      "threat_type": "c2",
+      "tweet_id": "2130757564925444518",
+      "type": "sha256",
+      "value": "648ac4311e9ccd70ebf9f7ee49b857ea410fd75327be6d9807d8119ca3db33f9"
+    },
     "648e7fc76bb8122c7990e61125e41eeb715d893439c6a3d00c01431141c6a289": {
       "confidence": 0.75,
       "date": "2026-12-04 17:00:00",
@@ -25734,6 +26110,18 @@
       "type": "sha256",
       "value": "66d98cc14dd661d070b3e0c305be3608232d5bfadba986808f2f5fb4cbc178c7"
     },
+    "67.220.73.34": {
+      "confidence": 0.85,
+      "date": "2026-12-09 20:42:37",
+      "enriched_at": "2026-12-10T00:40:04Z",
+      "family": "NemesIIS",
+      "suggested_tags": [],
+      "summary": "LevelBlue shares network IOCs for active exploitation of NemesIIS (CVE-2026-142748), a critical RCE in ASP.NET apps on Microsoft IIS.",
+      "threat_type": "vulnerability",
+      "tweet_id": "2130765082388996499",
+      "type": "url",
+      "value": "http://67.220.73.34"
+    },
     "67.43.239.132": {
       "confidence": 0.5,
       "date": "2026-11-18 16:30:40",
@@ -25864,6 +26252,18 @@
       "tweet_id": "2125579874718908568",
       "type": "ip",
       "value": "68.166.169.20"
+    },
+    "68.168.29.21": {
+      "confidence": 0.85,
+      "date": "2026-12-09 20:42:37",
+      "enriched_at": "2026-12-10T00:40:04Z",
+      "family": "NemesIIS",
+      "suggested_tags": [],
+      "summary": "LevelBlue shares network IOCs for active exploitation of NemesIIS (CVE-2026-142748), a critical RCE in ASP.NET apps on Microsoft IIS.",
+      "threat_type": "vulnerability",
+      "tweet_id": "2130765082388996499",
+      "type": "url",
+      "value": "http://68.168.29.21"
     },
     "68.178.201.55": {
       "confidence": 0.6,
@@ -25997,6 +26397,18 @@
       "tweet_id": "2122372425262530831",
       "type": "ip",
       "value": "69.48.206.59"
+    },
+    "69.48.229.121": {
+      "confidence": 0.7,
+      "date": "2026-12-09 19:52:09",
+      "enriched_at": "2026-12-10T00:40:04Z",
+      "family": "NemesIIS",
+      "suggested_tags": [],
+      "summary": "Top 10 source IPs scanning for NemesIIS-style exploitation, with scan volume spiking.",
+      "threat_type": "vulnerability",
+      "tweet_id": "2130752380715388981",
+      "type": "ip",
+      "value": "69.48.229.121"
     },
     "69.6.249.223": {
       "confidence": 0.85,
@@ -27132,22 +27544,6 @@
       "type": "md5",
       "value": "73ba34fddcae4cf3310364a47c37f145"
     },
-    "73c0f45d7d10d3184f0fe17dfc1c855e264bd995c771d90aea5fbeb8dddd07bd": {
-      "confidence": 0.8,
-      "date": "2026-11-09 23:18:51",
-      "enriched_at": "2026-11-10T06:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing",
-        "android",
-        "malware"
-      ],
-      "summary": "Android malware masquerading as the Japanese Cabinet Office, distributed via a phishing site.",
-      "threat_type": "malware",
-      "tweet_id": "2119932762010644537",
-      "type": "sha256",
-      "value": "73c0f45d7d10d3184f0fe17dfc1c855e264bd995c771d90aea5fbeb8dddd07bd"
-    },
     "73e29f6272c60532d93009297fd1ac1365548f0da53f399ea4f12cbfc6bb27e3": {
       "confidence": 0.85,
       "date": "2026-12-07 21:20:05",
@@ -27595,6 +27991,18 @@
       "tweet_id": "2120630150245265737",
       "type": "sha256",
       "value": "77f9762cdf9d26c0a1fc9c7a5353091093ff9d21ce46a9609004791094626372"
+    },
+    "78.31.120.7": {
+      "confidence": 0.7,
+      "date": "2026-12-09 19:52:09",
+      "enriched_at": "2026-12-10T00:40:04Z",
+      "family": "NemesIIS",
+      "suggested_tags": [],
+      "summary": "Top 10 source IPs scanning for NemesIIS-style exploitation, with scan volume spiking.",
+      "threat_type": "vulnerability",
+      "tweet_id": "2130752380715388981",
+      "type": "ip",
+      "value": "78.31.120.7"
     },
     "780260f66fdee31b35fb34354e0b7673452a35fdf86ef024319a80935a003f25": {
       "confidence": 0.8,
@@ -29444,6 +29852,21 @@
       "type": "url",
       "value": "http://82.23.246.180/geiwoliliang.zip"
     },
+    "82.25.63.166": {
+      "confidence": 0.92,
+      "date": "2026-12-09 20:01:11",
+      "enriched_at": "2026-12-10T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "cryptoscam",
+        "phishing"
+      ],
+      "summary": "Fake Trust Wallet site harvesting 12-word recovery phrases, exfiltrating them via a /api/v1/fingerprint endpoint.",
+      "threat_type": "cryptoscam",
+      "tweet_id": "2130754653922988276",
+      "type": "ip",
+      "value": "82.25.63.166"
+    },
     "82.26.104.192": {
       "confidence": 0.8,
       "date": "2026-11-25 09:12:01",
@@ -30049,6 +30472,23 @@
       "tweet_id": "2123548207653208174",
       "type": "ip",
       "value": "85.155.14.42"
+    },
+    "85.193.68.173": {
+      "confidence": 0.85,
+      "date": "2026-12-09 18:35:16",
+      "enriched_at": "2026-12-10T00:40:04Z",
+      "family": "DcRat",
+      "suggested_tags": [
+        "dcrat",
+        "c2",
+        "ransomware",
+        "rat"
+      ],
+      "summary": "The Gentlemen ransomware operator infrastructure linked to a live DcRat C2 node at 85.193.68.173 and domain cduserly.com.",
+      "threat_type": "c2",
+      "tweet_id": "2130733031463788636",
+      "type": "url",
+      "value": "http://85.193.68.173"
     },
     "85.193.68.244": {
       "confidence": 0.5,
@@ -32808,6 +33248,22 @@
       "type": "sha256",
       "value": "9bfc5bc539ab0b9ac055f73b8b02cbecf7ee3ad2a336053868e0607f2fe5dc62"
     },
+    "9c2754fb92b9da8540fa2a270dd47e1230178f4261c429cc47123ef44d802d7f": {
+      "confidence": 0.7,
+      "date": "2026-12-09 23:48:24",
+      "enriched_at": "2026-12-10T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "android",
+        "malware",
+        "phishing"
+      ],
+      "summary": "Android malware impersonating Yamato Transport (Japan), distributed via a phishing site at sukabasdumihonda.com.",
+      "threat_type": "malware",
+      "tweet_id": "2130811832332140582",
+      "type": "sha256",
+      "value": "9c2754fb92b9da8540fa2a270dd47e1230178f4261c429cc47123ef44d802d7f"
+    },
     "9c2b06b1400aef4bf94794c4333498e5b9ad8ddb9e9fd03d484110cd4139ed79": {
       "confidence": 0.8,
       "date": "2026-11-20 06:54:40",
@@ -34993,6 +35449,36 @@
       "tweet_id": "2129853733488202216",
       "type": "url",
       "value": "https://aeon.dawtwlb.cn/pki6ykdj09"
+    },
+    "aepc.in": {
+      "confidence": 0.75,
+      "date": "2026-11-10 15:25:00",
+      "enriched_at": "2026-12-10T00:40:04Z",
+      "family": "SideCopy",
+      "suggested_tags": [
+        "apt",
+        "malware"
+      ],
+      "summary": "SideCopy APT downloader delivered as an HTA file hosted on aepc.in, part of cyberespionage activity.",
+      "threat_type": "malware",
+      "tweet_id": "2120175900595572742",
+      "type": "domain",
+      "value": "aepc.in"
+    },
+    "aepc.in/lib/files/db/emp/01.hta": {
+      "confidence": 0.75,
+      "date": "2026-11-10 15:25:00",
+      "enriched_at": "2026-12-10T00:40:04Z",
+      "family": "SideCopy",
+      "suggested_tags": [
+        "apt",
+        "malware"
+      ],
+      "summary": "SideCopy APT downloader delivered as an HTA file hosted on aepc.in, part of cyberespionage activity.",
+      "threat_type": "malware",
+      "tweet_id": "2120175900595572742",
+      "type": "url",
+      "value": "https://aepc.in/lib/files/db/emp/01.hta"
     },
     "aexpresstrysive.a48qkso6.asia": {
       "confidence": 0.9,
@@ -38649,6 +39135,20 @@
       "type": "domain",
       "value": "aztechires.site"
     },
+    "azurir2zeebfxsc7qh6scodaywvjlwkxft4tsfefybhxwoglhp5poiqd.onion": {
+      "confidence": 0.85,
+      "date": "2026-12-09 19:43:18",
+      "enriched_at": "2026-12-10T00:40:04Z",
+      "family": "Azur",
+      "suggested_tags": [
+        "ransomware"
+      ],
+      "summary": "Azur, a newly listed ransomware group, with its Tor leak site onion address.",
+      "threat_type": "ransomware",
+      "tweet_id": "2130750150775570659",
+      "type": "domain",
+      "value": "azurir2zeebfxsc7qh6scodaywvjlwkxft4tsfefybhxwoglhp5poiqd.onion"
+    },
     "b02a81974810532fff8f76903e09b20431857bfaff00f2473421f4a4fb8162b5": {
       "confidence": 0.7,
       "date": "2026-11-26 10:57:06",
@@ -40731,55 +41231,6 @@
       "type": "domain",
       "value": "bmmxex.top"
     },
-    "bmwadvent.com": {
-      "confidence": 0.75,
-      "date": "2026-11-10 00:24:44",
-      "enriched_at": "2026-11-10T06:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "scam",
-        "phishing"
-      ],
-      "summary": "Suspicious BMW advent calendar site registered Nov 2, 2026 with hidden owner and AI-generated media; potential scam/phishing with no verified BMW affiliation.",
-      "threat_type": "scam",
-      "tweet_id": "2119949343407190145",
-      "type": "domain",
-      "value": "bmwadvent.com"
-    },
-    "bnmjko07ygbn.getenjoyment.net": {
-      "confidence": 0.6,
-      "date": "2026-11-09 23:44:58",
-      "enriched_at": "2026-11-10T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "dprk",
-        "c2",
-        "malware",
-        "apt"
-      ],
-      "summary": "Korean-named LNK sample ('\uac74\uac15\uac80\uc9c4.lnk') attributed to a likely DPRK actor; it contacts a C2 at bnmjko07ygbn.getenjoyment.net/setting.php.",
-      "threat_type": "c2",
-      "tweet_id": "2119939335462269385",
-      "type": "domain",
-      "value": "bnmjko07ygbn.getenjoyment.net"
-    },
-    "bnmjko07ygbn.getenjoyment.net/setting.php": {
-      "confidence": 0.6,
-      "date": "2026-11-09 23:44:58",
-      "enriched_at": "2026-11-10T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "dprk",
-        "c2",
-        "malware",
-        "apt"
-      ],
-      "summary": "Korean-named LNK sample ('\uac74\uac15\uac80\uc9c4.lnk') attributed to a likely DPRK actor; it contacts a C2 at bnmjko07ygbn.getenjoyment.net/setting.php.",
-      "threat_type": "c2",
-      "tweet_id": "2119939335462269385",
-      "type": "url",
-      "value": "http://bnmjko07ygbn.getenjoyment.net/setting.php"
-    },
     "bns3jidu87c9u.s3.ap-northeast-3.amazonaws.com": {
       "confidence": 0.8,
       "date": "2026-11-30 08:15:11",
@@ -42294,6 +42745,18 @@
       "type": "domain",
       "value": "capcha-cloudflash.com"
     },
+    "card.zzshu.pro": {
+      "confidence": 0.4,
+      "date": "2026-12-09 20:00:34",
+      "enriched_at": "2026-12-10T00:40:04Z",
+      "family": null,
+      "suggested_tags": [],
+      "summary": "Additional domains (paofu.one, zzshu.cc, card.zzshu.pro) linked to activity referenced in Anthropic's distillation attacks report.",
+      "threat_type": "other",
+      "tweet_id": "2130754496557199610",
+      "type": "domain",
+      "value": "card.zzshu.pro"
+    },
     "carelon.mountmykey.com": {
       "confidence": 0.7,
       "date": "2026-12-03 08:16:46",
@@ -42621,6 +43084,21 @@
       "type": "domain",
       "value": "cctv-update.top"
     },
+    "cd067abf727655d1d82d16506cee51fda6c200e7fe67ebac21b07e3eb9fd67f7": {
+      "confidence": 0.75,
+      "date": "2026-11-10 15:25:00",
+      "enriched_at": "2026-12-10T00:40:04Z",
+      "family": "SideCopy",
+      "suggested_tags": [
+        "apt",
+        "malware"
+      ],
+      "summary": "SideCopy APT downloader delivered as an HTA file hosted on aepc.in, part of cyberespionage activity.",
+      "threat_type": "malware",
+      "tweet_id": "2120175900595572742",
+      "type": "sha256",
+      "value": "cd067abf727655d1d82d16506cee51fda6c200e7fe67ebac21b07e3eb9fd67f7"
+    },
     "cd195ba1bc8aa690a37a0321ad46776a5321d79a1ba1a03b60313e5c79ff7d2d": {
       "confidence": 0.65,
       "date": "2026-11-30 07:00:29",
@@ -42827,6 +43305,23 @@
       "tweet_id": "2128403055179956707",
       "type": "domain",
       "value": "cdphp.mountmykey.com"
+    },
+    "cduserly.com": {
+      "confidence": 0.85,
+      "date": "2026-12-09 18:35:16",
+      "enriched_at": "2026-12-10T00:40:04Z",
+      "family": "DcRat",
+      "suggested_tags": [
+        "dcrat",
+        "c2",
+        "ransomware",
+        "rat"
+      ],
+      "summary": "The Gentlemen ransomware operator infrastructure linked to a live DcRat C2 node at 85.193.68.173 and domain cduserly.com.",
+      "threat_type": "c2",
+      "tweet_id": "2130733031463788636",
+      "type": "domain",
+      "value": "cduserly.com"
     },
     "ce4682fadbc2ba03debcb34adc37fbb9a1625e0f88251a1ba413103456468717": {
       "confidence": 0.8,
@@ -44973,22 +45468,6 @@
       "tweet_id": "2122416620140482956",
       "type": "domain",
       "value": "crypto-markets.cfd"
-    },
-    "cryptocommerceohpmigration.online": {
-      "confidence": 0.85,
-      "date": "2026-11-09 20:03:56",
-      "enriched_at": "2026-11-10T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "cryptoscam",
-        "scam",
-        "phishing"
-      ],
-      "summary": "Newly registered site impersonating the Mahoni (MHI) token trading platform, suspected Solana wallet-draining page.",
-      "threat_type": "cryptoscam",
-      "tweet_id": "2119883708656480532",
-      "type": "domain",
-      "value": "cryptocommerceohpmigration.online"
     },
     "crystalsprings-jp.com": {
       "confidence": 0.8,
@@ -50159,6 +50638,20 @@
       "type": "sha256",
       "value": "ef70746f8028666e50f3f87fa4dcc72dccf131591d8ea0354a2c069b4a9a4c55"
     },
+    "ef92e794624c3ce909ce34ebd7f2277081fc58a7e28c9be092fcab39873df97e": {
+      "confidence": 0.5,
+      "date": "2026-12-09 21:24:38",
+      "enriched_at": "2026-12-10T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware"
+      ],
+      "summary": "Embedded dylib dropped by a macOS loader, visible in VirusTotal Dropped Files and currently undetected.",
+      "threat_type": "malware",
+      "tweet_id": "2130775655029911983",
+      "type": "sha256",
+      "value": "ef92e794624c3ce909ce34ebd7f2277081fc58a7e28c9be092fcab39873df97e"
+    },
     "efe785d1b6f4593915108b6d3b1b4d836f63f61e7ce0e0babbb5ba974a9775ce": {
       "confidence": 0.4,
       "date": "2026-11-27 17:30:22",
@@ -50989,6 +51482,34 @@
       "type": "url",
       "value": "http://excerpthub.com:7979"
     },
+    "exchange-distrubution.danadexam.ir": {
+      "confidence": 0.4,
+      "date": "2026-12-09 21:03:25",
+      "enriched_at": "2026-12-10T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware"
+      ],
+      "summary": "URL on exchange-distrubution.danadexam.ir, likely a payload or panel page related to a SocketFlow RAT campaign.",
+      "threat_type": "malware",
+      "tweet_id": "2130770314015670585",
+      "type": "domain",
+      "value": "exchange-distrubution.danadexam.ir"
+    },
+    "exchange-distrubution.danadexam.ir/32d5b4951938": {
+      "confidence": 0.4,
+      "date": "2026-12-09 21:03:25",
+      "enriched_at": "2026-12-10T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware"
+      ],
+      "summary": "URL on exchange-distrubution.danadexam.ir, likely a payload or panel page related to a SocketFlow RAT campaign.",
+      "threat_type": "malware",
+      "tweet_id": "2130770314015670585",
+      "type": "url",
+      "value": "https://exchange-distrubution.danadexam.ir/32d5b4951938"
+    },
     "exchangeshop.online": {
       "confidence": 0.85,
       "date": "2026-11-21 15:20:44",
@@ -51174,20 +51695,6 @@
       "tweet_id": "2123688700920107046",
       "type": "md5",
       "value": "f1530fd19e833b3306234ee27dfe23f6"
-    },
-    "f156a7b27a367a54d8adedb7fd7675faab13d6d39de4f2c8c638bd049bd588d0": {
-      "confidence": 0.55,
-      "date": "2026-11-09 20:23:21",
-      "enriched_at": "2026-11-10T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "malware"
-      ],
-      "summary": "Malicious MSI installer masquerading as 'zoom_sdk-3.2.msi', hosted on a b-cdn.net domain and seen in Taiwan, Spain and the Dominican Republic; source URL now 404.",
-      "threat_type": "malware",
-      "tweet_id": "2119888594412212479",
-      "type": "sha256",
-      "value": "f156a7b27a367a54d8adedb7fd7675faab13d6d39de4f2c8c638bd049bd588d0"
     },
     "f19b7d233bbca312d480404cf180c09b": {
       "confidence": 0.85,
@@ -51855,22 +52362,6 @@
       "tweet_id": "2126278176229777503",
       "type": "sha256",
       "value": "f96cab94d9f0e0000dfef8b9fce16bcefd23679443cc8ba8f7811a55ea5799ec"
-    },
-    "f9b30123402bb2e1e39c62afab75c48c520b84693c57034e8f659d8a47599eae": {
-      "confidence": 0.8,
-      "date": "2026-11-09 23:36:33",
-      "enriched_at": "2026-11-10T06:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing",
-        "android",
-        "malware"
-      ],
-      "summary": "Android malware masquerading as Amazon, distributed via a Japanese phishing site.",
-      "threat_type": "malware",
-      "tweet_id": "2119937216738894161",
-      "type": "sha256",
-      "value": "f9b30123402bb2e1e39c62afab75c48c520b84693c57034e8f659d8a47599eae"
     },
     "fa107167ff9303c06c8c7c518a7a1923": {
       "confidence": 0.5,
@@ -54366,6 +54857,1574 @@
       "type": "domain",
       "value": "github.pw"
     },
+    "github06.asia": {
+      "confidence": 0.5,
+      "date": "2026-12-09 21:01:37",
+      "enriched_at": "2026-12-10T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Cluster of 194 newly registered github*.asia lookalike domains on shared infrastructure (AS139880); bulk registration suspicious, malicious use unconfirmed.",
+      "threat_type": "phishing",
+      "tweet_id": "2130769862204989813",
+      "type": "domain",
+      "value": "github06.asia"
+    },
+    "github0k.asia": {
+      "confidence": 0.5,
+      "date": "2026-12-09 21:01:37",
+      "enriched_at": "2026-12-10T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Cluster of 194 newly registered github*.asia lookalike domains on shared infrastructure (AS139880); bulk registration suspicious, malicious use unconfirmed.",
+      "threat_type": "phishing",
+      "tweet_id": "2130769862204989813",
+      "type": "domain",
+      "value": "github0k.asia"
+    },
+    "github0m.asia": {
+      "confidence": 0.5,
+      "date": "2026-12-09 21:01:37",
+      "enriched_at": "2026-12-10T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Cluster of 194 newly registered github*.asia lookalike domains on shared infrastructure (AS139880); bulk registration suspicious, malicious use unconfirmed.",
+      "threat_type": "phishing",
+      "tweet_id": "2130769862204989813",
+      "type": "domain",
+      "value": "github0m.asia"
+    },
+    "github13.asia": {
+      "confidence": 0.5,
+      "date": "2026-12-09 21:01:37",
+      "enriched_at": "2026-12-10T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Cluster of 194 newly registered github*.asia lookalike domains on shared infrastructure (AS139880); bulk registration suspicious, malicious use unconfirmed.",
+      "threat_type": "phishing",
+      "tweet_id": "2130769862204989813",
+      "type": "domain",
+      "value": "github13.asia"
+    },
+    "github15.asia": {
+      "confidence": 0.5,
+      "date": "2026-12-09 21:01:37",
+      "enriched_at": "2026-12-10T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Cluster of 194 newly registered github*.asia lookalike domains on shared infrastructure (AS139880); bulk registration suspicious, malicious use unconfirmed.",
+      "threat_type": "phishing",
+      "tweet_id": "2130769862204989813",
+      "type": "domain",
+      "value": "github15.asia"
+    },
+    "github17.asia": {
+      "confidence": 0.5,
+      "date": "2026-12-09 21:01:37",
+      "enriched_at": "2026-12-10T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Cluster of 194 newly registered github*.asia lookalike domains on shared infrastructure (AS139880); bulk registration suspicious, malicious use unconfirmed.",
+      "threat_type": "phishing",
+      "tweet_id": "2130769862204989813",
+      "type": "domain",
+      "value": "github17.asia"
+    },
+    "github19.asia": {
+      "confidence": 0.5,
+      "date": "2026-12-09 21:01:37",
+      "enriched_at": "2026-12-10T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Cluster of 194 newly registered github*.asia lookalike domains on shared infrastructure (AS139880); bulk registration suspicious, malicious use unconfirmed.",
+      "threat_type": "phishing",
+      "tweet_id": "2130769862204989813",
+      "type": "domain",
+      "value": "github19.asia"
+    },
+    "github1b.asia": {
+      "confidence": 0.5,
+      "date": "2026-12-09 21:01:37",
+      "enriched_at": "2026-12-10T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Cluster of 194 newly registered github*.asia lookalike domains on shared infrastructure (AS139880); bulk registration suspicious, malicious use unconfirmed.",
+      "threat_type": "phishing",
+      "tweet_id": "2130769862204989813",
+      "type": "domain",
+      "value": "github1b.asia"
+    },
+    "github1d.asia": {
+      "confidence": 0.5,
+      "date": "2026-12-09 21:01:37",
+      "enriched_at": "2026-12-10T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Cluster of 194 newly registered github*.asia lookalike domains on shared infrastructure (AS139880); bulk registration suspicious, malicious use unconfirmed.",
+      "threat_type": "phishing",
+      "tweet_id": "2130769862204989813",
+      "type": "domain",
+      "value": "github1d.asia"
+    },
+    "github1h.asia": {
+      "confidence": 0.5,
+      "date": "2026-12-09 21:01:37",
+      "enriched_at": "2026-12-10T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Cluster of 194 newly registered github*.asia lookalike domains on shared infrastructure (AS139880); bulk registration suspicious, malicious use unconfirmed.",
+      "threat_type": "phishing",
+      "tweet_id": "2130769862204989813",
+      "type": "domain",
+      "value": "github1h.asia"
+    },
+    "github1n.asia": {
+      "confidence": 0.5,
+      "date": "2026-12-09 21:01:37",
+      "enriched_at": "2026-12-10T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Cluster of 194 newly registered github*.asia lookalike domains on shared infrastructure (AS139880); bulk registration suspicious, malicious use unconfirmed.",
+      "threat_type": "phishing",
+      "tweet_id": "2130769862204989813",
+      "type": "domain",
+      "value": "github1n.asia"
+    },
+    "github1p.asia": {
+      "confidence": 0.5,
+      "date": "2026-12-09 21:01:37",
+      "enriched_at": "2026-12-10T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Cluster of 194 newly registered github*.asia lookalike domains on shared infrastructure (AS139880); bulk registration suspicious, malicious use unconfirmed.",
+      "threat_type": "phishing",
+      "tweet_id": "2130769862204989813",
+      "type": "domain",
+      "value": "github1p.asia"
+    },
+    "github1r.asia": {
+      "confidence": 0.5,
+      "date": "2026-12-09 21:01:37",
+      "enriched_at": "2026-12-10T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Cluster of 194 newly registered github*.asia lookalike domains on shared infrastructure (AS139880); bulk registration suspicious, malicious use unconfirmed.",
+      "threat_type": "phishing",
+      "tweet_id": "2130769862204989813",
+      "type": "domain",
+      "value": "github1r.asia"
+    },
+    "github1t.asia": {
+      "confidence": 0.5,
+      "date": "2026-12-09 21:01:37",
+      "enriched_at": "2026-12-10T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Cluster of 194 newly registered github*.asia lookalike domains on shared infrastructure (AS139880); bulk registration suspicious, malicious use unconfirmed.",
+      "threat_type": "phishing",
+      "tweet_id": "2130769862204989813",
+      "type": "domain",
+      "value": "github1t.asia"
+    },
+    "github1z.asia": {
+      "confidence": 0.5,
+      "date": "2026-12-09 21:01:37",
+      "enriched_at": "2026-12-10T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Cluster of 194 newly registered github*.asia lookalike domains on shared infrastructure (AS139880); bulk registration suspicious, malicious use unconfirmed.",
+      "threat_type": "phishing",
+      "tweet_id": "2130769862204989813",
+      "type": "domain",
+      "value": "github1z.asia"
+    },
+    "github31.asia": {
+      "confidence": 0.5,
+      "date": "2026-12-09 21:01:37",
+      "enriched_at": "2026-12-10T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Cluster of 194 newly registered github*.asia lookalike domains on shared infrastructure (AS139880); bulk registration suspicious, malicious use unconfirmed.",
+      "threat_type": "phishing",
+      "tweet_id": "2130769862204989813",
+      "type": "domain",
+      "value": "github31.asia"
+    },
+    "github3b.asia": {
+      "confidence": 0.5,
+      "date": "2026-12-09 21:01:37",
+      "enriched_at": "2026-12-10T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Cluster of 194 newly registered github*.asia lookalike domains on shared infrastructure (AS139880); bulk registration suspicious, malicious use unconfirmed.",
+      "threat_type": "phishing",
+      "tweet_id": "2130769862204989813",
+      "type": "domain",
+      "value": "github3b.asia"
+    },
+    "github3d.asia": {
+      "confidence": 0.5,
+      "date": "2026-12-09 21:01:37",
+      "enriched_at": "2026-12-10T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Cluster of 194 newly registered github*.asia lookalike domains on shared infrastructure (AS139880); bulk registration suspicious, malicious use unconfirmed.",
+      "threat_type": "phishing",
+      "tweet_id": "2130769862204989813",
+      "type": "domain",
+      "value": "github3d.asia"
+    },
+    "github3f.asia": {
+      "confidence": 0.5,
+      "date": "2026-12-09 21:01:37",
+      "enriched_at": "2026-12-10T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Cluster of 194 newly registered github*.asia lookalike domains on shared infrastructure (AS139880); bulk registration suspicious, malicious use unconfirmed.",
+      "threat_type": "phishing",
+      "tweet_id": "2130769862204989813",
+      "type": "domain",
+      "value": "github3f.asia"
+    },
+    "github3n.asia": {
+      "confidence": 0.5,
+      "date": "2026-12-09 21:01:37",
+      "enriched_at": "2026-12-10T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Cluster of 194 newly registered github*.asia lookalike domains on shared infrastructure (AS139880); bulk registration suspicious, malicious use unconfirmed.",
+      "threat_type": "phishing",
+      "tweet_id": "2130769862204989813",
+      "type": "domain",
+      "value": "github3n.asia"
+    },
+    "github3p.asia": {
+      "confidence": 0.5,
+      "date": "2026-12-09 21:01:37",
+      "enriched_at": "2026-12-10T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Cluster of 194 newly registered github*.asia lookalike domains on shared infrastructure (AS139880); bulk registration suspicious, malicious use unconfirmed.",
+      "threat_type": "phishing",
+      "tweet_id": "2130769862204989813",
+      "type": "domain",
+      "value": "github3p.asia"
+    },
+    "github3r.asia": {
+      "confidence": 0.5,
+      "date": "2026-12-09 21:01:37",
+      "enriched_at": "2026-12-10T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Cluster of 194 newly registered github*.asia lookalike domains on shared infrastructure (AS139880); bulk registration suspicious, malicious use unconfirmed.",
+      "threat_type": "phishing",
+      "tweet_id": "2130769862204989813",
+      "type": "domain",
+      "value": "github3r.asia"
+    },
+    "github3v.asia": {
+      "confidence": 0.5,
+      "date": "2026-12-09 21:01:37",
+      "enriched_at": "2026-12-10T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Cluster of 194 newly registered github*.asia lookalike domains on shared infrastructure (AS139880); bulk registration suspicious, malicious use unconfirmed.",
+      "threat_type": "phishing",
+      "tweet_id": "2130769862204989813",
+      "type": "domain",
+      "value": "github3v.asia"
+    },
+    "github3x.asia": {
+      "confidence": 0.5,
+      "date": "2026-12-09 21:01:37",
+      "enriched_at": "2026-12-10T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Cluster of 194 newly registered github*.asia lookalike domains on shared infrastructure (AS139880); bulk registration suspicious, malicious use unconfirmed.",
+      "threat_type": "phishing",
+      "tweet_id": "2130769862204989813",
+      "type": "domain",
+      "value": "github3x.asia"
+    },
+    "github55.asia": {
+      "confidence": 0.5,
+      "date": "2026-12-09 21:01:37",
+      "enriched_at": "2026-12-10T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Cluster of 194 newly registered github*.asia lookalike domains on shared infrastructure (AS139880); bulk registration suspicious, malicious use unconfirmed.",
+      "threat_type": "phishing",
+      "tweet_id": "2130769862204989813",
+      "type": "domain",
+      "value": "github55.asia"
+    },
+    "github57.asia": {
+      "confidence": 0.5,
+      "date": "2026-12-09 21:01:37",
+      "enriched_at": "2026-12-10T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Cluster of 194 newly registered github*.asia lookalike domains on shared infrastructure (AS139880); bulk registration suspicious, malicious use unconfirmed.",
+      "threat_type": "phishing",
+      "tweet_id": "2130769862204989813",
+      "type": "domain",
+      "value": "github57.asia"
+    },
+    "github59.asia": {
+      "confidence": 0.5,
+      "date": "2026-12-09 21:01:37",
+      "enriched_at": "2026-12-10T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Cluster of 194 newly registered github*.asia lookalike domains on shared infrastructure (AS139880); bulk registration suspicious, malicious use unconfirmed.",
+      "threat_type": "phishing",
+      "tweet_id": "2130769862204989813",
+      "type": "domain",
+      "value": "github59.asia"
+    },
+    "github5d.asia": {
+      "confidence": 0.5,
+      "date": "2026-12-09 21:01:37",
+      "enriched_at": "2026-12-10T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Cluster of 194 newly registered github*.asia lookalike domains on shared infrastructure (AS139880); bulk registration suspicious, malicious use unconfirmed.",
+      "threat_type": "phishing",
+      "tweet_id": "2130769862204989813",
+      "type": "domain",
+      "value": "github5d.asia"
+    },
+    "github5f.asia": {
+      "confidence": 0.5,
+      "date": "2026-12-09 21:01:37",
+      "enriched_at": "2026-12-10T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Cluster of 194 newly registered github*.asia lookalike domains on shared infrastructure (AS139880); bulk registration suspicious, malicious use unconfirmed.",
+      "threat_type": "phishing",
+      "tweet_id": "2130769862204989813",
+      "type": "domain",
+      "value": "github5f.asia"
+    },
+    "github5h.asia": {
+      "confidence": 0.5,
+      "date": "2026-12-09 21:01:37",
+      "enriched_at": "2026-12-10T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Cluster of 194 newly registered github*.asia lookalike domains on shared infrastructure (AS139880); bulk registration suspicious, malicious use unconfirmed.",
+      "threat_type": "phishing",
+      "tweet_id": "2130769862204989813",
+      "type": "domain",
+      "value": "github5h.asia"
+    },
+    "github5j.asia": {
+      "confidence": 0.5,
+      "date": "2026-12-09 21:01:37",
+      "enriched_at": "2026-12-10T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Cluster of 194 newly registered github*.asia lookalike domains on shared infrastructure (AS139880); bulk registration suspicious, malicious use unconfirmed.",
+      "threat_type": "phishing",
+      "tweet_id": "2130769862204989813",
+      "type": "domain",
+      "value": "github5j.asia"
+    },
+    "github5l.asia": {
+      "confidence": 0.5,
+      "date": "2026-12-09 21:01:37",
+      "enriched_at": "2026-12-10T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Cluster of 194 newly registered github*.asia lookalike domains on shared infrastructure (AS139880); bulk registration suspicious, malicious use unconfirmed.",
+      "threat_type": "phishing",
+      "tweet_id": "2130769862204989813",
+      "type": "domain",
+      "value": "github5l.asia"
+    },
+    "github5n.asia": {
+      "confidence": 0.5,
+      "date": "2026-12-09 21:01:37",
+      "enriched_at": "2026-12-10T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Cluster of 194 newly registered github*.asia lookalike domains on shared infrastructure (AS139880); bulk registration suspicious, malicious use unconfirmed.",
+      "threat_type": "phishing",
+      "tweet_id": "2130769862204989813",
+      "type": "domain",
+      "value": "github5n.asia"
+    },
+    "github5r.asia": {
+      "confidence": 0.5,
+      "date": "2026-12-09 21:01:37",
+      "enriched_at": "2026-12-10T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Cluster of 194 newly registered github*.asia lookalike domains on shared infrastructure (AS139880); bulk registration suspicious, malicious use unconfirmed.",
+      "threat_type": "phishing",
+      "tweet_id": "2130769862204989813",
+      "type": "domain",
+      "value": "github5r.asia"
+    },
+    "github5t.asia": {
+      "confidence": 0.5,
+      "date": "2026-12-09 21:01:37",
+      "enriched_at": "2026-12-10T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Cluster of 194 newly registered github*.asia lookalike domains on shared infrastructure (AS139880); bulk registration suspicious, malicious use unconfirmed.",
+      "threat_type": "phishing",
+      "tweet_id": "2130769862204989813",
+      "type": "domain",
+      "value": "github5t.asia"
+    },
+    "github5v.asia": {
+      "confidence": 0.5,
+      "date": "2026-12-09 21:01:37",
+      "enriched_at": "2026-12-10T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Cluster of 194 newly registered github*.asia lookalike domains on shared infrastructure (AS139880); bulk registration suspicious, malicious use unconfirmed.",
+      "threat_type": "phishing",
+      "tweet_id": "2130769862204989813",
+      "type": "domain",
+      "value": "github5v.asia"
+    },
+    "github71.asia": {
+      "confidence": 0.5,
+      "date": "2026-12-09 21:01:37",
+      "enriched_at": "2026-12-10T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Cluster of 194 newly registered github*.asia lookalike domains on shared infrastructure (AS139880); bulk registration suspicious, malicious use unconfirmed.",
+      "threat_type": "phishing",
+      "tweet_id": "2130769862204989813",
+      "type": "domain",
+      "value": "github71.asia"
+    },
+    "github75.asia": {
+      "confidence": 0.5,
+      "date": "2026-12-09 21:01:37",
+      "enriched_at": "2026-12-10T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Cluster of 194 newly registered github*.asia lookalike domains on shared infrastructure (AS139880); bulk registration suspicious, malicious use unconfirmed.",
+      "threat_type": "phishing",
+      "tweet_id": "2130769862204989813",
+      "type": "domain",
+      "value": "github75.asia"
+    },
+    "github77.asia": {
+      "confidence": 0.5,
+      "date": "2026-12-09 21:01:37",
+      "enriched_at": "2026-12-10T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Cluster of 194 newly registered github*.asia lookalike domains on shared infrastructure (AS139880); bulk registration suspicious, malicious use unconfirmed.",
+      "threat_type": "phishing",
+      "tweet_id": "2130769862204989813",
+      "type": "domain",
+      "value": "github77.asia"
+    },
+    "github79.asia": {
+      "confidence": 0.5,
+      "date": "2026-12-09 21:01:37",
+      "enriched_at": "2026-12-10T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Cluster of 194 newly registered github*.asia lookalike domains on shared infrastructure (AS139880); bulk registration suspicious, malicious use unconfirmed.",
+      "threat_type": "phishing",
+      "tweet_id": "2130769862204989813",
+      "type": "domain",
+      "value": "github79.asia"
+    },
+    "github7d.asia": {
+      "confidence": 0.5,
+      "date": "2026-12-09 21:01:37",
+      "enriched_at": "2026-12-10T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Cluster of 194 newly registered github*.asia lookalike domains on shared infrastructure (AS139880); bulk registration suspicious, malicious use unconfirmed.",
+      "threat_type": "phishing",
+      "tweet_id": "2130769862204989813",
+      "type": "domain",
+      "value": "github7d.asia"
+    },
+    "github7h.asia": {
+      "confidence": 0.5,
+      "date": "2026-12-09 21:01:37",
+      "enriched_at": "2026-12-10T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Cluster of 194 newly registered github*.asia lookalike domains on shared infrastructure (AS139880); bulk registration suspicious, malicious use unconfirmed.",
+      "threat_type": "phishing",
+      "tweet_id": "2130769862204989813",
+      "type": "domain",
+      "value": "github7h.asia"
+    },
+    "github7j.asia": {
+      "confidence": 0.5,
+      "date": "2026-12-09 21:01:37",
+      "enriched_at": "2026-12-10T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Cluster of 194 newly registered github*.asia lookalike domains on shared infrastructure (AS139880); bulk registration suspicious, malicious use unconfirmed.",
+      "threat_type": "phishing",
+      "tweet_id": "2130769862204989813",
+      "type": "domain",
+      "value": "github7j.asia"
+    },
+    "github7l.asia": {
+      "confidence": 0.5,
+      "date": "2026-12-09 21:01:37",
+      "enriched_at": "2026-12-10T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Cluster of 194 newly registered github*.asia lookalike domains on shared infrastructure (AS139880); bulk registration suspicious, malicious use unconfirmed.",
+      "threat_type": "phishing",
+      "tweet_id": "2130769862204989813",
+      "type": "domain",
+      "value": "github7l.asia"
+    },
+    "github7r.asia": {
+      "confidence": 0.5,
+      "date": "2026-12-09 21:01:37",
+      "enriched_at": "2026-12-10T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Cluster of 194 newly registered github*.asia lookalike domains on shared infrastructure (AS139880); bulk registration suspicious, malicious use unconfirmed.",
+      "threat_type": "phishing",
+      "tweet_id": "2130769862204989813",
+      "type": "domain",
+      "value": "github7r.asia"
+    },
+    "github7t.asia": {
+      "confidence": 0.5,
+      "date": "2026-12-09 21:01:37",
+      "enriched_at": "2026-12-10T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Cluster of 194 newly registered github*.asia lookalike domains on shared infrastructure (AS139880); bulk registration suspicious, malicious use unconfirmed.",
+      "threat_type": "phishing",
+      "tweet_id": "2130769862204989813",
+      "type": "domain",
+      "value": "github7t.asia"
+    },
+    "github7v.asia": {
+      "confidence": 0.5,
+      "date": "2026-12-09 21:01:37",
+      "enriched_at": "2026-12-10T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Cluster of 194 newly registered github*.asia lookalike domains on shared infrastructure (AS139880); bulk registration suspicious, malicious use unconfirmed.",
+      "threat_type": "phishing",
+      "tweet_id": "2130769862204989813",
+      "type": "domain",
+      "value": "github7v.asia"
+    },
+    "github7x.asia": {
+      "confidence": 0.5,
+      "date": "2026-12-09 21:01:37",
+      "enriched_at": "2026-12-10T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Cluster of 194 newly registered github*.asia lookalike domains on shared infrastructure (AS139880); bulk registration suspicious, malicious use unconfirmed.",
+      "threat_type": "phishing",
+      "tweet_id": "2130769862204989813",
+      "type": "domain",
+      "value": "github7x.asia"
+    },
+    "github7z.asia": {
+      "confidence": 0.5,
+      "date": "2026-12-09 21:01:37",
+      "enriched_at": "2026-12-10T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Cluster of 194 newly registered github*.asia lookalike domains on shared infrastructure (AS139880); bulk registration suspicious, malicious use unconfirmed.",
+      "threat_type": "phishing",
+      "tweet_id": "2130769862204989813",
+      "type": "domain",
+      "value": "github7z.asia"
+    },
+    "github91.asia": {
+      "confidence": 0.5,
+      "date": "2026-12-09 21:01:37",
+      "enriched_at": "2026-12-10T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Cluster of 194 newly registered github*.asia lookalike domains on shared infrastructure (AS139880); bulk registration suspicious, malicious use unconfirmed.",
+      "threat_type": "phishing",
+      "tweet_id": "2130769862204989813",
+      "type": "domain",
+      "value": "github91.asia"
+    },
+    "github93.asia": {
+      "confidence": 0.5,
+      "date": "2026-12-09 21:01:37",
+      "enriched_at": "2026-12-10T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Cluster of 194 newly registered github*.asia lookalike domains on shared infrastructure (AS139880); bulk registration suspicious, malicious use unconfirmed.",
+      "threat_type": "phishing",
+      "tweet_id": "2130769862204989813",
+      "type": "domain",
+      "value": "github93.asia"
+    },
+    "github95.asia": {
+      "confidence": 0.5,
+      "date": "2026-12-09 21:01:37",
+      "enriched_at": "2026-12-10T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Cluster of 194 newly registered github*.asia lookalike domains on shared infrastructure (AS139880); bulk registration suspicious, malicious use unconfirmed.",
+      "threat_type": "phishing",
+      "tweet_id": "2130769862204989813",
+      "type": "domain",
+      "value": "github95.asia"
+    },
+    "github97.asia": {
+      "confidence": 0.5,
+      "date": "2026-12-09 21:01:37",
+      "enriched_at": "2026-12-10T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Cluster of 194 newly registered github*.asia lookalike domains on shared infrastructure (AS139880); bulk registration suspicious, malicious use unconfirmed.",
+      "threat_type": "phishing",
+      "tweet_id": "2130769862204989813",
+      "type": "domain",
+      "value": "github97.asia"
+    },
+    "github9d.asia": {
+      "confidence": 0.5,
+      "date": "2026-12-09 21:01:37",
+      "enriched_at": "2026-12-10T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Cluster of 194 newly registered github*.asia lookalike domains on shared infrastructure (AS139880); bulk registration suspicious, malicious use unconfirmed.",
+      "threat_type": "phishing",
+      "tweet_id": "2130769862204989813",
+      "type": "domain",
+      "value": "github9d.asia"
+    },
+    "github9f.asia": {
+      "confidence": 0.5,
+      "date": "2026-12-09 21:01:37",
+      "enriched_at": "2026-12-10T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Cluster of 194 newly registered github*.asia lookalike domains on shared infrastructure (AS139880); bulk registration suspicious, malicious use unconfirmed.",
+      "threat_type": "phishing",
+      "tweet_id": "2130769862204989813",
+      "type": "domain",
+      "value": "github9f.asia"
+    },
+    "github9h.asia": {
+      "confidence": 0.5,
+      "date": "2026-12-09 21:01:37",
+      "enriched_at": "2026-12-10T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Cluster of 194 newly registered github*.asia lookalike domains on shared infrastructure (AS139880); bulk registration suspicious, malicious use unconfirmed.",
+      "threat_type": "phishing",
+      "tweet_id": "2130769862204989813",
+      "type": "domain",
+      "value": "github9h.asia"
+    },
+    "github9j.asia": {
+      "confidence": 0.5,
+      "date": "2026-12-09 21:01:37",
+      "enriched_at": "2026-12-10T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Cluster of 194 newly registered github*.asia lookalike domains on shared infrastructure (AS139880); bulk registration suspicious, malicious use unconfirmed.",
+      "threat_type": "phishing",
+      "tweet_id": "2130769862204989813",
+      "type": "domain",
+      "value": "github9j.asia"
+    },
+    "github9l.asia": {
+      "confidence": 0.5,
+      "date": "2026-12-09 21:01:37",
+      "enriched_at": "2026-12-10T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Cluster of 194 newly registered github*.asia lookalike domains on shared infrastructure (AS139880); bulk registration suspicious, malicious use unconfirmed.",
+      "threat_type": "phishing",
+      "tweet_id": "2130769862204989813",
+      "type": "domain",
+      "value": "github9l.asia"
+    },
+    "github9n.asia": {
+      "confidence": 0.5,
+      "date": "2026-12-09 21:01:37",
+      "enriched_at": "2026-12-10T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Cluster of 194 newly registered github*.asia lookalike domains on shared infrastructure (AS139880); bulk registration suspicious, malicious use unconfirmed.",
+      "threat_type": "phishing",
+      "tweet_id": "2130769862204989813",
+      "type": "domain",
+      "value": "github9n.asia"
+    },
+    "github9r.asia": {
+      "confidence": 0.5,
+      "date": "2026-12-09 21:01:37",
+      "enriched_at": "2026-12-10T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Cluster of 194 newly registered github*.asia lookalike domains on shared infrastructure (AS139880); bulk registration suspicious, malicious use unconfirmed.",
+      "threat_type": "phishing",
+      "tweet_id": "2130769862204989813",
+      "type": "domain",
+      "value": "github9r.asia"
+    },
+    "github9x.asia": {
+      "confidence": 0.5,
+      "date": "2026-12-09 21:01:37",
+      "enriched_at": "2026-12-10T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Cluster of 194 newly registered github*.asia lookalike domains on shared infrastructure (AS139880); bulk registration suspicious, malicious use unconfirmed.",
+      "threat_type": "phishing",
+      "tweet_id": "2130769862204989813",
+      "type": "domain",
+      "value": "github9x.asia"
+    },
+    "github9z.asia": {
+      "confidence": 0.5,
+      "date": "2026-12-09 21:01:37",
+      "enriched_at": "2026-12-10T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Cluster of 194 newly registered github*.asia lookalike domains on shared infrastructure (AS139880); bulk registration suspicious, malicious use unconfirmed.",
+      "threat_type": "phishing",
+      "tweet_id": "2130769862204989813",
+      "type": "domain",
+      "value": "github9z.asia"
+    },
+    "githubb1.asia": {
+      "confidence": 0.5,
+      "date": "2026-12-09 21:01:37",
+      "enriched_at": "2026-12-10T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Cluster of 194 newly registered github*.asia lookalike domains on shared infrastructure (AS139880); bulk registration suspicious, malicious use unconfirmed.",
+      "threat_type": "phishing",
+      "tweet_id": "2130769862204989813",
+      "type": "domain",
+      "value": "githubb1.asia"
+    },
+    "githubb7.asia": {
+      "confidence": 0.5,
+      "date": "2026-12-09 21:01:37",
+      "enriched_at": "2026-12-10T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Cluster of 194 newly registered github*.asia lookalike domains on shared infrastructure (AS139880); bulk registration suspicious, malicious use unconfirmed.",
+      "threat_type": "phishing",
+      "tweet_id": "2130769862204989813",
+      "type": "domain",
+      "value": "githubb7.asia"
+    },
+    "githubb9.asia": {
+      "confidence": 0.5,
+      "date": "2026-12-09 21:01:37",
+      "enriched_at": "2026-12-10T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Cluster of 194 newly registered github*.asia lookalike domains on shared infrastructure (AS139880); bulk registration suspicious, malicious use unconfirmed.",
+      "threat_type": "phishing",
+      "tweet_id": "2130769862204989813",
+      "type": "domain",
+      "value": "githubb9.asia"
+    },
+    "githubbb.asia": {
+      "confidence": 0.5,
+      "date": "2026-12-09 21:01:37",
+      "enriched_at": "2026-12-10T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Cluster of 194 newly registered github*.asia lookalike domains on shared infrastructure (AS139880); bulk registration suspicious, malicious use unconfirmed.",
+      "threat_type": "phishing",
+      "tweet_id": "2130769862204989813",
+      "type": "domain",
+      "value": "githubbb.asia"
+    },
+    "githubbh.asia": {
+      "confidence": 0.5,
+      "date": "2026-12-09 21:01:37",
+      "enriched_at": "2026-12-10T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Cluster of 194 newly registered github*.asia lookalike domains on shared infrastructure (AS139880); bulk registration suspicious, malicious use unconfirmed.",
+      "threat_type": "phishing",
+      "tweet_id": "2130769862204989813",
+      "type": "domain",
+      "value": "githubbh.asia"
+    },
+    "githubbl.asia": {
+      "confidence": 0.5,
+      "date": "2026-12-09 21:01:37",
+      "enriched_at": "2026-12-10T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Cluster of 194 newly registered github*.asia lookalike domains on shared infrastructure (AS139880); bulk registration suspicious, malicious use unconfirmed.",
+      "threat_type": "phishing",
+      "tweet_id": "2130769862204989813",
+      "type": "domain",
+      "value": "githubbl.asia"
+    },
+    "githubbn.asia": {
+      "confidence": 0.5,
+      "date": "2026-12-09 21:01:37",
+      "enriched_at": "2026-12-10T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Cluster of 194 newly registered github*.asia lookalike domains on shared infrastructure (AS139880); bulk registration suspicious, malicious use unconfirmed.",
+      "threat_type": "phishing",
+      "tweet_id": "2130769862204989813",
+      "type": "domain",
+      "value": "githubbn.asia"
+    },
+    "githubbp.asia": {
+      "confidence": 0.5,
+      "date": "2026-12-09 21:01:37",
+      "enriched_at": "2026-12-10T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Cluster of 194 newly registered github*.asia lookalike domains on shared infrastructure (AS139880); bulk registration suspicious, malicious use unconfirmed.",
+      "threat_type": "phishing",
+      "tweet_id": "2130769862204989813",
+      "type": "domain",
+      "value": "githubbp.asia"
+    },
+    "githubbv.asia": {
+      "confidence": 0.5,
+      "date": "2026-12-09 21:01:37",
+      "enriched_at": "2026-12-10T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Cluster of 194 newly registered github*.asia lookalike domains on shared infrastructure (AS139880); bulk registration suspicious, malicious use unconfirmed.",
+      "threat_type": "phishing",
+      "tweet_id": "2130769862204989813",
+      "type": "domain",
+      "value": "githubbv.asia"
+    },
+    "githubbz.asia": {
+      "confidence": 0.5,
+      "date": "2026-12-09 21:01:37",
+      "enriched_at": "2026-12-10T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Cluster of 194 newly registered github*.asia lookalike domains on shared infrastructure (AS139880); bulk registration suspicious, malicious use unconfirmed.",
+      "threat_type": "phishing",
+      "tweet_id": "2130769862204989813",
+      "type": "domain",
+      "value": "githubbz.asia"
+    },
+    "githubd5.asia": {
+      "confidence": 0.5,
+      "date": "2026-12-09 21:01:37",
+      "enriched_at": "2026-12-10T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Cluster of 194 newly registered github*.asia lookalike domains on shared infrastructure (AS139880); bulk registration suspicious, malicious use unconfirmed.",
+      "threat_type": "phishing",
+      "tweet_id": "2130769862204989813",
+      "type": "domain",
+      "value": "githubd5.asia"
+    },
+    "githubdb.asia": {
+      "confidence": 0.5,
+      "date": "2026-12-09 21:01:37",
+      "enriched_at": "2026-12-10T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Cluster of 194 newly registered github*.asia lookalike domains on shared infrastructure (AS139880); bulk registration suspicious, malicious use unconfirmed.",
+      "threat_type": "phishing",
+      "tweet_id": "2130769862204989813",
+      "type": "domain",
+      "value": "githubdb.asia"
+    },
+    "githubdd.asia": {
+      "confidence": 0.5,
+      "date": "2026-12-09 21:01:37",
+      "enriched_at": "2026-12-10T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Cluster of 194 newly registered github*.asia lookalike domains on shared infrastructure (AS139880); bulk registration suspicious, malicious use unconfirmed.",
+      "threat_type": "phishing",
+      "tweet_id": "2130769862204989813",
+      "type": "domain",
+      "value": "githubdd.asia"
+    },
+    "githubdh.asia": {
+      "confidence": 0.5,
+      "date": "2026-12-09 21:01:37",
+      "enriched_at": "2026-12-10T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Cluster of 194 newly registered github*.asia lookalike domains on shared infrastructure (AS139880); bulk registration suspicious, malicious use unconfirmed.",
+      "threat_type": "phishing",
+      "tweet_id": "2130769862204989813",
+      "type": "domain",
+      "value": "githubdh.asia"
+    },
+    "githubdl.asia": {
+      "confidence": 0.5,
+      "date": "2026-12-09 21:01:37",
+      "enriched_at": "2026-12-10T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Cluster of 194 newly registered github*.asia lookalike domains on shared infrastructure (AS139880); bulk registration suspicious, malicious use unconfirmed.",
+      "threat_type": "phishing",
+      "tweet_id": "2130769862204989813",
+      "type": "domain",
+      "value": "githubdl.asia"
+    },
+    "githubdp.asia": {
+      "confidence": 0.5,
+      "date": "2026-12-09 21:01:37",
+      "enriched_at": "2026-12-10T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Cluster of 194 newly registered github*.asia lookalike domains on shared infrastructure (AS139880); bulk registration suspicious, malicious use unconfirmed.",
+      "threat_type": "phishing",
+      "tweet_id": "2130769862204989813",
+      "type": "domain",
+      "value": "githubdp.asia"
+    },
+    "githubdr.asia": {
+      "confidence": 0.5,
+      "date": "2026-12-09 21:01:37",
+      "enriched_at": "2026-12-10T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Cluster of 194 newly registered github*.asia lookalike domains on shared infrastructure (AS139880); bulk registration suspicious, malicious use unconfirmed.",
+      "threat_type": "phishing",
+      "tweet_id": "2130769862204989813",
+      "type": "domain",
+      "value": "githubdr.asia"
+    },
+    "githubdv.asia": {
+      "confidence": 0.5,
+      "date": "2026-12-09 21:01:37",
+      "enriched_at": "2026-12-10T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Cluster of 194 newly registered github*.asia lookalike domains on shared infrastructure (AS139880); bulk registration suspicious, malicious use unconfirmed.",
+      "threat_type": "phishing",
+      "tweet_id": "2130769862204989813",
+      "type": "domain",
+      "value": "githubdv.asia"
+    },
+    "githubf3.asia": {
+      "confidence": 0.5,
+      "date": "2026-12-09 21:01:37",
+      "enriched_at": "2026-12-10T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Cluster of 194 newly registered github*.asia lookalike domains on shared infrastructure (AS139880); bulk registration suspicious, malicious use unconfirmed.",
+      "threat_type": "phishing",
+      "tweet_id": "2130769862204989813",
+      "type": "domain",
+      "value": "githubf3.asia"
+    },
+    "githubf5.asia": {
+      "confidence": 0.5,
+      "date": "2026-12-09 21:01:37",
+      "enriched_at": "2026-12-10T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Cluster of 194 newly registered github*.asia lookalike domains on shared infrastructure (AS139880); bulk registration suspicious, malicious use unconfirmed.",
+      "threat_type": "phishing",
+      "tweet_id": "2130769862204989813",
+      "type": "domain",
+      "value": "githubf5.asia"
+    },
+    "githubf7.asia": {
+      "confidence": 0.5,
+      "date": "2026-12-09 21:01:37",
+      "enriched_at": "2026-12-10T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Cluster of 194 newly registered github*.asia lookalike domains on shared infrastructure (AS139880); bulk registration suspicious, malicious use unconfirmed.",
+      "threat_type": "phishing",
+      "tweet_id": "2130769862204989813",
+      "type": "domain",
+      "value": "githubf7.asia"
+    },
+    "githubfb.asia": {
+      "confidence": 0.5,
+      "date": "2026-12-09 21:01:37",
+      "enriched_at": "2026-12-10T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Cluster of 194 newly registered github*.asia lookalike domains on shared infrastructure (AS139880); bulk registration suspicious, malicious use unconfirmed.",
+      "threat_type": "phishing",
+      "tweet_id": "2130769862204989813",
+      "type": "domain",
+      "value": "githubfb.asia"
+    },
+    "githubff.asia": {
+      "confidence": 0.5,
+      "date": "2026-12-09 21:01:37",
+      "enriched_at": "2026-12-10T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Cluster of 194 newly registered github*.asia lookalike domains on shared infrastructure (AS139880); bulk registration suspicious, malicious use unconfirmed.",
+      "threat_type": "phishing",
+      "tweet_id": "2130769862204989813",
+      "type": "domain",
+      "value": "githubff.asia"
+    },
+    "githubfh.asia": {
+      "confidence": 0.5,
+      "date": "2026-12-09 21:01:37",
+      "enriched_at": "2026-12-10T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Cluster of 194 newly registered github*.asia lookalike domains on shared infrastructure (AS139880); bulk registration suspicious, malicious use unconfirmed.",
+      "threat_type": "phishing",
+      "tweet_id": "2130769862204989813",
+      "type": "domain",
+      "value": "githubfh.asia"
+    },
+    "githubfj.asia": {
+      "confidence": 0.5,
+      "date": "2026-12-09 21:01:37",
+      "enriched_at": "2026-12-10T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Cluster of 194 newly registered github*.asia lookalike domains on shared infrastructure (AS139880); bulk registration suspicious, malicious use unconfirmed.",
+      "threat_type": "phishing",
+      "tweet_id": "2130769862204989813",
+      "type": "domain",
+      "value": "githubfj.asia"
+    },
+    "githubfl.asia": {
+      "confidence": 0.5,
+      "date": "2026-12-09 21:01:37",
+      "enriched_at": "2026-12-10T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Cluster of 194 newly registered github*.asia lookalike domains on shared infrastructure (AS139880); bulk registration suspicious, malicious use unconfirmed.",
+      "threat_type": "phishing",
+      "tweet_id": "2130769862204989813",
+      "type": "domain",
+      "value": "githubfl.asia"
+    },
+    "githubfl1.asia": {
+      "confidence": 0.5,
+      "date": "2026-12-09 21:01:37",
+      "enriched_at": "2026-12-10T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Cluster of 194 newly registered github*.asia lookalike domains on shared infrastructure (AS139880); bulk registration suspicious, malicious use unconfirmed.",
+      "threat_type": "phishing",
+      "tweet_id": "2130769862204989813",
+      "type": "domain",
+      "value": "githubfl1.asia"
+    },
+    "githubfn.asia": {
+      "confidence": 0.5,
+      "date": "2026-12-09 21:01:37",
+      "enriched_at": "2026-12-10T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Cluster of 194 newly registered github*.asia lookalike domains on shared infrastructure (AS139880); bulk registration suspicious, malicious use unconfirmed.",
+      "threat_type": "phishing",
+      "tweet_id": "2130769862204989813",
+      "type": "domain",
+      "value": "githubfn.asia"
+    },
+    "githubft.asia": {
+      "confidence": 0.5,
+      "date": "2026-12-09 21:01:37",
+      "enriched_at": "2026-12-10T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Cluster of 194 newly registered github*.asia lookalike domains on shared infrastructure (AS139880); bulk registration suspicious, malicious use unconfirmed.",
+      "threat_type": "phishing",
+      "tweet_id": "2130769862204989813",
+      "type": "domain",
+      "value": "githubft.asia"
+    },
+    "githubfx.asia": {
+      "confidence": 0.5,
+      "date": "2026-12-09 21:01:37",
+      "enriched_at": "2026-12-10T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Cluster of 194 newly registered github*.asia lookalike domains on shared infrastructure (AS139880); bulk registration suspicious, malicious use unconfirmed.",
+      "threat_type": "phishing",
+      "tweet_id": "2130769862204989813",
+      "type": "domain",
+      "value": "githubfx.asia"
+    },
+    "githubfz.asia": {
+      "confidence": 0.5,
+      "date": "2026-12-09 21:01:37",
+      "enriched_at": "2026-12-10T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Cluster of 194 newly registered github*.asia lookalike domains on shared infrastructure (AS139880); bulk registration suspicious, malicious use unconfirmed.",
+      "threat_type": "phishing",
+      "tweet_id": "2130769862204989813",
+      "type": "domain",
+      "value": "githubfz.asia"
+    },
+    "githubh1.asia": {
+      "confidence": 0.5,
+      "date": "2026-12-09 21:01:37",
+      "enriched_at": "2026-12-10T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Cluster of 194 newly registered github*.asia lookalike domains on shared infrastructure (AS139880); bulk registration suspicious, malicious use unconfirmed.",
+      "threat_type": "phishing",
+      "tweet_id": "2130769862204989813",
+      "type": "domain",
+      "value": "githubh1.asia"
+    },
+    "githubh5.asia": {
+      "confidence": 0.5,
+      "date": "2026-12-09 21:01:37",
+      "enriched_at": "2026-12-10T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Cluster of 194 newly registered github*.asia lookalike domains on shared infrastructure (AS139880); bulk registration suspicious, malicious use unconfirmed.",
+      "threat_type": "phishing",
+      "tweet_id": "2130769862204989813",
+      "type": "domain",
+      "value": "githubh5.asia"
+    },
+    "githubh9.asia": {
+      "confidence": 0.5,
+      "date": "2026-12-09 21:01:37",
+      "enriched_at": "2026-12-10T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Cluster of 194 newly registered github*.asia lookalike domains on shared infrastructure (AS139880); bulk registration suspicious, malicious use unconfirmed.",
+      "threat_type": "phishing",
+      "tweet_id": "2130769862204989813",
+      "type": "domain",
+      "value": "githubh9.asia"
+    },
+    "githubhf.asia": {
+      "confidence": 0.5,
+      "date": "2026-12-09 21:01:37",
+      "enriched_at": "2026-12-10T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Cluster of 194 newly registered github*.asia lookalike domains on shared infrastructure (AS139880); bulk registration suspicious, malicious use unconfirmed.",
+      "threat_type": "phishing",
+      "tweet_id": "2130769862204989813",
+      "type": "domain",
+      "value": "githubhf.asia"
+    },
+    "githubhh.asia": {
+      "confidence": 0.5,
+      "date": "2026-12-09 21:01:37",
+      "enriched_at": "2026-12-10T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Cluster of 194 newly registered github*.asia lookalike domains on shared infrastructure (AS139880); bulk registration suspicious, malicious use unconfirmed.",
+      "threat_type": "phishing",
+      "tweet_id": "2130769862204989813",
+      "type": "domain",
+      "value": "githubhh.asia"
+    },
+    "githubhj.asia": {
+      "confidence": 0.5,
+      "date": "2026-12-09 21:01:37",
+      "enriched_at": "2026-12-10T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Cluster of 194 newly registered github*.asia lookalike domains on shared infrastructure (AS139880); bulk registration suspicious, malicious use unconfirmed.",
+      "threat_type": "phishing",
+      "tweet_id": "2130769862204989813",
+      "type": "domain",
+      "value": "githubhj.asia"
+    },
+    "githubhp.asia": {
+      "confidence": 0.5,
+      "date": "2026-12-09 21:01:37",
+      "enriched_at": "2026-12-10T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Cluster of 194 newly registered github*.asia lookalike domains on shared infrastructure (AS139880); bulk registration suspicious, malicious use unconfirmed.",
+      "threat_type": "phishing",
+      "tweet_id": "2130769862204989813",
+      "type": "domain",
+      "value": "githubhp.asia"
+    },
+    "githubhz.asia": {
+      "confidence": 0.5,
+      "date": "2026-12-09 21:01:37",
+      "enriched_at": "2026-12-10T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Cluster of 194 newly registered github*.asia lookalike domains on shared infrastructure (AS139880); bulk registration suspicious, malicious use unconfirmed.",
+      "threat_type": "phishing",
+      "tweet_id": "2130769862204989813",
+      "type": "domain",
+      "value": "githubhz.asia"
+    },
+    "githubj7.asia": {
+      "confidence": 0.5,
+      "date": "2026-12-09 21:01:37",
+      "enriched_at": "2026-12-10T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Cluster of 194 newly registered github*.asia lookalike domains on shared infrastructure (AS139880); bulk registration suspicious, malicious use unconfirmed.",
+      "threat_type": "phishing",
+      "tweet_id": "2130769862204989813",
+      "type": "domain",
+      "value": "githubj7.asia"
+    },
+    "githubjd.asia": {
+      "confidence": 0.5,
+      "date": "2026-12-09 21:01:37",
+      "enriched_at": "2026-12-10T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Cluster of 194 newly registered github*.asia lookalike domains on shared infrastructure (AS139880); bulk registration suspicious, malicious use unconfirmed.",
+      "threat_type": "phishing",
+      "tweet_id": "2130769862204989813",
+      "type": "domain",
+      "value": "githubjd.asia"
+    },
+    "githubjh.asia": {
+      "confidence": 0.5,
+      "date": "2026-12-09 21:01:37",
+      "enriched_at": "2026-12-10T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Cluster of 194 newly registered github*.asia lookalike domains on shared infrastructure (AS139880); bulk registration suspicious, malicious use unconfirmed.",
+      "threat_type": "phishing",
+      "tweet_id": "2130769862204989813",
+      "type": "domain",
+      "value": "githubjh.asia"
+    },
+    "githubjl.asia": {
+      "confidence": 0.5,
+      "date": "2026-12-09 21:01:37",
+      "enriched_at": "2026-12-10T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Cluster of 194 newly registered github*.asia lookalike domains on shared infrastructure (AS139880); bulk registration suspicious, malicious use unconfirmed.",
+      "threat_type": "phishing",
+      "tweet_id": "2130769862204989813",
+      "type": "domain",
+      "value": "githubjl.asia"
+    },
+    "githubjx.asia": {
+      "confidence": 0.5,
+      "date": "2026-12-09 21:01:37",
+      "enriched_at": "2026-12-10T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Cluster of 194 newly registered github*.asia lookalike domains on shared infrastructure (AS139880); bulk registration suspicious, malicious use unconfirmed.",
+      "threat_type": "phishing",
+      "tweet_id": "2130769862204989813",
+      "type": "domain",
+      "value": "githubjx.asia"
+    },
+    "githubjz.asia": {
+      "confidence": 0.5,
+      "date": "2026-12-09 21:01:37",
+      "enriched_at": "2026-12-10T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Cluster of 194 newly registered github*.asia lookalike domains on shared infrastructure (AS139880); bulk registration suspicious, malicious use unconfirmed.",
+      "threat_type": "phishing",
+      "tweet_id": "2130769862204989813",
+      "type": "domain",
+      "value": "githubjz.asia"
+    },
+    "githubkk.asia": {
+      "confidence": 0.5,
+      "date": "2026-12-09 21:01:37",
+      "enriched_at": "2026-12-10T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Cluster of 194 newly registered github*.asia lookalike domains on shared infrastructure (AS139880); bulk registration suspicious, malicious use unconfirmed.",
+      "threat_type": "phishing",
+      "tweet_id": "2130769862204989813",
+      "type": "domain",
+      "value": "githubkk.asia"
+    },
+    "githubkw.asia": {
+      "confidence": 0.5,
+      "date": "2026-12-09 21:01:37",
+      "enriched_at": "2026-12-10T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Cluster of 194 newly registered github*.asia lookalike domains on shared infrastructure (AS139880); bulk registration suspicious, malicious use unconfirmed.",
+      "threat_type": "phishing",
+      "tweet_id": "2130769862204989813",
+      "type": "domain",
+      "value": "githubkw.asia"
+    },
+    "githubl3.asia": {
+      "confidence": 0.5,
+      "date": "2026-12-09 21:01:37",
+      "enriched_at": "2026-12-10T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Cluster of 194 newly registered github*.asia lookalike domains on shared infrastructure (AS139880); bulk registration suspicious, malicious use unconfirmed.",
+      "threat_type": "phishing",
+      "tweet_id": "2130769862204989813",
+      "type": "domain",
+      "value": "githubl3.asia"
+    },
+    "githubl7.asia": {
+      "confidence": 0.5,
+      "date": "2026-12-09 21:01:37",
+      "enriched_at": "2026-12-10T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Cluster of 194 newly registered github*.asia lookalike domains on shared infrastructure (AS139880); bulk registration suspicious, malicious use unconfirmed.",
+      "threat_type": "phishing",
+      "tweet_id": "2130769862204989813",
+      "type": "domain",
+      "value": "githubl7.asia"
+    },
+    "githubl9.asia": {
+      "confidence": 0.5,
+      "date": "2026-12-09 21:01:37",
+      "enriched_at": "2026-12-10T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Cluster of 194 newly registered github*.asia lookalike domains on shared infrastructure (AS139880); bulk registration suspicious, malicious use unconfirmed.",
+      "threat_type": "phishing",
+      "tweet_id": "2130769862204989813",
+      "type": "domain",
+      "value": "githubl9.asia"
+    },
     "githublabs.com": {
       "confidence": 0.5,
       "date": "2026-11-30 20:02:58",
@@ -54379,6 +56438,1154 @@
       "tweet_id": "2127493610358681875",
       "type": "domain",
       "value": "githublabs.com"
+    },
+    "githubld.asia": {
+      "confidence": 0.5,
+      "date": "2026-12-09 21:01:37",
+      "enriched_at": "2026-12-10T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Cluster of 194 newly registered github*.asia lookalike domains on shared infrastructure (AS139880); bulk registration suspicious, malicious use unconfirmed.",
+      "threat_type": "phishing",
+      "tweet_id": "2130769862204989813",
+      "type": "domain",
+      "value": "githubld.asia"
+    },
+    "githublh.asia": {
+      "confidence": 0.5,
+      "date": "2026-12-09 21:01:37",
+      "enriched_at": "2026-12-10T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Cluster of 194 newly registered github*.asia lookalike domains on shared infrastructure (AS139880); bulk registration suspicious, malicious use unconfirmed.",
+      "threat_type": "phishing",
+      "tweet_id": "2130769862204989813",
+      "type": "domain",
+      "value": "githublh.asia"
+    },
+    "githubll.asia": {
+      "confidence": 0.5,
+      "date": "2026-12-09 21:01:37",
+      "enriched_at": "2026-12-10T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Cluster of 194 newly registered github*.asia lookalike domains on shared infrastructure (AS139880); bulk registration suspicious, malicious use unconfirmed.",
+      "threat_type": "phishing",
+      "tweet_id": "2130769862204989813",
+      "type": "domain",
+      "value": "githubll.asia"
+    },
+    "githubln.asia": {
+      "confidence": 0.5,
+      "date": "2026-12-09 21:01:37",
+      "enriched_at": "2026-12-10T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Cluster of 194 newly registered github*.asia lookalike domains on shared infrastructure (AS139880); bulk registration suspicious, malicious use unconfirmed.",
+      "threat_type": "phishing",
+      "tweet_id": "2130769862204989813",
+      "type": "domain",
+      "value": "githubln.asia"
+    },
+    "githublp.asia": {
+      "confidence": 0.5,
+      "date": "2026-12-09 21:01:37",
+      "enriched_at": "2026-12-10T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Cluster of 194 newly registered github*.asia lookalike domains on shared infrastructure (AS139880); bulk registration suspicious, malicious use unconfirmed.",
+      "threat_type": "phishing",
+      "tweet_id": "2130769862204989813",
+      "type": "domain",
+      "value": "githublp.asia"
+    },
+    "githublv.asia": {
+      "confidence": 0.5,
+      "date": "2026-12-09 21:01:37",
+      "enriched_at": "2026-12-10T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Cluster of 194 newly registered github*.asia lookalike domains on shared infrastructure (AS139880); bulk registration suspicious, malicious use unconfirmed.",
+      "threat_type": "phishing",
+      "tweet_id": "2130769862204989813",
+      "type": "domain",
+      "value": "githublv.asia"
+    },
+    "githublx.asia": {
+      "confidence": 0.5,
+      "date": "2026-12-09 21:01:37",
+      "enriched_at": "2026-12-10T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Cluster of 194 newly registered github*.asia lookalike domains on shared infrastructure (AS139880); bulk registration suspicious, malicious use unconfirmed.",
+      "threat_type": "phishing",
+      "tweet_id": "2130769862204989813",
+      "type": "domain",
+      "value": "githublx.asia"
+    },
+    "githubn3.asia": {
+      "confidence": 0.5,
+      "date": "2026-12-09 21:01:37",
+      "enriched_at": "2026-12-10T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Cluster of 194 newly registered github*.asia lookalike domains on shared infrastructure (AS139880); bulk registration suspicious, malicious use unconfirmed.",
+      "threat_type": "phishing",
+      "tweet_id": "2130769862204989813",
+      "type": "domain",
+      "value": "githubn3.asia"
+    },
+    "githubn5.asia": {
+      "confidence": 0.5,
+      "date": "2026-12-09 21:01:37",
+      "enriched_at": "2026-12-10T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Cluster of 194 newly registered github*.asia lookalike domains on shared infrastructure (AS139880); bulk registration suspicious, malicious use unconfirmed.",
+      "threat_type": "phishing",
+      "tweet_id": "2130769862204989813",
+      "type": "domain",
+      "value": "githubn5.asia"
+    },
+    "githubn7.asia": {
+      "confidence": 0.5,
+      "date": "2026-12-09 21:01:37",
+      "enriched_at": "2026-12-10T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Cluster of 194 newly registered github*.asia lookalike domains on shared infrastructure (AS139880); bulk registration suspicious, malicious use unconfirmed.",
+      "threat_type": "phishing",
+      "tweet_id": "2130769862204989813",
+      "type": "domain",
+      "value": "githubn7.asia"
+    },
+    "githubn9.asia": {
+      "confidence": 0.5,
+      "date": "2026-12-09 21:01:37",
+      "enriched_at": "2026-12-10T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Cluster of 194 newly registered github*.asia lookalike domains on shared infrastructure (AS139880); bulk registration suspicious, malicious use unconfirmed.",
+      "threat_type": "phishing",
+      "tweet_id": "2130769862204989813",
+      "type": "domain",
+      "value": "githubn9.asia"
+    },
+    "githubnb.asia": {
+      "confidence": 0.5,
+      "date": "2026-12-09 21:01:37",
+      "enriched_at": "2026-12-10T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Cluster of 194 newly registered github*.asia lookalike domains on shared infrastructure (AS139880); bulk registration suspicious, malicious use unconfirmed.",
+      "threat_type": "phishing",
+      "tweet_id": "2130769862204989813",
+      "type": "domain",
+      "value": "githubnb.asia"
+    },
+    "githubnn.asia": {
+      "confidence": 0.5,
+      "date": "2026-12-09 21:01:37",
+      "enriched_at": "2026-12-10T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Cluster of 194 newly registered github*.asia lookalike domains on shared infrastructure (AS139880); bulk registration suspicious, malicious use unconfirmed.",
+      "threat_type": "phishing",
+      "tweet_id": "2130769862204989813",
+      "type": "domain",
+      "value": "githubnn.asia"
+    },
+    "githubnr.asia": {
+      "confidence": 0.5,
+      "date": "2026-12-09 21:01:37",
+      "enriched_at": "2026-12-10T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Cluster of 194 newly registered github*.asia lookalike domains on shared infrastructure (AS139880); bulk registration suspicious, malicious use unconfirmed.",
+      "threat_type": "phishing",
+      "tweet_id": "2130769862204989813",
+      "type": "domain",
+      "value": "githubnr.asia"
+    },
+    "githubnt.asia": {
+      "confidence": 0.5,
+      "date": "2026-12-09 21:01:37",
+      "enriched_at": "2026-12-10T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Cluster of 194 newly registered github*.asia lookalike domains on shared infrastructure (AS139880); bulk registration suspicious, malicious use unconfirmed.",
+      "threat_type": "phishing",
+      "tweet_id": "2130769862204989813",
+      "type": "domain",
+      "value": "githubnt.asia"
+    },
+    "githubnv.asia": {
+      "confidence": 0.5,
+      "date": "2026-12-09 21:01:37",
+      "enriched_at": "2026-12-10T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Cluster of 194 newly registered github*.asia lookalike domains on shared infrastructure (AS139880); bulk registration suspicious, malicious use unconfirmed.",
+      "threat_type": "phishing",
+      "tweet_id": "2130769862204989813",
+      "type": "domain",
+      "value": "githubnv.asia"
+    },
+    "githubnx.asia": {
+      "confidence": 0.5,
+      "date": "2026-12-09 21:01:37",
+      "enriched_at": "2026-12-10T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Cluster of 194 newly registered github*.asia lookalike domains on shared infrastructure (AS139880); bulk registration suspicious, malicious use unconfirmed.",
+      "threat_type": "phishing",
+      "tweet_id": "2130769862204989813",
+      "type": "domain",
+      "value": "githubnx.asia"
+    },
+    "githubp1.asia": {
+      "confidence": 0.5,
+      "date": "2026-12-09 21:01:37",
+      "enriched_at": "2026-12-10T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Cluster of 194 newly registered github*.asia lookalike domains on shared infrastructure (AS139880); bulk registration suspicious, malicious use unconfirmed.",
+      "threat_type": "phishing",
+      "tweet_id": "2130769862204989813",
+      "type": "domain",
+      "value": "githubp1.asia"
+    },
+    "githubp3.asia": {
+      "confidence": 0.5,
+      "date": "2026-12-09 21:01:37",
+      "enriched_at": "2026-12-10T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Cluster of 194 newly registered github*.asia lookalike domains on shared infrastructure (AS139880); bulk registration suspicious, malicious use unconfirmed.",
+      "threat_type": "phishing",
+      "tweet_id": "2130769862204989813",
+      "type": "domain",
+      "value": "githubp3.asia"
+    },
+    "githubp5.asia": {
+      "confidence": 0.5,
+      "date": "2026-12-09 21:01:37",
+      "enriched_at": "2026-12-10T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Cluster of 194 newly registered github*.asia lookalike domains on shared infrastructure (AS139880); bulk registration suspicious, malicious use unconfirmed.",
+      "threat_type": "phishing",
+      "tweet_id": "2130769862204989813",
+      "type": "domain",
+      "value": "githubp5.asia"
+    },
+    "githubp7.asia": {
+      "confidence": 0.5,
+      "date": "2026-12-09 21:01:37",
+      "enriched_at": "2026-12-10T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Cluster of 194 newly registered github*.asia lookalike domains on shared infrastructure (AS139880); bulk registration suspicious, malicious use unconfirmed.",
+      "threat_type": "phishing",
+      "tweet_id": "2130769862204989813",
+      "type": "domain",
+      "value": "githubp7.asia"
+    },
+    "githubpb.asia": {
+      "confidence": 0.5,
+      "date": "2026-12-09 21:01:37",
+      "enriched_at": "2026-12-10T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Cluster of 194 newly registered github*.asia lookalike domains on shared infrastructure (AS139880); bulk registration suspicious, malicious use unconfirmed.",
+      "threat_type": "phishing",
+      "tweet_id": "2130769862204989813",
+      "type": "domain",
+      "value": "githubpb.asia"
+    },
+    "githubpd.asia": {
+      "confidence": 0.5,
+      "date": "2026-12-09 21:01:37",
+      "enriched_at": "2026-12-10T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Cluster of 194 newly registered github*.asia lookalike domains on shared infrastructure (AS139880); bulk registration suspicious, malicious use unconfirmed.",
+      "threat_type": "phishing",
+      "tweet_id": "2130769862204989813",
+      "type": "domain",
+      "value": "githubpd.asia"
+    },
+    "githubpp.asia": {
+      "confidence": 0.5,
+      "date": "2026-12-09 21:01:37",
+      "enriched_at": "2026-12-10T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Cluster of 194 newly registered github*.asia lookalike domains on shared infrastructure (AS139880); bulk registration suspicious, malicious use unconfirmed.",
+      "threat_type": "phishing",
+      "tweet_id": "2130769862204989813",
+      "type": "domain",
+      "value": "githubpp.asia"
+    },
+    "githubpr.asia": {
+      "confidence": 0.5,
+      "date": "2026-12-09 21:01:37",
+      "enriched_at": "2026-12-10T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Cluster of 194 newly registered github*.asia lookalike domains on shared infrastructure (AS139880); bulk registration suspicious, malicious use unconfirmed.",
+      "threat_type": "phishing",
+      "tweet_id": "2130769862204989813",
+      "type": "domain",
+      "value": "githubpr.asia"
+    },
+    "githubpt.asia": {
+      "confidence": 0.5,
+      "date": "2026-12-09 21:01:37",
+      "enriched_at": "2026-12-10T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Cluster of 194 newly registered github*.asia lookalike domains on shared infrastructure (AS139880); bulk registration suspicious, malicious use unconfirmed.",
+      "threat_type": "phishing",
+      "tweet_id": "2130769862204989813",
+      "type": "domain",
+      "value": "githubpt.asia"
+    },
+    "githubpv.asia": {
+      "confidence": 0.5,
+      "date": "2026-12-09 21:01:37",
+      "enriched_at": "2026-12-10T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Cluster of 194 newly registered github*.asia lookalike domains on shared infrastructure (AS139880); bulk registration suspicious, malicious use unconfirmed.",
+      "threat_type": "phishing",
+      "tweet_id": "2130769862204989813",
+      "type": "domain",
+      "value": "githubpv.asia"
+    },
+    "githubpx.asia": {
+      "confidence": 0.5,
+      "date": "2026-12-09 21:01:37",
+      "enriched_at": "2026-12-10T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Cluster of 194 newly registered github*.asia lookalike domains on shared infrastructure (AS139880); bulk registration suspicious, malicious use unconfirmed.",
+      "threat_type": "phishing",
+      "tweet_id": "2130769862204989813",
+      "type": "domain",
+      "value": "githubpx.asia"
+    },
+    "githubpz.asia": {
+      "confidence": 0.5,
+      "date": "2026-12-09 21:01:37",
+      "enriched_at": "2026-12-10T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Cluster of 194 newly registered github*.asia lookalike domains on shared infrastructure (AS139880); bulk registration suspicious, malicious use unconfirmed.",
+      "threat_type": "phishing",
+      "tweet_id": "2130769862204989813",
+      "type": "domain",
+      "value": "githubpz.asia"
+    },
+    "githubqw.asia": {
+      "confidence": 0.5,
+      "date": "2026-12-09 21:01:37",
+      "enriched_at": "2026-12-10T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Cluster of 194 newly registered github*.asia lookalike domains on shared infrastructure (AS139880); bulk registration suspicious, malicious use unconfirmed.",
+      "threat_type": "phishing",
+      "tweet_id": "2130769862204989813",
+      "type": "domain",
+      "value": "githubqw.asia"
+    },
+    "githubr1.asia": {
+      "confidence": 0.5,
+      "date": "2026-12-09 21:01:37",
+      "enriched_at": "2026-12-10T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Cluster of 194 newly registered github*.asia lookalike domains on shared infrastructure (AS139880); bulk registration suspicious, malicious use unconfirmed.",
+      "threat_type": "phishing",
+      "tweet_id": "2130769862204989813",
+      "type": "domain",
+      "value": "githubr1.asia"
+    },
+    "githubr3.asia": {
+      "confidence": 0.5,
+      "date": "2026-12-09 21:01:37",
+      "enriched_at": "2026-12-10T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Cluster of 194 newly registered github*.asia lookalike domains on shared infrastructure (AS139880); bulk registration suspicious, malicious use unconfirmed.",
+      "threat_type": "phishing",
+      "tweet_id": "2130769862204989813",
+      "type": "domain",
+      "value": "githubr3.asia"
+    },
+    "githubr9.asia": {
+      "confidence": 0.5,
+      "date": "2026-12-09 21:01:37",
+      "enriched_at": "2026-12-10T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Cluster of 194 newly registered github*.asia lookalike domains on shared infrastructure (AS139880); bulk registration suspicious, malicious use unconfirmed.",
+      "threat_type": "phishing",
+      "tweet_id": "2130769862204989813",
+      "type": "domain",
+      "value": "githubr9.asia"
+    },
+    "githubrb.asia": {
+      "confidence": 0.5,
+      "date": "2026-12-09 21:01:37",
+      "enriched_at": "2026-12-10T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Cluster of 194 newly registered github*.asia lookalike domains on shared infrastructure (AS139880); bulk registration suspicious, malicious use unconfirmed.",
+      "threat_type": "phishing",
+      "tweet_id": "2130769862204989813",
+      "type": "domain",
+      "value": "githubrb.asia"
+    },
+    "githubrp.asia": {
+      "confidence": 0.5,
+      "date": "2026-12-09 21:01:37",
+      "enriched_at": "2026-12-10T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Cluster of 194 newly registered github*.asia lookalike domains on shared infrastructure (AS139880); bulk registration suspicious, malicious use unconfirmed.",
+      "threat_type": "phishing",
+      "tweet_id": "2130769862204989813",
+      "type": "domain",
+      "value": "githubrp.asia"
+    },
+    "githubrv.asia": {
+      "confidence": 0.5,
+      "date": "2026-12-09 21:01:37",
+      "enriched_at": "2026-12-10T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Cluster of 194 newly registered github*.asia lookalike domains on shared infrastructure (AS139880); bulk registration suspicious, malicious use unconfirmed.",
+      "threat_type": "phishing",
+      "tweet_id": "2130769862204989813",
+      "type": "domain",
+      "value": "githubrv.asia"
+    },
+    "githubrz.asia": {
+      "confidence": 0.5,
+      "date": "2026-12-09 21:01:37",
+      "enriched_at": "2026-12-10T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Cluster of 194 newly registered github*.asia lookalike domains on shared infrastructure (AS139880); bulk registration suspicious, malicious use unconfirmed.",
+      "threat_type": "phishing",
+      "tweet_id": "2130769862204989813",
+      "type": "domain",
+      "value": "githubrz.asia"
+    },
+    "githubs4.asia": {
+      "confidence": 0.5,
+      "date": "2026-12-09 21:01:37",
+      "enriched_at": "2026-12-10T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Cluster of 194 newly registered github*.asia lookalike domains on shared infrastructure (AS139880); bulk registration suspicious, malicious use unconfirmed.",
+      "threat_type": "phishing",
+      "tweet_id": "2130769862204989813",
+      "type": "domain",
+      "value": "githubs4.asia"
+    },
+    "githubs8.asia": {
+      "confidence": 0.5,
+      "date": "2026-12-09 21:01:37",
+      "enriched_at": "2026-12-10T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Cluster of 194 newly registered github*.asia lookalike domains on shared infrastructure (AS139880); bulk registration suspicious, malicious use unconfirmed.",
+      "threat_type": "phishing",
+      "tweet_id": "2130769862204989813",
+      "type": "domain",
+      "value": "githubs8.asia"
+    },
+    "githubt3.asia": {
+      "confidence": 0.5,
+      "date": "2026-12-09 21:01:37",
+      "enriched_at": "2026-12-10T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Cluster of 194 newly registered github*.asia lookalike domains on shared infrastructure (AS139880); bulk registration suspicious, malicious use unconfirmed.",
+      "threat_type": "phishing",
+      "tweet_id": "2130769862204989813",
+      "type": "domain",
+      "value": "githubt3.asia"
+    },
+    "githubt9.asia": {
+      "confidence": 0.5,
+      "date": "2026-12-09 21:01:37",
+      "enriched_at": "2026-12-10T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Cluster of 194 newly registered github*.asia lookalike domains on shared infrastructure (AS139880); bulk registration suspicious, malicious use unconfirmed.",
+      "threat_type": "phishing",
+      "tweet_id": "2130769862204989813",
+      "type": "domain",
+      "value": "githubt9.asia"
+    },
+    "githubtb.asia": {
+      "confidence": 0.5,
+      "date": "2026-12-09 21:01:37",
+      "enriched_at": "2026-12-10T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Cluster of 194 newly registered github*.asia lookalike domains on shared infrastructure (AS139880); bulk registration suspicious, malicious use unconfirmed.",
+      "threat_type": "phishing",
+      "tweet_id": "2130769862204989813",
+      "type": "domain",
+      "value": "githubtb.asia"
+    },
+    "githubtj.asia": {
+      "confidence": 0.5,
+      "date": "2026-12-09 21:01:37",
+      "enriched_at": "2026-12-10T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Cluster of 194 newly registered github*.asia lookalike domains on shared infrastructure (AS139880); bulk registration suspicious, malicious use unconfirmed.",
+      "threat_type": "phishing",
+      "tweet_id": "2130769862204989813",
+      "type": "domain",
+      "value": "githubtj.asia"
+    },
+    "githubtr.asia": {
+      "confidence": 0.5,
+      "date": "2026-12-09 21:01:37",
+      "enriched_at": "2026-12-10T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Cluster of 194 newly registered github*.asia lookalike domains on shared infrastructure (AS139880); bulk registration suspicious, malicious use unconfirmed.",
+      "threat_type": "phishing",
+      "tweet_id": "2130769862204989813",
+      "type": "domain",
+      "value": "githubtr.asia"
+    },
+    "githubtt.asia": {
+      "confidence": 0.5,
+      "date": "2026-12-09 21:01:37",
+      "enriched_at": "2026-12-10T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Cluster of 194 newly registered github*.asia lookalike domains on shared infrastructure (AS139880); bulk registration suspicious, malicious use unconfirmed.",
+      "threat_type": "phishing",
+      "tweet_id": "2130769862204989813",
+      "type": "domain",
+      "value": "githubtt.asia"
+    },
+    "githubtv.asia": {
+      "confidence": 0.5,
+      "date": "2026-12-09 21:01:37",
+      "enriched_at": "2026-12-10T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Cluster of 194 newly registered github*.asia lookalike domains on shared infrastructure (AS139880); bulk registration suspicious, malicious use unconfirmed.",
+      "threat_type": "phishing",
+      "tweet_id": "2130769862204989813",
+      "type": "domain",
+      "value": "githubtv.asia"
+    },
+    "githubtz.asia": {
+      "confidence": 0.5,
+      "date": "2026-12-09 21:01:37",
+      "enriched_at": "2026-12-10T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Cluster of 194 newly registered github*.asia lookalike domains on shared infrastructure (AS139880); bulk registration suspicious, malicious use unconfirmed.",
+      "threat_type": "phishing",
+      "tweet_id": "2130769862204989813",
+      "type": "domain",
+      "value": "githubtz.asia"
+    },
+    "githubui.asia": {
+      "confidence": 0.5,
+      "date": "2026-12-09 21:01:37",
+      "enriched_at": "2026-12-10T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Cluster of 194 newly registered github*.asia lookalike domains on shared infrastructure (AS139880); bulk registration suspicious, malicious use unconfirmed.",
+      "threat_type": "phishing",
+      "tweet_id": "2130769862204989813",
+      "type": "domain",
+      "value": "githubui.asia"
+    },
+    "githubuk.asia": {
+      "confidence": 0.5,
+      "date": "2026-12-09 21:01:37",
+      "enriched_at": "2026-12-10T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Cluster of 194 newly registered github*.asia lookalike domains on shared infrastructure (AS139880); bulk registration suspicious, malicious use unconfirmed.",
+      "threat_type": "phishing",
+      "tweet_id": "2130769862204989813",
+      "type": "domain",
+      "value": "githubuk.asia"
+    },
+    "githubv1.asia": {
+      "confidence": 0.5,
+      "date": "2026-12-09 21:01:37",
+      "enriched_at": "2026-12-10T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Cluster of 194 newly registered github*.asia lookalike domains on shared infrastructure (AS139880); bulk registration suspicious, malicious use unconfirmed.",
+      "threat_type": "phishing",
+      "tweet_id": "2130769862204989813",
+      "type": "domain",
+      "value": "githubv1.asia"
+    },
+    "githubv3.asia": {
+      "confidence": 0.5,
+      "date": "2026-12-09 21:01:37",
+      "enriched_at": "2026-12-10T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Cluster of 194 newly registered github*.asia lookalike domains on shared infrastructure (AS139880); bulk registration suspicious, malicious use unconfirmed.",
+      "threat_type": "phishing",
+      "tweet_id": "2130769862204989813",
+      "type": "domain",
+      "value": "githubv3.asia"
+    },
+    "githubv5.asia": {
+      "confidence": 0.5,
+      "date": "2026-12-09 21:01:37",
+      "enriched_at": "2026-12-10T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Cluster of 194 newly registered github*.asia lookalike domains on shared infrastructure (AS139880); bulk registration suspicious, malicious use unconfirmed.",
+      "threat_type": "phishing",
+      "tweet_id": "2130769862204989813",
+      "type": "domain",
+      "value": "githubv5.asia"
+    },
+    "githubvf.asia": {
+      "confidence": 0.5,
+      "date": "2026-12-09 21:01:37",
+      "enriched_at": "2026-12-10T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Cluster of 194 newly registered github*.asia lookalike domains on shared infrastructure (AS139880); bulk registration suspicious, malicious use unconfirmed.",
+      "threat_type": "phishing",
+      "tweet_id": "2130769862204989813",
+      "type": "domain",
+      "value": "githubvf.asia"
+    },
+    "githubvh.asia": {
+      "confidence": 0.5,
+      "date": "2026-12-09 21:01:37",
+      "enriched_at": "2026-12-10T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Cluster of 194 newly registered github*.asia lookalike domains on shared infrastructure (AS139880); bulk registration suspicious, malicious use unconfirmed.",
+      "threat_type": "phishing",
+      "tweet_id": "2130769862204989813",
+      "type": "domain",
+      "value": "githubvh.asia"
+    },
+    "githubvj.asia": {
+      "confidence": 0.5,
+      "date": "2026-12-09 21:01:37",
+      "enriched_at": "2026-12-10T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Cluster of 194 newly registered github*.asia lookalike domains on shared infrastructure (AS139880); bulk registration suspicious, malicious use unconfirmed.",
+      "threat_type": "phishing",
+      "tweet_id": "2130769862204989813",
+      "type": "domain",
+      "value": "githubvj.asia"
+    },
+    "githubvn.asia": {
+      "confidence": 0.5,
+      "date": "2026-12-09 21:01:37",
+      "enriched_at": "2026-12-10T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Cluster of 194 newly registered github*.asia lookalike domains on shared infrastructure (AS139880); bulk registration suspicious, malicious use unconfirmed.",
+      "threat_type": "phishing",
+      "tweet_id": "2130769862204989813",
+      "type": "domain",
+      "value": "githubvn.asia"
+    },
+    "githubvr.asia": {
+      "confidence": 0.5,
+      "date": "2026-12-09 21:01:37",
+      "enriched_at": "2026-12-10T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Cluster of 194 newly registered github*.asia lookalike domains on shared infrastructure (AS139880); bulk registration suspicious, malicious use unconfirmed.",
+      "threat_type": "phishing",
+      "tweet_id": "2130769862204989813",
+      "type": "domain",
+      "value": "githubvr.asia"
+    },
+    "githubvt.asia": {
+      "confidence": 0.5,
+      "date": "2026-12-09 21:01:37",
+      "enriched_at": "2026-12-10T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Cluster of 194 newly registered github*.asia lookalike domains on shared infrastructure (AS139880); bulk registration suspicious, malicious use unconfirmed.",
+      "threat_type": "phishing",
+      "tweet_id": "2130769862204989813",
+      "type": "domain",
+      "value": "githubvt.asia"
+    },
+    "githubvv.asia": {
+      "confidence": 0.5,
+      "date": "2026-12-09 21:01:37",
+      "enriched_at": "2026-12-10T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Cluster of 194 newly registered github*.asia lookalike domains on shared infrastructure (AS139880); bulk registration suspicious, malicious use unconfirmed.",
+      "threat_type": "phishing",
+      "tweet_id": "2130769862204989813",
+      "type": "domain",
+      "value": "githubvv.asia"
+    },
+    "githubvx.asia": {
+      "confidence": 0.5,
+      "date": "2026-12-09 21:01:37",
+      "enriched_at": "2026-12-10T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Cluster of 194 newly registered github*.asia lookalike domains on shared infrastructure (AS139880); bulk registration suspicious, malicious use unconfirmed.",
+      "threat_type": "phishing",
+      "tweet_id": "2130769862204989813",
+      "type": "domain",
+      "value": "githubvx.asia"
+    },
+    "githubx1.asia": {
+      "confidence": 0.5,
+      "date": "2026-12-09 21:01:37",
+      "enriched_at": "2026-12-10T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Cluster of 194 newly registered github*.asia lookalike domains on shared infrastructure (AS139880); bulk registration suspicious, malicious use unconfirmed.",
+      "threat_type": "phishing",
+      "tweet_id": "2130769862204989813",
+      "type": "domain",
+      "value": "githubx1.asia"
+    },
+    "githubx7.asia": {
+      "confidence": 0.5,
+      "date": "2026-12-09 21:01:37",
+      "enriched_at": "2026-12-10T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Cluster of 194 newly registered github*.asia lookalike domains on shared infrastructure (AS139880); bulk registration suspicious, malicious use unconfirmed.",
+      "threat_type": "phishing",
+      "tweet_id": "2130769862204989813",
+      "type": "domain",
+      "value": "githubx7.asia"
+    },
+    "githubx9.asia": {
+      "confidence": 0.5,
+      "date": "2026-12-09 21:01:37",
+      "enriched_at": "2026-12-10T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Cluster of 194 newly registered github*.asia lookalike domains on shared infrastructure (AS139880); bulk registration suspicious, malicious use unconfirmed.",
+      "threat_type": "phishing",
+      "tweet_id": "2130769862204989813",
+      "type": "domain",
+      "value": "githubx9.asia"
+    },
+    "githubxl.asia": {
+      "confidence": 0.5,
+      "date": "2026-12-09 21:01:37",
+      "enriched_at": "2026-12-10T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Cluster of 194 newly registered github*.asia lookalike domains on shared infrastructure (AS139880); bulk registration suspicious, malicious use unconfirmed.",
+      "threat_type": "phishing",
+      "tweet_id": "2130769862204989813",
+      "type": "domain",
+      "value": "githubxl.asia"
+    },
+    "githubxn.asia": {
+      "confidence": 0.5,
+      "date": "2026-12-09 21:01:37",
+      "enriched_at": "2026-12-10T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Cluster of 194 newly registered github*.asia lookalike domains on shared infrastructure (AS139880); bulk registration suspicious, malicious use unconfirmed.",
+      "threat_type": "phishing",
+      "tweet_id": "2130769862204989813",
+      "type": "domain",
+      "value": "githubxn.asia"
+    },
+    "githubxr.asia": {
+      "confidence": 0.5,
+      "date": "2026-12-09 21:01:37",
+      "enriched_at": "2026-12-10T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Cluster of 194 newly registered github*.asia lookalike domains on shared infrastructure (AS139880); bulk registration suspicious, malicious use unconfirmed.",
+      "threat_type": "phishing",
+      "tweet_id": "2130769862204989813",
+      "type": "domain",
+      "value": "githubxr.asia"
+    },
+    "githubxt.asia": {
+      "confidence": 0.5,
+      "date": "2026-12-09 21:01:37",
+      "enriched_at": "2026-12-10T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Cluster of 194 newly registered github*.asia lookalike domains on shared infrastructure (AS139880); bulk registration suspicious, malicious use unconfirmed.",
+      "threat_type": "phishing",
+      "tweet_id": "2130769862204989813",
+      "type": "domain",
+      "value": "githubxt.asia"
+    },
+    "githubxx.asia": {
+      "confidence": 0.5,
+      "date": "2026-12-09 21:01:37",
+      "enriched_at": "2026-12-10T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Cluster of 194 newly registered github*.asia lookalike domains on shared infrastructure (AS139880); bulk registration suspicious, malicious use unconfirmed.",
+      "threat_type": "phishing",
+      "tweet_id": "2130769862204989813",
+      "type": "domain",
+      "value": "githubxx.asia"
+    },
+    "githubyo.asia": {
+      "confidence": 0.5,
+      "date": "2026-12-09 21:01:37",
+      "enriched_at": "2026-12-10T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Cluster of 194 newly registered github*.asia lookalike domains on shared infrastructure (AS139880); bulk registration suspicious, malicious use unconfirmed.",
+      "threat_type": "phishing",
+      "tweet_id": "2130769862204989813",
+      "type": "domain",
+      "value": "githubyo.asia"
+    },
+    "githubz1.asia": {
+      "confidence": 0.5,
+      "date": "2026-12-09 21:01:37",
+      "enriched_at": "2026-12-10T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Cluster of 194 newly registered github*.asia lookalike domains on shared infrastructure (AS139880); bulk registration suspicious, malicious use unconfirmed.",
+      "threat_type": "phishing",
+      "tweet_id": "2130769862204989813",
+      "type": "domain",
+      "value": "githubz1.asia"
+    },
+    "githubz3.asia": {
+      "confidence": 0.5,
+      "date": "2026-12-09 21:01:37",
+      "enriched_at": "2026-12-10T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Cluster of 194 newly registered github*.asia lookalike domains on shared infrastructure (AS139880); bulk registration suspicious, malicious use unconfirmed.",
+      "threat_type": "phishing",
+      "tweet_id": "2130769862204989813",
+      "type": "domain",
+      "value": "githubz3.asia"
+    },
+    "githubz5.asia": {
+      "confidence": 0.5,
+      "date": "2026-12-09 21:01:37",
+      "enriched_at": "2026-12-10T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Cluster of 194 newly registered github*.asia lookalike domains on shared infrastructure (AS139880); bulk registration suspicious, malicious use unconfirmed.",
+      "threat_type": "phishing",
+      "tweet_id": "2130769862204989813",
+      "type": "domain",
+      "value": "githubz5.asia"
+    },
+    "githubz7.asia": {
+      "confidence": 0.5,
+      "date": "2026-12-09 21:01:37",
+      "enriched_at": "2026-12-10T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Cluster of 194 newly registered github*.asia lookalike domains on shared infrastructure (AS139880); bulk registration suspicious, malicious use unconfirmed.",
+      "threat_type": "phishing",
+      "tweet_id": "2130769862204989813",
+      "type": "domain",
+      "value": "githubz7.asia"
+    },
+    "githubzb.asia": {
+      "confidence": 0.5,
+      "date": "2026-12-09 21:01:37",
+      "enriched_at": "2026-12-10T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Cluster of 194 newly registered github*.asia lookalike domains on shared infrastructure (AS139880); bulk registration suspicious, malicious use unconfirmed.",
+      "threat_type": "phishing",
+      "tweet_id": "2130769862204989813",
+      "type": "domain",
+      "value": "githubzb.asia"
+    },
+    "githubzd.asia": {
+      "confidence": 0.5,
+      "date": "2026-12-09 21:01:37",
+      "enriched_at": "2026-12-10T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Cluster of 194 newly registered github*.asia lookalike domains on shared infrastructure (AS139880); bulk registration suspicious, malicious use unconfirmed.",
+      "threat_type": "phishing",
+      "tweet_id": "2130769862204989813",
+      "type": "domain",
+      "value": "githubzd.asia"
+    },
+    "githubzh.asia": {
+      "confidence": 0.5,
+      "date": "2026-12-09 21:01:37",
+      "enriched_at": "2026-12-10T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Cluster of 194 newly registered github*.asia lookalike domains on shared infrastructure (AS139880); bulk registration suspicious, malicious use unconfirmed.",
+      "threat_type": "phishing",
+      "tweet_id": "2130769862204989813",
+      "type": "domain",
+      "value": "githubzh.asia"
+    },
+    "githubzj.asia": {
+      "confidence": 0.5,
+      "date": "2026-12-09 21:01:37",
+      "enriched_at": "2026-12-10T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Cluster of 194 newly registered github*.asia lookalike domains on shared infrastructure (AS139880); bulk registration suspicious, malicious use unconfirmed.",
+      "threat_type": "phishing",
+      "tweet_id": "2130769862204989813",
+      "type": "domain",
+      "value": "githubzj.asia"
+    },
+    "githubzn.asia": {
+      "confidence": 0.5,
+      "date": "2026-12-09 21:01:37",
+      "enriched_at": "2026-12-10T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Cluster of 194 newly registered github*.asia lookalike domains on shared infrastructure (AS139880); bulk registration suspicious, malicious use unconfirmed.",
+      "threat_type": "phishing",
+      "tweet_id": "2130769862204989813",
+      "type": "domain",
+      "value": "githubzn.asia"
+    },
+    "githubzp.asia": {
+      "confidence": 0.5,
+      "date": "2026-12-09 21:01:37",
+      "enriched_at": "2026-12-10T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Cluster of 194 newly registered github*.asia lookalike domains on shared infrastructure (AS139880); bulk registration suspicious, malicious use unconfirmed.",
+      "threat_type": "phishing",
+      "tweet_id": "2130769862204989813",
+      "type": "domain",
+      "value": "githubzp.asia"
+    },
+    "githubzr.asia": {
+      "confidence": 0.5,
+      "date": "2026-12-09 21:01:37",
+      "enriched_at": "2026-12-10T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Cluster of 194 newly registered github*.asia lookalike domains on shared infrastructure (AS139880); bulk registration suspicious, malicious use unconfirmed.",
+      "threat_type": "phishing",
+      "tweet_id": "2130769862204989813",
+      "type": "domain",
+      "value": "githubzr.asia"
+    },
+    "githubzv.asia": {
+      "confidence": 0.5,
+      "date": "2026-12-09 21:01:37",
+      "enriched_at": "2026-12-10T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Cluster of 194 newly registered github*.asia lookalike domains on shared infrastructure (AS139880); bulk registration suspicious, malicious use unconfirmed.",
+      "threat_type": "phishing",
+      "tweet_id": "2130769862204989813",
+      "type": "domain",
+      "value": "githubzv.asia"
+    },
+    "githubzz.asia": {
+      "confidence": 0.5,
+      "date": "2026-12-09 21:01:37",
+      "enriched_at": "2026-12-10T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Cluster of 194 newly registered github*.asia lookalike domains on shared infrastructure (AS139880); bulk registration suspicious, malicious use unconfirmed.",
+      "threat_type": "phishing",
+      "tweet_id": "2130769862204989813",
+      "type": "domain",
+      "value": "githubzz.asia"
     },
     "gitlab.com/up-indexings/tasks/-/raw/main/config.json": {
       "confidence": 0.85,
@@ -55406,22 +58613,6 @@
       "tweet_id": "2127832335085150468",
       "type": "domain",
       "value": "h8f9rvvixnuiahyh.net"
-    },
-    "handanyonggu-jp.com": {
-      "confidence": 0.8,
-      "date": "2026-11-09 23:36:33",
-      "enriched_at": "2026-11-10T06:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing",
-        "android",
-        "malware"
-      ],
-      "summary": "Android malware masquerading as Amazon, distributed via a Japanese phishing site.",
-      "threat_type": "malware",
-      "tweet_id": "2119937216738894161",
-      "type": "domain",
-      "value": "handanyonggu-jp.com"
     },
     "hanoidoclab.org": {
       "confidence": 0.85,
@@ -59845,6 +63036,20 @@
       "type": "domain",
       "value": "larases.com"
     },
+    "larastan.org": {
+      "confidence": 0.75,
+      "date": "2026-12-09 23:43:01",
+      "enriched_at": "2026-12-10T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware"
+      ],
+      "summary": "larastan.org impersonates the open-source Larastan project and serves malware; users are warned not to download from it.",
+      "threat_type": "malware",
+      "tweet_id": "2130810480360882593",
+      "type": "domain",
+      "value": "larastan.org"
+    },
     "larchhelm4894.vercel.app": {
       "confidence": 0.5,
       "date": "2026-11-18 19:46:31",
@@ -62835,6 +66040,40 @@
       "tweet_id": "2128032175211581485",
       "type": "domain",
       "value": "minio-api.ultra-cl-test.robcospa.com"
+    },
+    "ministryofsound2026.digital": {
+      "confidence": 0.9,
+      "date": "2026-12-09 21:59:40",
+      "enriched_at": "2026-12-10T00:40:04Z",
+      "family": "LawfulRAT",
+      "suggested_tags": [
+        "rat",
+        "infostealer",
+        "malware",
+        "c2"
+      ],
+      "summary": "LawfulRAT, a Rust-based RAT with infostealer, keylogger and clipboard swapper, found also on Windows; C2 at ministryofsound2026.digital, posing as AnyDesk.",
+      "threat_type": "malware",
+      "tweet_id": "2130784472417120596",
+      "type": "domain",
+      "value": "ministryofsound2026.digital"
+    },
+    "ministryofsound2026.digital/rra/v1/tunnel": {
+      "confidence": 0.9,
+      "date": "2026-12-09 21:59:40",
+      "enriched_at": "2026-12-10T00:40:04Z",
+      "family": "LawfulRAT",
+      "suggested_tags": [
+        "rat",
+        "infostealer",
+        "malware",
+        "c2"
+      ],
+      "summary": "LawfulRAT, a Rust-based RAT with infostealer, keylogger and clipboard swapper, found also on Windows; C2 at ministryofsound2026.digital, posing as AnyDesk.",
+      "threat_type": "malware",
+      "tweet_id": "2130784472417120596",
+      "type": "url",
+      "value": "http://ministryofsound2026.digital/rra/v1/tunnel"
     },
     "mirkendell.cfd": {
       "confidence": 0.85,
@@ -66717,6 +69956,18 @@
       "type": "domain",
       "value": "panel.mehmeterdogdu.shop"
     },
+    "paofu.one": {
+      "confidence": 0.4,
+      "date": "2026-12-09 20:00:34",
+      "enriched_at": "2026-12-10T00:40:04Z",
+      "family": null,
+      "suggested_tags": [],
+      "summary": "Additional domains (paofu.one, zzshu.cc, card.zzshu.pro) linked to activity referenced in Anthropic's distillation attacks report.",
+      "threat_type": "other",
+      "tweet_id": "2130754496557199610",
+      "type": "domain",
+      "value": "paofu.one"
+    },
     "papayaglobal.mountmykey.com": {
       "confidence": 0.7,
       "date": "2026-12-03 08:16:46",
@@ -68253,22 +71504,6 @@
       "tweet_id": "2128612916568248604",
       "type": "domain",
       "value": "price-yea-doctors-oxygen.trycloudflare.com"
-    },
-    "primary-link.net": {
-      "confidence": 0.9,
-      "date": "2026-11-09 20:56:17",
-      "enriched_at": "2026-11-10T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "cryptoscam",
-        "scam",
-        "phishing"
-      ],
-      "summary": "Fake BNB Smart Chain wallet verification page abusing WalletConnect/Trust Wallet to trick users into approving a 1,000,000 USDT spending allowance (wallet drainer).",
-      "threat_type": "cryptoscam",
-      "tweet_id": "2119896883133088133",
-      "type": "domain",
-      "value": "primary-link.net"
     },
     "prime-factu-11.com": {
       "confidence": 0.85,
@@ -72088,34 +75323,6 @@
       "type": "domain",
       "value": "savepdfnow.sectornm.net"
     },
-    "savmtapp.b-cdn.net": {
-      "confidence": 0.55,
-      "date": "2026-11-09 20:23:21",
-      "enriched_at": "2026-11-10T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "malware"
-      ],
-      "summary": "Malicious MSI installer masquerading as 'zoom_sdk-3.2.msi', hosted on a b-cdn.net domain and seen in Taiwan, Spain and the Dominican Republic; source URL now 404.",
-      "threat_type": "malware",
-      "tweet_id": "2119888594412212479",
-      "type": "domain",
-      "value": "savmtapp.b-cdn.net"
-    },
-    "savmtapp.b-cdn.net/zoom_sdk-3.2.msi": {
-      "confidence": 0.55,
-      "date": "2026-11-09 20:23:21",
-      "enriched_at": "2026-11-10T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "malware"
-      ],
-      "summary": "Malicious MSI installer masquerading as 'zoom_sdk-3.2.msi', hosted on a b-cdn.net domain and seen in Taiwan, Spain and the Dominican Republic; source URL now 404.",
-      "threat_type": "malware",
-      "tweet_id": "2119888594412212479",
-      "type": "url",
-      "value": "https://savmtapp.b-cdn.net/zoom_sdk-3.2.msi"
-    },
     "saylyapp.org": {
       "confidence": 0.7,
       "date": "2026-12-01 23:20:26",
@@ -73222,6 +76429,36 @@
       "tweet_id": "2127619186381947379",
       "type": "url",
       "value": "https://shvjwgs.com/3eTi6Scr9c.photo"
+    },
+    "shwab-insured.agstoreindia.com": {
+      "confidence": 0.8,
+      "date": "2026-12-09 20:45:50",
+      "enriched_at": "2026-12-10T00:40:04Z",
+      "family": "SocketFlow",
+      "suggested_tags": [
+        "rat",
+        "malware"
+      ],
+      "summary": "SocketFlow RAT payload hosted at shwab-insured.agstoreindia.com, with config referencing rat.cloudbridgeworks.com.",
+      "threat_type": "malware",
+      "tweet_id": "2130765889771610537",
+      "type": "domain",
+      "value": "shwab-insured.agstoreindia.com"
+    },
+    "shwab-insured.agstoreindia.com/76269dd80dd4": {
+      "confidence": 0.8,
+      "date": "2026-12-09 20:45:50",
+      "enriched_at": "2026-12-10T00:40:04Z",
+      "family": "SocketFlow",
+      "suggested_tags": [
+        "rat",
+        "malware"
+      ],
+      "summary": "SocketFlow RAT payload hosted at shwab-insured.agstoreindia.com, with config referencing rat.cloudbridgeworks.com.",
+      "threat_type": "malware",
+      "tweet_id": "2130765889771610537",
+      "type": "url",
+      "value": "https://shwab-insured.agstoreindia.com/76269dd80dd4"
     },
     "sidflow.cfd": {
       "confidence": 0.9,
@@ -74663,6 +77900,22 @@
       "type": "url",
       "value": "https://sufactura-plf.ourhobby.com/Factura30070090626.zip"
     },
+    "sukabasdumihonda.com": {
+      "confidence": 0.7,
+      "date": "2026-12-09 23:48:24",
+      "enriched_at": "2026-12-10T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "android",
+        "malware",
+        "phishing"
+      ],
+      "summary": "Android malware impersonating Yamato Transport (Japan), distributed via a phishing site at sukabasdumihonda.com.",
+      "threat_type": "malware",
+      "tweet_id": "2130811832332140582",
+      "type": "domain",
+      "value": "sukabasdumihonda.com"
+    },
     "sumitomo-pharma.mountmykey.com": {
       "confidence": 0.7,
       "date": "2026-12-03 08:16:46",
@@ -74898,6 +78151,34 @@
       "tweet_id": "2128032175211581485",
       "type": "domain",
       "value": "support-connect.mobassistance.com"
+    },
+    "support-plateformevideoabo.com": {
+      "confidence": 0.85,
+      "date": "2026-12-09 20:01:31",
+      "enriched_at": "2026-12-10T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Phishing page at support-plateformevideoabo.com/login.php, reported by PhishStats and hosted on 104.250.165.233.",
+      "threat_type": "phishing",
+      "tweet_id": "2130754735225602527",
+      "type": "domain",
+      "value": "support-plateformevideoabo.com"
+    },
+    "support-plateformevideoabo.com/login.php": {
+      "confidence": 0.85,
+      "date": "2026-12-09 20:01:31",
+      "enriched_at": "2026-12-10T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Phishing page at support-plateformevideoabo.com/login.php, reported by PhishStats and hosted on 104.250.165.233.",
+      "threat_type": "phishing",
+      "tweet_id": "2130754735225602527",
+      "type": "url",
+      "value": "https://support-plateformevideoabo.com/login.php"
     },
     "support-team.website": {
       "confidence": 0.85,
@@ -77532,6 +80813,36 @@
       "type": "url",
       "value": "https://veqgsccap42m7wyqyqcreg7haq0ugxuf.lambda-url.ap-northeast-1.on.aws/survey-gov"
     },
+    "ver1fication1trustedwallet4.click": {
+      "confidence": 0.92,
+      "date": "2026-12-09 20:01:11",
+      "enriched_at": "2026-12-10T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "cryptoscam",
+        "phishing"
+      ],
+      "summary": "Fake Trust Wallet site harvesting 12-word recovery phrases, exfiltrating them via a /api/v1/fingerprint endpoint.",
+      "threat_type": "cryptoscam",
+      "tweet_id": "2130754653922988276",
+      "type": "domain",
+      "value": "ver1fication1trustedwallet4.click"
+    },
+    "ver1fication1trustedwallet4.click/api/v1/fingerprint": {
+      "confidence": 0.92,
+      "date": "2026-12-09 20:01:11",
+      "enriched_at": "2026-12-10T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "cryptoscam",
+        "phishing"
+      ],
+      "summary": "Fake Trust Wallet site harvesting 12-word recovery phrases, exfiltrating them via a /api/v1/fingerprint endpoint.",
+      "threat_type": "cryptoscam",
+      "tweet_id": "2130754653922988276",
+      "type": "url",
+      "value": "https://ver1fication1trustedwallet4.click/api/v1/fingerprint"
+    },
     "veriearth.xyz": {
       "confidence": 0.6,
       "date": "2026-11-16 19:56:43",
@@ -79090,22 +82401,6 @@
       "type": "domain",
       "value": "woohals.com"
     },
-    "word-majority-cahoots.ngrok-free.dev": {
-      "confidence": 0.9,
-      "date": "2026-11-09 20:56:17",
-      "enriched_at": "2026-11-10T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "cryptoscam",
-        "scam",
-        "phishing"
-      ],
-      "summary": "Fake BNB Smart Chain wallet verification page abusing WalletConnect/Trust Wallet to trick users into approving a 1,000,000 USDT spending allowance (wallet drainer).",
-      "threat_type": "cryptoscam",
-      "tweet_id": "2119896883133088133",
-      "type": "domain",
-      "value": "word-majority-cahoots.ngrok-free.dev"
-    },
     "workday.mountmykey.com": {
       "confidence": 0.7,
       "date": "2026-12-03 08:16:46",
@@ -80594,22 +83889,6 @@
       "type": "domain",
       "value": "xinshuzx.com"
     },
-    "xinyaojiancai-jp.com": {
-      "confidence": 0.8,
-      "date": "2026-11-09 23:18:51",
-      "enriched_at": "2026-11-10T06:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing",
-        "android",
-        "malware"
-      ],
-      "summary": "Android malware masquerading as the Japanese Cabinet Office, distributed via a phishing site.",
-      "threat_type": "malware",
-      "tweet_id": "2119932762010644537",
-      "type": "domain",
-      "value": "xinyaojiancai-jp.com"
-    },
     "xk88888.top": {
       "confidence": 0.7,
       "date": "2026-11-23 20:19:28",
@@ -81496,6 +84775,20 @@
       "type": "domain",
       "value": "zenith.guide"
     },
+    "zentria.com.co": {
+      "confidence": 0.9,
+      "date": "2026-12-09 22:09:41",
+      "enriched_at": "2026-12-10T00:40:04Z",
+      "family": "Qilin",
+      "suggested_tags": [
+        "ransomware"
+      ],
+      "summary": "Qilin ransomware group lists Grupo Zentria, a Colombian healthcare provider in Bogot\u00e1, on its leak site.",
+      "threat_type": "ransomware",
+      "tweet_id": "2130786991755431941",
+      "type": "domain",
+      "value": "zentria.com.co"
+    },
     "zequasa.kozow.com": {
       "confidence": 0.6,
       "date": "2026-12-05 21:05:50",
@@ -82001,6 +85294,18 @@
       "type": "url",
       "value": "https://zz3670qh.s3.us-east-1.amazonaws.com/index.html"
     },
+    "zzshu.cc": {
+      "confidence": 0.4,
+      "date": "2026-12-09 20:00:34",
+      "enriched_at": "2026-12-10T00:40:04Z",
+      "family": null,
+      "suggested_tags": [],
+      "summary": "Additional domains (paofu.one, zzshu.cc, card.zzshu.pro) linked to activity referenced in Anthropic's distillation attacks report.",
+      "threat_type": "other",
+      "tweet_id": "2130754496557199610",
+      "type": "domain",
+      "value": "zzshu.cc"
+    },
     "\u4eba\u4e8b\u7570\u52d5\u306b\u4f34\u3046\u7d66\u4e0e\u8abf\u6574.zip": {
       "confidence": 0.85,
       "date": "2026-11-24 09:13:23",
@@ -82047,6 +85352,6 @@
       "value": "\u8acb\u6c42\u66f8\u660e\u7d30\u66f8.pdf.zip"
     }
   },
-  "generated_at": "2026-12-09T18:40:05Z",
+  "generated_at": "2026-12-10T00:40:04Z",
   "window_days": 30
 }
