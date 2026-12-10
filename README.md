@@ -54,7 +54,7 @@ If you like the project, please consider:
     </thead>
     <tbody>
     <tr>
-        <th colspan=4>2026-12-10 13:15:33 (UTC)</th>
+        <th colspan=4>2026-12-10 13:30:34 (UTC)</th>
     </tr>
     <tr>
             <th>Today</th>
@@ -187,8 +187,8 @@ Full request/response shapes live in the <a href="https://tweetfeed.live/openapi
 
 | Type | Today | Week | Month | Year |
 | :--- | :---: | :---: | :---: | :---: |
-| **:link: URLs** | 64 | 972 | 3828 | 43669 |
-| **:globe_with_meridians: Domains** | 46 | 748 | 2791 | 37034 |
+| **:link: URLs** | 69 | 977 | 3833 | 43674 |
+| **:globe_with_meridians: Domains** | 51 | 753 | 2796 | 37039 |
 | **:triangular_flag_on_post: IPs** | 23 | 224 | 1274 | 8836 |
 | **:1234: SHA256** | 12 | 293 | 1090 | 4186 |
 | **:1234: MD5** | 3 | 55 | 230 | 2101 |
@@ -206,7 +206,7 @@ Full request/response shapes live in the <a href="https://tweetfeed.live/openapi
 | :--- | :---: | :---: | :---: | :---: |
 | **#phishing** | 50 | 341 | 2353 | 30730 |
 | **#Kimsuky** | 0 | 44 | 135 | 13448 |
-| **#DPRK** | 0 | 0 | 0 | 11687 |
+| **#DPRK** | 8 | 8 | 8 | 11695 |
 | **#malware** | 12 | 424 | 1531 | 5676 |
 | **#C2** | 3 | 35 | 169 | 2128 |
 | **#scam** | 0 | 6 | 76 | 2033 |
@@ -230,15 +230,15 @@ These are the busiest 10 of <!-- TAG_COUNT_START -->95<!-- TAG_COUNT_END --> tag
 | Number | User | IOCs |
 | :--- | :---: | :---: |
 | **#1** | [harugasumi](https://x.com/harugasumi) | 40 |
-| **#2** | [skocherhan](https://x.com/skocherhan) | 23 |
+| **#2** | [skocherhan](https://x.com/skocherhan) | 25 |
 | **#3** | [Kb4Threatlabs](https://x.com/Kb4Threatlabs) | 17 |
 | **#4** | [Metemcyber](https://x.com/Metemcyber) | 12 |
 | **#5** | [masaomi346](https://x.com/masaomi346) | 9 |
-| **#6** | [PhishStats](https://x.com/PhishStats) | 7 |
-| **#7** | [suyog41](https://x.com/suyog41) | 7 |
-| **#8** | [phishunt_io](https://x.com/phishunt_io) | 6 |
-| **#9** | [Ransom_DB](https://x.com/Ransom_DB) | 6 |
-| **#10** | [Xlab_qax](https://x.com/Xlab_qax) | 4 |
+| **#6** | [500mk500](https://x.com/500mk500) | 9 |
+| **#7** | [PhishStats](https://x.com/PhishStats) | 7 |
+| **#8** | [suyog41](https://x.com/suyog41) | 7 |
+| **#9** | [phishunt_io](https://x.com/phishunt_io) | 6 |
+| **#10** | [Ransom_DB](https://x.com/Ransom_DB) | 6 |
 <!-- TOP_REPORTERS_END -->
 
 </div>
