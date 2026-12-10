@@ -54,7 +54,7 @@ If you like the project, please consider:
     </thead>
     <tbody>
     <tr>
-        <th colspan=4>2026-12-10 18:00:34 (UTC)</th>
+        <th colspan=4>2026-12-10 18:15:31 (UTC)</th>
     </tr>
     <tr>
             <th>Today</th>
@@ -187,9 +187,9 @@ Full request/response shapes live in the <a href="https://tweetfeed.live/openapi
 
 | Type | Today | Week | Month | Year |
 | :--- | :---: | :---: | :---: | :---: |
-| **:link: URLs** | 88 | 996 | 3852 | 43693 |
-| **:globe_with_meridians: Domains** | 64 | 766 | 2809 | 37052 |
-| **:triangular_flag_on_post: IPs** | 29 | 230 | 1280 | 8842 |
+| **:link: URLs** | 90 | 998 | 3854 | 43695 |
+| **:globe_with_meridians: Domains** | 66 | 768 | 2811 | 37054 |
+| **:triangular_flag_on_post: IPs** | 31 | 232 | 1282 | 8844 |
 | **:1234: SHA256** | 14 | 295 | 1092 | 4188 |
 | **:1234: MD5** | 3 | 55 | 230 | 2101 |
 
@@ -204,7 +204,7 @@ Full request/response shapes live in the <a href="https://tweetfeed.live/openapi
 <!-- TAG_TABLE_START -->
 | Tag | Today | Week | Month | Year |
 | :--- | :---: | :---: | :---: | :---: |
-| **#phishing** | 53 | 344 | 2356 | 30733 |
+| **#phishing** | 59 | 350 | 2362 | 30739 |
 | **#Kimsuky** | 0 | 44 | 135 | 13448 |
 | **#DPRK** | 8 | 8 | 8 | 11695 |
 | **#malware** | 12 | 424 | 1531 | 5676 |
@@ -232,13 +232,13 @@ These are the busiest 10 of <!-- TAG_COUNT_START -->95<!-- TAG_COUNT_END --> tag
 | **#1** | [harugasumi](https://x.com/harugasumi) | 40 |
 | **#2** | [skocherhan](https://x.com/skocherhan) | 28 |
 | **#3** | [Kb4Threatlabs](https://x.com/Kb4Threatlabs) | 17 |
-| **#4** | [Metemcyber](https://x.com/Metemcyber) | 12 |
-| **#5** | [smica83](https://x.com/smica83) | 11 |
-| **#6** | [PhishStats](https://x.com/PhishStats) | 10 |
+| **#4** | [PhishStats](https://x.com/PhishStats) | 13 |
+| **#5** | [Metemcyber](https://x.com/Metemcyber) | 12 |
+| **#6** | [smica83](https://x.com/smica83) | 11 |
 | **#7** | [masaomi346](https://x.com/masaomi346) | 9 |
-| **#8** | [500mk500](https://x.com/500mk500) | 9 |
-| **#9** | [0xb1lal](https://x.com/0xb1lal) | 9 |
-| **#10** | [suyog41](https://x.com/suyog41) | 7 |
+| **#8** | [phishunt_io](https://x.com/phishunt_io) | 9 |
+| **#9** | [500mk500](https://x.com/500mk500) | 9 |
+| **#10** | [0xb1lal](https://x.com/0xb1lal) | 9 |
 <!-- TOP_REPORTERS_END -->
 
 </div>
