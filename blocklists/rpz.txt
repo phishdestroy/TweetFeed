@@ -1,7 +1,7 @@
 ; TweetFeed blocklist - Response Policy Zone (BIND/Unbound/PowerDNS Recursor)
 ; Window: 30 days
-; Entries: 2500
-; Updated: 2026-12-10T10:45:28Z
+; Entries: 2501
+; Updated: 2026-12-10T12:30:33Z
 ; Regenerated every 15 min - poll at most every 15 min
 ; Send If-None-Match (ETag) or If-Modified-Since to receive 304 Not Modified
 ; License: CC0
@@ -10,7 +10,7 @@
 ; Community-reported IOCs. Use at your own risk.
 
 $TTL 300
-@ IN SOA localhost. root.localhost. (1796899528 43200 3600 259200 300)
+@ IN SOA localhost. root.localhost. (1796905833 43200 3600 259200 300)
 @ IN NS localhost.
 
 ; == entries ==
@@ -5012,5 +5012,7 @@ zyiac.cc CNAME .
 *.zyiac.cc CNAME .
 zz3670qh.s3.us-east-1.amazonaws.com CNAME .
 *.zz3670qh.s3.us-east-1.amazonaws.com CNAME .
+zzdswm.com CNAME .
+*.zzdswm.com CNAME .
 zzshu.cc CNAME .
 *.zzshu.cc CNAME .
