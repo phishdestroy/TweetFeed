@@ -54,7 +54,7 @@ If you like the project, please consider:
     </thead>
     <tbody>
     <tr>
-        <th colspan=4>2026-12-10 13:45:30 (UTC)</th>
+        <th colspan=4>2026-12-10 14:00:31 (UTC)</th>
     </tr>
     <tr>
             <th>Today</th>
@@ -189,7 +189,7 @@ Full request/response shapes live in the <a href="https://tweetfeed.live/openapi
 | :--- | :---: | :---: | :---: | :---: |
 | **:link: URLs** | 72 | 980 | 3836 | 43677 |
 | **:globe_with_meridians: Domains** | 54 | 756 | 2799 | 37042 |
-| **:triangular_flag_on_post: IPs** | 23 | 224 | 1274 | 8836 |
+| **:triangular_flag_on_post: IPs** | 24 | 225 | 1275 | 8837 |
 | **:1234: SHA256** | 12 | 293 | 1090 | 4186 |
 | **:1234: MD5** | 3 | 55 | 230 | 2101 |
 
@@ -237,8 +237,8 @@ These are the busiest 10 of <!-- TAG_COUNT_START -->95<!-- TAG_COUNT_END --> tag
 | **#6** | [500mk500](https://x.com/500mk500) | 9 |
 | **#7** | [PhishStats](https://x.com/PhishStats) | 7 |
 | **#8** | [suyog41](https://x.com/suyog41) | 7 |
-| **#9** | [phishunt_io](https://x.com/phishunt_io) | 6 |
-| **#10** | [Ransom_DB](https://x.com/Ransom_DB) | 6 |
+| **#9** | [James_inthe_box](https://x.com/James_inthe_box) | 7 |
+| **#10** | [phishunt_io](https://x.com/phishunt_io) | 6 |
 <!-- TOP_REPORTERS_END -->
 
 </div>
