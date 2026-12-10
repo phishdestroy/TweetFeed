@@ -54,7 +54,7 @@ If you like the project, please consider:
     </thead>
     <tbody>
     <tr>
-        <th colspan=4>2026-12-10 20:00:34 (UTC)</th>
+        <th colspan=4>2026-12-10 20:15:32 (UTC)</th>
     </tr>
     <tr>
             <th>Today</th>
@@ -187,7 +187,7 @@ Full request/response shapes live in the <a href="https://tweetfeed.live/openapi
 
 | Type | Today | Week | Month | Year |
 | :--- | :---: | :---: | :---: | :---: |
-| **:link: URLs** | 99 | 1007 | 3863 | 43704 |
+| **:link: URLs** | 100 | 1008 | 3864 | 43705 |
 | **:globe_with_meridians: Domains** | 72 | 774 | 2817 | 37060 |
 | **:triangular_flag_on_post: IPs** | 36 | 237 | 1287 | 8849 |
 | **:1234: SHA256** | 20 | 301 | 1098 | 4194 |
@@ -204,7 +204,7 @@ Full request/response shapes live in the <a href="https://tweetfeed.live/openapi
 <!-- TAG_TABLE_START -->
 | Tag | Today | Week | Month | Year |
 | :--- | :---: | :---: | :---: | :---: |
-| **#phishing** | 59 | 350 | 2362 | 30739 |
+| **#phishing** | 60 | 351 | 2363 | 30740 |
 | **#Kimsuky** | 0 | 44 | 135 | 13448 |
 | **#DPRK** | 8 | 8 | 8 | 11695 |
 | **#malware** | 12 | 424 | 1531 | 5676 |
@@ -233,7 +233,7 @@ These are the busiest 10 of <!-- TAG_COUNT_START -->95<!-- TAG_COUNT_END --> tag
 | **#2** | [skocherhan](https://x.com/skocherhan) | 35 |
 | **#3** | [smica83](https://x.com/smica83) | 26 |
 | **#4** | [Kb4Threatlabs](https://x.com/Kb4Threatlabs) | 17 |
-| **#5** | [PhishStats](https://x.com/PhishStats) | 13 |
+| **#5** | [PhishStats](https://x.com/PhishStats) | 14 |
 | **#6** | [Metemcyber](https://x.com/Metemcyber) | 12 |
 | **#7** | [masaomi346](https://x.com/masaomi346) | 9 |
 | **#8** | [phishunt_io](https://x.com/phishunt_io) | 9 |
