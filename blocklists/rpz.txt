@@ -1,7 +1,7 @@
 ; TweetFeed blocklist - Response Policy Zone (BIND/Unbound/PowerDNS Recursor)
 ; Window: 30 days
-; Entries: 2501
-; Updated: 2026-12-10T12:30:33Z
+; Entries: 2503
+; Updated: 2026-12-10T13:15:33Z
 ; Regenerated every 15 min - poll at most every 15 min
 ; Send If-None-Match (ETag) or If-Modified-Since to receive 304 Not Modified
 ; License: CC0
@@ -10,7 +10,7 @@
 ; Community-reported IOCs. Use at your own risk.
 
 $TTL 300
-@ IN SOA localhost. root.localhost. (1796905833 43200 3600 259200 300)
+@ IN SOA localhost. root.localhost. (1796908533 43200 3600 259200 300)
 @ IN NS localhost.
 
 ; == entries ==
@@ -990,6 +990,8 @@ claudebypass.chat CNAME .
 *.claudebypass.chat CNAME .
 claudeguard.online CNAME .
 *.claudeguard.online CNAME .
+claudehr.anthropic-globals.com CNAME .
+*.claudehr.anthropic-globals.com CNAME .
 claudelock.live CNAME .
 *.claudelock.live CNAME .
 claudeprotect.com CNAME .
@@ -3584,6 +3586,8 @@ police.gr.com CNAME .
 *.police.gr.com CNAME .
 polyhub.pro CNAME .
 *.polyhub.pro CNAME .
+pond.knsiyl.asia CNAME .
+*.pond.knsiyl.asia CNAME .
 pools-wars-standard-fiction.trycloudflare.com CNAME .
 *.pools-wars-standard-fiction.trycloudflare.com CNAME .
 porsche-recruits.com CNAME .

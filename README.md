@@ -54,7 +54,7 @@ If you like the project, please consider:
     </thead>
     <tbody>
     <tr>
-        <th colspan=4>2026-12-10 13:00:35 (UTC)</th>
+        <th colspan=4>2026-12-10 13:15:33 (UTC)</th>
     </tr>
     <tr>
             <th>Today</th>
@@ -187,10 +187,10 @@ Full request/response shapes live in the <a href="https://tweetfeed.live/openapi
 
 | Type | Today | Week | Month | Year |
 | :--- | :---: | :---: | :---: | :---: |
-| **:link: URLs** | 61 | 969 | 3825 | 43666 |
-| **:globe_with_meridians: Domains** | 44 | 746 | 2789 | 37032 |
-| **:triangular_flag_on_post: IPs** | 21 | 222 | 1272 | 8834 |
-| **:1234: SHA256** | 11 | 292 | 1089 | 4185 |
+| **:link: URLs** | 64 | 972 | 3828 | 43669 |
+| **:globe_with_meridians: Domains** | 46 | 748 | 2791 | 37034 |
+| **:triangular_flag_on_post: IPs** | 23 | 224 | 1274 | 8836 |
+| **:1234: SHA256** | 12 | 293 | 1090 | 4186 |
 | **:1234: MD5** | 3 | 55 | 230 | 2101 |
 
 </div>
@@ -204,7 +204,7 @@ Full request/response shapes live in the <a href="https://tweetfeed.live/openapi
 <!-- TAG_TABLE_START -->
 | Tag | Today | Week | Month | Year |
 | :--- | :---: | :---: | :---: | :---: |
-| **#phishing** | 45 | 336 | 2348 | 30725 |
+| **#phishing** | 50 | 341 | 2353 | 30730 |
 | **#Kimsuky** | 0 | 44 | 135 | 13448 |
 | **#DPRK** | 0 | 0 | 0 | 11687 |
 | **#malware** | 12 | 424 | 1531 | 5676 |
@@ -233,12 +233,12 @@ These are the busiest 10 of <!-- TAG_COUNT_START -->95<!-- TAG_COUNT_END --> tag
 | **#2** | [skocherhan](https://x.com/skocherhan) | 23 |
 | **#3** | [Kb4Threatlabs](https://x.com/Kb4Threatlabs) | 17 |
 | **#4** | [Metemcyber](https://x.com/Metemcyber) | 12 |
-| **#5** | [PhishStats](https://x.com/PhishStats) | 7 |
-| **#6** | [masaomi346](https://x.com/masaomi346) | 7 |
+| **#5** | [masaomi346](https://x.com/masaomi346) | 9 |
+| **#6** | [PhishStats](https://x.com/PhishStats) | 7 |
 | **#7** | [suyog41](https://x.com/suyog41) | 7 |
-| **#8** | [Ransom_DB](https://x.com/Ransom_DB) | 6 |
-| **#9** | [Xlab_qax](https://x.com/Xlab_qax) | 4 |
-| **#10** | [Scott_Helme](https://x.com/Scott_Helme) | 4 |
+| **#8** | [phishunt_io](https://x.com/phishunt_io) | 6 |
+| **#9** | [Ransom_DB](https://x.com/Ransom_DB) | 6 |
+| **#10** | [Xlab_qax](https://x.com/Xlab_qax) | 4 |
 <!-- TOP_REPORTERS_END -->
 
 </div>
