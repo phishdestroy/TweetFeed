@@ -54,7 +54,7 @@ If you like the project, please consider:
     </thead>
     <tbody>
     <tr>
-        <th colspan=4>2026-12-10 14:00:31 (UTC)</th>
+        <th colspan=4>2026-12-10 14:15:32 (UTC)</th>
     </tr>
     <tr>
             <th>Today</th>
@@ -187,8 +187,8 @@ Full request/response shapes live in the <a href="https://tweetfeed.live/openapi
 
 | Type | Today | Week | Month | Year |
 | :--- | :---: | :---: | :---: | :---: |
-| **:link: URLs** | 72 | 980 | 3836 | 43677 |
-| **:globe_with_meridians: Domains** | 54 | 756 | 2799 | 37042 |
+| **:link: URLs** | 73 | 981 | 3837 | 43678 |
+| **:globe_with_meridians: Domains** | 55 | 757 | 2800 | 37043 |
 | **:triangular_flag_on_post: IPs** | 24 | 225 | 1275 | 8837 |
 | **:1234: SHA256** | 12 | 293 | 1090 | 4186 |
 | **:1234: MD5** | 3 | 55 | 230 | 2101 |
