@@ -1,7 +1,7 @@
 ; TweetFeed blocklist - Response Policy Zone (BIND/Unbound/PowerDNS Recursor)
 ; Window: 30 days
-; Entries: 2511
-; Updated: 2026-12-10T14:15:32Z
+; Entries: 2513
+; Updated: 2026-12-10T15:15:29Z
 ; Regenerated every 15 min - poll at most every 15 min
 ; Send If-None-Match (ETag) or If-Modified-Since to receive 304 Not Modified
 ; License: CC0
@@ -10,7 +10,7 @@
 ; Community-reported IOCs. Use at your own risk.
 
 $TTL 300
-@ IN SOA localhost. root.localhost. (1796912132 43200 3600 259200 300)
+@ IN SOA localhost. root.localhost. (1796915729 43200 3600 259200 300)
 @ IN NS localhost.
 
 ; == entries ==
@@ -218,6 +218,8 @@ $TTL 300
 *.7vqintzesluik6z7wmn74gzhwdq4pihom5yfxpbm3sle72qjz424q2yd.onion CNAME .
 84ok.cn CNAME .
 *.84ok.cn CNAME .
+888317.xyz CNAME .
+*.888317.xyz CNAME .
 8echa.cam CNAME .
 *.8echa.cam CNAME .
 8echa.shop CNAME .
@@ -1612,6 +1614,8 @@ file-docu-sedgwick-4a36554.sedgwick-storage-file-cloud-efp0345.workers.dev CNAME
 *.file-docu-sedgwick-4a36554.sedgwick-storage-file-cloud-efp0345.workers.dev CNAME .
 file-zilla.com CNAME .
 *.file-zilla.com CNAME .
+filedump.dk CNAME .
+*.filedump.dk CNAME .
 filter-check.sonic-c2-front.workers.dev CNAME .
 *.filter-check.sonic-c2-front.workers.dev CNAME .
 find-cloudb-us.help CNAME .
