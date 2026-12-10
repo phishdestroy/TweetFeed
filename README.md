@@ -54,7 +54,7 @@ If you like the project, please consider:
     </thead>
     <tbody>
     <tr>
-        <th colspan=4>2026-12-10 09:30:34 (UTC)</th>
+        <th colspan=4>2026-12-10 09:45:29 (UTC)</th>
     </tr>
     <tr>
             <th>Today</th>
@@ -187,8 +187,8 @@ Full request/response shapes live in the <a href="https://tweetfeed.live/openapi
 
 | Type | Today | Week | Month | Year |
 | :--- | :---: | :---: | :---: | :---: |
-| **:link: URLs** | 53 | 961 | 3817 | 43658 |
-| **:globe_with_meridians: Domains** | 38 | 740 | 2783 | 37026 |
+| **:link: URLs** | 55 | 963 | 3819 | 43660 |
+| **:globe_with_meridians: Domains** | 40 | 742 | 2785 | 37028 |
 | **:triangular_flag_on_post: IPs** | 21 | 222 | 1272 | 8834 |
 | **:1234: SHA256** | 8 | 289 | 1086 | 4182 |
 | **:1234: MD5** | 3 | 55 | 230 | 2101 |
@@ -238,7 +238,7 @@ These are the busiest 10 of <!-- TAG_COUNT_START -->95<!-- TAG_COUNT_END --> tag
 | **#7** | [PhishStats](https://x.com/PhishStats) | 6 |
 | **#8** | [Xlab_qax](https://x.com/Xlab_qax) | 4 |
 | **#9** | [Scott_Helme](https://x.com/Scott_Helme) | 4 |
-| **#10** | [Fact_Finder03](https://x.com/Fact_Finder03) | 3 |
+| **#10** | [Ransom_DB](https://x.com/Ransom_DB) | 4 |
 <!-- TOP_REPORTERS_END -->
 
 </div>
