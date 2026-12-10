@@ -54,7 +54,7 @@ If you like the project, please consider:
     </thead>
     <tbody>
     <tr>
-        <th colspan=4>2026-12-10 03:30:36 (UTC)</th>
+        <th colspan=4>2026-12-10 03:45:30 (UTC)</th>
     </tr>
     <tr>
             <th>Today</th>
@@ -187,8 +187,8 @@ Full request/response shapes live in the <a href="https://tweetfeed.live/openapi
 
 | Type | Today | Week | Month | Year |
 | :--- | :---: | :---: | :---: | :---: |
-| **:link: URLs** | 6 | 914 | 3770 | 43611 |
-| **:globe_with_meridians: Domains** | 5 | 707 | 2750 | 36993 |
+| **:link: URLs** | 7 | 915 | 3771 | 43612 |
+| **:globe_with_meridians: Domains** | 6 | 708 | 2751 | 36994 |
 | **:triangular_flag_on_post: IPs** | 1 | 202 | 1252 | 8814 |
 | **:1234: SHA256** | 2 | 283 | 1080 | 4176 |
 | **:1234: MD5** | 0 | 52 | 227 | 2098 |
@@ -233,7 +233,7 @@ These are the busiest 10 of <!-- TAG_COUNT_START -->95<!-- TAG_COUNT_END --> tag
 | **#2** | [PhishStats](https://x.com/PhishStats) | 3 |
 | **#3** | [masaomi346](https://x.com/masaomi346) | 3 |
 | **#4** | [skocherhan](https://x.com/skocherhan) | 2 |
-| **#5** | [-](https://x.com/-) | 0 |
+| **#5** | [Cryptolaemus1](https://x.com/Cryptolaemus1) | 2 |
 | **#6** | [-](https://x.com/-) | 0 |
 | **#7** | [-](https://x.com/-) | 0 |
 | **#8** | [-](https://x.com/-) | 0 |
