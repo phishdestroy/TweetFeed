@@ -1,7 +1,7 @@
 ; TweetFeed blocklist - Response Policy Zone (BIND/Unbound/PowerDNS Recursor)
 ; Window: 30 days
-; Entries: 2803
-; Updated: 2026-12-11T13:45:59Z
+; Entries: 2804
+; Updated: 2026-12-11T14:00:35Z
 ; Regenerated every 15 min - poll at most every 15 min
 ; Send If-None-Match (ETag) or If-Modified-Since to receive 304 Not Modified
 ; License: CC0
@@ -10,7 +10,7 @@
 ; Community-reported IOCs. Use at your own risk.
 
 $TTL 300
-@ IN SOA localhost. root.localhost. (1796996759 43200 3600 259200 300)
+@ IN SOA localhost. root.localhost. (1796997635 43200 3600 259200 300)
 @ IN NS localhost.
 
 ; == entries ==
@@ -1552,6 +1552,8 @@ dsyc.pw CNAME .
 *.dsyc.pw CNAME .
 dtefbcee.buttonapebaby.com CNAME .
 *.dtefbcee.buttonapebaby.com CNAME .
+dtek.info CNAME .
+*.dtek.info CNAME .
 dtvpp42hfuyb2.cloudfront.net CNAME .
 *.dtvpp42hfuyb2.cloudfront.net CNAME .
 dude-understand-oem-its.trycloudflare.com CNAME .
