@@ -54,7 +54,7 @@ If you like the project, please consider:
     </thead>
     <tbody>
     <tr>
-        <th colspan=4>2026-12-11 22:30:32 (UTC)</th>
+        <th colspan=4>2026-12-11 22:45:31 (UTC)</th>
     </tr>
     <tr>
             <th>Today</th>
@@ -187,10 +187,10 @@ Full request/response shapes live in the <a href="https://tweetfeed.live/openapi
 
 | Type | Today | Week | Month | Year |
 | :--- | :---: | :---: | :---: | :---: |
-| **:link: URLs** | 387 | 1294 | 4216 | 44097 |
-| **:globe_with_meridians: Domains** | 349 | 1030 | 3126 | 37389 |
+| **:link: URLs** | 389 | 1296 | 4218 | 44099 |
+| **:globe_with_meridians: Domains** | 350 | 1031 | 3127 | 37390 |
 | **:triangular_flag_on_post: IPs** | 37 | 246 | 1324 | 8895 |
-| **:1234: SHA256** | 37 | 305 | 1110 | 4236 |
+| **:1234: SHA256** | 39 | 307 | 1112 | 4238 |
 | **:1234: MD5** | 37 | 70 | 262 | 2131 |
 
 </div>
@@ -204,10 +204,10 @@ Full request/response shapes live in the <a href="https://tweetfeed.live/openapi
 <!-- TAG_TABLE_START -->
 | Tag | Today | Week | Month | Year |
 | :--- | :---: | :---: | :---: | :---: |
-| **#phishing** | 57 | 380 | 2439 | 30841 |
+| **#phishing** | 60 | 383 | 2442 | 30844 |
 | **#Kimsuky** | 0 | 44 | 135 | 13448 |
 | **#DPRK** | 0 | 8 | 8 | 11695 |
-| **#malware** | 41 | 454 | 1563 | 5777 |
+| **#malware** | 44 | 457 | 1566 | 5780 |
 | **#C2** | 3 | 64 | 197 | 2159 |
 | **#scam** | 0 | 0 | 74 | 2031 |
 | **#ClickFix** | 2 | 31 | 425 | 1672 |
@@ -234,8 +234,8 @@ These are the busiest 10 of <!-- TAG_COUNT_START -->95<!-- TAG_COUNT_END --> tag
 | **#3** | [skocherhan](https://x.com/skocherhan) | 53 |
 | **#4** | [500mk500](https://x.com/500mk500) | 24 |
 | **#5** | [PhishStats](https://x.com/PhishStats) | 20 |
-| **#6** | [smica83](https://x.com/smica83) | 19 |
-| **#7** | [masaomi346](https://x.com/masaomi346) | 13 |
+| **#6** | [smica83](https://x.com/smica83) | 20 |
+| **#7** | [masaomi346](https://x.com/masaomi346) | 16 |
 | **#8** | [anyrun_app](https://x.com/anyrun_app) | 11 |
 | **#9** | [Scott_Helme](https://x.com/Scott_Helme) | 10 |
 | **#10** | [LandscapeThreat](https://x.com/LandscapeThreat) | 10 |
