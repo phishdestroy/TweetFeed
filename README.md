@@ -54,7 +54,7 @@ If you like the project, please consider:
     </thead>
     <tbody>
     <tr>
-        <th colspan=4>2026-12-11 22:45:31 (UTC)</th>
+        <th colspan=4>2026-12-11 23:00:33 (UTC)</th>
     </tr>
     <tr>
             <th>Today</th>
@@ -187,10 +187,10 @@ Full request/response shapes live in the <a href="https://tweetfeed.live/openapi
 
 | Type | Today | Week | Month | Year |
 | :--- | :---: | :---: | :---: | :---: |
-| **:link: URLs** | 389 | 1296 | 4218 | 44099 |
+| **:link: URLs** | 390 | 1297 | 4219 | 44100 |
 | **:globe_with_meridians: Domains** | 350 | 1031 | 3127 | 37390 |
-| **:triangular_flag_on_post: IPs** | 37 | 246 | 1324 | 8895 |
-| **:1234: SHA256** | 39 | 307 | 1112 | 4238 |
+| **:triangular_flag_on_post: IPs** | 38 | 247 | 1325 | 8896 |
+| **:1234: SHA256** | 40 | 308 | 1113 | 4239 |
 | **:1234: MD5** | 37 | 70 | 262 | 2131 |
 
 </div>
@@ -233,8 +233,8 @@ These are the busiest 10 of <!-- TAG_COUNT_START -->95<!-- TAG_COUNT_END --> tag
 | **#2** | [tdatwja](https://x.com/tdatwja) | 102 |
 | **#3** | [skocherhan](https://x.com/skocherhan) | 53 |
 | **#4** | [500mk500](https://x.com/500mk500) | 24 |
-| **#5** | [PhishStats](https://x.com/PhishStats) | 20 |
-| **#6** | [smica83](https://x.com/smica83) | 20 |
+| **#5** | [smica83](https://x.com/smica83) | 23 |
+| **#6** | [PhishStats](https://x.com/PhishStats) | 20 |
 | **#7** | [masaomi346](https://x.com/masaomi346) | 16 |
 | **#8** | [anyrun_app](https://x.com/anyrun_app) | 11 |
 | **#9** | [Scott_Helme](https://x.com/Scott_Helme) | 10 |
