@@ -54,7 +54,7 @@ If you like the project, please consider:
     </thead>
     <tbody>
     <tr>
-        <th colspan=4>2026-12-11 06:00:31 (UTC)</th>
+        <th colspan=4>2026-12-11 06:15:40 (UTC)</th>
     </tr>
     <tr>
             <th>Today</th>
@@ -187,9 +187,9 @@ Full request/response shapes live in the <a href="https://tweetfeed.live/openapi
 
 | Type | Today | Week | Month | Year |
 | :--- | :---: | :---: | :---: | :---: |
-| **:link: URLs** | 23 | 930 | 3852 | 43733 |
-| **:globe_with_meridians: Domains** | 18 | 699 | 2795 | 37058 |
-| **:triangular_flag_on_post: IPs** | 7 | 216 | 1294 | 8865 |
+| **:link: URLs** | 288 | 1195 | 4117 | 43998 |
+| **:globe_with_meridians: Domains** | 283 | 964 | 3060 | 37323 |
+| **:triangular_flag_on_post: IPs** | 8 | 217 | 1295 | 8866 |
 | **:1234: SHA256** | 8 | 276 | 1081 | 4207 |
 | **:1234: MD5** | 5 | 38 | 230 | 2099 |
 
@@ -229,12 +229,12 @@ These are the busiest 10 of <!-- TAG_COUNT_START -->95<!-- TAG_COUNT_END --> tag
 <!-- TOP_REPORTERS_START -->
 | Number | User | IOCs |
 | :--- | :---: | :---: |
-| **#1** | [tdatwja](https://x.com/tdatwja) | 26 |
-| **#2** | [skocherhan](https://x.com/skocherhan) | 15 |
-| **#3** | [masaomi346](https://x.com/masaomi346) | 8 |
-| **#4** | [PhishStats](https://x.com/PhishStats) | 6 |
-| **#5** | [harugasumi](https://x.com/harugasumi) | 6 |
-| **#6** | [-](https://x.com/-) | 0 |
+| **#1** | [KesaGataMe0](https://x.com/KesaGataMe0) | 531 |
+| **#2** | [tdatwja](https://x.com/tdatwja) | 26 |
+| **#3** | [skocherhan](https://x.com/skocherhan) | 15 |
+| **#4** | [masaomi346](https://x.com/masaomi346) | 8 |
+| **#5** | [PhishStats](https://x.com/PhishStats) | 6 |
+| **#6** | [harugasumi](https://x.com/harugasumi) | 6 |
 | **#7** | [-](https://x.com/-) | 0 |
 | **#8** | [-](https://x.com/-) | 0 |
 | **#9** | [-](https://x.com/-) | 0 |
