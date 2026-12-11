@@ -1,7 +1,7 @@
 ; TweetFeed blocklist - Response Policy Zone (BIND/Unbound/PowerDNS Recursor)
 ; Window: 30 days
-; Entries: 2806
-; Updated: 2026-12-11T15:30:37Z
+; Entries: 2807
+; Updated: 2026-12-11T16:00:33Z
 ; Regenerated every 15 min - poll at most every 15 min
 ; Send If-None-Match (ETag) or If-Modified-Since to receive 304 Not Modified
 ; License: CC0
@@ -10,7 +10,7 @@
 ; Community-reported IOCs. Use at your own risk.
 
 $TTL 300
-@ IN SOA localhost. root.localhost. (1797003037 43200 3600 259200 300)
+@ IN SOA localhost. root.localhost. (1797004833 43200 3600 259200 300)
 @ IN NS localhost.
 
 ; == entries ==
@@ -546,6 +546,8 @@ api.cerysoi.ink CNAME .
 *.api.cerysoi.ink CNAME .
 api.drgdj.top CNAME .
 *.api.drgdj.top CNAME .
+api.evora.cx CNAME .
+*.api.evora.cx CNAME .
 api.failproxy.space CNAME .
 *.api.failproxy.space CNAME .
 api.fallgamsterb.ink CNAME .
