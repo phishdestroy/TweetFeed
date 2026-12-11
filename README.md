@@ -54,7 +54,7 @@ If you like the project, please consider:
     </thead>
     <tbody>
     <tr>
-        <th colspan=4>2026-12-11 20:15:30 (UTC)</th>
+        <th colspan=4>2026-12-11 20:30:33 (UTC)</th>
     </tr>
     <tr>
             <th>Today</th>
@@ -187,10 +187,10 @@ Full request/response shapes live in the <a href="https://tweetfeed.live/openapi
 
 | Type | Today | Week | Month | Year |
 | :--- | :---: | :---: | :---: | :---: |
-| **:link: URLs** | 370 | 1277 | 4199 | 44080 |
-| **:globe_with_meridians: Domains** | 345 | 1026 | 3122 | 37385 |
-| **:triangular_flag_on_post: IPs** | 34 | 243 | 1321 | 8892 |
-| **:1234: SHA256** | 33 | 301 | 1106 | 4232 |
+| **:link: URLs** | 385 | 1292 | 4214 | 44095 |
+| **:globe_with_meridians: Domains** | 349 | 1030 | 3126 | 37389 |
+| **:triangular_flag_on_post: IPs** | 35 | 244 | 1322 | 8893 |
+| **:1234: SHA256** | 37 | 305 | 1110 | 4236 |
 | **:1234: MD5** | 37 | 70 | 262 | 2131 |
 
 </div>
@@ -204,10 +204,10 @@ Full request/response shapes live in the <a href="https://tweetfeed.live/openapi
 <!-- TAG_TABLE_START -->
 | Tag | Today | Week | Month | Year |
 | :--- | :---: | :---: | :---: | :---: |
-| **#phishing** | 37 | 360 | 2419 | 30821 |
+| **#phishing** | 56 | 379 | 2438 | 30840 |
 | **#Kimsuky** | 0 | 44 | 135 | 13448 |
 | **#DPRK** | 0 | 8 | 8 | 11695 |
-| **#malware** | 19 | 432 | 1541 | 5755 |
+| **#malware** | 38 | 451 | 1560 | 5774 |
 | **#C2** | 0 | 61 | 194 | 2156 |
 | **#scam** | 0 | 0 | 74 | 2031 |
 | **#ClickFix** | 2 | 31 | 425 | 1672 |
@@ -231,10 +231,10 @@ These are the busiest 10 of <!-- TAG_COUNT_START -->95<!-- TAG_COUNT_END --> tag
 | :--- | :---: | :---: |
 | **#1** | [KesaGataMe0](https://x.com/KesaGataMe0) | 531 |
 | **#2** | [tdatwja](https://x.com/tdatwja) | 102 |
-| **#3** | [skocherhan](https://x.com/skocherhan) | 34 |
+| **#3** | [skocherhan](https://x.com/skocherhan) | 53 |
 | **#4** | [500mk500](https://x.com/500mk500) | 24 |
 | **#5** | [PhishStats](https://x.com/PhishStats) | 19 |
-| **#6** | [smica83](https://x.com/smica83) | 14 |
+| **#6** | [smica83](https://x.com/smica83) | 19 |
 | **#7** | [masaomi346](https://x.com/masaomi346) | 13 |
 | **#8** | [anyrun_app](https://x.com/anyrun_app) | 11 |
 | **#9** | [Scott_Helme](https://x.com/Scott_Helme) | 10 |
