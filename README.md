@@ -54,7 +54,7 @@ If you like the project, please consider:
     </thead>
     <tbody>
     <tr>
-        <th colspan=4>2026-12-11 10:00:32 (UTC)</th>
+        <th colspan=4>2026-12-11 10:15:37 (UTC)</th>
     </tr>
     <tr>
             <th>Today</th>
@@ -187,9 +187,9 @@ Full request/response shapes live in the <a href="https://tweetfeed.live/openapi
 
 | Type | Today | Week | Month | Year |
 | :--- | :---: | :---: | :---: | :---: |
-| **:link: URLs** | 312 | 1219 | 4141 | 44022 |
-| **:globe_with_meridians: Domains** | 296 | 977 | 3073 | 37336 |
-| **:triangular_flag_on_post: IPs** | 21 | 230 | 1308 | 8879 |
+| **:link: URLs** | 315 | 1222 | 4144 | 44025 |
+| **:globe_with_meridians: Domains** | 299 | 980 | 3076 | 37339 |
+| **:triangular_flag_on_post: IPs** | 22 | 231 | 1309 | 8880 |
 | **:1234: SHA256** | 22 | 290 | 1095 | 4221 |
 | **:1234: MD5** | 37 | 70 | 262 | 2131 |
 
@@ -204,7 +204,7 @@ Full request/response shapes live in the <a href="https://tweetfeed.live/openapi
 <!-- TAG_TABLE_START -->
 | Tag | Today | Week | Month | Year |
 | :--- | :---: | :---: | :---: | :---: |
-| **#phishing** | 22 | 345 | 2404 | 30806 |
+| **#phishing** | 25 | 348 | 2407 | 30809 |
 | **#Kimsuky** | 0 | 44 | 135 | 13448 |
 | **#DPRK** | 0 | 8 | 8 | 11695 |
 | **#malware** | 9 | 422 | 1531 | 5745 |
@@ -233,12 +233,12 @@ These are the busiest 10 of <!-- TAG_COUNT_START -->95<!-- TAG_COUNT_END --> tag
 | **#2** | [tdatwja](https://x.com/tdatwja) | 102 |
 | **#3** | [skocherhan](https://x.com/skocherhan) | 17 |
 | **#4** | [masaomi346](https://x.com/masaomi346) | 11 |
-| **#5** | [r3nzsec](https://x.com/r3nzsec) | 8 |
-| **#6** | [PhishStats](https://x.com/PhishStats) | 6 |
+| **#5** | [PhishStats](https://x.com/PhishStats) | 9 |
+| **#6** | [r3nzsec](https://x.com/r3nzsec) | 8 |
 | **#7** | [harugasumi](https://x.com/harugasumi) | 6 |
-| **#8** | [smica83](https://x.com/smica83) | 3 |
-| **#9** | [Malwarehunterr](https://x.com/Malwarehunterr) | 2 |
-| **#10** | [bomccss](https://x.com/bomccss) | 2 |
+| **#8** | [Scott_Helme](https://x.com/Scott_Helme) | 4 |
+| **#9** | [smica83](https://x.com/smica83) | 3 |
+| **#10** | [Malwarehunterr](https://x.com/Malwarehunterr) | 2 |
 <!-- TOP_REPORTERS_END -->
 
 </div>
