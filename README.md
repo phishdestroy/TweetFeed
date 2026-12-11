@@ -54,7 +54,7 @@ If you like the project, please consider:
     </thead>
     <tbody>
     <tr>
-        <th colspan=4>2026-12-11 07:45:29 (UTC)</th>
+        <th colspan=4>2026-12-11 08:00:37 (UTC)</th>
     </tr>
     <tr>
             <th>Today</th>
@@ -187,11 +187,11 @@ Full request/response shapes live in the <a href="https://tweetfeed.live/openapi
 
 | Type | Today | Week | Month | Year |
 | :--- | :---: | :---: | :---: | :---: |
-| **:link: URLs** | 297 | 1204 | 4126 | 44007 |
-| **:globe_with_meridians: Domains** | 290 | 971 | 3067 | 37330 |
-| **:triangular_flag_on_post: IPs** | 9 | 218 | 1296 | 8867 |
-| **:1234: SHA256** | 12 | 280 | 1085 | 4211 |
-| **:1234: MD5** | 8 | 41 | 233 | 2102 |
+| **:link: URLs** | 300 | 1207 | 4129 | 44010 |
+| **:globe_with_meridians: Domains** | 292 | 973 | 3069 | 37332 |
+| **:triangular_flag_on_post: IPs** | 17 | 226 | 1304 | 8875 |
+| **:1234: SHA256** | 16 | 284 | 1089 | 4215 |
+| **:1234: MD5** | 21 | 54 | 246 | 2115 |
 
 </div>
 
@@ -230,13 +230,13 @@ These are the busiest 10 of <!-- TAG_COUNT_START -->95<!-- TAG_COUNT_END --> tag
 | Number | User | IOCs |
 | :--- | :---: | :---: |
 | **#1** | [KesaGataMe0](https://x.com/KesaGataMe0) | 531 |
-| **#2** | [tdatwja](https://x.com/tdatwja) | 45 |
+| **#2** | [tdatwja](https://x.com/tdatwja) | 67 |
 | **#3** | [skocherhan](https://x.com/skocherhan) | 15 |
 | **#4** | [masaomi346](https://x.com/masaomi346) | 11 |
-| **#5** | [PhishStats](https://x.com/PhishStats) | 6 |
-| **#6** | [harugasumi](https://x.com/harugasumi) | 6 |
-| **#7** | [Malwarehunterr](https://x.com/Malwarehunterr) | 2 |
-| **#8** | [-](https://x.com/-) | 0 |
+| **#5** | [r3nzsec](https://x.com/r3nzsec) | 8 |
+| **#6** | [PhishStats](https://x.com/PhishStats) | 6 |
+| **#7** | [harugasumi](https://x.com/harugasumi) | 6 |
+| **#8** | [Malwarehunterr](https://x.com/Malwarehunterr) | 2 |
 | **#9** | [-](https://x.com/-) | 0 |
 | **#10** | [-](https://x.com/-) | 0 |
 <!-- TOP_REPORTERS_END -->
