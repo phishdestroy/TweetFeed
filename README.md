@@ -54,7 +54,7 @@ If you like the project, please consider:
     </thead>
     <tbody>
     <tr>
-        <th colspan=4>2026-12-11 12:30:33 (UTC)</th>
+        <th colspan=4>2026-12-11 12:45:35 (UTC)</th>
     </tr>
     <tr>
             <th>Today</th>
@@ -187,10 +187,10 @@ Full request/response shapes live in the <a href="https://tweetfeed.live/openapi
 
 | Type | Today | Week | Month | Year |
 | :--- | :---: | :---: | :---: | :---: |
-| **:link: URLs** | 324 | 1231 | 4153 | 44034 |
-| **:globe_with_meridians: Domains** | 307 | 988 | 3084 | 37347 |
+| **:link: URLs** | 329 | 1236 | 4158 | 44039 |
+| **:globe_with_meridians: Domains** | 312 | 993 | 3089 | 37352 |
 | **:triangular_flag_on_post: IPs** | 23 | 232 | 1310 | 8881 |
-| **:1234: SHA256** | 26 | 294 | 1099 | 4225 |
+| **:1234: SHA256** | 28 | 296 | 1101 | 4227 |
 | **:1234: MD5** | 37 | 70 | 262 | 2131 |
 
 </div>
@@ -234,11 +234,11 @@ These are the busiest 10 of <!-- TAG_COUNT_START -->95<!-- TAG_COUNT_END --> tag
 | **#3** | [skocherhan](https://x.com/skocherhan) | 17 |
 | **#4** | [masaomi346](https://x.com/masaomi346) | 13 |
 | **#5** | [smica83](https://x.com/smica83) | 11 |
-| **#6** | [Scott_Helme](https://x.com/Scott_Helme) | 10 |
-| **#7** | [PhishStats](https://x.com/PhishStats) | 9 |
-| **#8** | [r3nzsec](https://x.com/r3nzsec) | 8 |
-| **#9** | [harugasumi](https://x.com/harugasumi) | 6 |
-| **#10** | [malwrhunterteam](https://x.com/malwrhunterteam) | 6 |
+| **#6** | [anyrun_app](https://x.com/anyrun_app) | 11 |
+| **#7** | [Scott_Helme](https://x.com/Scott_Helme) | 10 |
+| **#8** | [PhishStats](https://x.com/PhishStats) | 9 |
+| **#9** | [r3nzsec](https://x.com/r3nzsec) | 8 |
+| **#10** | [harugasumi](https://x.com/harugasumi) | 6 |
 <!-- TOP_REPORTERS_END -->
 
 </div>
