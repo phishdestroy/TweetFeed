@@ -1,5 +1,5 @@
 {
-  "count": 5766,
+  "count": 5848,
   "dead_tweets": {
     "2123505733123588277": {
       "attempts": 2,
@@ -8,6 +8,10 @@
     "2125172475893817721": {
       "attempts": 2,
       "last_attempt": "2026-12-09T18:40:05Z"
+    },
+    "2125635575982293258": {
+      "attempts": 1,
+      "last_attempt": "2026-12-11T00:40:04Z"
     },
     "2127633087324668119": {
       "attempts": 2,
@@ -1804,6 +1808,36 @@
       "tweet_id": "2127898404969693682",
       "type": "url",
       "value": "http://103.119.15.141:7998"
+    },
+    "103.119.15.177": {
+      "confidence": 0.6,
+      "date": "2026-12-10 22:07:59",
+      "enriched_at": "2026-12-11T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware",
+        "c2"
+      ],
+      "summary": "Malicious ISO sample from MalwareBazaar fetching a payload from a remote text URL and communicating with a TCP C2 on port 1593.",
+      "threat_type": "malware",
+      "tweet_id": "2131148952560931280",
+      "type": "ip",
+      "value": "103.119.15.177"
+    },
+    "103.119.15.177:1593": {
+      "confidence": 0.6,
+      "date": "2026-12-10 22:07:59",
+      "enriched_at": "2026-12-11T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware",
+        "c2"
+      ],
+      "summary": "Malicious ISO sample from MalwareBazaar fetching a payload from a remote text URL and communicating with a TCP C2 on port 1593.",
+      "threat_type": "malware",
+      "tweet_id": "2131148952560931280",
+      "type": "url",
+      "value": "http://103.119.15.177:1593"
     },
     "103.12.149.69": {
       "confidence": 0.5,
@@ -4447,21 +4481,6 @@
       "type": "url",
       "value": "http://125.122.98.121"
     },
-    "128188511e53252b7018c180ac8e95173ab70258f42f08f1c4e9e922c466dcaf": {
-      "confidence": 0.5,
-      "date": "2026-11-10 21:21:41",
-      "enriched_at": "2026-11-11T00:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "malware",
-        "trojan"
-      ],
-      "summary": "Fake 'Zoom.exe' sample advertised as FUD (fully undetectable), tied to domain satantools.xyz; likely a malicious loader or tool disguised as Zoom.",
-      "threat_type": "malware",
-      "tweet_id": "2120265662782152890",
-      "type": "sha256",
-      "value": "128188511e53252b7018c180ac8e95173ab70258f42f08f1c4e9e922c466dcaf"
-    },
     "129.121.162.36": {
       "confidence": 0.4,
       "date": "2026-11-25 13:18:28",
@@ -4826,6 +4845,21 @@
       "tweet_id": "2122901346009649441",
       "type": "ip",
       "value": "131.112.13.28"
+    },
+    "132.243.175.146": {
+      "confidence": 0.55,
+      "date": "2026-12-10 23:22:58",
+      "enriched_at": "2026-12-11T00:40:04Z",
+      "family": "NemesIIS",
+      "suggested_tags": [
+        "malware",
+        "c2"
+      ],
+      "summary": "Additional IP linked to NemesIIS threat activity, shared via etugen trashpile.",
+      "threat_type": "c2",
+      "tweet_id": "2131167822092853433",
+      "type": "ip",
+      "value": "132.243.175.146"
     },
     "132.243.175.158": {
       "confidence": 0.75,
@@ -7597,6 +7631,40 @@
       "type": "ip",
       "value": "156.239.47.246"
     },
+    "156.240.3.194": {
+      "confidence": 0.9,
+      "date": "2026-12-10 18:21:16",
+      "enriched_at": "2026-12-11T00:40:04Z",
+      "family": "ValleyRAT",
+      "suggested_tags": [
+        "valleyrat",
+        "rat",
+        "c2",
+        "malware"
+      ],
+      "summary": "ValleyRAT sample delivered as a fraud-themed zip seen from China, with a TCP C2 on port 10086.",
+      "threat_type": "malware",
+      "tweet_id": "2131091895283576940",
+      "type": "ip",
+      "value": "156.240.3.194"
+    },
+    "156.240.3.194:10086": {
+      "confidence": 0.9,
+      "date": "2026-12-10 18:21:16",
+      "enriched_at": "2026-12-11T00:40:04Z",
+      "family": "ValleyRAT",
+      "suggested_tags": [
+        "valleyrat",
+        "rat",
+        "c2",
+        "malware"
+      ],
+      "summary": "ValleyRAT sample delivered as a fraud-themed zip seen from China, with a TCP C2 on port 10086.",
+      "threat_type": "malware",
+      "tweet_id": "2131091895283576940",
+      "type": "url",
+      "value": "http://156.240.3.194:10086"
+    },
     "156.240.52.250": {
       "confidence": 0.85,
       "date": "2026-11-21 19:37:56",
@@ -8128,6 +8196,34 @@
       "type": "sha256",
       "value": "15d6587e67c3fadc6d430078f29312fb153346df1d5bf8b6f44b001341891de8"
     },
+    "16.192.237.224": {
+      "confidence": 0.7,
+      "date": "2026-12-10 19:27:45",
+      "enriched_at": "2026-12-11T00:40:04Z",
+      "family": "ScreenConnect",
+      "suggested_tags": [
+        "malware"
+      ],
+      "summary": "TurboTax-themed JS dropper seen from Pakistan fetching a ScreenConnect client installer from a remote server.",
+      "threat_type": "malware",
+      "tweet_id": "2131108627411046622",
+      "type": "ip",
+      "value": "16.192.237.224"
+    },
+    "16.192.237.224:8040/bin/screenconnect.clientsetup.msi?e=access&y=guest&c=aa&c=&c=&c=&c=&c=&c=&c=": {
+      "confidence": 0.7,
+      "date": "2026-12-10 19:27:45",
+      "enriched_at": "2026-12-11T00:40:04Z",
+      "family": "ScreenConnect",
+      "suggested_tags": [
+        "malware"
+      ],
+      "summary": "TurboTax-themed JS dropper seen from Pakistan fetching a ScreenConnect client installer from a remote server.",
+      "threat_type": "malware",
+      "tweet_id": "2131108627411046622",
+      "type": "url",
+      "value": "http://16.192.237.224:8040/Bin/ScreenConnect.ClientSetup.msi?e=Access&y=Guest&c=AA&c=&c=&c=&c=&c=&c=&c="
+    },
     "1606289ea2ef4c63d318d78fe73fb60ff92ce7c2df87b6667e76a5523c875dcd": {
       "confidence": 0.4,
       "date": "2026-12-03 10:37:45",
@@ -8305,6 +8401,23 @@
       "tweet_id": "2128790471891698022",
       "type": "url",
       "value": "http://162.35.188.56"
+    },
+    "162.35.39.35": {
+      "confidence": 0.8,
+      "date": "2026-12-10 20:51:49",
+      "enriched_at": "2026-12-11T00:40:04Z",
+      "family": "ScreenConnect",
+      "suggested_tags": [
+        "fakecaptcha",
+        "clickfix",
+        "phishing",
+        "malware"
+      ],
+      "summary": "Fake CAPTCHA site delivering docusign.bat that drops ScreenConnect, with GitHub-hosted BAT payloads, a SharePoint lure redirect, and a Telegram bot.",
+      "threat_type": "phishing",
+      "tweet_id": "2131129785472704991",
+      "type": "url",
+      "value": "http://162.35.39.35"
     },
     "162.35.49.58": {
       "confidence": 0.85,
@@ -9819,6 +9932,54 @@
       "type": "ip",
       "value": "178.128.147.5"
     },
+    "178.17.61.110": {
+      "confidence": 0.6,
+      "date": "2026-12-10 22:39:01",
+      "enriched_at": "2026-12-11T00:40:04Z",
+      "family": "Relay",
+      "suggested_tags": [
+        "stealer",
+        "infostealer",
+        "c2"
+      ],
+      "summary": "Stealer 'Relay' browser injector with a web panel and a TCP C2 port on the same IP, observed in a sandbox run.",
+      "threat_type": "malware",
+      "tweet_id": "2131156760853721556",
+      "type": "ip",
+      "value": "178.17.61.110"
+    },
+    "178.17.61.110:3001/login": {
+      "confidence": 0.6,
+      "date": "2026-12-10 22:39:01",
+      "enriched_at": "2026-12-11T00:40:04Z",
+      "family": "Relay",
+      "suggested_tags": [
+        "stealer",
+        "infostealer",
+        "c2"
+      ],
+      "summary": "Stealer 'Relay' browser injector with a web panel and a TCP C2 port on the same IP, observed in a sandbox run.",
+      "threat_type": "malware",
+      "tweet_id": "2131156760853721556",
+      "type": "url",
+      "value": "http://178.17.61.110:3001/login"
+    },
+    "178.17.61.110:30200": {
+      "confidence": 0.6,
+      "date": "2026-12-10 22:39:01",
+      "enriched_at": "2026-12-11T00:40:04Z",
+      "family": "Relay",
+      "suggested_tags": [
+        "stealer",
+        "infostealer",
+        "c2"
+      ],
+      "summary": "Stealer 'Relay' browser injector with a web panel and a TCP C2 port on the same IP, observed in a sandbox run.",
+      "threat_type": "malware",
+      "tweet_id": "2131156760853721556",
+      "type": "url",
+      "value": "http://178.17.61.110:30200"
+    },
     "178.62.230.244": {
       "confidence": 0.3,
       "date": "2026-11-17 16:22:30",
@@ -9847,6 +10008,20 @@
       "type": "url",
       "value": "http://178.62.230.244:8080"
     },
+    "178.83.122.70": {
+      "confidence": 0.9,
+      "date": "2026-12-11 00:03:25",
+      "enriched_at": "2026-12-11T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Phishing URL on ccwu.cc domain impersonating SMBC (Japanese bank), hosted on an IP in AS207847 (CloudBlast).",
+      "threat_type": "phishing",
+      "tweet_id": "2131178000733319190",
+      "type": "ip",
+      "value": "178.83.122.70"
+    },
     "179.43.172.100": {
       "confidence": 0.85,
       "date": "2026-12-03 00:52:02",
@@ -9863,6 +10038,22 @@
       "tweet_id": "2128291134631793094",
       "type": "url",
       "value": "http://179.43.172.100"
+    },
+    "179.43.175.22": {
+      "confidence": 0.7,
+      "date": "2026-12-10 23:36:29",
+      "enriched_at": "2026-12-11T00:40:04Z",
+      "family": "NemesIIS",
+      "suggested_tags": [
+        "c2",
+        "malware",
+        "ransomware"
+      ],
+      "summary": "NemesIIS threat actor activity (IIS exploitation, ransomware staging) with associated C2 IPs; hunting guidance for IIS backdoors and webshell artifacts.",
+      "threat_type": "c2",
+      "tweet_id": "2131171223862181947",
+      "type": "ip",
+      "value": "179.43.175.22"
     },
     "1791f55f990c08570bab9eda6d5764927e9cf29be46ff42c58b317c1758177dd": {
       "confidence": 0.5,
@@ -11423,6 +11614,38 @@
       "type": "ip",
       "value": "192.238.246.157"
     },
+    "192.252.178.174": {
+      "confidence": 0.75,
+      "date": "2026-12-10 20:52:09",
+      "enriched_at": "2026-12-11T00:40:04Z",
+      "family": "RRCfg",
+      "suggested_tags": [
+        "malware",
+        "c2",
+        "apt"
+      ],
+      "summary": "RRCfg implant delivery chains using DLL sideloading, Donut loaders staged on Baidu Cloud BOS, and C2 servers on port 8083 and eu.cc domains.",
+      "threat_type": "malware",
+      "tweet_id": "2117998890343436613",
+      "type": "ip",
+      "value": "192.252.178.174"
+    },
+    "192.252.178.174:8083": {
+      "confidence": 0.75,
+      "date": "2026-12-10 20:52:09",
+      "enriched_at": "2026-12-11T00:40:04Z",
+      "family": "RRCfg",
+      "suggested_tags": [
+        "malware",
+        "c2",
+        "apt"
+      ],
+      "summary": "RRCfg implant delivery chains using DLL sideloading, Donut loaders staged on Baidu Cloud BOS, and C2 servers on port 8083 and eu.cc domains.",
+      "threat_type": "malware",
+      "tweet_id": "2117998890343436613",
+      "type": "url",
+      "value": "http://192.252.178.174:8083"
+    },
     "192.253.228.163": {
       "confidence": 0.7,
       "date": "2026-11-15 18:38:37",
@@ -12274,6 +12497,21 @@
       "tweet_id": "2129335350304952517",
       "type": "ip",
       "value": "198.44.20.111"
+    },
+    "198.55.103.224": {
+      "confidence": 0.6,
+      "date": "2026-12-10 18:15:26",
+      "enriched_at": "2026-12-11T00:40:04Z",
+      "family": "Pangolin newt",
+      "suggested_tags": [
+        "malware",
+        "c2"
+      ],
+      "summary": "VBS lure hosted on an IP delivering a second-stage zip that installs the Pangolin 'newt' tunnel client, enrolling the host via n-sentry.com.",
+      "threat_type": "malware",
+      "tweet_id": "2131090429890203756",
+      "type": "ip",
+      "value": "198.55.103.224"
     },
     "198.84.119.122": {
       "confidence": 0.15,
@@ -13287,6 +13525,22 @@
       "tweet_id": "2125967515155411122",
       "type": "url",
       "value": "http://2.56.172.206"
+    },
+    "2.57.122.129": {
+      "confidence": 0.7,
+      "date": "2026-12-10 23:36:29",
+      "enriched_at": "2026-12-11T00:40:04Z",
+      "family": "NemesIIS",
+      "suggested_tags": [
+        "c2",
+        "malware",
+        "ransomware"
+      ],
+      "summary": "NemesIIS threat actor activity (IIS exploitation, ransomware staging) with associated C2 IPs; hunting guidance for IIS backdoors and webshell artifacts.",
+      "threat_type": "c2",
+      "tweet_id": "2131171223862181947",
+      "type": "ip",
+      "value": "2.57.122.129"
     },
     "2.59.217.58": {
       "confidence": 0.55,
@@ -14504,6 +14758,24 @@
       "type": "url",
       "value": "http://211.223.14.75"
     },
+    "211.23.132.119": {
+      "confidence": 0.8,
+      "date": "2026-12-10 22:03:20",
+      "enriched_at": "2026-12-11T00:40:04Z",
+      "family": "Shoulaoshou",
+      "suggested_tags": [
+        "android",
+        "rat",
+        "c2",
+        "phishing",
+        "malware"
+      ],
+      "summary": "Suspected Android banking RAT and phishing C2 framework (Shoulaoshou) with admin/agent panels, overlay phishing, keylogging, SMS theft, and an APK builder.",
+      "threat_type": "malware",
+      "tweet_id": "2131147782916608119",
+      "type": "url",
+      "value": "http://211.23.132.119"
+    },
     "212.100.169.237": {
       "confidence": 0.55,
       "date": "2026-11-30 00:07:37",
@@ -14705,35 +14977,6 @@
       "type": "ip",
       "value": "216.194.169.169"
     },
-    "216.203.20.126": {
-      "confidence": 0.45,
-      "date": "2026-11-10 22:53:11",
-      "enriched_at": "2026-11-11T00:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "c2"
-      ],
-      "summary": "IP address 216.203.20.126 shared as an indicator; linked to a related malware sample using it as a C2 server.",
-      "threat_type": "c2",
-      "tweet_id": "2120286008549990620",
-      "type": "url",
-      "value": "http://216.203.20.126"
-    },
-    "216.203.20.126:10443": {
-      "confidence": 0.6,
-      "date": "2026-11-10 22:53:11",
-      "enriched_at": "2026-11-11T00:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "malware",
-        "c2"
-      ],
-      "summary": "Malware sample 'zra091jn.exe' downloaded from a Backblaze B2 URL disguised as .jpg; communicates with C2 at 216.203.20.126:10443 over TCP.",
-      "threat_type": "c2",
-      "tweet_id": "2120288690178306511",
-      "type": "url",
-      "value": "http://216.203.20.126:10443"
-    },
     "216.203.20.186": {
       "confidence": 0.4,
       "date": "2026-11-25 13:18:28",
@@ -14806,6 +15049,36 @@
       "tweet_id": "2122971032659341749",
       "type": "ip",
       "value": "217.160.0.32"
+    },
+    "217.217.85.157": {
+      "confidence": 0.55,
+      "date": "2026-12-10 19:34:14",
+      "enriched_at": "2026-12-11T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware",
+        "c2"
+      ],
+      "summary": "Zip 'Anexo - Fiscal_Oliveira' seen from Brazil, communicating with a TCP C2 on port 65000.",
+      "threat_type": "malware",
+      "tweet_id": "2131110260832145784",
+      "type": "ip",
+      "value": "217.217.85.157"
+    },
+    "217.217.85.157:65000": {
+      "confidence": 0.55,
+      "date": "2026-12-10 19:34:14",
+      "enriched_at": "2026-12-11T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware",
+        "c2"
+      ],
+      "summary": "Zip 'Anexo - Fiscal_Oliveira' seen from Brazil, communicating with a TCP C2 on port 65000.",
+      "threat_type": "malware",
+      "tweet_id": "2131110260832145784",
+      "type": "url",
+      "value": "http://217.217.85.157:65000"
     },
     "217.60.102.123": {
       "confidence": 0.8,
@@ -15393,6 +15666,34 @@
       "type": "sha256",
       "value": "24d4499b79b1b69481d436152905af9587edc158dc6d2b793aa9865830a4133f"
     },
+    "24fd79984ddb286154ca98d9f4ff6621592c64115b60660a6d70bc947f413dc4": {
+      "confidence": 0.85,
+      "date": "2026-12-10 22:44:40",
+      "enriched_at": "2026-12-11T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing",
+        "android",
+        "malware"
+      ],
+      "summary": "Android malware disguised as a Sumitomo Mitsui (SMBC) card app, distributed from a phishing site on ccwu.cc.",
+      "threat_type": "phishing",
+      "tweet_id": "2131158184018760115",
+      "type": "sha256",
+      "value": "24fd79984ddb286154ca98d9f4ff6621592c64115b60660a6d70bc947f413dc4"
+    },
+    "25.83.99.74": {
+      "confidence": 0.5,
+      "date": "2026-12-10 17:14:53",
+      "enriched_at": "2026-12-11T00:40:04Z",
+      "family": null,
+      "suggested_tags": [],
+      "summary": "Server hardening advice for IIS/Exchange/RDWeb to drop scanner probes; the listed IP is a probing source.",
+      "threat_type": "other",
+      "tweet_id": "2131075189501018393",
+      "type": "ip",
+      "value": "25.83.99.74"
+    },
     "251126.ngrok.app": {
       "confidence": 0.6,
       "date": "2026-11-28 10:40:02",
@@ -15554,21 +15855,6 @@
       "type": "sha256",
       "value": "2646172219515a647256f2d9a508614984e8d8ada242a503e88fd2ff531ff0cd"
     },
-    "26b4699a7b9eeb16e76305d843d4ab05e94d43f3201436927e13b3ebafa90739": {
-      "confidence": 0.85,
-      "date": "2026-11-10 23:39:21",
-      "enriched_at": "2026-11-11T06:40:05Z",
-      "family": "Petya",
-      "suggested_tags": [
-        "ransomware",
-        "malware"
-      ],
-      "summary": "Updated analysis and sample hash for Petya ransomware.",
-      "threat_type": "ransomware",
-      "tweet_id": "2120300309780353078",
-      "type": "sha256",
-      "value": "26b4699a7b9eeb16e76305d843d4ab05e94d43f3201436927e13b3ebafa90739"
-    },
     "26cc8475a7abc61feb85688d1336625281d971aafea3497fbcf3246388703cad": {
       "confidence": 0.5,
       "date": "2026-11-25 11:48:09",
@@ -15612,6 +15898,38 @@
       "tweet_id": "2122645014031520085",
       "type": "ip",
       "value": "27.124.34.23"
+    },
+    "27.124.41.111": {
+      "confidence": 0.75,
+      "date": "2026-12-10 20:52:09",
+      "enriched_at": "2026-12-11T00:40:04Z",
+      "family": "RRCfg",
+      "suggested_tags": [
+        "malware",
+        "c2",
+        "apt"
+      ],
+      "summary": "RRCfg implant delivery chains using DLL sideloading, Donut loaders staged on Baidu Cloud BOS, and C2 servers on port 8083 and eu.cc domains.",
+      "threat_type": "malware",
+      "tweet_id": "2117998890343436613",
+      "type": "ip",
+      "value": "27.124.41.111"
+    },
+    "27.124.41.111:8083": {
+      "confidence": 0.75,
+      "date": "2026-12-10 20:52:09",
+      "enriched_at": "2026-12-11T00:40:04Z",
+      "family": "RRCfg",
+      "suggested_tags": [
+        "malware",
+        "c2",
+        "apt"
+      ],
+      "summary": "RRCfg implant delivery chains using DLL sideloading, Donut loaders staged on Baidu Cloud BOS, and C2 servers on port 8083 and eu.cc domains.",
+      "threat_type": "malware",
+      "tweet_id": "2117998890343436613",
+      "type": "url",
+      "value": "http://27.124.41.111:8083"
     },
     "27.124.45.155": {
       "confidence": 0.5,
@@ -15775,22 +16093,6 @@
       "tweet_id": "2125118338565353744",
       "type": "domain",
       "value": "28296c.lux88.site"
-    },
-    "28540eeb5699a192b011cd5804f8ec848db3b3822312c74cd80ccf9d169701e8": {
-      "confidence": 0.75,
-      "date": "2026-11-10 23:22:29",
-      "enriched_at": "2026-11-11T06:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "android",
-        "malware",
-        "phishing"
-      ],
-      "summary": "Android malware impersonating Mitsui Sumitomo Card, distributed via a phishing site with an associated APK hash.",
-      "threat_type": "malware",
-      "tweet_id": "2120296065786413373",
-      "type": "sha256",
-      "value": "28540eeb5699a192b011cd5804f8ec848db3b3822312c74cd80ccf9d169701e8"
     },
     "28b6781830847557e2c8eef7801b7de3": {
       "confidence": 0.8,
@@ -17035,6 +17337,60 @@
       "type": "url",
       "value": "http://31.59.138.144/gho.txt"
     },
+    "31.59.166.182": {
+      "confidence": 0.8,
+      "date": "2026-12-10 22:03:20",
+      "enriched_at": "2026-12-11T00:40:04Z",
+      "family": "Shoulaoshou",
+      "suggested_tags": [
+        "android",
+        "rat",
+        "c2",
+        "phishing",
+        "malware"
+      ],
+      "summary": "Suspected Android banking RAT and phishing C2 framework (Shoulaoshou) with admin/agent panels, overlay phishing, keylogging, SMS theft, and an APK builder.",
+      "threat_type": "malware",
+      "tweet_id": "2131147782916608119",
+      "type": "url",
+      "value": "http://31.59.166.182"
+    },
+    "31.59.166.208": {
+      "confidence": 0.8,
+      "date": "2026-12-10 22:03:20",
+      "enriched_at": "2026-12-11T00:40:04Z",
+      "family": "Shoulaoshou",
+      "suggested_tags": [
+        "android",
+        "rat",
+        "c2",
+        "phishing",
+        "malware"
+      ],
+      "summary": "Suspected Android banking RAT and phishing C2 framework (Shoulaoshou) with admin/agent panels, overlay phishing, keylogging, SMS theft, and an APK builder.",
+      "threat_type": "malware",
+      "tweet_id": "2131147782916608119",
+      "type": "url",
+      "value": "http://31.59.166.208"
+    },
+    "31.59.166.86": {
+      "confidence": 0.8,
+      "date": "2026-12-10 22:03:20",
+      "enriched_at": "2026-12-11T00:40:04Z",
+      "family": "Shoulaoshou",
+      "suggested_tags": [
+        "android",
+        "rat",
+        "c2",
+        "phishing",
+        "malware"
+      ],
+      "summary": "Suspected Android banking RAT and phishing C2 framework (Shoulaoshou) with admin/agent panels, overlay phishing, keylogging, SMS theft, and an APK builder.",
+      "threat_type": "malware",
+      "tweet_id": "2131147782916608119",
+      "type": "url",
+      "value": "http://31.59.166.86"
+    },
     "31.59.184.185": {
       "confidence": 0.7,
       "date": "2026-11-13 14:58:44",
@@ -17466,6 +17822,20 @@
       "type": "url",
       "value": "https://34.96.240.229:17777/register"
     },
+    "3462012027bbdde0248dc1c840ef61c71a4fdf8e97e0f917e10efe6611f0a0e0": {
+      "confidence": 0.5,
+      "date": "2026-12-10 18:43:44",
+      "enriched_at": "2026-12-11T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware"
+      ],
+      "summary": "Zip posing as a payment advice PDF, linked to a trycloudflare.com tunnel domain.",
+      "threat_type": "malware",
+      "tweet_id": "2131097548488073677",
+      "type": "sha256",
+      "value": "3462012027bbdde0248dc1c840ef61c71a4fdf8e97e0f917e10efe6611f0a0e0"
+    },
     "346f71bd5a04f8578041c441914d277da7b731f9f0c9438dbd98c966d4dd15a9": {
       "confidence": 0.75,
       "date": "2026-11-16 08:59:18",
@@ -17785,6 +18155,20 @@
       "type": "sha256",
       "value": "356ad2226c22d2a85f6b0cdf56f1331cd7c0b5c7060b4d5599538f574988d769"
     },
+    "359098c27cbe0c6668065a9400ea1e2681911bc7e077d1972d09c7f21d7eb578": {
+      "confidence": 0.35,
+      "date": "2026-12-10 21:07:30",
+      "enriched_at": "2026-12-11T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware"
+      ],
+      "summary": "Zip archive 'Scan_Media...' seen from Ukraine, reported as a MalwareBazaar sample; no further detail.",
+      "threat_type": "malware",
+      "tweet_id": "2131133729791762712",
+      "type": "sha256",
+      "value": "359098c27cbe0c6668065a9400ea1e2681911bc7e077d1972d09c7f21d7eb578"
+    },
     "35c8aa732d19f93f307c7eb454eb7ea0": {
       "confidence": 0.75,
       "date": "2026-12-09 06:12:56",
@@ -17916,20 +18300,6 @@
       "type": "domain",
       "value": "360givereference.org"
     },
-    "361338428320c8243e1f9a0bc0625c553a133b3495bd8b4452251ab5feb95810": {
-      "confidence": 0.45,
-      "date": "2026-11-10 18:59:23",
-      "enriched_at": "2026-11-11T00:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "malware"
-      ],
-      "summary": "Malicious ZIP archive hosted on a MediaFire download URL, uploaded to MalwareBazaar; family not identified.",
-      "threat_type": "malware",
-      "tweet_id": "2120229854515806406",
-      "type": "sha256",
-      "value": "361338428320c8243e1f9a0bc0625c553a133b3495bd8b4452251ab5feb95810"
-    },
     "363aa42736f255b390588cdba0ae90bdcfe99ddf0154688d8266fd22b61bebe5": {
       "confidence": 0.25,
       "date": "2026-12-03 21:36:03",
@@ -18018,21 +18388,6 @@
       "tweet_id": "2125042971183644841",
       "type": "url",
       "value": "http://37.122.150.15"
-    },
-    "37.200.253.254": {
-      "confidence": 0.5,
-      "date": "2026-11-10 21:11:22",
-      "enriched_at": "2026-11-11T00:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "malware",
-        "c2"
-      ],
-      "summary": "Malware sample masquerading as 'explorer.exe' seen from Kuwait, communicating with domain mootoo.ccwu.cc and IP 37.200.253.254.",
-      "threat_type": "malware",
-      "tweet_id": "2120263066633773388",
-      "type": "url",
-      "value": "http://37.200.253.254"
     },
     "37.77.150.119": {
       "confidence": 0.4,
@@ -18217,6 +18572,34 @@
       "tweet_id": "2127391934088130866",
       "type": "url",
       "value": "http://38.146.27.178"
+    },
+    "38.146.27.191": {
+      "confidence": 0.7,
+      "date": "2026-12-10 21:44:36",
+      "enriched_at": "2026-12-11T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "opendir"
+      ],
+      "summary": "Open directory exposed on an IP at port 8088.",
+      "threat_type": "other",
+      "tweet_id": "2131143067646177354",
+      "type": "ip",
+      "value": "38.146.27.191"
+    },
+    "38.146.27.191:8088": {
+      "confidence": 0.7,
+      "date": "2026-12-10 21:44:36",
+      "enriched_at": "2026-12-11T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "opendir"
+      ],
+      "summary": "Open directory exposed on an IP at port 8088.",
+      "threat_type": "other",
+      "tweet_id": "2131143067646177354",
+      "type": "url",
+      "value": "http://38.146.27.191:8088"
     },
     "38.146.28.12": {
       "confidence": 0.85,
@@ -22954,6 +23337,20 @@
       "type": "domain",
       "value": "4cyte.com.au"
     },
+    "4d1853268dda099a6bdff6184dd347587851f7eb4709a5423a3d2c4623938deb": {
+      "confidence": 0.45,
+      "date": "2026-12-10 20:13:45",
+      "enriched_at": "2026-12-11T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware"
+      ],
+      "summary": "Malicious LNK file with Russian humanitarian-supplies lure name, seen from Poland and reported on MalwareBazaar.",
+      "threat_type": "malware",
+      "tweet_id": "2131120203241017744",
+      "type": "sha256",
+      "value": "4d1853268dda099a6bdff6184dd347587851f7eb4709a5423a3d2c4623938deb"
+    },
     "4d2e880dfca581b31e5ac0b1f6c39b8369d8b2ccab0756c61b00658d24668ea2": {
       "confidence": 0.85,
       "date": "2026-12-05 09:47:00",
@@ -23957,22 +24354,6 @@
       "type": "sha256",
       "value": "5482e2900ed6337f716c1aa8f7def3651925c400e5a6c3d6b3a0510201d8eec2"
     },
-    "54dc0777f404e69712daf7d57f6db8ce11a9cf7651af210cc3249a6d7575db74": {
-      "confidence": 0.75,
-      "date": "2026-11-10 23:32:02",
-      "enriched_at": "2026-11-11T06:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "android",
-        "malware",
-        "phishing"
-      ],
-      "summary": "Android malware disguised as ErregtTV, distributed via a phishing site with an associated APK hash.",
-      "threat_type": "malware",
-      "tweet_id": "2120298468891918778",
-      "type": "sha256",
-      "value": "54dc0777f404e69712daf7d57f6db8ce11a9cf7651af210cc3249a6d7575db74"
-    },
     "551e5744b24019f016f9ee8dd3a2c00429da587b20321abaef55c18c0a655a5d": {
       "confidence": 0.55,
       "date": "2026-11-16 17:11:05",
@@ -24530,21 +24911,6 @@
       "type": "sha256",
       "value": "5b13222bd895864f628655c388aabffedc20a43e32c95f745378d109a24f73bf"
     },
-    "5b41395812a4af51feed44ee3b987d68b288ddb978a33e3d299bb238bcd03a20": {
-      "confidence": 0.55,
-      "date": "2026-11-10 20:56:45",
-      "enriched_at": "2026-11-11T00:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "malware",
-        "c2"
-      ],
-      "summary": "Fake invoice 'Invoice_2026-11-08.pdf.exe' seen from Spain using a trycloudflare.com tunnel domain, likely as a malware delivery or C2 channel.",
-      "threat_type": "malware",
-      "tweet_id": "2120259390964207771",
-      "type": "sha256",
-      "value": "5b41395812a4af51feed44ee3b987d68b288ddb978a33e3d299bb238bcd03a20"
-    },
     "5b43284e48edee4acbab49bc5a68eb21d3a369a058d859689b6a5dd2042a5e2a": {
       "confidence": 0.85,
       "date": "2026-11-27 11:33:16",
@@ -24997,6 +25363,22 @@
       "tweet_id": "2122253163453661689",
       "type": "sha256",
       "value": "60d7fa0a074d86791bb2def1043985bca53b86fc945eb53cb3cb5f305ed1ca16"
+    },
+    "61.18.208.171": {
+      "confidence": 0.75,
+      "date": "2026-12-10 20:52:09",
+      "enriched_at": "2026-12-11T00:40:04Z",
+      "family": "RRCfg",
+      "suggested_tags": [
+        "malware",
+        "c2",
+        "apt"
+      ],
+      "summary": "RRCfg implant delivery chains using DLL sideloading, Donut loaders staged on Baidu Cloud BOS, and C2 servers on port 8083 and eu.cc domains.",
+      "threat_type": "malware",
+      "tweet_id": "2117998890343436613",
+      "type": "url",
+      "value": "http://61.18.208.171"
     },
     "61.239.76.226": {
       "confidence": 0.7,
@@ -25538,6 +25920,40 @@
       "tweet_id": "2122014343495864483",
       "type": "url",
       "value": "http://64.204.80.251/815/security-patch.apk"
+    },
+    "64.224.17.231": {
+      "confidence": 0.8,
+      "date": "2026-12-10 20:51:49",
+      "enriched_at": "2026-12-11T00:40:04Z",
+      "family": "ScreenConnect",
+      "suggested_tags": [
+        "fakecaptcha",
+        "clickfix",
+        "phishing",
+        "malware"
+      ],
+      "summary": "Fake CAPTCHA site delivering docusign.bat that drops ScreenConnect, with GitHub-hosted BAT payloads, a SharePoint lure redirect, and a Telegram bot.",
+      "threat_type": "phishing",
+      "tweet_id": "2131129785472704991",
+      "type": "ip",
+      "value": "64.224.17.231"
+    },
+    "64.224.17.231:8041": {
+      "confidence": 0.8,
+      "date": "2026-12-10 20:51:49",
+      "enriched_at": "2026-12-11T00:40:04Z",
+      "family": "ScreenConnect",
+      "suggested_tags": [
+        "fakecaptcha",
+        "clickfix",
+        "phishing",
+        "malware"
+      ],
+      "summary": "Fake CAPTCHA site delivering docusign.bat that drops ScreenConnect, with GitHub-hosted BAT payloads, a SharePoint lure redirect, and a Telegram bot.",
+      "threat_type": "phishing",
+      "tweet_id": "2131129785472704991",
+      "type": "url",
+      "value": "http://64.224.17.231:8041"
     },
     "64.247.176.56": {
       "confidence": 0.8,
@@ -26148,6 +26564,21 @@
       "type": "sha256",
       "value": "66d98cc14dd661d070b3e0c305be3608232d5bfadba986808f2f5fb4cbc178c7"
     },
+    "66de7db4265cce20e4dff17c4be4c9aa735f3855f1c29f5462b4bbe6c7269a6f": {
+      "confidence": 0.55,
+      "date": "2026-12-10 19:34:14",
+      "enriched_at": "2026-12-11T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware",
+        "c2"
+      ],
+      "summary": "Zip 'Anexo - Fiscal_Oliveira' seen from Brazil, communicating with a TCP C2 on port 65000.",
+      "threat_type": "malware",
+      "tweet_id": "2131110260832145784",
+      "type": "sha256",
+      "value": "66de7db4265cce20e4dff17c4be4c9aa735f3855f1c29f5462b4bbe6c7269a6f"
+    },
     "67.220.73.34": {
       "confidence": 0.85,
       "date": "2026-12-09 20:42:37",
@@ -26571,6 +27002,20 @@
       "tweet_id": "2129150538088337415",
       "type": "sha256",
       "value": "69aaadbc8c910501aff567446ea347164056c33722dbf7b1130674476528a3c4"
+    },
+    "69b9eac38d81455b85728a9d2fcf5e4754dbb34062d806c3e1c344c9a427d1f0": {
+      "confidence": 0.7,
+      "date": "2026-12-10 19:27:45",
+      "enriched_at": "2026-12-11T00:40:04Z",
+      "family": "ScreenConnect",
+      "suggested_tags": [
+        "malware"
+      ],
+      "summary": "TurboTax-themed JS dropper seen from Pakistan fetching a ScreenConnect client installer from a remote server.",
+      "threat_type": "malware",
+      "tweet_id": "2131108627411046622",
+      "type": "sha256",
+      "value": "69b9eac38d81455b85728a9d2fcf5e4754dbb34062d806c3e1c344c9a427d1f0"
     },
     "69d2ee46cdd097ae1a4e1f2f15417add": {
       "confidence": 0.3,
@@ -27540,20 +27985,6 @@
       "tweet_id": "2122253163453661689",
       "type": "sha256",
       "value": "73acbcd9072da404e6661a99115955459481b7a7caa687e37d8d1747556d5297"
-    },
-    "73b2767f8bc6a714e7882645a355d8f85dedebc55e0efc9b8b1187ab26449614": {
-      "confidence": 0.5,
-      "date": "2026-11-10 22:38:53",
-      "enriched_at": "2026-11-11T00:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "malware"
-      ],
-      "summary": "ISO file posing as an 'OpenBullet2 AI Full Config' seen from Romania, associated with domain masterkbn.lol; likely malware lure targeting credential-stuffing users.",
-      "threat_type": "malware",
-      "tweet_id": "2120285093247979535",
-      "type": "sha256",
-      "value": "73b2767f8bc6a714e7882645a355d8f85dedebc55e0efc9b8b1187ab26449614"
     },
     "73b6cd4e05d07dd225a498a6e8ac7e2197a9f6aaa25b45b3780d368213613389": {
       "confidence": 0.8,
@@ -28739,6 +29170,21 @@
       "tweet_id": "2126662283589804448",
       "type": "sha256",
       "value": "7fc479f811a332eba9535698509a2d97ba4d9237ae0d3bb4560b45e97a59f193"
+    },
+    "7fc76f72fb955709bc2f76f14eb1d1f23b139bec5ea3dbf712d23d47fe66c561": {
+      "confidence": 0.5,
+      "date": "2026-12-10 19:41:59",
+      "enriched_at": "2026-12-11T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware",
+        "cryptoscam"
+      ],
+      "summary": "Executable masquerading as a 'VeChain Wallet' app, associated with a suspicious domain; likely a crypto-themed malware lure.",
+      "threat_type": "malware",
+      "tweet_id": "2131112209103122579",
+      "type": "sha256",
+      "value": "7fc76f72fb955709bc2f76f14eb1d1f23b139bec5ea3dbf712d23d47fe66c561"
     },
     "7fee782ab918167c9368ee455e9a8f1339e029e2be5d5ebe629ef4a19f107b9c": {
       "confidence": 0.5,
@@ -29958,6 +30404,20 @@
       "type": "md5",
       "value": "8211127a7bc385bc784822d22f69c426"
     },
+    "825d7889287b74d44ae7c0c2b600636a5e4ebc16fbe8738be6497e9a9c1a6e40": {
+      "confidence": 0.6,
+      "date": "2026-12-10 19:39:43",
+      "enriched_at": "2026-12-11T00:40:04Z",
+      "family": "Coruna",
+      "suggested_tags": [
+        "malware"
+      ],
+      "summary": "HTML served from sites compromised with an iOS exploit kit, showing Coruna indicators consistent with the DarkSword iOS exploit chain.",
+      "threat_type": "vulnerability",
+      "tweet_id": "2131111637147140391",
+      "type": "sha256",
+      "value": "825d7889287b74d44ae7c0c2b600636a5e4ebc16fbe8738be6497e9a9c1a6e40"
+    },
     "826a66da85619a6d198d89d16dbffc3aa1326225d469c5d9159d6098b7a0da23": {
       "confidence": 0.85,
       "date": "2026-11-21 19:37:56",
@@ -30644,6 +31104,21 @@
       "tweet_id": "2125920699428532467",
       "type": "url",
       "value": "http://85.239.149.174"
+    },
+    "8519988df02758e214e9cfe2836ff857caf346d513b0f3ab34339c74b6f27a1e": {
+      "confidence": 0.6,
+      "date": "2026-12-10 22:07:59",
+      "enriched_at": "2026-12-11T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware",
+        "c2"
+      ],
+      "summary": "Malicious ISO sample from MalwareBazaar fetching a payload from a remote text URL and communicating with a TCP C2 on port 1593.",
+      "threat_type": "malware",
+      "tweet_id": "2131148952560931280",
+      "type": "sha256",
+      "value": "8519988df02758e214e9cfe2836ff857caf346d513b0f3ab34339c74b6f27a1e"
     },
     "85979cd81142f80f8f84a12160e192760916ea3eaebee104be3db85e189c52e3": {
       "confidence": 0.9,
@@ -31390,21 +31865,6 @@
       "type": "md5",
       "value": "8c3b89469d9d631db265e6a347c9ffa5"
     },
-    "8c56e2e69fc805ce2a13c7a4708c934c6f697184e15489e6f56d0b51352c77a9": {
-      "confidence": 0.5,
-      "date": "2026-11-10 21:11:22",
-      "enriched_at": "2026-11-11T00:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "malware",
-        "c2"
-      ],
-      "summary": "Malware sample masquerading as 'explorer.exe' seen from Kuwait, communicating with domain mootoo.ccwu.cc and IP 37.200.253.254.",
-      "threat_type": "malware",
-      "tweet_id": "2120263066633773388",
-      "type": "sha256",
-      "value": "8c56e2e69fc805ce2a13c7a4708c934c6f697184e15489e6f56d0b51352c77a9"
-    },
     "8c6c03cf2e057bbdb9d27044d5b4daf2153fe94565685a36febff3b26eaeb8be": {
       "confidence": 0.5,
       "date": "2026-11-24 22:27:59",
@@ -31784,6 +32244,24 @@
       "tweet_id": "2128897118563909990",
       "type": "domain",
       "value": "8okx.cn"
+    },
+    "8skw.com": {
+      "confidence": 0.8,
+      "date": "2026-12-10 22:03:20",
+      "enriched_at": "2026-12-11T00:40:04Z",
+      "family": "Shoulaoshou",
+      "suggested_tags": [
+        "android",
+        "rat",
+        "c2",
+        "phishing",
+        "malware"
+      ],
+      "summary": "Suspected Android banking RAT and phishing C2 framework (Shoulaoshou) with admin/agent panels, overlay phishing, keylogging, SMS theft, and an APK builder.",
+      "threat_type": "malware",
+      "tweet_id": "2131147782916608119",
+      "type": "domain",
+      "value": "8skw.com"
     },
     "8x7973.com": {
       "confidence": 0.85,
@@ -32634,6 +33112,36 @@
       "type": "url",
       "value": "http://95.135.181.84"
     },
+    "95.181.173.169": {
+      "confidence": 0.6,
+      "date": "2026-12-10 22:02:49",
+      "enriched_at": "2026-12-11T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware",
+        "c2"
+      ],
+      "summary": "JavaScript sample 'TESORERIA.js' seen from Colombia, communicating with a TCP C2 on port 4813.",
+      "threat_type": "malware",
+      "tweet_id": "2131147650808365280",
+      "type": "ip",
+      "value": "95.181.173.169"
+    },
+    "95.181.173.169:4813": {
+      "confidence": 0.6,
+      "date": "2026-12-10 22:02:49",
+      "enriched_at": "2026-12-11T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware",
+        "c2"
+      ],
+      "summary": "JavaScript sample 'TESORERIA.js' seen from Colombia, communicating with a TCP C2 on port 4813.",
+      "threat_type": "malware",
+      "tweet_id": "2131147650808365280",
+      "type": "url",
+      "value": "http://95.181.173.169:4813"
+    },
     "95.182.82.35": {
       "confidence": 0.85,
       "date": "2026-11-25 18:13:42",
@@ -33010,6 +33518,20 @@
       "tweet_id": "2125042971183644841",
       "type": "md5",
       "value": "97669d76529bc5efd4fa6506de13fb71"
+    },
+    "97e2505c5f665fdc4254df8fb1e33e9a1068c839b30c7a4c2e431a26bc764043": {
+      "confidence": 0.5,
+      "date": "2026-12-10 20:56:02",
+      "enriched_at": "2026-12-11T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware"
+      ],
+      "summary": "Zip related to a Ukraine/EU integration-themed lure hosted on a free hosting domain, reported as a MalwareBazaar sample.",
+      "threat_type": "malware",
+      "tweet_id": "2131130749755564503",
+      "type": "sha256",
+      "value": "97e2505c5f665fdc4254df8fb1e33e9a1068c839b30c7a4c2e431a26bc764043"
     },
     "97ecd35e4517d63a75c675e0669888e17f20dbf9f90ed21316bf398a5aec496c": {
       "confidence": 0.4,
@@ -33927,6 +34449,24 @@
       "type": "md5",
       "value": "a24a15eede942c46f37ea3461ef7215e"
     },
+    "a24f367a80d37dcad6c3395ed5d4e971922de37de8dd0939e8a2861269e4a6d4": {
+      "confidence": 0.8,
+      "date": "2026-12-10 22:03:20",
+      "enriched_at": "2026-12-11T00:40:04Z",
+      "family": "Shoulaoshou",
+      "suggested_tags": [
+        "android",
+        "rat",
+        "c2",
+        "phishing",
+        "malware"
+      ],
+      "summary": "Suspected Android banking RAT and phishing C2 framework (Shoulaoshou) with admin/agent panels, overlay phishing, keylogging, SMS theft, and an APK builder.",
+      "threat_type": "malware",
+      "tweet_id": "2131147782916608119",
+      "type": "sha256",
+      "value": "a24f367a80d37dcad6c3395ed5d4e971922de37de8dd0939e8a2861269e4a6d4"
+    },
     "a25ed990cacaf654debe228047370dadc6862093f0b9131f15325699ac10849f": {
       "confidence": 0.6,
       "date": "2026-11-30 13:18:57",
@@ -34649,6 +35189,38 @@
       "type": "domain",
       "value": "aahsolutions.net"
     },
+    "aawwf.hkg.bcebos.com": {
+      "confidence": 0.75,
+      "date": "2026-12-10 20:52:09",
+      "enriched_at": "2026-12-11T00:40:04Z",
+      "family": "RRCfg",
+      "suggested_tags": [
+        "malware",
+        "c2",
+        "apt"
+      ],
+      "summary": "RRCfg implant delivery chains using DLL sideloading, Donut loaders staged on Baidu Cloud BOS, and C2 servers on port 8083 and eu.cc domains.",
+      "threat_type": "malware",
+      "tweet_id": "2117998890343436613",
+      "type": "domain",
+      "value": "aawwf.hkg.bcebos.com"
+    },
+    "aawwf.hkg.bcebos.com/shiade/a03.bin": {
+      "confidence": 0.75,
+      "date": "2026-12-10 20:52:09",
+      "enriched_at": "2026-12-11T00:40:04Z",
+      "family": "RRCfg",
+      "suggested_tags": [
+        "malware",
+        "c2",
+        "apt"
+      ],
+      "summary": "RRCfg implant delivery chains using DLL sideloading, Donut loaders staged on Baidu Cloud BOS, and C2 servers on port 8083 and eu.cc domains.",
+      "threat_type": "malware",
+      "tweet_id": "2117998890343436613",
+      "type": "url",
+      "value": "https://aawwf.hkg.bcebos.com/shiade/A03.bin"
+    },
     "ab140505a40e79e80e5959addcb1157c3568a54127dec2c5dee6b2b672056f47": {
       "confidence": 0.6,
       "date": "2026-11-24 19:50:26",
@@ -35327,6 +35899,41 @@
       "tweet_id": "2122359384215093753",
       "type": "domain",
       "value": "adobeofficial-patch.net"
+    },
+    "ador.n3ws.net": {
+      "confidence": 0.8,
+      "date": "2026-12-10 22:03:20",
+      "enriched_at": "2026-12-11T00:40:04Z",
+      "family": "Shoulaoshou",
+      "suggested_tags": [
+        "android",
+        "rat",
+        "c2",
+        "phishing",
+        "malware"
+      ],
+      "summary": "Suspected Android banking RAT and phishing C2 framework (Shoulaoshou) with admin/agent panels, overlay phishing, keylogging, SMS theft, and an APK builder.",
+      "threat_type": "malware",
+      "tweet_id": "2131147782916608119",
+      "type": "domain",
+      "value": "ador.n3ws.net"
+    },
+    "ador.n3ws.net/api/ws": {
+      "confidence": 0.75,
+      "date": "2026-12-10 22:03:21",
+      "enriched_at": "2026-12-11T00:40:04Z",
+      "family": "Shoulaoshou",
+      "suggested_tags": [
+        "android",
+        "rat",
+        "c2",
+        "malware"
+      ],
+      "summary": "Additional IOCs for the Shoulaoshou Android RAT panel: API and WebSocket endpoints on n3ws.net subdomains plus static hunting fingerprints.",
+      "threat_type": "c2",
+      "tweet_id": "2131147786225889482",
+      "type": "url",
+      "value": "http://ador.n3ws.net/api/ws/"
     },
     "adorefashionaccessories.com": {
       "confidence": 0.85,
@@ -37452,6 +38059,36 @@
       "type": "domain",
       "value": "api.mountmykey.com"
     },
+    "api.n-sentry.com": {
+      "confidence": 0.6,
+      "date": "2026-12-10 18:15:26",
+      "enriched_at": "2026-12-11T00:40:04Z",
+      "family": "Pangolin newt",
+      "suggested_tags": [
+        "malware",
+        "c2"
+      ],
+      "summary": "VBS lure hosted on an IP delivering a second-stage zip that installs the Pangolin 'newt' tunnel client, enrolling the host via n-sentry.com.",
+      "threat_type": "malware",
+      "tweet_id": "2131090429890203756",
+      "type": "domain",
+      "value": "api.n-sentry.com"
+    },
+    "api.n-sentry.com/v1": {
+      "confidence": 0.6,
+      "date": "2026-12-10 18:15:26",
+      "enriched_at": "2026-12-11T00:40:04Z",
+      "family": "Pangolin newt",
+      "suggested_tags": [
+        "malware",
+        "c2"
+      ],
+      "summary": "VBS lure hosted on an IP delivering a second-stage zip that installs the Pangolin 'newt' tunnel client, enrolling the host via n-sentry.com.",
+      "threat_type": "malware",
+      "tweet_id": "2131090429890203756",
+      "type": "url",
+      "value": "http://api.n-sentry.com/v1"
+    },
     "api.nailproxy.space": {
       "confidence": 0.7,
       "date": "2026-12-08 07:40:02",
@@ -38933,6 +39570,74 @@
       "type": "url",
       "value": "https://auth0-google.com/verify.html"
     },
+    "autoc.net": {
+      "confidence": 0.8,
+      "date": "2026-12-10 20:51:49",
+      "enriched_at": "2026-12-11T00:40:04Z",
+      "family": "ScreenConnect",
+      "suggested_tags": [
+        "fakecaptcha",
+        "clickfix",
+        "phishing",
+        "malware"
+      ],
+      "summary": "Fake CAPTCHA site delivering docusign.bat that drops ScreenConnect, with GitHub-hosted BAT payloads, a SharePoint lure redirect, and a Telegram bot.",
+      "threat_type": "phishing",
+      "tweet_id": "2131129785472704991",
+      "type": "domain",
+      "value": "autoc.net"
+    },
+    "autoc.net/captcha.php": {
+      "confidence": 0.8,
+      "date": "2026-12-10 20:51:49",
+      "enriched_at": "2026-12-11T00:40:04Z",
+      "family": "ScreenConnect",
+      "suggested_tags": [
+        "fakecaptcha",
+        "clickfix",
+        "phishing",
+        "malware"
+      ],
+      "summary": "Fake CAPTCHA site delivering docusign.bat that drops ScreenConnect, with GitHub-hosted BAT payloads, a SharePoint lure redirect, and a Telegram bot.",
+      "threat_type": "phishing",
+      "tweet_id": "2131129785472704991",
+      "type": "url",
+      "value": "http://autoc.net/captcha.php"
+    },
+    "autoc.net/captcha.php?verify=1": {
+      "confidence": 0.8,
+      "date": "2026-12-10 20:51:49",
+      "enriched_at": "2026-12-11T00:40:04Z",
+      "family": "ScreenConnect",
+      "suggested_tags": [
+        "fakecaptcha",
+        "clickfix",
+        "phishing",
+        "malware"
+      ],
+      "summary": "Fake CAPTCHA site delivering docusign.bat that drops ScreenConnect, with GitHub-hosted BAT payloads, a SharePoint lure redirect, and a Telegram bot.",
+      "threat_type": "phishing",
+      "tweet_id": "2131129785472704991",
+      "type": "url",
+      "value": "http://autoc.net/captcha.php?verify=1"
+    },
+    "autoc.net/index.php": {
+      "confidence": 0.8,
+      "date": "2026-12-10 20:51:49",
+      "enriched_at": "2026-12-11T00:40:04Z",
+      "family": "ScreenConnect",
+      "suggested_tags": [
+        "fakecaptcha",
+        "clickfix",
+        "phishing",
+        "malware"
+      ],
+      "summary": "Fake CAPTCHA site delivering docusign.bat that drops ScreenConnect, with GitHub-hosted BAT payloads, a SharePoint lure redirect, and a Telegram bot.",
+      "threat_type": "phishing",
+      "tweet_id": "2131129785472704991",
+      "type": "url",
+      "value": "http://autoc.net/index.php"
+    },
     "automateplanl.com": {
       "confidence": 0.75,
       "date": "2026-11-30 01:12:55",
@@ -39158,6 +39863,24 @@
       "type": "domain",
       "value": "azurir2zeebfxsc7qh6scodaywvjlwkxft4tsfefybhxwoglhp5poiqd.onion"
     },
+    "b.000445.com": {
+      "confidence": 0.8,
+      "date": "2026-12-10 22:03:20",
+      "enriched_at": "2026-12-11T00:40:04Z",
+      "family": "Shoulaoshou",
+      "suggested_tags": [
+        "android",
+        "rat",
+        "c2",
+        "phishing",
+        "malware"
+      ],
+      "summary": "Suspected Android banking RAT and phishing C2 framework (Shoulaoshou) with admin/agent panels, overlay phishing, keylogging, SMS theft, and an APK builder.",
+      "threat_type": "malware",
+      "tweet_id": "2131147782916608119",
+      "type": "domain",
+      "value": "b.000445.com"
+    },
     "b02a81974810532fff8f76903e09b20431857bfaff00f2473421f4a4fb8162b5": {
       "confidence": 0.7,
       "date": "2026-11-26 10:57:06",
@@ -39298,6 +40021,21 @@
       "type": "sha256",
       "value": "b1871fbbcb58fb660e574096bd9c3886cf9254178d99a96e1b0047e717ce12eb"
     },
+    "b1a318236de93c9404635ec457080d1f521061d2b3c529fcc2731f44513f1de9": {
+      "confidence": 0.6,
+      "date": "2026-12-10 22:02:49",
+      "enriched_at": "2026-12-11T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware",
+        "c2"
+      ],
+      "summary": "JavaScript sample 'TESORERIA.js' seen from Colombia, communicating with a TCP C2 on port 4813.",
+      "threat_type": "malware",
+      "tweet_id": "2131147650808365280",
+      "type": "sha256",
+      "value": "b1a318236de93c9404635ec457080d1f521061d2b3c529fcc2731f44513f1de9"
+    },
     "b1fa837841c9c83e51bf7dd582d72de11f7987ee31c16e6d7a6dc645db007ca8": {
       "confidence": 0.85,
       "date": "2026-12-05 09:47:00",
@@ -39405,6 +40143,23 @@
       "tweet_id": "2129150538088337415",
       "type": "sha256",
       "value": "b2e1fbe8143c938489eca750e1e2c01e1193710bf13b83386fc1e97767791caf"
+    },
+    "b2ead8efa3b8bf8644dd63eb100bc6976fcdbb35989e911a3abcea4ca8163807": {
+      "confidence": 0.8,
+      "date": "2026-12-10 20:51:49",
+      "enriched_at": "2026-12-11T00:40:04Z",
+      "family": "ScreenConnect",
+      "suggested_tags": [
+        "fakecaptcha",
+        "clickfix",
+        "phishing",
+        "malware"
+      ],
+      "summary": "Fake CAPTCHA site delivering docusign.bat that drops ScreenConnect, with GitHub-hosted BAT payloads, a SharePoint lure redirect, and a Telegram bot.",
+      "threat_type": "phishing",
+      "tweet_id": "2131129785472704991",
+      "type": "sha256",
+      "value": "b2ead8efa3b8bf8644dd63eb100bc6976fcdbb35989e911a3abcea4ca8163807"
     },
     "b3204b13cb5f561ecd44abf614b4de2afbc922122a3422d23fe7a6e123da25c4": {
       "confidence": 0.6,
@@ -39664,34 +40419,6 @@
       "type": "sha256",
       "value": "b5c57c808fe4258a8de52fdc315633c8f8cfb2d25be5d0252ceb942426dbe7fe"
     },
-    "b62220191f940c681ae090deae9ba3c53fff593b2202464dd8dcecc567c1c5e9": {
-      "confidence": 0.3,
-      "date": "2026-11-10 21:25:07",
-      "enriched_at": "2026-11-11T00:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "malware"
-      ],
-      "summary": "Sample 'runtime.dll' uploaded to MalwareBazaar; no further context on family or behavior provided.",
-      "threat_type": "malware",
-      "tweet_id": "2120266528541315493",
-      "type": "sha256",
-      "value": "b62220191f940c681ae090deae9ba3c53fff593b2202464dd8dcecc567c1c5e9"
-    },
-    "b64099e8ec95f26c545f6bda9ff451de2b28e337636b7c91cbf07cc0f9268558": {
-      "confidence": 0.5,
-      "date": "2026-11-10 21:44:24",
-      "enriched_at": "2026-11-11T00:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "malware"
-      ],
-      "summary": "Executable 'WinUpdateManager.exe' seen from Uzbekistan that uses the Telegram API (api.telegram.org), likely for command-and-control or exfiltration.",
-      "threat_type": "malware",
-      "tweet_id": "2120271379840778654",
-      "type": "sha256",
-      "value": "b64099e8ec95f26c545f6bda9ff451de2b28e337636b7c91cbf07cc0f9268558"
-    },
     "b67163c220ee572c31948f439e4b6e5859fc3993e33113c1c5529b5a7549988c": {
       "confidence": 0.65,
       "date": "2026-12-07 14:06:50",
@@ -39816,6 +40543,21 @@
       "type": "sha256",
       "value": "b8a8d5da2a20e6d3395f5a160483d5e4e780acdcd9f6cef91c8de9c6738cdcfa"
     },
+    "b8ae9f9c5654bf723e75d6c439317abf57d2a6f79cd55831126e0286cc53142d": {
+      "confidence": 0.6,
+      "date": "2026-12-10 21:57:58",
+      "enriched_at": "2026-12-11T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware",
+        "c2"
+      ],
+      "summary": "JavaScript sample 'LEGALIZACION-FACT-DE-VENTA.js' seen from Colombia, using a DuckDNS C2 on port 3009.",
+      "threat_type": "malware",
+      "tweet_id": "2131146432128360637",
+      "type": "sha256",
+      "value": "b8ae9f9c5654bf723e75d6c439317abf57d2a6f79cd55831126e0286cc53142d"
+    },
     "b8e80639feec674c19ae1616e7f3d7514fe337a8b1a7205564320634be8ffb8c": {
       "confidence": 0.7,
       "date": "2026-11-17 19:32:33",
@@ -39831,6 +40573,20 @@
       "tweet_id": "2122774914990297267",
       "type": "sha256",
       "value": "b8e80639feec674c19ae1616e7f3d7514fe337a8b1a7205564320634be8ffb8c"
+    },
+    "b91ae5e86fa601e10b2fff5e4137f70b631b46ee5618897c05feff572507ceff": {
+      "confidence": 0.4,
+      "date": "2026-11-11 20:51:08",
+      "enriched_at": "2026-12-11T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware"
+      ],
+      "summary": "setup.exe sample bundled with other files, with outbound traffic and drops linked to an IP tied to the sinoworldwide-mnt maintainer.",
+      "threat_type": "malware",
+      "tweet_id": "2120620364321505515",
+      "type": "sha256",
+      "value": "b91ae5e86fa601e10b2fff5e4137f70b631b46ee5618897c05feff572507ceff"
     },
     "b962c0fdf6785bc6c84dc872da2b30c2032e698f5813db2a67ddd2148905004c": {
       "confidence": 0.85,
@@ -41073,6 +41829,23 @@
       "type": "url",
       "value": "https://bit.ly/4000XU"
     },
+    "bitcoinmagazinepolicy.com": {
+      "confidence": 0.8,
+      "date": "2026-12-10 20:51:49",
+      "enriched_at": "2026-12-11T00:40:04Z",
+      "family": "ScreenConnect",
+      "suggested_tags": [
+        "fakecaptcha",
+        "clickfix",
+        "phishing",
+        "malware"
+      ],
+      "summary": "Fake CAPTCHA site delivering docusign.bat that drops ScreenConnect, with GitHub-hosted BAT payloads, a SharePoint lure redirect, and a Telegram bot.",
+      "threat_type": "phishing",
+      "tweet_id": "2131129785472704991",
+      "type": "domain",
+      "value": "bitcoinmagazinepolicy.com"
+    },
     "biteblob.com": {
       "confidence": 0.8,
       "date": "2026-12-04 16:30:45",
@@ -41193,6 +41966,38 @@
       "tweet_id": "2128403055179956707",
       "type": "domain",
       "value": "blueprism.mountmykey.com"
+    },
+    "bmafhahl.eu.cc": {
+      "confidence": 0.75,
+      "date": "2026-12-10 20:52:09",
+      "enriched_at": "2026-12-11T00:40:04Z",
+      "family": "RRCfg",
+      "suggested_tags": [
+        "malware",
+        "c2",
+        "apt"
+      ],
+      "summary": "RRCfg implant delivery chains using DLL sideloading, Donut loaders staged on Baidu Cloud BOS, and C2 servers on port 8083 and eu.cc domains.",
+      "threat_type": "malware",
+      "tweet_id": "2117998890343436613",
+      "type": "domain",
+      "value": "bmafhahl.eu.cc"
+    },
+    "bmafhahl.eu.cc/files/ahfayui.eu.cc.bin": {
+      "confidence": 0.75,
+      "date": "2026-12-10 20:52:09",
+      "enriched_at": "2026-12-11T00:40:04Z",
+      "family": "RRCfg",
+      "suggested_tags": [
+        "malware",
+        "c2",
+        "apt"
+      ],
+      "summary": "RRCfg implant delivery chains using DLL sideloading, Donut loaders staged on Baidu Cloud BOS, and C2 servers on port 8083 and eu.cc domains.",
+      "threat_type": "malware",
+      "tweet_id": "2117998890343436613",
+      "type": "url",
+      "value": "https://bmafhahl.eu.cc/files/ahfayui.eu.cc.bin"
     },
     "bmmxex.top": {
       "confidence": 0.7,
@@ -43065,6 +43870,22 @@
       "type": "domain",
       "value": "cctv-update.top"
     },
+    "cd067abf727655d1d82d16506cee51fda6c200e7fe67ebac21b07e3eb9fd67f7": {
+      "confidence": 0.7,
+      "date": "2026-11-11 15:26:00",
+      "enriched_at": "2026-12-11T00:40:04Z",
+      "family": "SideCopy",
+      "suggested_tags": [
+        "apt",
+        "c2",
+        "malware"
+      ],
+      "summary": "SideCopy APT activity: a malware sample and associated C2 IP tied to cyber-espionage hunting.",
+      "threat_type": "c2",
+      "tweet_id": "2120538539687608784",
+      "type": "sha256",
+      "value": "cd067abf727655d1d82d16506cee51fda6c200e7fe67ebac21b07e3eb9fd67f7"
+    },
     "cd195ba1bc8aa690a37a0321ad46776a5321d79a1ba1a03b60313e5c79ff7d2d": {
       "confidence": 0.65,
       "date": "2026-11-30 07:00:29",
@@ -43919,6 +44740,36 @@
       "type": "domain",
       "value": "ciagovform.ru"
     },
+    "cik08-cos.7moor-fs2.com": {
+      "confidence": 0.6,
+      "date": "2026-12-10 22:07:59",
+      "enriched_at": "2026-12-11T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware",
+        "c2"
+      ],
+      "summary": "Malicious ISO sample from MalwareBazaar fetching a payload from a remote text URL and communicating with a TCP C2 on port 1593.",
+      "threat_type": "malware",
+      "tweet_id": "2131148952560931280",
+      "type": "domain",
+      "value": "cik08-cos.7moor-fs2.com"
+    },
+    "cik08-cos.7moor-fs2.com/im/4d2c3f00-7d4c-11e5-af15-41bf63ae4ea0/87e3218134713485/4421.txt": {
+      "confidence": 0.6,
+      "date": "2026-12-10 22:07:59",
+      "enriched_at": "2026-12-11T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware",
+        "c2"
+      ],
+      "summary": "Malicious ISO sample from MalwareBazaar fetching a payload from a remote text URL and communicating with a TCP C2 on port 1593.",
+      "threat_type": "malware",
+      "tweet_id": "2131148952560931280",
+      "type": "url",
+      "value": "https://cik08-cos.7moor-fs2.com/im/4d2c3f00-7d4c-11e5-af15-41bf63ae4ea0/87e3218134713485/4421.txt"
+    },
     "cinchhomeservices.mountmykey.com": {
       "confidence": 0.7,
       "date": "2026-12-03 08:16:46",
@@ -44176,6 +45027,21 @@
       "type": "domain",
       "value": "claudewall.tech"
     },
+    "client.n-sentry.com": {
+      "confidence": 0.6,
+      "date": "2026-12-10 18:15:26",
+      "enriched_at": "2026-12-11T00:40:04Z",
+      "family": "Pangolin newt",
+      "suggested_tags": [
+        "malware",
+        "c2"
+      ],
+      "summary": "VBS lure hosted on an IP delivering a second-stage zip that installs the Pangolin 'newt' tunnel client, enrolling the host via n-sentry.com.",
+      "threat_type": "malware",
+      "tweet_id": "2131090429890203756",
+      "type": "domain",
+      "value": "client.n-sentry.com"
+    },
     "cloaderx.sytes.net": {
       "confidence": 0.8,
       "date": "2026-11-25 09:12:01",
@@ -44334,6 +45200,40 @@
       "tweet_id": "2127984099042402572",
       "type": "url",
       "value": "https://cloud.qindhysbzx.asia/dl/app-mwyigxnb"
+    },
+    "cloudappsauthcloudstorage-c25eab-5c88ac.b-cdn.net": {
+      "confidence": 0.8,
+      "date": "2026-12-10 20:51:49",
+      "enriched_at": "2026-12-11T00:40:04Z",
+      "family": "ScreenConnect",
+      "suggested_tags": [
+        "fakecaptcha",
+        "clickfix",
+        "phishing",
+        "malware"
+      ],
+      "summary": "Fake CAPTCHA site delivering docusign.bat that drops ScreenConnect, with GitHub-hosted BAT payloads, a SharePoint lure redirect, and a Telegram bot.",
+      "threat_type": "phishing",
+      "tweet_id": "2131129785472704991",
+      "type": "domain",
+      "value": "cloudappsauthcloudstorage-c25eab-5c88ac.b-cdn.net"
+    },
+    "cloudappsauthcloudstorage-c25eab-5c88ac.b-cdn.net/file/index.html": {
+      "confidence": 0.8,
+      "date": "2026-12-10 20:51:49",
+      "enriched_at": "2026-12-11T00:40:04Z",
+      "family": "ScreenConnect",
+      "suggested_tags": [
+        "fakecaptcha",
+        "clickfix",
+        "phishing",
+        "malware"
+      ],
+      "summary": "Fake CAPTCHA site delivering docusign.bat that drops ScreenConnect, with GitHub-hosted BAT payloads, a SharePoint lure redirect, and a Telegram bot.",
+      "threat_type": "phishing",
+      "tweet_id": "2131129785472704991",
+      "type": "url",
+      "value": "http://cloudappsauthcloudstorage-c25eab-5c88ac.b-cdn.net/File/index.html"
     },
     "cloudcap.ink": {
       "confidence": 0.85,
@@ -46447,6 +47347,41 @@
       "type": "domain",
       "value": "daiichilife-group.com"
     },
+    "daili.n3ws.net": {
+      "confidence": 0.8,
+      "date": "2026-12-10 22:03:20",
+      "enriched_at": "2026-12-11T00:40:04Z",
+      "family": "Shoulaoshou",
+      "suggested_tags": [
+        "android",
+        "rat",
+        "c2",
+        "phishing",
+        "malware"
+      ],
+      "summary": "Suspected Android banking RAT and phishing C2 framework (Shoulaoshou) with admin/agent panels, overlay phishing, keylogging, SMS theft, and an APK builder.",
+      "threat_type": "malware",
+      "tweet_id": "2131147782916608119",
+      "type": "domain",
+      "value": "daili.n3ws.net"
+    },
+    "daili.n3ws.net/api/ws": {
+      "confidence": 0.75,
+      "date": "2026-12-10 22:03:21",
+      "enriched_at": "2026-12-11T00:40:04Z",
+      "family": "Shoulaoshou",
+      "suggested_tags": [
+        "android",
+        "rat",
+        "c2",
+        "malware"
+      ],
+      "summary": "Additional IOCs for the Shoulaoshou Android RAT panel: API and WebSocket endpoints on n3ws.net subdomains plus static hunting fingerprints.",
+      "threat_type": "c2",
+      "tweet_id": "2131147786225889482",
+      "type": "url",
+      "value": "http://daili.n3ws.net/api/ws/"
+    },
     "dailychefrecipe.com": {
       "confidence": 0.85,
       "date": "2026-11-19 20:56:00",
@@ -46908,6 +47843,23 @@
       "tweet_id": "2124130475589714276",
       "type": "domain",
       "value": "de-lcloud.co"
+    },
+    "de21a245100afd69c29e6a11bad2c7fc19dc3c94456e6b7c87839c33df165517": {
+      "confidence": 0.9,
+      "date": "2026-12-10 18:21:16",
+      "enriched_at": "2026-12-11T00:40:04Z",
+      "family": "ValleyRAT",
+      "suggested_tags": [
+        "valleyrat",
+        "rat",
+        "c2",
+        "malware"
+      ],
+      "summary": "ValleyRAT sample delivered as a fraud-themed zip seen from China, with a TCP C2 on port 10086.",
+      "threat_type": "malware",
+      "tweet_id": "2131091895283576940",
+      "type": "sha256",
+      "value": "de21a245100afd69c29e6a11bad2c7fc19dc3c94456e6b7c87839c33df165517"
     },
     "de309b02a0f6c5777b248fbfd09343d6b1707fd9fa59397316999e706ab42db9": {
       "confidence": 0.5,
@@ -48171,20 +49123,6 @@
       "type": "domain",
       "value": "download-zipfile.click"
     },
-    "download1078.mediafire.com/q7dbmzhwi2ggshfriqtc29mmlc43a44-ym45l6rb1rgxxlaryvok58ah-zmvhfdj9vnjasohjxbb_dljpgkih9lldzh8ngcfknheqpyvykiyzzyo1dz5xojtosjo1_yylrhl-qnvrs67mpjutdu0_hzzreqnaw4ufjn-vmwspk_ks8q/rpyqej595l7sjfj/20250627752690121_bikm3d_135112_actgmkzqn_vig.zip": {
-      "confidence": 0.45,
-      "date": "2026-11-10 18:59:23",
-      "enriched_at": "2026-11-11T00:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "malware"
-      ],
-      "summary": "Malicious ZIP archive hosted on a MediaFire download URL, uploaded to MalwareBazaar; family not identified.",
-      "threat_type": "malware",
-      "tweet_id": "2120229854515806406",
-      "type": "url",
-      "value": "https://download1078.mediafire.com/q7dbmzhwi2ggShFRiqtc29MmLc43a44-Ym45L6RB1rGXxLaRyVOK58aH-ZMvHfDj9vnjaSoHjxBB_DljpgKIH9llDzH8nGCFkNHeqpyvYKiYZZYO1dz5xOJToSJO1_YYLRhl-QnVrS67MpjUtDU0_HZZrEqnaw4UfJN-vMwSpK_Ks8Q/rpyqej595l7sjfj/20250627752690121_BIKM3D_135112_ActGMKZQN_Vig.zip"
-    },
     "downloadnow.sectornm.net": {
       "confidence": 0.4,
       "date": "2026-11-25 10:45:41",
@@ -49044,20 +49982,6 @@
       "type": "sha256",
       "value": "e60134d5e7774c5d7e35f2de0f81bf5ad07d8b1bd93e32112be12a12291293ec"
     },
-    "e6115c16ea2b759c42bccf62e8f9e766481bbcdcbb16189bf95a7443608fe213": {
-      "confidence": 0.55,
-      "date": "2026-11-10 20:23:55",
-      "enriched_at": "2026-11-11T00:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "malware"
-      ],
-      "summary": "Malicious JavaScript file posing as an Adobe document, fetched from a Pixeldrain download URL; likely a malware downloader.",
-      "threat_type": "malware",
-      "tweet_id": "2120251127639822467",
-      "type": "sha256",
-      "value": "e6115c16ea2b759c42bccf62e8f9e766481bbcdcbb16189bf95a7443608fe213"
-    },
     "e62ae3f45e8b4fbba7fae6bddf166833": {
       "confidence": 0.3,
       "date": "2026-12-08 10:16:22",
@@ -49071,21 +49995,6 @@
       "tweet_id": "2130245093294829879",
       "type": "md5",
       "value": "e62ae3f45e8b4fbba7fae6bddf166833"
-    },
-    "e64a70a65df16327c7f4b4fe4b2442e480ca0b83d7738b155a4b64c3f84f5be1": {
-      "confidence": 0.5,
-      "date": "2026-11-10 21:01:22",
-      "enriched_at": "2026-11-11T00:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "malware",
-        "c2"
-      ],
-      "summary": "Executable 'sys_update.exe' seen from Ukraine using an ngrok-free.dev tunnel domain, likely as C2 infrastructure.",
-      "threat_type": "c2",
-      "tweet_id": "2120260551343251836",
-      "type": "sha256",
-      "value": "e64a70a65df16327c7f4b4fe4b2442e480ca0b83d7738b155a4b64c3f84f5be1"
     },
     "e650a935e00bb51e2bcbf975a7bdfc0f03d18e9079e4bceaeff2c915d194231b": {
       "confidence": 0.5,
@@ -50227,21 +51136,6 @@
       "tweet_id": "2127279769297342892",
       "type": "md5",
       "value": "edbf33037aeeb0c8a84153102fedd02e"
-    },
-    "eddbb7f87f6c3fd788f5aa002bf8ff5bf75cbdef2cced815cd412807a655168d": {
-      "confidence": 0.6,
-      "date": "2026-11-10 22:53:11",
-      "enriched_at": "2026-11-11T00:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "malware",
-        "c2"
-      ],
-      "summary": "Malware sample 'zra091jn.exe' downloaded from a Backblaze B2 URL disguised as .jpg; communicates with C2 at 216.203.20.126:10443 over TCP.",
-      "threat_type": "c2",
-      "tweet_id": "2120288690178306511",
-      "type": "sha256",
-      "value": "eddbb7f87f6c3fd788f5aa002bf8ff5bf75cbdef2cced815cd412807a655168d"
     },
     "eddiebauerofficiall.com": {
       "confidence": 0.85,
@@ -51447,21 +52341,6 @@
       "type": "url",
       "value": "https://f005.backblazeb2.com/file/0000055/SignintoXfinity.html"
     },
-    "f006.backblazeb2.com/file/nlptntpx/zra091jn.jpg": {
-      "confidence": 0.6,
-      "date": "2026-11-10 22:53:11",
-      "enriched_at": "2026-11-11T00:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "malware",
-        "c2"
-      ],
-      "summary": "Malware sample 'zra091jn.exe' downloaded from a Backblaze B2 URL disguised as .jpg; communicates with C2 at 216.203.20.126:10443 over TCP.",
-      "threat_type": "c2",
-      "tweet_id": "2120288690178306511",
-      "type": "url",
-      "value": "https://f006.backblazeb2.com/file/nlptntpx/zra091jn.jpg"
-    },
     "f05d33fd35e0192670b93f1748888b9c9f3538704aa75ada0949bfc132989873": {
       "confidence": 0.5,
       "date": "2026-12-04 20:39:33",
@@ -52187,6 +53066,23 @@
       "tweet_id": "2126278176229777503",
       "type": "sha256",
       "value": "f96cab94d9f0e0000dfef8b9fce16bcefd23679443cc8ba8f7811a55ea5799ec"
+    },
+    "f9bd5359983d92402be22b42f02908db75e69053a02ca79b6e98b7f7aadad108": {
+      "confidence": 0.8,
+      "date": "2026-12-10 20:51:49",
+      "enriched_at": "2026-12-11T00:40:04Z",
+      "family": "ScreenConnect",
+      "suggested_tags": [
+        "fakecaptcha",
+        "clickfix",
+        "phishing",
+        "malware"
+      ],
+      "summary": "Fake CAPTCHA site delivering docusign.bat that drops ScreenConnect, with GitHub-hosted BAT payloads, a SharePoint lure redirect, and a Telegram bot.",
+      "threat_type": "phishing",
+      "tweet_id": "2131129785472704991",
+      "type": "sha256",
+      "value": "f9bd5359983d92402be22b42f02908db75e69053a02ca79b6e98b7f7aadad108"
     },
     "fa107167ff9303c06c8c7c518a7a1923": {
       "confidence": 0.5,
@@ -54208,6 +55104,38 @@
       "type": "url",
       "value": "https://gayhrd.top/Bin/ScreenConnect.ClientSetup.msi?e=Access&y=Guest"
     },
+    "gdnkdl.eu.cc": {
+      "confidence": 0.75,
+      "date": "2026-12-10 20:52:09",
+      "enriched_at": "2026-12-11T00:40:04Z",
+      "family": "RRCfg",
+      "suggested_tags": [
+        "malware",
+        "c2",
+        "apt"
+      ],
+      "summary": "RRCfg implant delivery chains using DLL sideloading, Donut loaders staged on Baidu Cloud BOS, and C2 servers on port 8083 and eu.cc domains.",
+      "threat_type": "malware",
+      "tweet_id": "2117998890343436613",
+      "type": "domain",
+      "value": "gdnkdl.eu.cc"
+    },
+    "gdnkdl.eu.cc/files/ahfayui.eu.cc.bin": {
+      "confidence": 0.75,
+      "date": "2026-12-10 20:52:09",
+      "enriched_at": "2026-12-11T00:40:04Z",
+      "family": "RRCfg",
+      "suggested_tags": [
+        "malware",
+        "c2",
+        "apt"
+      ],
+      "summary": "RRCfg implant delivery chains using DLL sideloading, Donut loaders staged on Baidu Cloud BOS, and C2 servers on port 8083 and eu.cc domains.",
+      "threat_type": "malware",
+      "tweet_id": "2117998890343436613",
+      "type": "url",
+      "value": "https://gdnkdl.eu.cc/files/ahfayui.eu.cc.bin"
+    },
     "gearstechlow.blob.core.windows.net": {
       "confidence": 0.55,
       "date": "2026-12-07 22:25:20",
@@ -54235,22 +55163,6 @@
       "tweet_id": "2130066154416709846",
       "type": "url",
       "value": "https://gearstechlow.blob.core.windows.net/scalability-defenderupdate/DefenderUpdate.msi"
-    },
-    "geils.eu.cc": {
-      "confidence": 0.75,
-      "date": "2026-11-10 23:32:02",
-      "enriched_at": "2026-11-11T06:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "android",
-        "malware",
-        "phishing"
-      ],
-      "summary": "Android malware disguised as ErregtTV, distributed via a phishing site with an associated APK hash.",
-      "threat_type": "malware",
-      "tweet_id": "2120298468891918778",
-      "type": "domain",
-      "value": "geils.eu.cc"
     },
     "gekkospy-new-production.up.railway.app": {
       "confidence": 0.7,
@@ -54600,6 +55512,40 @@
       "type": "domain",
       "value": "gh.drgdj.top"
     },
+    "github.com/appcloudinstaller/docusign/releases/download/v4.9.0/docusign.bat": {
+      "confidence": 0.8,
+      "date": "2026-12-10 20:51:49",
+      "enriched_at": "2026-12-11T00:40:04Z",
+      "family": "ScreenConnect",
+      "suggested_tags": [
+        "fakecaptcha",
+        "clickfix",
+        "phishing",
+        "malware"
+      ],
+      "summary": "Fake CAPTCHA site delivering docusign.bat that drops ScreenConnect, with GitHub-hosted BAT payloads, a SharePoint lure redirect, and a Telegram bot.",
+      "threat_type": "phishing",
+      "tweet_id": "2131129785472704991",
+      "type": "url",
+      "value": "http://github.com/appcloudinstaller/Docusign/releases/download/v4.9.0/Docusign.bat"
+    },
+    "github.com/appinstallercloud/docusigninstaller/releases/download/v9.0.6/docusign.bat": {
+      "confidence": 0.8,
+      "date": "2026-12-10 20:51:49",
+      "enriched_at": "2026-12-11T00:40:04Z",
+      "family": "ScreenConnect",
+      "suggested_tags": [
+        "fakecaptcha",
+        "clickfix",
+        "phishing",
+        "malware"
+      ],
+      "summary": "Fake CAPTCHA site delivering docusign.bat that drops ScreenConnect, with GitHub-hosted BAT payloads, a SharePoint lure redirect, and a Telegram bot.",
+      "threat_type": "phishing",
+      "tweet_id": "2131129785472704991",
+      "type": "url",
+      "value": "http://github.com/appInstallercloud/docusigninstaller/releases/download/v9.0.6/Docusign.bat"
+    },
     "github.com/boardcrawler/robloxteammate-loader/archive/refs/heads/main.zip": {
       "confidence": 0.85,
       "date": "2026-12-05 09:47:00",
@@ -54617,6 +55563,57 @@
       "type": "url",
       "value": "https://github.com/BoardCrawler/robloxteammate-loader/archive/refs/heads/main.zip"
     },
+    "github.com/dadrefugee-droid/docusign/releases/download/v3.9.9/docusign.bat": {
+      "confidence": 0.8,
+      "date": "2026-12-10 20:51:49",
+      "enriched_at": "2026-12-11T00:40:04Z",
+      "family": "ScreenConnect",
+      "suggested_tags": [
+        "fakecaptcha",
+        "clickfix",
+        "phishing",
+        "malware"
+      ],
+      "summary": "Fake CAPTCHA site delivering docusign.bat that drops ScreenConnect, with GitHub-hosted BAT payloads, a SharePoint lure redirect, and a Telegram bot.",
+      "threat_type": "phishing",
+      "tweet_id": "2131129785472704991",
+      "type": "url",
+      "value": "http://github.com/dadrefugee-droid/docusign/releases/download/v3.9.9/Docusign.bat"
+    },
+    "github.com/dadrefugee-droid/docusign/releases/download/v5.5.5/docusign.bat": {
+      "confidence": 0.8,
+      "date": "2026-12-10 20:51:49",
+      "enriched_at": "2026-12-11T00:40:04Z",
+      "family": "ScreenConnect",
+      "suggested_tags": [
+        "fakecaptcha",
+        "clickfix",
+        "phishing",
+        "malware"
+      ],
+      "summary": "Fake CAPTCHA site delivering docusign.bat that drops ScreenConnect, with GitHub-hosted BAT payloads, a SharePoint lure redirect, and a Telegram bot.",
+      "threat_type": "phishing",
+      "tweet_id": "2131129785472704991",
+      "type": "url",
+      "value": "http://github.com/dadrefugee-droid/docusign/releases/download/v5.5.5/Docusign.bat"
+    },
+    "github.com/datastorecloud/ellipal_clarity/releases/download/v2.2.2/ellipal_transcript-docusign.bat": {
+      "confidence": 0.8,
+      "date": "2026-12-10 20:51:49",
+      "enriched_at": "2026-12-11T00:40:04Z",
+      "family": "ScreenConnect",
+      "suggested_tags": [
+        "fakecaptcha",
+        "clickfix",
+        "phishing",
+        "malware"
+      ],
+      "summary": "Fake CAPTCHA site delivering docusign.bat that drops ScreenConnect, with GitHub-hosted BAT payloads, a SharePoint lure redirect, and a Telegram bot.",
+      "threat_type": "phishing",
+      "tweet_id": "2131129785472704991",
+      "type": "url",
+      "value": "http://github.com/datastorecloud/ellipal_clarity/releases/download/v2.2.2/Ellipal_transcript-Docusign.bat"
+    },
     "github.com/ihateapples/ariel-stealer": {
       "confidence": 0.85,
       "date": "2026-12-10 07:28:01",
@@ -54633,6 +55630,40 @@
       "tweet_id": "2130927499655963045",
       "type": "url",
       "value": "http://github.com/ihateapples/ariel-stealer"
+    },
+    "github.com/kaskitdriod/btcmag/releases/download/1.1/bitcoinmagazinepolicybrief-docusign.bat": {
+      "confidence": 0.8,
+      "date": "2026-12-10 20:51:49",
+      "enriched_at": "2026-12-11T00:40:04Z",
+      "family": "ScreenConnect",
+      "suggested_tags": [
+        "fakecaptcha",
+        "clickfix",
+        "phishing",
+        "malware"
+      ],
+      "summary": "Fake CAPTCHA site delivering docusign.bat that drops ScreenConnect, with GitHub-hosted BAT payloads, a SharePoint lure redirect, and a Telegram bot.",
+      "threat_type": "phishing",
+      "tweet_id": "2131129785472704991",
+      "type": "url",
+      "value": "http://github.com/kaskitdriod/Btcmag/releases/download/1.1/BitcoinMagazinePolicyBrief-Docusign.bat"
+    },
+    "github.com/kaskitdriod/cs/releases/download/1.1/coinspot_taxfile-docusign.bat": {
+      "confidence": 0.8,
+      "date": "2026-12-10 20:51:49",
+      "enriched_at": "2026-12-11T00:40:04Z",
+      "family": "ScreenConnect",
+      "suggested_tags": [
+        "fakecaptcha",
+        "clickfix",
+        "phishing",
+        "malware"
+      ],
+      "summary": "Fake CAPTCHA site delivering docusign.bat that drops ScreenConnect, with GitHub-hosted BAT payloads, a SharePoint lure redirect, and a Telegram bot.",
+      "threat_type": "phishing",
+      "tweet_id": "2131129785472704991",
+      "type": "url",
+      "value": "http://github.com/kaskitdriod/CS/releases/download/1.1/CoinSpot_TaxFile-Docusign.bat"
     },
     "github.com/meta1-911/11thh/raw/main/mt.zip": {
       "confidence": 0.6,
@@ -54662,6 +55693,23 @@
       "tweet_id": "2130407522573947129",
       "type": "url",
       "value": "https://github.com/pikapikachu1v-arch/vsv/raw/refs/heads/main/pew.ps1"
+    },
+    "github.com/seanp5307-code/ned/releases/download/v1.0.0/swanbitcoin_compliance-docusign.bat": {
+      "confidence": 0.8,
+      "date": "2026-12-10 20:51:49",
+      "enriched_at": "2026-12-11T00:40:04Z",
+      "family": "ScreenConnect",
+      "suggested_tags": [
+        "fakecaptcha",
+        "clickfix",
+        "phishing",
+        "malware"
+      ],
+      "summary": "Fake CAPTCHA site delivering docusign.bat that drops ScreenConnect, with GitHub-hosted BAT payloads, a SharePoint lure redirect, and a Telegram bot.",
+      "threat_type": "phishing",
+      "tweet_id": "2131129785472704991",
+      "type": "url",
+      "value": "http://github.com/seanp5307-code/ned/releases/download/v1.0.0/Swanbitcoin_Compliance-Docusign.bat"
     },
     "github.com/thaeudt-11": {
       "confidence": 0.85,
@@ -58744,21 +59792,6 @@
       "type": "domain",
       "value": "healthskills-jp.com"
     },
-    "heaven-ads.com": {
-      "confidence": 0.5,
-      "date": "2026-11-10 18:49:32",
-      "enriched_at": "2026-11-11T00:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "malware",
-        "opendir"
-      ],
-      "summary": "Password-protected nested ZIP (SETUP.zip) with rotating PIN; origin server's default site is a pay-per-install network, heaven-ads.com, suggesting PPI malware distribution.",
-      "threat_type": "malware",
-      "tweet_id": "2120227374222733684",
-      "type": "domain",
-      "value": "heaven-ads.com"
-    },
     "hekrondal.sbs": {
       "confidence": 0.85,
       "date": "2026-12-05 18:04:31",
@@ -61001,6 +62034,23 @@
       "type": "domain",
       "value": "irsgov.xyz"
     },
+    "is.gd/0yuhwh": {
+      "confidence": 0.8,
+      "date": "2026-12-10 20:51:49",
+      "enriched_at": "2026-12-11T00:40:04Z",
+      "family": "ScreenConnect",
+      "suggested_tags": [
+        "fakecaptcha",
+        "clickfix",
+        "phishing",
+        "malware"
+      ],
+      "summary": "Fake CAPTCHA site delivering docusign.bat that drops ScreenConnect, with GitHub-hosted BAT payloads, a SharePoint lure redirect, and a Telegram bot.",
+      "threat_type": "phishing",
+      "tweet_id": "2131129785472704991",
+      "type": "url",
+      "value": "http://is.gd/0YuHWH"
+    },
     "islandoriginsmag.com": {
       "confidence": 0.85,
       "date": "2026-11-19 20:56:00",
@@ -62036,6 +63086,41 @@
       "type": "url",
       "value": "http://kddplatform.com/pgl7"
     },
+    "kefu.n3ws.net": {
+      "confidence": 0.8,
+      "date": "2026-12-10 22:03:20",
+      "enriched_at": "2026-12-11T00:40:04Z",
+      "family": "Shoulaoshou",
+      "suggested_tags": [
+        "android",
+        "rat",
+        "c2",
+        "phishing",
+        "malware"
+      ],
+      "summary": "Suspected Android banking RAT and phishing C2 framework (Shoulaoshou) with admin/agent panels, overlay phishing, keylogging, SMS theft, and an APK builder.",
+      "threat_type": "malware",
+      "tweet_id": "2131147782916608119",
+      "type": "domain",
+      "value": "kefu.n3ws.net"
+    },
+    "kefu.n3ws.net/api/ws": {
+      "confidence": 0.75,
+      "date": "2026-12-10 22:03:21",
+      "enriched_at": "2026-12-11T00:40:04Z",
+      "family": "Shoulaoshou",
+      "suggested_tags": [
+        "android",
+        "rat",
+        "c2",
+        "malware"
+      ],
+      "summary": "Additional IOCs for the Shoulaoshou Android RAT panel: API and WebSocket endpoints on n3ws.net subdomains plus static hunting fingerprints.",
+      "threat_type": "c2",
+      "tweet_id": "2131147786225889482",
+      "type": "url",
+      "value": "http://kefu.n3ws.net/api/ws/"
+    },
     "keishicho-metro.jp": {
       "confidence": 0.75,
       "date": "2026-11-16 08:42:50",
@@ -62080,21 +63165,6 @@
       "tweet_id": "2128464798652219398",
       "type": "domain",
       "value": "kendaaeurope.com"
-    },
-    "kerchief-barbecue-lullaby.ngrok-free.dev": {
-      "confidence": 0.5,
-      "date": "2026-11-10 21:01:22",
-      "enriched_at": "2026-11-11T00:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "malware",
-        "c2"
-      ],
-      "summary": "Executable 'sys_update.exe' seen from Ukraine using an ngrok-free.dev tunnel domain, likely as C2 infrastructure.",
-      "threat_type": "c2",
-      "tweet_id": "2120260551343251836",
-      "type": "domain",
-      "value": "kerchief-barbecue-lullaby.ngrok-free.dev"
     },
     "kerino.vip": {
       "confidence": 0.85,
@@ -62703,6 +63773,20 @@
       "tweet_id": "2128403055179956707",
       "type": "domain",
       "value": "labconnect.mountmykey.com"
+    },
+    "labcorp.com": {
+      "confidence": 0.85,
+      "date": "2026-12-10 22:37:37",
+      "enriched_at": "2026-12-11T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "ransomware"
+      ],
+      "summary": "Ransomware group 'Inception' lists Labcorp Holdings Inc., a US diagnostics company, as a victim on its leak site.",
+      "threat_type": "ransomware",
+      "tweet_id": "2131156409765281883",
+      "type": "domain",
+      "value": "labcorp.com"
     },
     "lai.window.pet": {
       "confidence": 0.5,
@@ -64908,20 +65992,6 @@
       "type": "domain",
       "value": "mastergrillrecipes.com"
     },
-    "masterkbn.lol": {
-      "confidence": 0.5,
-      "date": "2026-11-10 22:38:53",
-      "enriched_at": "2026-11-11T00:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "malware"
-      ],
-      "summary": "ISO file posing as an 'OpenBullet2 AI Full Config' seen from Romania, associated with domain masterkbn.lol; likely malware lure targeting credential-stuffing users.",
-      "threat_type": "malware",
-      "tweet_id": "2120285093247979535",
-      "type": "domain",
-      "value": "masterkbn.lol"
-    },
     "mastermyrecipe.com": {
       "confidence": 0.85,
       "date": "2026-11-19 20:56:00",
@@ -64953,21 +66023,6 @@
       "tweet_id": "2122839232024858924",
       "type": "domain",
       "value": "matchingmodels-jp.com"
-    },
-    "maternity-jazz-spread-opposite.trycloudflare.com": {
-      "confidence": 0.55,
-      "date": "2026-11-10 20:56:45",
-      "enriched_at": "2026-11-11T00:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "malware",
-        "c2"
-      ],
-      "summary": "Fake invoice 'Invoice_2026-11-08.pdf.exe' seen from Spain using a trycloudflare.com tunnel domain, likely as a malware delivery or C2 channel.",
-      "threat_type": "malware",
-      "tweet_id": "2120259390964207771",
-      "type": "domain",
-      "value": "maternity-jazz-spread-opposite.trycloudflare.com"
     },
     "maui-cocktailbar.com": {
       "confidence": 0.7,
@@ -66214,21 +67269,6 @@
       "type": "domain",
       "value": "moooooooooooops.cv"
     },
-    "mootoo.ccwu.cc": {
-      "confidence": 0.5,
-      "date": "2026-11-10 21:11:22",
-      "enriched_at": "2026-11-11T00:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "malware",
-        "c2"
-      ],
-      "summary": "Malware sample masquerading as 'explorer.exe' seen from Kuwait, communicating with domain mootoo.ccwu.cc and IP 37.200.253.254.",
-      "threat_type": "malware",
-      "tweet_id": "2120263066633773388",
-      "type": "domain",
-      "value": "mootoo.ccwu.cc"
-    },
     "mops-team.gitbook.io": {
       "confidence": 0.7,
       "date": "2026-12-04 16:53:23",
@@ -67137,6 +68177,41 @@
       "tweet_id": "2123337803928846669",
       "type": "domain",
       "value": "myssosetup.com"
+    },
+    "n3ws.net": {
+      "confidence": 0.8,
+      "date": "2026-12-10 22:03:20",
+      "enriched_at": "2026-12-11T00:40:04Z",
+      "family": "Shoulaoshou",
+      "suggested_tags": [
+        "android",
+        "rat",
+        "c2",
+        "phishing",
+        "malware"
+      ],
+      "summary": "Suspected Android banking RAT and phishing C2 framework (Shoulaoshou) with admin/agent panels, overlay phishing, keylogging, SMS theft, and an APK builder.",
+      "threat_type": "malware",
+      "tweet_id": "2131147782916608119",
+      "type": "domain",
+      "value": "n3ws.net"
+    },
+    "n3ws.net/api/ws": {
+      "confidence": 0.75,
+      "date": "2026-12-10 22:03:21",
+      "enriched_at": "2026-12-11T00:40:04Z",
+      "family": "Shoulaoshou",
+      "suggested_tags": [
+        "android",
+        "rat",
+        "c2",
+        "malware"
+      ],
+      "summary": "Additional IOCs for the Shoulaoshou Android RAT panel: API and WebSocket endpoints on n3ws.net subdomains plus static hunting fingerprints.",
+      "threat_type": "c2",
+      "tweet_id": "2131147786225889482",
+      "type": "url",
+      "value": "http://n3ws.net/api/ws/"
     },
     "naconda.top": {
       "confidence": 0.75,
@@ -70856,20 +71931,6 @@
       "type": "domain",
       "value": "pitmasterrecipes.com"
     },
-    "pixeldrain.com/api/file/egycgme2?download": {
-      "confidence": 0.55,
-      "date": "2026-11-10 20:23:55",
-      "enriched_at": "2026-11-11T00:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "malware"
-      ],
-      "summary": "Malicious JavaScript file posing as an Adobe document, fetched from a Pixeldrain download URL; likely a malware downloader.",
-      "threat_type": "malware",
-      "tweet_id": "2120251127639822467",
-      "type": "url",
-      "value": "https://pixeldrain.com/api/file/EGYcgme2?download"
-    },
     "pixeldrain.com/api/file/lvzxd4xc": {
       "confidence": 0.8,
       "date": "2026-11-18 03:53:41",
@@ -72084,6 +73145,40 @@
       "type": "domain",
       "value": "psy.flise-mesteren.dk"
     },
+    "pub-0cfebde8c0e84b7c8d3ca8168e9e7217.r2.dev": {
+      "confidence": 0.8,
+      "date": "2026-12-10 20:51:49",
+      "enriched_at": "2026-12-11T00:40:04Z",
+      "family": "ScreenConnect",
+      "suggested_tags": [
+        "fakecaptcha",
+        "clickfix",
+        "phishing",
+        "malware"
+      ],
+      "summary": "Fake CAPTCHA site delivering docusign.bat that drops ScreenConnect, with GitHub-hosted BAT payloads, a SharePoint lure redirect, and a Telegram bot.",
+      "threat_type": "phishing",
+      "tweet_id": "2131129785472704991",
+      "type": "domain",
+      "value": "pub-0cfebde8c0e84b7c8d3ca8168e9e7217.r2.dev"
+    },
+    "pub-0cfebde8c0e84b7c8d3ca8168e9e7217.r2.dev/docusign.bat": {
+      "confidence": 0.8,
+      "date": "2026-12-10 20:51:49",
+      "enriched_at": "2026-12-11T00:40:04Z",
+      "family": "ScreenConnect",
+      "suggested_tags": [
+        "fakecaptcha",
+        "clickfix",
+        "phishing",
+        "malware"
+      ],
+      "summary": "Fake CAPTCHA site delivering docusign.bat that drops ScreenConnect, with GitHub-hosted BAT payloads, a SharePoint lure redirect, and a Telegram bot.",
+      "threat_type": "phishing",
+      "tweet_id": "2131129785472704991",
+      "type": "url",
+      "value": "http://pub-0cfebde8c0e84b7c8d3ca8168e9e7217.r2.dev/docusign.bat"
+    },
     "pub-0d275574d47649ed9944322d102ec15d.r2.dev": {
       "confidence": 0.6,
       "date": "2026-11-15 10:52:49",
@@ -72097,6 +73192,40 @@
       "tweet_id": "2121919343000768655",
       "type": "domain",
       "value": "pub-0d275574d47649ed9944322d102ec15d.r2.dev"
+    },
+    "pub-0f00789f1c724b34be97398aa1db8e64.r2.dev": {
+      "confidence": 0.8,
+      "date": "2026-12-10 20:51:49",
+      "enriched_at": "2026-12-11T00:40:04Z",
+      "family": "ScreenConnect",
+      "suggested_tags": [
+        "fakecaptcha",
+        "clickfix",
+        "phishing",
+        "malware"
+      ],
+      "summary": "Fake CAPTCHA site delivering docusign.bat that drops ScreenConnect, with GitHub-hosted BAT payloads, a SharePoint lure redirect, and a Telegram bot.",
+      "threat_type": "phishing",
+      "tweet_id": "2131129785472704991",
+      "type": "domain",
+      "value": "pub-0f00789f1c724b34be97398aa1db8e64.r2.dev"
+    },
+    "pub-0f00789f1c724b34be97398aa1db8e64.r2.dev/screenconnect.clientsetup.msi": {
+      "confidence": 0.8,
+      "date": "2026-12-10 20:51:49",
+      "enriched_at": "2026-12-11T00:40:04Z",
+      "family": "ScreenConnect",
+      "suggested_tags": [
+        "fakecaptcha",
+        "clickfix",
+        "phishing",
+        "malware"
+      ],
+      "summary": "Fake CAPTCHA site delivering docusign.bat that drops ScreenConnect, with GitHub-hosted BAT payloads, a SharePoint lure redirect, and a Telegram bot.",
+      "threat_type": "phishing",
+      "tweet_id": "2131129785472704991",
+      "type": "url",
+      "value": "http://pub-0f00789f1c724b34be97398aa1db8e64.r2.dev/ScreenConnect.ClientSetup.msi"
     },
     "pub-166c31a8757b4296b35b12825d8c17ca.r2.dev": {
       "confidence": 0.6,
@@ -72332,21 +73461,6 @@
       "tweet_id": "2128403055179956707",
       "type": "domain",
       "value": "publicconsultinggroup.mountmykey.com"
-    },
-    "pumpfunlivesession.live": {
-      "confidence": 0.5,
-      "date": "2026-11-10 22:34:26",
-      "enriched_at": "2026-11-11T00:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "opendir",
-        "cryptoscam"
-      ],
-      "summary": "Open directory found on pumpfunlivesession.live, a domain themed around Pump.fun live sessions, possibly tied to crypto scam activity.",
-      "threat_type": "cryptoscam",
-      "tweet_id": "2120283973062394347",
-      "type": "domain",
-      "value": "pumpfunlivesession.live"
     },
     "pumps.fan": {
       "confidence": 0.9,
@@ -73020,21 +74134,6 @@
       "tweet_id": "2125988101885493638",
       "type": "domain",
       "value": "rarer.top"
-    },
-    "rascalsnft.web.app": {
-      "confidence": 0.6,
-      "date": "2026-11-11 00:40:02",
-      "enriched_at": "2026-11-11T06:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "scam",
-        "cryptoscam"
-      ],
-      "summary": "Website rascalsnft[.]web[.]app flagged as a confirmed scam by an automated scanner, likely NFT-themed.",
-      "threat_type": "cryptoscam",
-      "tweet_id": "2120315580896997413",
-      "type": "domain",
-      "value": "rascalsnft.web.app"
     },
     "rashut-max-app.pro": {
       "confidence": 0.7,
@@ -74088,6 +75187,20 @@
       "type": "domain",
       "value": "reoddium-thistle.pro"
     },
+    "represent-prostores-walnut-still.trycloudflare.com": {
+      "confidence": 0.5,
+      "date": "2026-12-10 18:43:44",
+      "enriched_at": "2026-12-11T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware"
+      ],
+      "summary": "Zip posing as a payment advice PDF, linked to a trycloudflare.com tunnel domain.",
+      "threat_type": "malware",
+      "tweet_id": "2131097548488073677",
+      "type": "domain",
+      "value": "represent-prostores-walnut-still.trycloudflare.com"
+    },
     "require4.dynu.net": {
       "confidence": 0.85,
       "date": "2026-11-25 15:06:00",
@@ -74684,6 +75797,23 @@
       "type": "domain",
       "value": "roshade.app"
     },
+    "royal-wood-3c0d.julianosilvasantospiresrosa.workers.dev": {
+      "confidence": 0.85,
+      "date": "2026-11-13 06:42:18",
+      "enriched_at": "2026-12-11T00:40:04Z",
+      "family": "Remcos",
+      "suggested_tags": [
+        "remcos",
+        "remcosrat",
+        "rat",
+        "c2"
+      ],
+      "summary": "Remcos malware chain using a Cloudflare Workers staging URL, a payload disguised as a PNG, and a dynamic DNS C2 domain.",
+      "threat_type": "malware",
+      "tweet_id": "2121131525156827291",
+      "type": "domain",
+      "value": "royal-wood-3c0d.julianosilvasantospiresrosa.workers.dev"
+    },
     "royal-wood-3c0d.julianosilvasantospiresrosa.workers.dev/prxyb": {
       "confidence": 0.9,
       "date": "2026-11-13 06:42:18",
@@ -74951,6 +76081,20 @@
       "tweet_id": "2126635194421502356",
       "type": "domain",
       "value": "s7pypa5fecvqqjh65y4sxa56wqs5oh4apvc3kwyvrvac6wer7uiesuyd.onion"
+    },
+    "sabis.net": {
+      "confidence": 0.6,
+      "date": "2026-12-10 18:31:23",
+      "enriched_at": "2026-12-11T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware"
+      ],
+      "summary": "School network website sabis.net compromised with a hidden iframe pointing to an iOS exploit kit host.",
+      "threat_type": "vulnerability",
+      "tweet_id": "2131094443910471783",
+      "type": "domain",
+      "value": "sabis.net"
     },
     "sacofficegov.com": {
       "confidence": 0.7,
@@ -75289,21 +76433,6 @@
       "tweet_id": "2127311840338378912",
       "type": "domain",
       "value": "satan5wg5u3vsfq3nwik4veuyilajbmfktc2swtrcouxkfrfu6hqzoid.onion"
-    },
-    "satantools.xyz": {
-      "confidence": 0.5,
-      "date": "2026-11-10 21:21:41",
-      "enriched_at": "2026-11-11T00:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "malware",
-        "trojan"
-      ],
-      "summary": "Fake 'Zoom.exe' sample advertised as FUD (fully undetectable), tied to domain satantools.xyz; likely a malicious loader or tool disguised as Zoom.",
-      "threat_type": "malware",
-      "tweet_id": "2120265662782152890",
-      "type": "domain",
-      "value": "satantools.xyz"
     },
     "satdevinfo.org": {
       "confidence": 0.35,
@@ -75838,6 +76967,36 @@
       "type": "domain",
       "value": "selector691.fun"
     },
+    "semetioseptiembre202220222022.duckdns.org": {
+      "confidence": 0.6,
+      "date": "2026-12-10 21:57:58",
+      "enriched_at": "2026-12-11T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware",
+        "c2"
+      ],
+      "summary": "JavaScript sample 'LEGALIZACION-FACT-DE-VENTA.js' seen from Colombia, using a DuckDNS C2 on port 3009.",
+      "threat_type": "malware",
+      "tweet_id": "2131146432128360637",
+      "type": "domain",
+      "value": "semetioseptiembre202220222022.duckdns.org"
+    },
+    "semetioseptiembre202220222022.duckdns.org:3009": {
+      "confidence": 0.6,
+      "date": "2026-12-10 21:57:58",
+      "enriched_at": "2026-12-11T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware",
+        "c2"
+      ],
+      "summary": "JavaScript sample 'LEGALIZACION-FACT-DE-VENTA.js' seen from Colombia, using a DuckDNS C2 on port 3009.",
+      "threat_type": "malware",
+      "tweet_id": "2131146432128360637",
+      "type": "url",
+      "value": "http://semetioseptiembre202220222022.duckdns.org:3009"
+    },
     "seriostv.eu.cc": {
       "confidence": 0.8,
       "date": "2026-11-20 00:52:49",
@@ -76222,6 +77381,36 @@
       "type": "domain",
       "value": "sharedcaravans-jp.com"
     },
+    "shares.prunepayment.com": {
+      "confidence": 0.6,
+      "date": "2026-12-10 18:15:26",
+      "enriched_at": "2026-12-11T00:40:04Z",
+      "family": "Pangolin newt",
+      "suggested_tags": [
+        "malware",
+        "c2"
+      ],
+      "summary": "VBS lure hosted on an IP delivering a second-stage zip that installs the Pangolin 'newt' tunnel client, enrolling the host via n-sentry.com.",
+      "threat_type": "malware",
+      "tweet_id": "2131090429890203756",
+      "type": "domain",
+      "value": "shares.prunepayment.com"
+    },
+    "shares.prunepayment.com/doc/doc": {
+      "confidence": 0.6,
+      "date": "2026-12-10 18:15:26",
+      "enriched_at": "2026-12-11T00:40:04Z",
+      "family": "Pangolin newt",
+      "suggested_tags": [
+        "malware",
+        "c2"
+      ],
+      "summary": "VBS lure hosted on an IP delivering a second-stage zip that installs the Pangolin 'newt' tunnel client, enrolling the host via n-sentry.com.",
+      "threat_type": "malware",
+      "tweet_id": "2131090429890203756",
+      "type": "url",
+      "value": "http://shares.prunepayment.com/doc/doc"
+    },
     "shc24dl22v.com": {
       "confidence": 0.85,
       "date": "2026-12-04 08:35:42",
@@ -76363,22 +77552,6 @@
       "tweet_id": "2125012403129659615",
       "type": "url",
       "value": "http://shinyazvxkdfoqmpht7xyqo2xa2vlqzzalkqqmkfq3nsfbinmkukhjad.onion/msg2"
-    },
-    "shishangyanyi-jp.com": {
-      "confidence": 0.75,
-      "date": "2026-11-10 23:22:29",
-      "enriched_at": "2026-11-11T06:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "android",
-        "malware",
-        "phishing"
-      ],
-      "summary": "Android malware impersonating Mitsui Sumitomo Card, distributed via a phishing site with an associated APK hash.",
-      "threat_type": "malware",
-      "tweet_id": "2120296065786413373",
-      "type": "domain",
-      "value": "shishangyanyi-jp.com"
     },
     "shopbefikar.com": {
       "confidence": 0.6,
@@ -76779,6 +77952,34 @@
       "type": "domain",
       "value": "smallyu.us.ci"
     },
+    "smalticeram.es": {
+      "confidence": 0.8,
+      "date": "2026-12-10 22:41:46",
+      "enriched_at": "2026-12-11T00:40:04Z",
+      "family": "M3RX",
+      "suggested_tags": [
+        "ransomware"
+      ],
+      "summary": "M3RX ransomware group claim naming smalticeram.it; analysts note the affected entity is actually the Spanish subsidiary. Domains are victim-related, not malicious.",
+      "threat_type": "ransomware",
+      "tweet_id": "2131157451701424323",
+      "type": "domain",
+      "value": "smalticeram.es"
+    },
+    "smalticeram.it": {
+      "confidence": 0.8,
+      "date": "2026-12-10 22:41:46",
+      "enriched_at": "2026-12-11T00:40:04Z",
+      "family": "M3RX",
+      "suggested_tags": [
+        "ransomware"
+      ],
+      "summary": "M3RX ransomware group claim naming smalticeram.it; analysts note the affected entity is actually the Spanish subsidiary. Domains are victim-related, not malicious.",
+      "threat_type": "ransomware",
+      "tweet_id": "2131157451701424323",
+      "type": "domain",
+      "value": "smalticeram.it"
+    },
     "smartbag.ps": {
       "confidence": 0.5,
       "date": "2026-11-24 22:27:59",
@@ -76974,6 +78175,52 @@
       "tweet_id": "2122229550558179362",
       "type": "domain",
       "value": "smbac-japanlogincheck.index0001.xfsoc.com"
+    },
+    "smbc-nuizq.ccwu.cc": {
+      "confidence": 0.85,
+      "date": "2026-12-10 22:44:40",
+      "enriched_at": "2026-12-11T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing",
+        "android",
+        "malware"
+      ],
+      "summary": "Android malware disguised as a Sumitomo Mitsui (SMBC) card app, distributed from a phishing site on ccwu.cc.",
+      "threat_type": "phishing",
+      "tweet_id": "2131158184018760115",
+      "type": "domain",
+      "value": "smbc-nuizq.ccwu.cc"
+    },
+    "smbc-nuizq.ccwu.cc/b8c2dc5c": {
+      "confidence": 0.85,
+      "date": "2026-12-10 22:44:40",
+      "enriched_at": "2026-12-11T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing",
+        "android",
+        "malware"
+      ],
+      "summary": "Android malware disguised as a Sumitomo Mitsui (SMBC) card app, distributed from a phishing site on ccwu.cc.",
+      "threat_type": "phishing",
+      "tweet_id": "2131158184018760115",
+      "type": "url",
+      "value": "https://smbc-nuizq.ccwu.cc/b8c2dc5c/"
+    },
+    "smbc-nuizq.ccwu.cc/notice": {
+      "confidence": 0.9,
+      "date": "2026-12-11 00:03:25",
+      "enriched_at": "2026-12-11T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Phishing URL on ccwu.cc domain impersonating SMBC (Japanese bank), hosted on an IP in AS207847 (CloudBlast).",
+      "threat_type": "phishing",
+      "tweet_id": "2131178000733319190",
+      "type": "url",
+      "value": "https://smbc-nuizq.ccwu.cc/notice"
     },
     "smdc.app": {
       "confidence": 0.9,
@@ -78799,6 +80046,23 @@
       "type": "url",
       "value": "http://t.me/buyaccounts45"
     },
+    "t.me/office_log365_bot": {
+      "confidence": 0.8,
+      "date": "2026-12-10 20:51:49",
+      "enriched_at": "2026-12-11T00:40:04Z",
+      "family": "ScreenConnect",
+      "suggested_tags": [
+        "fakecaptcha",
+        "clickfix",
+        "phishing",
+        "malware"
+      ],
+      "summary": "Fake CAPTCHA site delivering docusign.bat that drops ScreenConnect, with GitHub-hosted BAT payloads, a SharePoint lure redirect, and a Telegram bot.",
+      "threat_type": "phishing",
+      "tweet_id": "2131129785472704991",
+      "type": "url",
+      "value": "http://t.me/Office_Log365_Bot"
+    },
     "t.me/verifiedaccountsellers": {
       "confidence": 0.85,
       "date": "2026-11-21 15:20:44",
@@ -79760,20 +81024,6 @@
       "type": "domain",
       "value": "trirme.com"
     },
-    "truenorthworks.fun": {
-      "confidence": 0.75,
-      "date": "2026-11-10 23:56:44",
-      "enriched_at": "2026-12-09T06:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Phishing alert: a loan confirmation lure links to the unrelated domain truenorthworks[.]fun, which threat intelligence providers flag.",
-      "threat_type": "phishing",
-      "tweet_id": "2120304681545314412",
-      "type": "domain",
-      "value": "truenorthworks.fun"
-    },
     "trustwallet.com-users.vip": {
       "confidence": 0.9,
       "date": "2026-11-11 13:25:23",
@@ -80104,6 +81354,34 @@
       "tweet_id": "2130188035727978950",
       "type": "domain",
       "value": "udnanwr.eu.cc"
+    },
+    "ukrineis.great-site.net": {
+      "confidence": 0.4,
+      "date": "2026-12-10 20:45:53",
+      "enriched_at": "2026-12-11T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware"
+      ],
+      "summary": "Domain on free hosting related to a Ukraine-themed malicious zip lure.",
+      "threat_type": "malware",
+      "tweet_id": "2131128289573892458",
+      "type": "domain",
+      "value": "ukrineis.great-site.net"
+    },
+    "ukrineis.great-site.net/uploads/regarding_ukraine_european_integration_intentions.zip": {
+      "confidence": 0.5,
+      "date": "2026-12-10 20:56:02",
+      "enriched_at": "2026-12-11T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware"
+      ],
+      "summary": "Zip related to a Ukraine/EU integration-themed lure hosted on a free hosting domain, reported as a MalwareBazaar sample.",
+      "threat_type": "malware",
+      "tweet_id": "2131130749755564503",
+      "type": "url",
+      "value": "https://ukrineis.great-site.net/uploads/Regarding_Ukraine_European_integration_intentions.zip"
     },
     "ultimategrillhub.com": {
       "confidence": 0.85,
@@ -80792,6 +82070,21 @@
       "tweet_id": "2124133744886133071",
       "type": "domain",
       "value": "velmontriq.net"
+    },
+    "velorantis34.org": {
+      "confidence": 0.5,
+      "date": "2026-12-10 19:41:59",
+      "enriched_at": "2026-12-11T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware",
+        "cryptoscam"
+      ],
+      "summary": "Executable masquerading as a 'VeChain Wallet' app, associated with a suspicious domain; likely a crypto-themed malware lure.",
+      "threat_type": "malware",
+      "tweet_id": "2131112209103122579",
+      "type": "domain",
+      "value": "velorantis34.org"
     },
     "veltosentodaxidavopentovarofexotavo.click": {
       "confidence": 0.7,
@@ -83947,6 +85240,38 @@
       "type": "domain",
       "value": "xiaocong-zuida.com"
     },
+    "xiaxiazai.hkg.bcebos.com": {
+      "confidence": 0.75,
+      "date": "2026-12-10 20:52:09",
+      "enriched_at": "2026-12-11T00:40:04Z",
+      "family": "RRCfg",
+      "suggested_tags": [
+        "malware",
+        "c2",
+        "apt"
+      ],
+      "summary": "RRCfg implant delivery chains using DLL sideloading, Donut loaders staged on Baidu Cloud BOS, and C2 servers on port 8083 and eu.cc domains.",
+      "threat_type": "malware",
+      "tweet_id": "2117998890343436613",
+      "type": "domain",
+      "value": "xiaxiazai.hkg.bcebos.com"
+    },
+    "xiaxiazai.hkg.bcebos.com/kekehua/27.124.41.111.bin": {
+      "confidence": 0.75,
+      "date": "2026-12-10 20:52:09",
+      "enriched_at": "2026-12-11T00:40:04Z",
+      "family": "RRCfg",
+      "suggested_tags": [
+        "malware",
+        "c2",
+        "apt"
+      ],
+      "summary": "RRCfg implant delivery chains using DLL sideloading, Donut loaders staged on Baidu Cloud BOS, and C2 servers on port 8083 and eu.cc domains.",
+      "threat_type": "malware",
+      "tweet_id": "2117998890343436613",
+      "type": "url",
+      "value": "https://xiaxiazai.hkg.bcebos.com/kekehua/27.124.41.111.bin"
+    },
     "xibxw.com": {
       "confidence": 0.85,
       "date": "2026-11-22 13:20:03",
@@ -85072,6 +86397,20 @@
       "type": "domain",
       "value": "zhz-binance.com.cn"
     },
+    "ziegler.com": {
+      "confidence": 0.85,
+      "date": "2026-12-10 23:11:39",
+      "enriched_at": "2026-12-11T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "ransomware"
+      ],
+      "summary": "Ransomware group '2027 Dataleaks' lists Ziegler, a US investment bank, as a victim on its leak site.",
+      "threat_type": "ransomware",
+      "tweet_id": "2131164972184965281",
+      "type": "domain",
+      "value": "ziegler.com"
+    },
     "zillow.com/homeloans": {
       "confidence": 0.4,
       "date": "2026-11-17 02:03:38",
@@ -85578,6 +86917,6 @@
       "value": "\u8acb\u6c42\u66f8\u660e\u7d30\u66f8.pdf.zip"
     }
   },
-  "generated_at": "2026-12-10T18:40:04Z",
+  "generated_at": "2026-12-11T00:40:04Z",
   "window_days": 30
 }
