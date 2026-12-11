@@ -1,7 +1,7 @@
 ; TweetFeed blocklist - Response Policy Zone (BIND/Unbound/PowerDNS Recursor)
 ; Window: 30 days
-; Entries: 2802
-; Updated: 2026-12-11T13:30:33Z
+; Entries: 2803
+; Updated: 2026-12-11T13:45:59Z
 ; Regenerated every 15 min - poll at most every 15 min
 ; Send If-None-Match (ETag) or If-Modified-Since to receive 304 Not Modified
 ; License: CC0
@@ -10,7 +10,7 @@
 ; Community-reported IOCs. Use at your own risk.
 
 $TTL 300
-@ IN SOA localhost. root.localhost. (1796995833 43200 3600 259200 300)
+@ IN SOA localhost. root.localhost. (1796996759 43200 3600 259200 300)
 @ IN NS localhost.
 
 ; == entries ==
@@ -2390,6 +2390,8 @@ glowreef.cfd CNAME .
 *.glowreef.cfd CNAME .
 gm38duxoihbmy5o.icu CNAME .
 *.gm38duxoihbmy5o.icu CNAME .
+gn-soft.co.kr CNAME .
+*.gn-soft.co.kr CNAME .
 goibibo.mail-verify-center.com CNAME .
 *.goibibo.mail-verify-center.com CNAME .
 gointeractive-jp.com CNAME .
