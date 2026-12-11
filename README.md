@@ -54,7 +54,7 @@ If you like the project, please consider:
     </thead>
     <tbody>
     <tr>
-        <th colspan=4>2026-12-11 17:00:31 (UTC)</th>
+        <th colspan=4>2026-12-11 17:15:32 (UTC)</th>
     </tr>
     <tr>
             <th>Today</th>
@@ -187,8 +187,8 @@ Full request/response shapes live in the <a href="https://tweetfeed.live/openapi
 
 | Type | Today | Week | Month | Year |
 | :--- | :---: | :---: | :---: | :---: |
-| **:link: URLs** | 352 | 1259 | 4181 | 44062 |
-| **:globe_with_meridians: Domains** | 327 | 1008 | 3104 | 37367 |
+| **:link: URLs** | 364 | 1271 | 4193 | 44074 |
+| **:globe_with_meridians: Domains** | 339 | 1020 | 3116 | 37379 |
 | **:triangular_flag_on_post: IPs** | 32 | 241 | 1319 | 8890 |
 | **:1234: SHA256** | 31 | 299 | 1104 | 4230 |
 | **:1234: MD5** | 37 | 70 | 262 | 2131 |
@@ -232,13 +232,13 @@ These are the busiest 10 of <!-- TAG_COUNT_START -->95<!-- TAG_COUNT_END --> tag
 | **#1** | [KesaGataMe0](https://x.com/KesaGataMe0) | 531 |
 | **#2** | [tdatwja](https://x.com/tdatwja) | 102 |
 | **#3** | [skocherhan](https://x.com/skocherhan) | 34 |
-| **#4** | [PhishStats](https://x.com/PhishStats) | 14 |
-| **#5** | [smica83](https://x.com/smica83) | 14 |
-| **#6** | [masaomi346](https://x.com/masaomi346) | 13 |
-| **#7** | [anyrun_app](https://x.com/anyrun_app) | 11 |
-| **#8** | [Scott_Helme](https://x.com/Scott_Helme) | 10 |
-| **#9** | [LandscapeThreat](https://x.com/LandscapeThreat) | 10 |
-| **#10** | [r3nzsec](https://x.com/r3nzsec) | 8 |
+| **#4** | [500mk500](https://x.com/500mk500) | 24 |
+| **#5** | [PhishStats](https://x.com/PhishStats) | 14 |
+| **#6** | [smica83](https://x.com/smica83) | 14 |
+| **#7** | [masaomi346](https://x.com/masaomi346) | 13 |
+| **#8** | [anyrun_app](https://x.com/anyrun_app) | 11 |
+| **#9** | [Scott_Helme](https://x.com/Scott_Helme) | 10 |
+| **#10** | [LandscapeThreat](https://x.com/LandscapeThreat) | 10 |
 <!-- TOP_REPORTERS_END -->
 
 </div>
