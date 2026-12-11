@@ -54,7 +54,7 @@ If you like the project, please consider:
     </thead>
     <tbody>
     <tr>
-        <th colspan=4>2026-12-11 14:00:36 (UTC)</th>
+        <th colspan=4>2026-12-11 14:15:30 (UTC)</th>
     </tr>
     <tr>
             <th>Today</th>
@@ -187,9 +187,9 @@ Full request/response shapes live in the <a href="https://tweetfeed.live/openapi
 
 | Type | Today | Week | Month | Year |
 | :--- | :---: | :---: | :---: | :---: |
-| **:link: URLs** | 334 | 1241 | 4163 | 44044 |
-| **:globe_with_meridians: Domains** | 316 | 997 | 3093 | 37356 |
-| **:triangular_flag_on_post: IPs** | 24 | 233 | 1311 | 8882 |
+| **:link: URLs** | 335 | 1242 | 4164 | 44045 |
+| **:globe_with_meridians: Domains** | 317 | 998 | 3094 | 37357 |
+| **:triangular_flag_on_post: IPs** | 25 | 234 | 1312 | 8883 |
 | **:1234: SHA256** | 29 | 297 | 1102 | 4228 |
 | **:1234: MD5** | 37 | 70 | 262 | 2131 |
 
@@ -204,7 +204,7 @@ Full request/response shapes live in the <a href="https://tweetfeed.live/openapi
 <!-- TAG_TABLE_START -->
 | Tag | Today | Week | Month | Year |
 | :--- | :---: | :---: | :---: | :---: |
-| **#phishing** | 25 | 348 | 2407 | 30809 |
+| **#phishing** | 28 | 351 | 2410 | 30812 |
 | **#Kimsuky** | 0 | 44 | 135 | 13448 |
 | **#DPRK** | 0 | 8 | 8 | 11695 |
 | **#malware** | 11 | 424 | 1533 | 5747 |
@@ -234,9 +234,9 @@ These are the busiest 10 of <!-- TAG_COUNT_START -->95<!-- TAG_COUNT_END --> tag
 | **#3** | [skocherhan](https://x.com/skocherhan) | 18 |
 | **#4** | [smica83](https://x.com/smica83) | 14 |
 | **#5** | [masaomi346](https://x.com/masaomi346) | 13 |
-| **#6** | [anyrun_app](https://x.com/anyrun_app) | 11 |
-| **#7** | [Scott_Helme](https://x.com/Scott_Helme) | 10 |
-| **#8** | [PhishStats](https://x.com/PhishStats) | 9 |
+| **#6** | [PhishStats](https://x.com/PhishStats) | 12 |
+| **#7** | [anyrun_app](https://x.com/anyrun_app) | 11 |
+| **#8** | [Scott_Helme](https://x.com/Scott_Helme) | 10 |
 | **#9** | [r3nzsec](https://x.com/r3nzsec) | 8 |
 | **#10** | [malwrhunterteam](https://x.com/malwrhunterteam) | 8 |
 <!-- TOP_REPORTERS_END -->
