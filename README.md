@@ -54,7 +54,7 @@ If you like the project, please consider:
     </thead>
     <tbody>
     <tr>
-        <th colspan=4>2026-12-11 06:45:31 (UTC)</th>
+        <th colspan=4>2026-12-11 07:00:35 (UTC)</th>
     </tr>
     <tr>
             <th>Today</th>
@@ -187,11 +187,11 @@ Full request/response shapes live in the <a href="https://tweetfeed.live/openapi
 
 | Type | Today | Week | Month | Year |
 | :--- | :---: | :---: | :---: | :---: |
-| **:link: URLs** | 288 | 1195 | 4117 | 43998 |
-| **:globe_with_meridians: Domains** | 283 | 964 | 3060 | 37323 |
-| **:triangular_flag_on_post: IPs** | 8 | 217 | 1295 | 8866 |
-| **:1234: SHA256** | 8 | 276 | 1081 | 4207 |
-| **:1234: MD5** | 5 | 38 | 230 | 2099 |
+| **:link: URLs** | 296 | 1203 | 4125 | 44006 |
+| **:globe_with_meridians: Domains** | 289 | 970 | 3066 | 37329 |
+| **:triangular_flag_on_post: IPs** | 9 | 218 | 1296 | 8867 |
+| **:1234: SHA256** | 12 | 280 | 1085 | 4211 |
+| **:1234: MD5** | 8 | 41 | 233 | 2102 |
 
 </div>
 
@@ -204,10 +204,10 @@ Full request/response shapes live in the <a href="https://tweetfeed.live/openapi
 <!-- TAG_TABLE_START -->
 | Tag | Today | Week | Month | Year |
 | :--- | :---: | :---: | :---: | :---: |
-| **#phishing** | 17 | 340 | 2399 | 30801 |
+| **#phishing** | 20 | 343 | 2402 | 30804 |
 | **#Kimsuky** | 0 | 44 | 135 | 13448 |
 | **#DPRK** | 0 | 8 | 8 | 11695 |
-| **#malware** | 6 | 419 | 1528 | 5742 |
+| **#malware** | 9 | 422 | 1531 | 5745 |
 | **#C2** | 0 | 61 | 194 | 2156 |
 | **#scam** | 0 | 0 | 74 | 2031 |
 | **#ClickFix** | 0 | 29 | 423 | 1670 |
@@ -230,9 +230,9 @@ These are the busiest 10 of <!-- TAG_COUNT_START -->95<!-- TAG_COUNT_END --> tag
 | Number | User | IOCs |
 | :--- | :---: | :---: |
 | **#1** | [KesaGataMe0](https://x.com/KesaGataMe0) | 531 |
-| **#2** | [tdatwja](https://x.com/tdatwja) | 26 |
+| **#2** | [tdatwja](https://x.com/tdatwja) | 45 |
 | **#3** | [skocherhan](https://x.com/skocherhan) | 15 |
-| **#4** | [masaomi346](https://x.com/masaomi346) | 8 |
+| **#4** | [masaomi346](https://x.com/masaomi346) | 11 |
 | **#5** | [PhishStats](https://x.com/PhishStats) | 6 |
 | **#6** | [harugasumi](https://x.com/harugasumi) | 6 |
 | **#7** | [-](https://x.com/-) | 0 |
