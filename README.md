@@ -54,7 +54,7 @@ If you like the project, please consider:
     </thead>
     <tbody>
     <tr>
-        <th colspan=4>2026-12-11 09:15:31 (UTC)</th>
+        <th colspan=4>2026-12-11 09:30:33 (UTC)</th>
     </tr>
     <tr>
             <th>Today</th>
@@ -187,10 +187,10 @@ Full request/response shapes live in the <a href="https://tweetfeed.live/openapi
 
 | Type | Today | Week | Month | Year |
 | :--- | :---: | :---: | :---: | :---: |
-| **:link: URLs** | 309 | 1216 | 4138 | 44019 |
+| **:link: URLs** | 310 | 1217 | 4139 | 44020 |
 | **:globe_with_meridians: Domains** | 295 | 976 | 3072 | 37335 |
-| **:triangular_flag_on_post: IPs** | 19 | 228 | 1306 | 8877 |
-| **:1234: SHA256** | 20 | 288 | 1093 | 4219 |
+| **:triangular_flag_on_post: IPs** | 20 | 229 | 1307 | 8878 |
+| **:1234: SHA256** | 21 | 289 | 1094 | 4220 |
 | **:1234: MD5** | 33 | 66 | 258 | 2127 |
 
 </div>
@@ -236,9 +236,9 @@ These are the busiest 10 of <!-- TAG_COUNT_START -->95<!-- TAG_COUNT_END --> tag
 | **#5** | [r3nzsec](https://x.com/r3nzsec) | 8 |
 | **#6** | [PhishStats](https://x.com/PhishStats) | 6 |
 | **#7** | [harugasumi](https://x.com/harugasumi) | 6 |
-| **#8** | [Malwarehunterr](https://x.com/Malwarehunterr) | 2 |
-| **#9** | [bomccss](https://x.com/bomccss) | 2 |
-| **#10** | [-](https://x.com/-) | 0 |
+| **#8** | [smica83](https://x.com/smica83) | 3 |
+| **#9** | [Malwarehunterr](https://x.com/Malwarehunterr) | 2 |
+| **#10** | [bomccss](https://x.com/bomccss) | 2 |
 <!-- TOP_REPORTERS_END -->
 
 </div>
