@@ -54,7 +54,7 @@ If you like the project, please consider:
     </thead>
     <tbody>
     <tr>
-        <th colspan=4>2026-12-11 16:00:33 (UTC)</th>
+        <th colspan=4>2026-12-11 16:15:30 (UTC)</th>
     </tr>
     <tr>
             <th>Today</th>
@@ -187,8 +187,8 @@ Full request/response shapes live in the <a href="https://tweetfeed.live/openapi
 
 | Type | Today | Week | Month | Year |
 | :--- | :---: | :---: | :---: | :---: |
-| **:link: URLs** | 344 | 1251 | 4173 | 44054 |
-| **:globe_with_meridians: Domains** | 319 | 1000 | 3096 | 37359 |
+| **:link: URLs** | 352 | 1259 | 4181 | 44062 |
+| **:globe_with_meridians: Domains** | 327 | 1008 | 3104 | 37367 |
 | **:triangular_flag_on_post: IPs** | 32 | 241 | 1319 | 8890 |
 | **:1234: SHA256** | 31 | 299 | 1104 | 4230 |
 | **:1234: MD5** | 37 | 70 | 262 | 2131 |
@@ -204,7 +204,7 @@ Full request/response shapes live in the <a href="https://tweetfeed.live/openapi
 <!-- TAG_TABLE_START -->
 | Tag | Today | Week | Month | Year |
 | :--- | :---: | :---: | :---: | :---: |
-| **#phishing** | 28 | 351 | 2410 | 30812 |
+| **#phishing** | 30 | 353 | 2412 | 30814 |
 | **#Kimsuky** | 0 | 44 | 135 | 13448 |
 | **#DPRK** | 0 | 8 | 8 | 11695 |
 | **#malware** | 19 | 432 | 1541 | 5755 |
@@ -231,10 +231,10 @@ These are the busiest 10 of <!-- TAG_COUNT_START -->95<!-- TAG_COUNT_END --> tag
 | :--- | :---: | :---: |
 | **#1** | [KesaGataMe0](https://x.com/KesaGataMe0) | 531 |
 | **#2** | [tdatwja](https://x.com/tdatwja) | 102 |
-| **#3** | [skocherhan](https://x.com/skocherhan) | 20 |
-| **#4** | [smica83](https://x.com/smica83) | 14 |
-| **#5** | [masaomi346](https://x.com/masaomi346) | 13 |
-| **#6** | [PhishStats](https://x.com/PhishStats) | 12 |
+| **#3** | [skocherhan](https://x.com/skocherhan) | 34 |
+| **#4** | [PhishStats](https://x.com/PhishStats) | 14 |
+| **#5** | [smica83](https://x.com/smica83) | 14 |
+| **#6** | [masaomi346](https://x.com/masaomi346) | 13 |
 | **#7** | [anyrun_app](https://x.com/anyrun_app) | 11 |
 | **#8** | [Scott_Helme](https://x.com/Scott_Helme) | 10 |
 | **#9** | [LandscapeThreat](https://x.com/LandscapeThreat) | 10 |
