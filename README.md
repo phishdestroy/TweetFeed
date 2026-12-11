@@ -54,7 +54,7 @@ If you like the project, please consider:
     </thead>
     <tbody>
     <tr>
-        <th colspan=4>2026-12-11 05:30:30 (UTC)</th>
+        <th colspan=4>2026-12-11 05:45:30 (UTC)</th>
     </tr>
     <tr>
             <th>Today</th>
@@ -187,11 +187,11 @@ Full request/response shapes live in the <a href="https://tweetfeed.live/openapi
 
 | Type | Today | Week | Month | Year |
 | :--- | :---: | :---: | :---: | :---: |
-| **:link: URLs** | 15 | 922 | 3844 | 43725 |
-| **:globe_with_meridians: Domains** | 10 | 691 | 2787 | 37050 |
+| **:link: URLs** | 20 | 927 | 3849 | 43730 |
+| **:globe_with_meridians: Domains** | 15 | 696 | 2792 | 37055 |
 | **:triangular_flag_on_post: IPs** | 7 | 216 | 1294 | 8865 |
 | **:1234: SHA256** | 7 | 275 | 1080 | 4206 |
-| **:1234: MD5** | 2 | 35 | 227 | 2096 |
+| **:1234: MD5** | 4 | 37 | 229 | 2098 |
 
 </div>
 
@@ -204,7 +204,7 @@ Full request/response shapes live in the <a href="https://tweetfeed.live/openapi
 <!-- TAG_TABLE_START -->
 | Tag | Today | Week | Month | Year |
 | :--- | :---: | :---: | :---: | :---: |
-| **#phishing** | 15 | 338 | 2397 | 30799 |
+| **#phishing** | 17 | 340 | 2399 | 30801 |
 | **#Kimsuky** | 0 | 44 | 135 | 13448 |
 | **#DPRK** | 0 | 8 | 8 | 11695 |
 | **#malware** | 6 | 419 | 1528 | 5742 |
@@ -229,10 +229,10 @@ These are the busiest 10 of <!-- TAG_COUNT_START -->95<!-- TAG_COUNT_END --> tag
 <!-- TOP_REPORTERS_START -->
 | Number | User | IOCs |
 | :--- | :---: | :---: |
-| **#1** | [skocherhan](https://x.com/skocherhan) | 15 |
-| **#2** | [tdatwja](https://x.com/tdatwja) | 8 |
-| **#3** | [PhishStats](https://x.com/PhishStats) | 6 |
-| **#4** | [masaomi346](https://x.com/masaomi346) | 6 |
+| **#1** | [tdatwja](https://x.com/tdatwja) | 18 |
+| **#2** | [skocherhan](https://x.com/skocherhan) | 15 |
+| **#3** | [masaomi346](https://x.com/masaomi346) | 8 |
+| **#4** | [PhishStats](https://x.com/PhishStats) | 6 |
 | **#5** | [harugasumi](https://x.com/harugasumi) | 6 |
 | **#6** | [-](https://x.com/-) | 0 |
 | **#7** | [-](https://x.com/-) | 0 |
