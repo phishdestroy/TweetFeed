@@ -54,7 +54,7 @@ If you like the project, please consider:
     </thead>
     <tbody>
     <tr>
-        <th colspan=4>2026-12-11 15:15:47 (UTC)</th>
+        <th colspan=4>2026-12-11 15:30:37 (UTC)</th>
     </tr>
     <tr>
             <th>Today</th>
@@ -187,10 +187,10 @@ Full request/response shapes live in the <a href="https://tweetfeed.live/openapi
 
 | Type | Today | Week | Month | Year |
 | :--- | :---: | :---: | :---: | :---: |
-| **:link: URLs** | 339 | 1246 | 4168 | 44049 |
-| **:globe_with_meridians: Domains** | 317 | 998 | 3094 | 37357 |
-| **:triangular_flag_on_post: IPs** | 29 | 238 | 1316 | 8887 |
-| **:1234: SHA256** | 29 | 297 | 1102 | 4228 |
+| **:link: URLs** | 343 | 1250 | 4172 | 44053 |
+| **:globe_with_meridians: Domains** | 318 | 999 | 3095 | 37358 |
+| **:triangular_flag_on_post: IPs** | 32 | 241 | 1319 | 8890 |
+| **:1234: SHA256** | 31 | 299 | 1104 | 4230 |
 | **:1234: MD5** | 37 | 70 | 262 | 2131 |
 
 </div>
@@ -237,8 +237,8 @@ These are the busiest 10 of <!-- TAG_COUNT_START -->95<!-- TAG_COUNT_END --> tag
 | **#6** | [PhishStats](https://x.com/PhishStats) | 12 |
 | **#7** | [anyrun_app](https://x.com/anyrun_app) | 11 |
 | **#8** | [Scott_Helme](https://x.com/Scott_Helme) | 10 |
-| **#9** | [r3nzsec](https://x.com/r3nzsec) | 8 |
-| **#10** | [malwrhunterteam](https://x.com/malwrhunterteam) | 8 |
+| **#9** | [LandscapeThreat](https://x.com/LandscapeThreat) | 10 |
+| **#10** | [r3nzsec](https://x.com/r3nzsec) | 8 |
 <!-- TOP_REPORTERS_END -->
 
 </div>
