@@ -54,7 +54,7 @@ If you like the project, please consider:
     </thead>
     <tbody>
     <tr>
-        <th colspan=4>2026-12-12 13:45:34 (UTC)</th>
+        <th colspan=4>2026-12-12 14:00:36 (UTC)</th>
     </tr>
     <tr>
             <th>Today</th>
@@ -187,9 +187,9 @@ Full request/response shapes live in the <a href="https://tweetfeed.live/openapi
 
 | Type | Today | Week | Month | Year |
 | :--- | :---: | :---: | :---: | :---: |
-| **:link: URLs** | 35 | 1180 | 4136 | 43993 |
-| **:globe_with_meridians: Domains** | 22 | 931 | 3070 | 37273 |
-| **:triangular_flag_on_post: IPs** | 18 | 243 | 1301 | 8887 |
+| **:link: URLs** | 41 | 1186 | 4142 | 43999 |
+| **:globe_with_meridians: Domains** | 23 | 932 | 3071 | 37274 |
+| **:triangular_flag_on_post: IPs** | 23 | 248 | 1306 | 8892 |
 | **:1234: SHA256** | 23 | 251 | 1101 | 4265 |
 | **:1234: MD5** | 1 | 71 | 259 | 2129 |
 
@@ -212,7 +212,7 @@ Full request/response shapes live in the <a href="https://tweetfeed.live/openapi
 | **#scam** | 0 | 0 | 74 | 2017 |
 | **#ClickFix** | 0 | 18 | 417 | 1672 |
 | **#APT** | 0 | 4 | 133 | 1505 |
-| **#ransomware** | 0 | 8 | 34 | 684 |
+| **#ransomware** | 12 | 20 | 46 | 696 |
 | **#opendir** | 0 | 2 | 9 | 675 |
 <!-- TAG_TABLE_END -->
 
@@ -233,12 +233,12 @@ These are the busiest 10 of <!-- TAG_COUNT_START -->95<!-- TAG_COUNT_END --> tag
 | **#2** | [patialavii](https://x.com/patialavii) | 19 |
 | **#3** | [harugasumi](https://x.com/harugasumi) | 17 |
 | **#4** | [smica83](https://x.com/smica83) | 13 |
-| **#5** | [masaomi346](https://x.com/masaomi346) | 11 |
-| **#6** | [kubotaa3](https://x.com/kubotaa3) | 7 |
-| **#7** | [Fact_Finder03](https://x.com/Fact_Finder03) | 5 |
-| **#8** | [PhishStats](https://x.com/PhishStats) | 4 |
-| **#9** | [skocherhan](https://x.com/skocherhan) | 2 |
-| **#10** | [momomopas](https://x.com/momomopas) | 1 |
+| **#5** | [r3nzsec](https://x.com/r3nzsec) | 12 |
+| **#6** | [masaomi346](https://x.com/masaomi346) | 11 |
+| **#7** | [kubotaa3](https://x.com/kubotaa3) | 7 |
+| **#8** | [Fact_Finder03](https://x.com/Fact_Finder03) | 5 |
+| **#9** | [PhishStats](https://x.com/PhishStats) | 4 |
+| **#10** | [skocherhan](https://x.com/skocherhan) | 2 |
 <!-- TOP_REPORTERS_END -->
 
 </div>
