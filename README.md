@@ -54,7 +54,7 @@ If you like the project, please consider:
     </thead>
     <tbody>
     <tr>
-        <th colspan=4>2026-12-12 15:15:33 (UTC)</th>
+        <th colspan=4>2026-12-12 15:30:42 (UTC)</th>
     </tr>
     <tr>
             <th>Today</th>
@@ -187,9 +187,9 @@ Full request/response shapes live in the <a href="https://tweetfeed.live/openapi
 
 | Type | Today | Week | Month | Year |
 | :--- | :---: | :---: | :---: | :---: |
-| **:link: URLs** | 41 | 1150 | 4106 | 43963 |
-| **:globe_with_meridians: Domains** | 23 | 900 | 3038 | 37241 |
-| **:triangular_flag_on_post: IPs** | 23 | 247 | 1305 | 8890 |
+| **:link: URLs** | 42 | 1151 | 4107 | 43964 |
+| **:globe_with_meridians: Domains** | 23 | 898 | 3036 | 37239 |
+| **:triangular_flag_on_post: IPs** | 24 | 248 | 1306 | 8891 |
 | **:1234: SHA256** | 23 | 251 | 1101 | 4265 |
 | **:1234: MD5** | 1 | 71 | 259 | 2129 |
 
@@ -213,7 +213,7 @@ Full request/response shapes live in the <a href="https://tweetfeed.live/openapi
 | **#ClickFix** | 0 | 18 | 417 | 1672 |
 | **#APT** | 0 | 4 | 133 | 1505 |
 | **#ransomware** | 12 | 20 | 46 | 696 |
-| **#opendir** | 0 | 2 | 9 | 675 |
+| **#opendir** | 2 | 4 | 11 | 677 |
 <!-- TAG_TABLE_END -->
 
 These are the busiest 10 of <!-- TAG_COUNT_START -->95<!-- TAG_COUNT_END --> tags being matched. Every one of them is queryable through the [API](#gear-programmatic-access) and has its own [RSS feed](https://tweetfeed.live/rss/tag/phishing.xml); the highest-volume ones also get a curated landing page at [tweetfeed.live/tags/](https://tweetfeed.live/tags/).
@@ -237,8 +237,8 @@ These are the busiest 10 of <!-- TAG_COUNT_START -->95<!-- TAG_COUNT_END --> tag
 | **#6** | [masaomi346](https://x.com/masaomi346) | 11 |
 | **#7** | [kubotaa3](https://x.com/kubotaa3) | 7 |
 | **#8** | [Fact_Finder03](https://x.com/Fact_Finder03) | 5 |
-| **#9** | [PhishStats](https://x.com/PhishStats) | 4 |
-| **#10** | [skocherhan](https://x.com/skocherhan) | 2 |
+| **#9** | [skocherhan](https://x.com/skocherhan) | 4 |
+| **#10** | [PhishStats](https://x.com/PhishStats) | 4 |
 <!-- TOP_REPORTERS_END -->
 
 </div>
