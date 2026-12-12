@@ -1,7 +1,7 @@
 ; TweetFeed blocklist - Response Policy Zone (BIND/Unbound/PowerDNS Recursor)
 ; Window: 30 days
-; Entries: 2740
-; Updated: 2026-12-12T18:15:33Z
+; Entries: 2741
+; Updated: 2026-12-12T20:00:33Z
 ; Regenerated every 15 min - poll at most every 15 min
 ; Send If-None-Match (ETag) or If-Modified-Since to receive 304 Not Modified
 ; License: CC0
@@ -10,7 +10,7 @@
 ; Community-reported IOCs. Use at your own risk.
 
 $TTL 300
-@ IN SOA localhost. root.localhost. (1797099333 43200 3600 259200 300)
+@ IN SOA localhost. root.localhost. (1797105633 43200 3600 259200 300)
 @ IN NS localhost.
 
 ; == entries ==
@@ -2620,6 +2620,8 @@ indivior.mountmykey.com CNAME .
 *.indivior.mountmykey.com CNAME .
 infinitynikki-jp.com CNAME .
 *.infinitynikki-jp.com CNAME .
+info.cuentafacturas.com CNAME .
+*.info.cuentafacturas.com CNAME .
 infomeb.ca CNAME .
 *.infomeb.ca CNAME .
 infradesk-internal.top CNAME .

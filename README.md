@@ -54,7 +54,7 @@ If you like the project, please consider:
     </thead>
     <tbody>
     <tr>
-        <th colspan=4>2026-12-12 19:45:32 (UTC)</th>
+        <th colspan=4>2026-12-12 20:00:34 (UTC)</th>
     </tr>
     <tr>
             <th>Today</th>
@@ -187,10 +187,10 @@ Full request/response shapes live in the <a href="https://tweetfeed.live/openapi
 
 | Type | Today | Week | Month | Year |
 | :--- | :---: | :---: | :---: | :---: |
-| **:link: URLs** | 62 | 1159 | 4115 | 43972 |
-| **:globe_with_meridians: Domains** | 30 | 894 | 3032 | 37235 |
+| **:link: URLs** | 63 | 1160 | 4116 | 43973 |
+| **:globe_with_meridians: Domains** | 31 | 895 | 3033 | 37236 |
 | **:triangular_flag_on_post: IPs** | 36 | 253 | 1311 | 8896 |
-| **:1234: SHA256** | 33 | 261 | 1111 | 4275 |
+| **:1234: SHA256** | 34 | 262 | 1112 | 4276 |
 | **:1234: MD5** | 1 | 70 | 258 | 2128 |
 
 </div>
@@ -233,8 +233,8 @@ These are the busiest 10 of <!-- TAG_COUNT_START -->95<!-- TAG_COUNT_END --> tag
 | **#2** | [LandscapeThreat](https://x.com/LandscapeThreat) | 20 |
 | **#3** | [patialavii](https://x.com/patialavii) | 19 |
 | **#4** | [harugasumi](https://x.com/harugasumi) | 17 |
-| **#5** | [r3nzsec](https://x.com/r3nzsec) | 12 |
-| **#6** | [smica83](https://x.com/smica83) | 12 |
+| **#5** | [smica83](https://x.com/smica83) | 15 |
+| **#6** | [r3nzsec](https://x.com/r3nzsec) | 12 |
 | **#7** | [masaomi346](https://x.com/masaomi346) | 11 |
 | **#8** | [kubotaa3](https://x.com/kubotaa3) | 11 |
 | **#9** | [Fact_Finder03](https://x.com/Fact_Finder03) | 7 |
