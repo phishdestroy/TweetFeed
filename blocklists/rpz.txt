@@ -1,7 +1,7 @@
 ; TweetFeed blocklist - Response Policy Zone (BIND/Unbound/PowerDNS Recursor)
 ; Window: 30 days
-; Entries: 2775
-; Updated: 2026-12-12T12:15:30Z
+; Entries: 2777
+; Updated: 2026-12-12T13:00:32Z
 ; Regenerated every 15 min - poll at most every 15 min
 ; Send If-None-Match (ETag) or If-Modified-Since to receive 304 Not Modified
 ; License: CC0
@@ -10,7 +10,7 @@
 ; Community-reported IOCs. Use at your own risk.
 
 $TTL 300
-@ IN SOA localhost. root.localhost. (1797077730 43200 3600 259200 300)
+@ IN SOA localhost. root.localhost. (1797080432 43200 3600 259200 300)
 @ IN NS localhost.
 
 ; == entries ==
@@ -236,6 +236,8 @@ $TTL 300
 *.8x7973.com CNAME .
 9181586.shop CNAME .
 *.9181586.shop CNAME .
+9d0be5e43042be826d3e5e2a880a311d.r2.cloudflarestorage.com CNAME .
+*.9d0be5e43042be826d3e5e2a880a311d.r2.cloudflarestorage.com CNAME .
 9okx.cn CNAME .
 *.9okx.cn CNAME .
 a-baston.site CNAME .
@@ -1562,6 +1564,8 @@ easternheritage-jp.com CNAME .
 *.easternheritage-jp.com CNAME .
 easyjet.mail-verify-center.com CNAME .
 *.easyjet.mail-verify-center.com CNAME .
+easysend.co CNAME .
+*.easysend.co CNAME .
 eaucool.com CNAME .
 *.eaucool.com CNAME .
 ebae9qsf.s3.us-east-1.amazonaws.com CNAME .
