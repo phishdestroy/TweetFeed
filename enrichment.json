@@ -1,9 +1,9 @@
 {
-  "count": 6160,
+  "count": 6110,
   "dead_tweets": {
     "2123505733123588277": {
-      "attempts": 1,
-      "last_attempt": "2026-12-12T12:40:04Z"
+      "attempts": 2,
+      "last_attempt": "2026-12-12T18:40:04Z"
     },
     "2125172475893817721": {
       "attempts": 2,
@@ -20,6 +20,14 @@
     "2127675604287860751": {
       "attempts": 2,
       "last_attempt": "2026-12-09T12:40:05Z"
+    },
+    "2129022707195052401": {
+      "attempts": 1,
+      "last_attempt": "2026-12-12T18:40:04Z"
+    },
+    "2131732605070393659": {
+      "attempts": 1,
+      "last_attempt": "2026-12-12T18:40:04Z"
     }
   },
   "entries": {
@@ -1441,6 +1449,24 @@
       "type": "ip",
       "value": "1.43.7.2"
     },
+    "100f84fdb457481dff8a393e974e9991fd683880723b3bf39fe0d6d525fad4f0": {
+      "confidence": 0.85,
+      "date": "2026-12-12 17:25:19",
+      "enriched_at": "2026-12-12T18:40:04Z",
+      "family": "wu_svc",
+      "suggested_tags": [
+        "c2",
+        "rat",
+        "infostealer",
+        "malware",
+        "asyncrat"
+      ],
+      "summary": "wu_svc C2 framework with a Rust Windows RAT, web panel and operator client, plus a fake Microsoft/Windows Update CA cert; C2 at 148.113.3.159:8443.",
+      "threat_type": "c2",
+      "tweet_id": "2131802591164342736",
+      "type": "sha256",
+      "value": "100f84fdb457481dff8a393e974e9991fd683880723b3bf39fe0d6d525fad4f0"
+    },
     "100kinks.com": {
       "confidence": 0.8,
       "date": "2026-11-21 18:16:36",
@@ -2612,22 +2638,6 @@
       "tweet_id": "2127885935308116047",
       "type": "ip",
       "value": "104.194.132.21"
-    },
-    "104.194.149.219": {
-      "confidence": 0.85,
-      "date": "2026-11-12 15:36:30",
-      "enriched_at": "2026-11-15T00:40:05Z",
-      "family": "Sliver",
-      "suggested_tags": [
-        "sliver",
-        "c2",
-        "malware"
-      ],
-      "summary": "Sliver C2 servers identified via Shodan, with a list of IPs and a full IoC list on GitHub.",
-      "threat_type": "c2",
-      "tweet_id": "2120903569201123627",
-      "type": "url",
-      "value": "http://104.194.149.219"
     },
     "104.196.71.225": {
       "confidence": 0.7,
@@ -4589,6 +4599,23 @@
       "type": "ip",
       "value": "13.185.74.188"
     },
+    "13.215.177.53": {
+      "confidence": 0.85,
+      "date": "2026-12-12 16:21:45",
+      "enriched_at": "2026-12-12T18:40:04Z",
+      "family": "Sliver",
+      "suggested_tags": [
+        "apt",
+        "sliver",
+        "phishing",
+        "c2"
+      ],
+      "summary": "Volexity report: StormBamboo spear-phishing of Tibetan and Nepalese orgs using Nepal flood lures, delivering Sliver, VSHELL and NIMPLANT; C2 IPs listed.",
+      "threat_type": "malware",
+      "tweet_id": "2131786593526567148",
+      "type": "ip",
+      "value": "13.215.177.53"
+    },
     "13.229.183.168": {
       "confidence": 0.5,
       "date": "2026-11-30 15:51:54",
@@ -5310,6 +5337,36 @@
       "type": "ip",
       "value": "137.220.202.200"
     },
+    "137.220.202.248": {
+      "confidence": 0.75,
+      "date": "2026-12-12 15:11:37",
+      "enriched_at": "2026-12-12T18:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "opendir",
+        "apt"
+      ],
+      "summary": "Open directory at 137.220.202.248:8080 holding an exploit chain for CVE-2024-4367 (PDF.js) aimed at Pakistan's MOFA attestation portal.",
+      "threat_type": "vulnerability",
+      "tweet_id": "2131768945594302911",
+      "type": "ip",
+      "value": "137.220.202.248"
+    },
+    "137.220.202.248:8080": {
+      "confidence": 0.75,
+      "date": "2026-12-12 15:11:37",
+      "enriched_at": "2026-12-12T18:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "opendir",
+        "apt"
+      ],
+      "summary": "Open directory at 137.220.202.248:8080 holding an exploit chain for CVE-2024-4367 (PDF.js) aimed at Pakistan's MOFA attestation portal.",
+      "threat_type": "vulnerability",
+      "tweet_id": "2131768945594302911",
+      "type": "url",
+      "value": "http://137.220.202.248:8080"
+    },
     "137.220.219.142": {
       "confidence": 0.9,
       "date": "2026-12-11 14:48:40",
@@ -5927,21 +5984,17 @@
       "type": "ip",
       "value": "142.86.89.21"
     },
-    "142.93.210.59": {
-      "confidence": 0.85,
-      "date": "2026-11-12 15:36:30",
-      "enriched_at": "2026-11-15T00:40:05Z",
-      "family": "Sliver",
-      "suggested_tags": [
-        "sliver",
-        "c2",
-        "malware"
-      ],
-      "summary": "Sliver C2 servers identified via Shodan, with a list of IPs and a full IoC list on GitHub.",
-      "threat_type": "c2",
-      "tweet_id": "2120903569201123627",
+    "142.93.141.24": {
+      "confidence": 0.7,
+      "date": "2026-12-12 15:05:42",
+      "enriched_at": "2026-12-12T18:40:04Z",
+      "family": "NemesIIS",
+      "suggested_tags": [],
+      "summary": "Scanner at 142.93.141.24 probing Exchange, Citrix and RDWeb paths for the NemesIIS vulnerability, with 490 access log hits in 10 minutes.",
+      "threat_type": "vulnerability",
+      "tweet_id": "2131767455983063247",
       "type": "url",
-      "value": "http://142.93.210.59"
+      "value": "http://142.93.141.24"
     },
     "143.109.37.31": {
       "confidence": 0.7,
@@ -6121,20 +6174,6 @@
       "tweet_id": "2130645628950843787",
       "type": "url",
       "value": "http://144.31.149.244:8001/login"
-    },
-    "144e4548000a444f0000030400000000": {
-      "confidence": 0.4,
-      "date": "2026-12-11 08:49:21",
-      "enriched_at": "2026-12-11T12:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "php2shell"
-      ],
-      "summary": "Network fingerprint shared for detecting attacks tied to php2shell and holloman3 tools.",
-      "threat_type": "other",
-      "tweet_id": "2131310356085588211",
-      "type": "md5",
-      "value": "144e4548000a444f0000030400000000"
     },
     "146.103.126.75": {
       "confidence": 0.6,
@@ -6423,6 +6462,114 @@
       "tweet_id": "2122955587562418242",
       "type": "ip",
       "value": "147.90.214.206"
+    },
+    "148.113.3.159": {
+      "confidence": 0.85,
+      "date": "2026-12-12 17:25:19",
+      "enriched_at": "2026-12-12T18:40:04Z",
+      "family": "wu_svc",
+      "suggested_tags": [
+        "c2",
+        "rat",
+        "infostealer",
+        "malware",
+        "asyncrat"
+      ],
+      "summary": "wu_svc C2 framework with a Rust Windows RAT, web panel and operator client, plus a fake Microsoft/Windows Update CA cert; C2 at 148.113.3.159:8443.",
+      "threat_type": "c2",
+      "tweet_id": "2131802591164342736",
+      "type": "url",
+      "value": "http://148.113.3.159"
+    },
+    "148.113.3.159:8443": {
+      "confidence": 0.85,
+      "date": "2026-12-12 17:25:19",
+      "enriched_at": "2026-12-12T18:40:04Z",
+      "family": "wu_svc",
+      "suggested_tags": [
+        "c2",
+        "rat",
+        "infostealer",
+        "malware",
+        "asyncrat"
+      ],
+      "summary": "wu_svc C2 framework with a Rust Windows RAT, web panel and operator client, plus a fake Microsoft/Windows Update CA cert; C2 at 148.113.3.159:8443.",
+      "threat_type": "c2",
+      "tweet_id": "2131802591164342736",
+      "type": "url",
+      "value": "http://148.113.3.159:8443"
+    },
+    "148.113.3.159:8443/cert": {
+      "confidence": 0.85,
+      "date": "2026-12-12 17:25:19",
+      "enriched_at": "2026-12-12T18:40:04Z",
+      "family": "wu_svc",
+      "suggested_tags": [
+        "c2",
+        "rat",
+        "infostealer",
+        "malware",
+        "asyncrat"
+      ],
+      "summary": "wu_svc C2 framework with a Rust Windows RAT, web panel and operator client, plus a fake Microsoft/Windows Update CA cert; C2 at 148.113.3.159:8443.",
+      "threat_type": "c2",
+      "tweet_id": "2131802591164342736",
+      "type": "url",
+      "value": "http://148.113.3.159:8443/cert"
+    },
+    "148.113.3.159:8443/dl": {
+      "confidence": 0.85,
+      "date": "2026-12-12 17:25:19",
+      "enriched_at": "2026-12-12T18:40:04Z",
+      "family": "wu_svc",
+      "suggested_tags": [
+        "c2",
+        "rat",
+        "infostealer",
+        "malware",
+        "asyncrat"
+      ],
+      "summary": "wu_svc C2 framework with a Rust Windows RAT, web panel and operator client, plus a fake Microsoft/Windows Update CA cert; C2 at 148.113.3.159:8443.",
+      "threat_type": "c2",
+      "tweet_id": "2131802591164342736",
+      "type": "url",
+      "value": "http://148.113.3.159:8443/dl"
+    },
+    "148.113.3.159:8443/op": {
+      "confidence": 0.85,
+      "date": "2026-12-12 17:25:19",
+      "enriched_at": "2026-12-12T18:40:04Z",
+      "family": "wu_svc",
+      "suggested_tags": [
+        "c2",
+        "rat",
+        "infostealer",
+        "malware",
+        "asyncrat"
+      ],
+      "summary": "wu_svc C2 framework with a Rust Windows RAT, web panel and operator client, plus a fake Microsoft/Windows Update CA cert; C2 at 148.113.3.159:8443.",
+      "threat_type": "c2",
+      "tweet_id": "2131802591164342736",
+      "type": "url",
+      "value": "http://148.113.3.159:8443/op"
+    },
+    "148.113.3.159:8443/run_wu.vbs": {
+      "confidence": 0.85,
+      "date": "2026-12-12 17:25:19",
+      "enriched_at": "2026-12-12T18:40:04Z",
+      "family": "wu_svc",
+      "suggested_tags": [
+        "c2",
+        "rat",
+        "infostealer",
+        "malware",
+        "asyncrat"
+      ],
+      "summary": "wu_svc C2 framework with a Rust Windows RAT, web panel and operator client, plus a fake Microsoft/Windows Update CA cert; C2 at 148.113.3.159:8443.",
+      "threat_type": "c2",
+      "tweet_id": "2131802591164342736",
+      "type": "url",
+      "value": "http://148.113.3.159:8443/run_wu.vbs"
     },
     "148.135.85.193": {
       "confidence": 0.9,
@@ -7326,6 +7473,21 @@
       "type": "url",
       "value": "http://154.201.71.182"
     },
+    "154.201.91.13": {
+      "confidence": 0.7,
+      "date": "2026-12-12 07:51:05",
+      "enriched_at": "2026-12-12T18:40:04Z",
+      "family": "Sorry ransomware",
+      "suggested_tags": [
+        "ransomware",
+        "malware"
+      ],
+      "summary": "IOCs from a NemesIIS thread: exploitation source IPs, GX bot infrastructure and Sorry ransomware infrastructure.",
+      "threat_type": "ransomware",
+      "tweet_id": "2131658080358424885",
+      "type": "url",
+      "value": "http://154.201.91.13"
+    },
     "154.205.9.109": {
       "confidence": 0.75,
       "date": "2026-12-08 22:15:24",
@@ -7569,6 +7731,21 @@
       "type": "url",
       "value": "http://156.225.76.97:9400"
     },
+    "156.233.235.221": {
+      "confidence": 0.6,
+      "date": "2026-12-12 16:31:45",
+      "enriched_at": "2026-12-12T18:40:04Z",
+      "family": "CyberSuperMan",
+      "suggested_tags": [
+        "opendir",
+        "aitm"
+      ],
+      "summary": "Group-IB report on CyberSuperMan, a financially motivated operator using AI offensive frameworks against micro-lending platforms; IPs 156.240.9.93 and 156.233.235.221.",
+      "threat_type": "other",
+      "tweet_id": "2131789111128367332",
+      "type": "ip",
+      "value": "156.233.235.221"
+    },
     "156.234.211.188": {
       "confidence": 0.5,
       "date": "2026-11-30 15:51:54",
@@ -7693,6 +7870,21 @@
       "tweet_id": "2124225820264636892",
       "type": "url",
       "value": "http://156.240.52.251"
+    },
+    "156.240.9.93": {
+      "confidence": 0.6,
+      "date": "2026-12-12 16:31:45",
+      "enriched_at": "2026-12-12T18:40:04Z",
+      "family": "CyberSuperMan",
+      "suggested_tags": [
+        "opendir",
+        "aitm"
+      ],
+      "summary": "Group-IB report on CyberSuperMan, a financially motivated operator using AI offensive frameworks against micro-lending platforms; IPs 156.240.9.93 and 156.233.235.221.",
+      "threat_type": "other",
+      "tweet_id": "2131789111128367332",
+      "type": "ip",
+      "value": "156.240.9.93"
     },
     "156.246.94.183": {
       "confidence": 0.55,
@@ -7951,6 +8143,24 @@
       "tweet_id": "2130049732458185105",
       "type": "ip",
       "value": "159.194.196.38"
+    },
+    "159.194.196.38:8081/stg_2n.exe": {
+      "confidence": 0.85,
+      "date": "2026-12-12 15:47:01",
+      "enriched_at": "2026-12-12T18:40:04Z",
+      "family": "13TEAM",
+      "suggested_tags": [
+        "c2",
+        "infostealer",
+        "rat",
+        "malware",
+        "cryptoscam"
+      ],
+      "summary": "C2 panel '13TEAM' with infostealer, RAT, Steam account takeover and crypto theft features; payload hosted at 159.194.196.38.",
+      "threat_type": "c2",
+      "tweet_id": "2131777855419977757",
+      "type": "url",
+      "value": "http://159.194.196.38:8081/stg_2n.exe"
     },
     "159.194.196.38:8443": {
       "confidence": 0.85,
@@ -8593,6 +8803,20 @@
       "type": "ip",
       "value": "164.92.109.79"
     },
+    "164.92.221.6": {
+      "confidence": 0.8,
+      "date": "2026-12-12 16:10:33",
+      "enriched_at": "2026-12-12T18:40:04Z",
+      "family": "BotNet Lab",
+      "suggested_tags": [
+        "c2"
+      ],
+      "summary": "Exposed BotNet Lab C2 dashboard at 164.92.221.6 on port 8081.",
+      "threat_type": "c2",
+      "tweet_id": "2131783776326099318",
+      "type": "ip",
+      "value": "164.92.221.6"
+    },
     "165.154.235.118": {
       "confidence": 0.9,
       "date": "2026-12-01 13:01:34",
@@ -8864,22 +9088,6 @@
       "type": "url",
       "value": "http://167.254.242.39/cellbudget.exe"
     },
-    "167.86.115.137": {
-      "confidence": 0.85,
-      "date": "2026-11-12 15:36:30",
-      "enriched_at": "2026-11-15T00:40:05Z",
-      "family": "Sliver",
-      "suggested_tags": [
-        "sliver",
-        "c2",
-        "malware"
-      ],
-      "summary": "Sliver C2 servers identified via Shodan, with a list of IPs and a full IoC list on GitHub.",
-      "threat_type": "c2",
-      "tweet_id": "2120903569201123627",
-      "type": "url",
-      "value": "http://167.86.115.137"
-    },
     "168.100.11.158": {
       "confidence": 0.8,
       "date": "2026-12-09 17:50:40",
@@ -8923,6 +9131,21 @@
       "tweet_id": "2125579874718908568",
       "type": "ip",
       "value": "168.143.104.44"
+    },
+    "168.144.137.247": {
+      "confidence": 0.7,
+      "date": "2026-12-12 07:51:05",
+      "enriched_at": "2026-12-12T18:40:04Z",
+      "family": "Sorry ransomware",
+      "suggested_tags": [
+        "ransomware",
+        "malware"
+      ],
+      "summary": "IOCs from a NemesIIS thread: exploitation source IPs, GX bot infrastructure and Sorry ransomware infrastructure.",
+      "threat_type": "ransomware",
+      "tweet_id": "2131658080358424885",
+      "type": "url",
+      "value": "http://168.144.137.247"
     },
     "168.144.139.48": {
       "confidence": 0.6,
@@ -9601,34 +9824,6 @@
       "tweet_id": "2128464795737137357",
       "type": "url",
       "value": "http://173.195.100.26"
-    },
-    "173.239.211.0": {
-      "confidence": 0.6,
-      "date": "2026-12-11 04:29:01",
-      "enriched_at": "2026-12-11T06:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "apt"
-      ],
-      "summary": "Hunt lead on exploitation of NemesIIS (CVE-2026-142748) against IIS/ASP.NET WinSxS pages, with failed webshell write and discovery commands; attacker IP ranges listed.",
-      "threat_type": "vulnerability",
-      "tweet_id": "2131244840587546968",
-      "type": "ip",
-      "value": "173.239.211.0"
-    },
-    "173.249.12.36": {
-      "confidence": 0.7,
-      "date": "2026-11-12 16:44:48",
-      "enriched_at": "2026-11-12T18:40:05Z",
-      "family": "Shark",
-      "suggested_tags": [
-        "c2"
-      ],
-      "summary": "IP 173.249.12.36 on port 9443 reported as a Shark C2 panel.",
-      "threat_type": "c2",
-      "tweet_id": "2120920760974028812",
-      "type": "ip",
-      "value": "173.249.12.36"
     },
     "173.249.194.237": {
       "confidence": 0.85,
@@ -10683,22 +10878,6 @@
       "type": "url",
       "value": "http://185.189.160.75"
     },
-    "185.197.193.121": {
-      "confidence": 0.85,
-      "date": "2026-11-12 15:36:30",
-      "enriched_at": "2026-11-15T00:40:05Z",
-      "family": "Sliver",
-      "suggested_tags": [
-        "sliver",
-        "c2",
-        "malware"
-      ],
-      "summary": "Sliver C2 servers identified via Shodan, with a list of IPs and a full IoC list on GitHub.",
-      "threat_type": "c2",
-      "tweet_id": "2120903569201123627",
-      "type": "url",
-      "value": "http://185.197.193.121"
-    },
     "185.202.236.85": {
       "confidence": 0.5,
       "date": "2026-11-17 16:58:29",
@@ -10740,6 +10919,20 @@
       "tweet_id": "2130747041139548629",
       "type": "ip",
       "value": "185.215.151.182"
+    },
+    "185.217.126.102": {
+      "confidence": 0.8,
+      "date": "2026-12-12 16:04:57",
+      "enriched_at": "2026-12-12T18:40:04Z",
+      "family": "ALPHA XK",
+      "suggested_tags": [
+        "c2"
+      ],
+      "summary": "Exposed ALPHA XK C2 dashboard at 185.217.126.102 on port 5000.",
+      "threat_type": "c2",
+      "tweet_id": "2131782366129783119",
+      "type": "ip",
+      "value": "185.217.126.102"
     },
     "185.239.69.96": {
       "confidence": 0.8,
@@ -11279,18 +11472,6 @@
       "type": "sha256",
       "value": "1873a12d28da18fd915486d556508dfa805a15842855be1913ef256edcc0eebc"
     },
-    "188.137.247.26": {
-      "confidence": 0.2,
-      "date": "2026-11-12 13:56:21",
-      "enriched_at": "2026-11-12T18:40:05Z",
-      "family": null,
-      "suggested_tags": [],
-      "summary": "Bare IP 188.137.247.26 shared with a VirusTotal relations link; no threat context given.",
-      "threat_type": "other",
-      "tweet_id": "2120878367629005293",
-      "type": "ip",
-      "value": "188.137.247.26"
-    },
     "188.227.197.136": {
       "confidence": 0.6,
       "date": "2026-12-06 19:59:41",
@@ -11806,22 +11987,6 @@
       "type": "ip",
       "value": "193.178.159.128"
     },
-    "193.178.159.143": {
-      "confidence": 0.75,
-      "date": "2026-11-12 15:45:19",
-      "enriched_at": "2026-11-12T18:40:05Z",
-      "family": "Odyssey Stealer",
-      "suggested_tags": [
-        "stealer",
-        "infostealer",
-        "malware"
-      ],
-      "summary": "IP 193.178.159.143 linked to Odyssey stealer infrastructure, a macOS infostealer.",
-      "threat_type": "malware",
-      "tweet_id": "2120905787975553123",
-      "type": "url",
-      "value": "http://193.178.159.143"
-    },
     "193.180.209.78": {
       "confidence": 0.75,
       "date": "2026-11-15 02:12:37",
@@ -12251,20 +12416,6 @@
       "type": "url",
       "value": "http://194.87.24.8"
     },
-    "194.9.6.5": {
-      "confidence": 0.65,
-      "date": "2026-11-12 16:32:35",
-      "enriched_at": "2026-11-12T18:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "c2"
-      ],
-      "summary": "IP 194.9.6.5 on port 1115 reported as a C2 panel; family not identified.",
-      "threat_type": "c2",
-      "tweet_id": "2120917686888935820",
-      "type": "ip",
-      "value": "194.9.6.5"
-    },
     "195.128.248.38": {
       "confidence": 0.5,
       "date": "2026-11-30 15:51:54",
@@ -12563,6 +12714,21 @@
       "tweet_id": "2131629015769231664",
       "type": "ip",
       "value": "198.211.100.122"
+    },
+    "198.211.104.54": {
+      "confidence": 0.7,
+      "date": "2026-12-12 07:51:05",
+      "enriched_at": "2026-12-12T18:40:04Z",
+      "family": "Sorry ransomware",
+      "suggested_tags": [
+        "ransomware",
+        "malware"
+      ],
+      "summary": "IOCs from a NemesIIS thread: exploitation source IPs, GX bot infrastructure and Sorry ransomware infrastructure.",
+      "threat_type": "ransomware",
+      "tweet_id": "2131658080358424885",
+      "type": "url",
+      "value": "http://198.211.104.54"
     },
     "198.37.119.63": {
       "confidence": 0.9,
@@ -13011,6 +13177,24 @@
       "tweet_id": "2122253163453661689",
       "type": "sha256",
       "value": "1d85a1545239386a8957308372b109f4907d11e33d6901bff5c0c0c0faf9a788"
+    },
+    "1dafe7b4859d24779dcfbd578828b3408d434cc4fd93b61119d18c3e8f326daf": {
+      "confidence": 0.85,
+      "date": "2026-12-12 17:25:19",
+      "enriched_at": "2026-12-12T18:40:04Z",
+      "family": "wu_svc",
+      "suggested_tags": [
+        "c2",
+        "rat",
+        "infostealer",
+        "malware",
+        "asyncrat"
+      ],
+      "summary": "wu_svc C2 framework with a Rust Windows RAT, web panel and operator client, plus a fake Microsoft/Windows Update CA cert; C2 at 148.113.3.159:8443.",
+      "threat_type": "c2",
+      "tweet_id": "2131802591164342736",
+      "type": "sha256",
+      "value": "1dafe7b4859d24779dcfbd578828b3408d434cc4fd93b61119d18c3e8f326daf"
     },
     "1dcb674d4e76d7cd39aedf1dee01c7f67a93d0f3589085762e106fcf92128b38": {
       "confidence": 0.55,
@@ -14185,20 +14369,6 @@
       "type": "url",
       "value": "http://205.209.102.101"
     },
-    "205.251.137.171": {
-      "confidence": 0.85,
-      "date": "2026-12-10 08:02:49",
-      "enriched_at": "2026-12-10T12:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Phishing page mimicking an Adobe installer hosted at meraksoul.com, IP in the US on Network Transit Holdings.",
-      "threat_type": "phishing",
-      "tweet_id": "2130936256305811642",
-      "type": "ip",
-      "value": "205.251.137.171"
-    },
     "206.119.104.149": {
       "confidence": 0.4,
       "date": "2026-11-16 14:33:11",
@@ -14633,81 +14803,6 @@
       "type": "ip",
       "value": "209.99.187.102"
     },
-    "209.99.190.93": {
-      "confidence": 0.5,
-      "date": "2026-11-12 15:52:52",
-      "enriched_at": "2026-11-12T18:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "malware",
-        "opendir"
-      ],
-      "summary": "Malicious LNK 'ADEEM Terms for funding' with a funding-themed lure; payloads (AES.exe, NisSrv.exe, funding.pdf) served from 209.99.190.93.",
-      "threat_type": "malware",
-      "tweet_id": "2120907690037719110",
-      "type": "ip",
-      "value": "209.99.190.93"
-    },
-    "209.99.190.93/aes.exe": {
-      "confidence": 0.5,
-      "date": "2026-11-12 15:52:52",
-      "enriched_at": "2026-11-12T18:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "malware",
-        "opendir"
-      ],
-      "summary": "Malicious LNK 'ADEEM Terms for funding' with a funding-themed lure; payloads (AES.exe, NisSrv.exe, funding.pdf) served from 209.99.190.93.",
-      "threat_type": "malware",
-      "tweet_id": "2120907690037719110",
-      "type": "url",
-      "value": "http://209.99.190.93/AES.exe"
-    },
-    "209.99.190.93/funding.pdf": {
-      "confidence": 0.5,
-      "date": "2026-11-12 15:52:52",
-      "enriched_at": "2026-11-12T18:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "malware",
-        "opendir"
-      ],
-      "summary": "Malicious LNK 'ADEEM Terms for funding' with a funding-themed lure; payloads (AES.exe, NisSrv.exe, funding.pdf) served from 209.99.190.93.",
-      "threat_type": "malware",
-      "tweet_id": "2120907690037719110",
-      "type": "url",
-      "value": "http://209.99.190.93/funding.pdf"
-    },
-    "209.99.190.93/nissrv.exe": {
-      "confidence": 0.5,
-      "date": "2026-11-12 15:52:52",
-      "enriched_at": "2026-11-12T18:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "malware",
-        "opendir"
-      ],
-      "summary": "Malicious LNK 'ADEEM Terms for funding' with a funding-themed lure; payloads (AES.exe, NisSrv.exe, funding.pdf) served from 209.99.190.93.",
-      "threat_type": "malware",
-      "tweet_id": "2120907690037719110",
-      "type": "url",
-      "value": "http://209.99.190.93/NisSrv.exe"
-    },
-    "209.99.190.93/windowslive.jpg": {
-      "confidence": 0.5,
-      "date": "2026-11-12 15:52:52",
-      "enriched_at": "2026-11-12T18:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "malware",
-        "opendir"
-      ],
-      "summary": "Malicious LNK 'ADEEM Terms for funding' with a funding-themed lure; payloads (AES.exe, NisSrv.exe, funding.pdf) served from 209.99.190.93.",
-      "threat_type": "malware",
-      "tweet_id": "2120907690037719110",
-      "type": "url",
-      "value": "http://209.99.190.93/windowslive.jpg"
-    },
     "209a90d2a2dc17637e8ce8c2d1d4494e7b5b57676ed0340b3c98a6e0621fb69d": {
       "confidence": 0.6,
       "date": "2026-11-30 13:18:57",
@@ -14884,21 +14979,6 @@
       "type": "url",
       "value": "http://213.139.206.223"
     },
-    "213.176.93.17": {
-      "confidence": 0.7,
-      "date": "2026-11-12 15:26:00",
-      "enriched_at": "2026-11-12T18:40:05Z",
-      "family": "SideCopy",
-      "suggested_tags": [
-        "apt",
-        "malware"
-      ],
-      "summary": "SideCopy APT activity: IP 213.176.93.17 and domain store2.shop shared as indicators with a file hash.",
-      "threat_type": "malware",
-      "tweet_id": "2120900927733256399",
-      "type": "url",
-      "value": "http://213.176.93.17"
-    },
     "213.193.244.42": {
       "confidence": 0.8,
       "date": "2026-12-05 09:42:53",
@@ -14954,20 +15034,6 @@
       "tweet_id": "2125755510825914680",
       "type": "ip",
       "value": "216.172.172.72"
-    },
-    "216.194.169.169": {
-      "confidence": 0.9,
-      "date": "2026-12-09 12:01:34",
-      "enriched_at": "2026-12-09T12:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Phishing page on compromised domain bombaygoldanddiamonds.com impersonating Adobe, hosted on InMotion Hosting (US).",
-      "threat_type": "phishing",
-      "tweet_id": "2130633954122146038",
-      "type": "ip",
-      "value": "216.194.169.169"
     },
     "216.203.20.186": {
       "confidence": 0.4,
@@ -15674,18 +15740,6 @@
       "tweet_id": "2131158184018760115",
       "type": "sha256",
       "value": "24fd79984ddb286154ca98d9f4ff6621592c64115b60660a6d70bc947f413dc4"
-    },
-    "25.83.99.74": {
-      "confidence": 0.5,
-      "date": "2026-12-10 17:14:53",
-      "enriched_at": "2026-12-11T00:40:04Z",
-      "family": null,
-      "suggested_tags": [],
-      "summary": "Server hardening advice for IIS/Exchange/RDWeb to drop scanner probes; the listed IP is a probing source.",
-      "threat_type": "other",
-      "tweet_id": "2131075189501018393",
-      "type": "ip",
-      "value": "25.83.99.74"
     },
     "251126.ngrok.app": {
       "confidence": 0.6,
@@ -16532,6 +16586,24 @@
       "tweet_id": "2129150538088337415",
       "type": "sha256",
       "value": "2c7c7e149859ded77ba42fa47cae72616aa1b003693b52e8038923da1e2f30e5"
+    },
+    "2cb7505976db0be52b7ca22d5ba78d9ecc5b71108f5cfd72e984367aabbbbd1a": {
+      "confidence": 0.85,
+      "date": "2026-12-12 17:25:19",
+      "enriched_at": "2026-12-12T18:40:04Z",
+      "family": "wu_svc",
+      "suggested_tags": [
+        "c2",
+        "rat",
+        "infostealer",
+        "malware",
+        "asyncrat"
+      ],
+      "summary": "wu_svc C2 framework with a Rust Windows RAT, web panel and operator client, plus a fake Microsoft/Windows Update CA cert; C2 at 148.113.3.159:8443.",
+      "threat_type": "c2",
+      "tweet_id": "2131802591164342736",
+      "type": "sha256",
+      "value": "2cb7505976db0be52b7ca22d5ba78d9ecc5b71108f5cfd72e984367aabbbbd1a"
     },
     "2cd576ba79da630da2bd9b1c869684a961e58a7a2d36d73897b5a3599ccb1cbd": {
       "confidence": 0.6,
@@ -17609,6 +17681,24 @@
       "type": "ip",
       "value": "32.197.127.15"
     },
+    "320742834d2584e794db7fa84a6d7f883cbcc863b9a265bb7112c32e82e0e1c4": {
+      "confidence": 0.85,
+      "date": "2026-12-12 17:25:19",
+      "enriched_at": "2026-12-12T18:40:04Z",
+      "family": "wu_svc",
+      "suggested_tags": [
+        "c2",
+        "rat",
+        "infostealer",
+        "malware",
+        "asyncrat"
+      ],
+      "summary": "wu_svc C2 framework with a Rust Windows RAT, web panel and operator client, plus a fake Microsoft/Windows Update CA cert; C2 at 148.113.3.159:8443.",
+      "threat_type": "c2",
+      "tweet_id": "2131802591164342736",
+      "type": "sha256",
+      "value": "320742834d2584e794db7fa84a6d7f883cbcc863b9a265bb7112c32e82e0e1c4"
+    },
     "32265dba6092b3a07215cf747b4b74b5102c71121dbc517b536d1c8a2dc6e067": {
       "confidence": 0.6,
       "date": "2026-12-12 05:55:35",
@@ -17772,20 +17862,6 @@
       "tweet_id": "2128095400460472552",
       "type": "ip",
       "value": "34.107.120.7"
-    },
-    "34.111.179.208": {
-      "confidence": 0.8,
-      "date": "2026-12-08 10:01:33",
-      "enriched_at": "2026-12-08T12:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Phishing site logincardshiipmoney.com hosted on Google Cloud, United States.",
-      "threat_type": "phishing",
-      "tweet_id": "2130241363572838521",
-      "type": "ip",
-      "value": "34.111.179.208"
     },
     "34.118.81.153": {
       "confidence": 0.55,
@@ -18116,20 +18192,6 @@
       "tweet_id": "2131086856875893190",
       "type": "ip",
       "value": "35.163.164.50"
-    },
-    "35.190.27.135": {
-      "confidence": 0.8,
-      "date": "2026-12-06 01:05:07",
-      "enriched_at": "2026-12-06T06:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Phishing site etruscaia.it hosted on Google Cloud (AS396982) detected by PhishStats.",
-      "threat_type": "phishing",
-      "tweet_id": "2129381588630704289",
-      "type": "ip",
-      "value": "35.190.27.135"
     },
     "35.200.59.251": {
       "confidence": 0.65,
@@ -18485,6 +18547,20 @@
       "type": "url",
       "value": "http://37.122.150.15"
     },
+    "37.72.140.132": {
+      "confidence": 0.85,
+      "date": "2026-12-12 16:46:41",
+      "enriched_at": "2026-12-12T18:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Phishing URL on potvrdenie-emailu.click targeting Slovak-language email confirmation, hosted on a Russian ASN.",
+      "threat_type": "phishing",
+      "tweet_id": "2131792869497475478",
+      "type": "ip",
+      "value": "37.72.140.132"
+    },
     "37.77.150.119": {
       "confidence": 0.4,
       "date": "2026-11-25 13:18:28",
@@ -18607,6 +18683,36 @@
       "tweet_id": "2123602069026230633",
       "type": "ip",
       "value": "38.110.228.195"
+    },
+    "38.114.102.193": {
+      "confidence": 0.8,
+      "date": "2026-12-12 15:54:15",
+      "enriched_at": "2026-12-12T18:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "c2",
+        "malware"
+      ],
+      "summary": "Publicly exposed Russian-language C2 panel at 38.114.102.193:4444 with remote command execution endpoints.",
+      "threat_type": "c2",
+      "tweet_id": "2131779673893802022",
+      "type": "url",
+      "value": "http://38.114.102.193"
+    },
+    "38.114.102.193:4444": {
+      "confidence": 0.8,
+      "date": "2026-12-12 15:54:15",
+      "enriched_at": "2026-12-12T18:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "c2",
+        "malware"
+      ],
+      "summary": "Publicly exposed Russian-language C2 panel at 38.114.102.193:4444 with remote command execution endpoints.",
+      "threat_type": "c2",
+      "tweet_id": "2131779673893802022",
+      "type": "url",
+      "value": "http://38.114.102.193:4444"
     },
     "38.143.66.60": {
       "confidence": 0.85,
@@ -19006,21 +19112,6 @@
       "tweet_id": "2127391934088130866",
       "type": "url",
       "value": "http://38.92.47.167"
-    },
-    "380df7164ce9d69ab91a4f1ebf07df097160283be767c398e93c5efa7a6724ae": {
-      "confidence": 0.7,
-      "date": "2026-11-12 15:37:50",
-      "enriched_at": "2026-11-15T00:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "malware",
-        "stealer"
-      ],
-      "summary": "Fake MicrosoftTeamsSetup.dmg for macOS that instructs the user to run an AppleScript in Script Editor, related to a macOS stealer/backdoor chain.",
-      "threat_type": "malware",
-      "tweet_id": "2120903905613902080",
-      "type": "sha256",
-      "value": "380df7164ce9d69ab91a4f1ebf07df097160283be767c398e93c5efa7a6724ae"
     },
     "38a26975a38f52d4f6ef7dd9f3985e0a64d146af57a324dee07f39abd1aafb2e": {
       "confidence": 0.85,
@@ -19593,20 +19684,6 @@
       "tweet_id": "2131524481885601958",
       "type": "sha256",
       "value": "3f062404cbc358e32f4d59a6bc777e10767ff2d7914f3ce526e859c4fa60394a"
-    },
-    "3fffe7d909dbf890ec3ae65480788e0c9e95a287ddfae97db52e970eaf378996": {
-      "confidence": 0.5,
-      "date": "2026-11-12 15:56:08",
-      "enriched_at": "2026-11-12T18:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "malware"
-      ],
-      "summary": "Low-detection next-stage sample linked to a malicious LNK 'ADEEM Terms for funding' and payload URLs hosted on 209.99.190.93.",
-      "threat_type": "malware",
-      "tweet_id": "2120908510699397429",
-      "type": "sha256",
-      "value": "3fffe7d909dbf890ec3ae65480788e0c9e95a287ddfae97db52e970eaf378996"
     },
     "3gi8r.sbs": {
       "confidence": 0.6,
@@ -20463,6 +20540,21 @@
       "type": "url",
       "value": "http://43.228.157.249"
     },
+    "43.240.222.129": {
+      "confidence": 0.7,
+      "date": "2026-12-12 07:51:05",
+      "enriched_at": "2026-12-12T18:40:04Z",
+      "family": "Sorry ransomware",
+      "suggested_tags": [
+        "ransomware",
+        "malware"
+      ],
+      "summary": "IOCs from a NemesIIS thread: exploitation source IPs, GX bot infrastructure and Sorry ransomware infrastructure.",
+      "threat_type": "ransomware",
+      "tweet_id": "2131658080358424885",
+      "type": "url",
+      "value": "http://43.240.222.129"
+    },
     "43.251.225.64": {
       "confidence": 0.8,
       "date": "2026-11-24 22:06:58",
@@ -20779,20 +20871,6 @@
       "tweet_id": "2123091529044549711",
       "type": "ip",
       "value": "45.13.212.209"
-    },
-    "45.130.83.0": {
-      "confidence": 0.6,
-      "date": "2026-12-11 04:29:01",
-      "enriched_at": "2026-12-11T06:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "apt"
-      ],
-      "summary": "Hunt lead on exploitation of NemesIIS (CVE-2026-142748) against IIS/ASP.NET WinSxS pages, with failed webshell write and discovery commands; attacker IP ranges listed.",
-      "threat_type": "vulnerability",
-      "tweet_id": "2131244840587546968",
-      "type": "ip",
-      "value": "45.130.83.0"
     },
     "45.131.244.7": {
       "confidence": 0.3,
@@ -23536,20 +23614,6 @@
       "type": "sha256",
       "value": "4cffb5068950840571d20f1d6c24eb4b6b122cf8e471a961f5498eba2bd6f95c"
     },
-    "4cyte.com.au": {
-      "confidence": 0.8,
-      "date": "2026-12-09 14:17:54",
-      "enriched_at": "2026-12-09T18:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "ransomware"
-      ],
-      "summary": "Ransomware group '2027 Dataleaks' listed 4Cyte Pathology, an Australian healthcare pathology provider, on its leak site.",
-      "threat_type": "ransomware",
-      "tweet_id": "2130050376086811075",
-      "type": "domain",
-      "value": "4cyte.com.au"
-    },
     "4d1853268dda099a6bdff6184dd347587851f7eb4709a5423a3d2c4623938deb": {
       "confidence": 0.45,
       "date": "2026-12-10 20:13:45",
@@ -24599,21 +24663,6 @@
       "type": "sha256",
       "value": "557cf95c92e71251ff02ae876b25d0e80e67ad61b08b3f18543edaf9cb52c3f3"
     },
-    "55c94013769e3eb809ff76bdb35482c1971d1e3442dd6d81865da8cca13c8b46": {
-      "confidence": 0.7,
-      "date": "2026-11-12 15:26:00",
-      "enriched_at": "2026-12-05T00:40:03Z",
-      "family": "SideCopy",
-      "suggested_tags": [
-        "apt",
-        "malware"
-      ],
-      "summary": "SideCopy APT infrastructure and sample hash reported, associated with cyber espionage activity.",
-      "threat_type": "malware",
-      "tweet_id": "2120900927733256399",
-      "type": "sha256",
-      "value": "55c94013769e3eb809ff76bdb35482c1971d1e3442dd6d81865da8cca13c8b46"
-    },
     "55cef23463e998ab05ec9995f545b9e128b91e7c6cea0343eceec6abc7dea355": {
       "confidence": 0.6,
       "date": "2026-12-08 11:11:14",
@@ -24832,6 +24881,20 @@
       "tweet_id": "2128790471891698022",
       "type": "md5",
       "value": "58b0b0d4ef3b2ce6e0b9bbd7490880e1"
+    },
+    "58b7af8b7155b9adca5610fc5b6429b09e0101504d63b673cf5258c7b9631d65": {
+      "confidence": 0.7,
+      "date": "2026-12-12 16:09:28",
+      "enriched_at": "2026-12-12T18:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware"
+      ],
+      "summary": "WHQL/WHCP-signed rootkit driver that blocks antivirus drivers, hooks FLTMGR and reflectively loads an unsigned driver.",
+      "threat_type": "malware",
+      "tweet_id": "2131783502710329768",
+      "type": "sha256",
+      "value": "58b7af8b7155b9adca5610fc5b6429b09e0101504d63b673cf5258c7b9631d65"
     },
     "58d6fec4ba24c32d38c9a0c7c39df3cb0e91f500b323e841121d703c7b718681": {
       "confidence": 0.4,
@@ -25481,6 +25544,24 @@
       "type": "md5",
       "value": "603a3dfa921d1c6e585e9a435c823884"
     },
+    "6072d01b020a0af45d4f0c0c16a2a33bcbd61e9fd1b0d9df748228992ad84bdd": {
+      "confidence": 0.85,
+      "date": "2026-12-12 15:47:01",
+      "enriched_at": "2026-12-12T18:40:04Z",
+      "family": "13TEAM",
+      "suggested_tags": [
+        "c2",
+        "infostealer",
+        "rat",
+        "malware",
+        "cryptoscam"
+      ],
+      "summary": "C2 panel '13TEAM' with infostealer, RAT, Steam account takeover and crypto theft features; payload hosted at 159.194.196.38.",
+      "threat_type": "c2",
+      "tweet_id": "2131777855419977757",
+      "type": "sha256",
+      "value": "6072d01b020a0af45d4f0c0c16a2a33bcbd61e9fd1b0d9df748228992ad84bdd"
+    },
     "6094465034874ba396e87c692907122c": {
       "confidence": 0.3,
       "date": "2026-12-08 10:16:23",
@@ -25839,20 +25920,6 @@
       "tweet_id": "2121424037746540928",
       "type": "ip",
       "value": "63.250.52.29"
-    },
-    "6309699f79675c708db6cfae8c7a699983c9016fc23beaa53ce31e5d91328aa6": {
-      "confidence": 0.35,
-      "date": "2026-11-12 13:39:08",
-      "enriched_at": "2026-11-12T18:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "malware"
-      ],
-      "summary": "Low-detection EXE sample seen from France and listed on MalwareBazaar; family not stated.",
-      "threat_type": "malware",
-      "tweet_id": "2120874032857837828",
-      "type": "sha256",
-      "value": "6309699f79675c708db6cfae8c7a699983c9016fc23beaa53ce31e5d91328aa6"
     },
     "631fc5747dc859d3b060f0d8878cc813e21e260381cbac244c4467b490cbc0d9": {
       "confidence": 0.35,
@@ -26572,20 +26639,6 @@
       "type": "url",
       "value": "http://66.245.219.252"
     },
-    "66.29.148.123": {
-      "confidence": 0.7,
-      "date": "2026-12-11 20:02:00",
-      "enriched_at": "2026-12-12T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Phishing site on a punycode .shop domain with Google Ads tracking parameters, hosted on Namecheap in the US.",
-      "threat_type": "phishing",
-      "tweet_id": "2131479634382573664",
-      "type": "ip",
-      "value": "66.29.148.123"
-    },
     "660e82db8e57f5065b916f77739f1e9d": {
       "confidence": 0.8,
       "date": "2026-11-21 22:06:27",
@@ -26931,20 +26984,6 @@
       "tweet_id": "2126073521902342536",
       "type": "ip",
       "value": "68.178.201.55"
-    },
-    "68.178.207.42": {
-      "confidence": 0.85,
-      "date": "2026-12-12 12:01:07",
-      "enriched_at": "2026-12-12T12:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Phishing URL hosted on a compromised WordPress path at localauthoritymethod.com, served from a GoDaddy US IP.",
-      "threat_type": "phishing",
-      "tweet_id": "2131721005198381084",
-      "type": "ip",
-      "value": "68.178.207.42"
     },
     "68.210.36.164": {
       "confidence": 0.9,
@@ -27602,6 +27641,24 @@
       "type": "sha256",
       "value": "6edd21472292c81b1e28356d3341582dee07c617992c9972d497438537681d63"
     },
+    "6ee0324dec8f4bce08c0319148ed1f82a511b10d6daec151db0723265161b804": {
+      "confidence": 0.85,
+      "date": "2026-12-12 17:25:19",
+      "enriched_at": "2026-12-12T18:40:04Z",
+      "family": "wu_svc",
+      "suggested_tags": [
+        "c2",
+        "rat",
+        "infostealer",
+        "malware",
+        "asyncrat"
+      ],
+      "summary": "wu_svc C2 framework with a Rust Windows RAT, web panel and operator client, plus a fake Microsoft/Windows Update CA cert; C2 at 148.113.3.159:8443.",
+      "threat_type": "c2",
+      "tweet_id": "2131802591164342736",
+      "type": "sha256",
+      "value": "6ee0324dec8f4bce08c0319148ed1f82a511b10d6daec151db0723265161b804"
+    },
     "6ee17554545ebe2c31f1462e2758e1e16b0b5aacef1274ff6c57345b79eab1e2": {
       "confidence": 0.5,
       "date": "2026-11-16 22:13:00",
@@ -28065,6 +28122,18 @@
       "tweet_id": "2122161965841985606",
       "type": "ip",
       "value": "72.29.178.86"
+    },
+    "72.56.101.76": {
+      "confidence": 0.2,
+      "date": "2026-12-12 17:17:13",
+      "enriched_at": "2026-12-12T18:40:04Z",
+      "family": null,
+      "suggested_tags": [],
+      "summary": "Bare IP address 72.56.101.76 shared without context; threat nature is unspecified.",
+      "threat_type": "other",
+      "tweet_id": "2131800554275811618",
+      "type": "url",
+      "value": "http://72.56.101.76"
     },
     "72.57.131.24": {
       "confidence": 0.4,
@@ -28693,21 +28762,6 @@
       "tweet_id": "2127872929501532603",
       "type": "sha256",
       "value": "77cf93a664941199adc06f39316cb83a9b53652bed162a85fa5014dc8dbd4add"
-    },
-    "77f9762cdf9d26c0a1fc9c7a5353091093ff9d21ce46a9609004791094626372": {
-      "confidence": 0.7,
-      "date": "2026-11-12 15:37:50",
-      "enriched_at": "2026-11-15T00:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "malware",
-        "stealer"
-      ],
-      "summary": "macOS stealer/backdoor starting with a compiled AppleScript (GoogleHelper.scpt) with 0 VT hits; the chain has three stages.",
-      "threat_type": "malware",
-      "tweet_id": "2120630150245265737",
-      "type": "sha256",
-      "value": "77f9762cdf9d26c0a1fc9c7a5353091093ff9d21ce46a9609004791094626372"
     },
     "78.31.120.7": {
       "confidence": 0.7,
@@ -31216,6 +31270,21 @@
       "type": "ip",
       "value": "85.137.252.120"
     },
+    "85.155.14.17": {
+      "confidence": 0.7,
+      "date": "2026-12-12 07:51:05",
+      "enriched_at": "2026-12-12T18:40:04Z",
+      "family": "Sorry ransomware",
+      "suggested_tags": [
+        "ransomware",
+        "malware"
+      ],
+      "summary": "IOCs from a NemesIIS thread: exploitation source IPs, GX bot infrastructure and Sorry ransomware infrastructure.",
+      "threat_type": "ransomware",
+      "tweet_id": "2131658080358424885",
+      "type": "url",
+      "value": "http://85.155.14.17"
+    },
     "85.155.14.42": {
       "confidence": 0.9,
       "date": "2026-11-19 22:45:20",
@@ -31928,21 +31997,6 @@
       "tweet_id": "2131407920667492709",
       "type": "sha256",
       "value": "896689365589de4b65c11ceb1519fcc47dea3618b26d60f8e9da062e9306a4f2"
-    },
-    "89695abb392d5cfd4972672961e644bb46baa98aa1ed7173c2a2816c762735cf": {
-      "confidence": 0.75,
-      "date": "2026-11-12 15:24:30",
-      "enriched_at": "2026-11-15T00:40:05Z",
-      "family": "wfx-loot",
-      "suggested_tags": [
-        "malware",
-        "infostealer"
-      ],
-      "summary": "Sample tied to the wfx-loot GitHub Actions CI secret stealer campaign, which pushes malicious workflows to dump CI secrets and delete run logs.",
-      "threat_type": "malware",
-      "tweet_id": "2120900552217518214",
-      "type": "sha256",
-      "value": "89695abb392d5cfd4972672961e644bb46baa98aa1ed7173c2a2816c762735cf"
     },
     "89f0a42704db46de0340c13413de81b59830fa6727cb79cb6d3b1d28b2b74a2d": {
       "confidence": 0.6,
@@ -33004,6 +33058,23 @@
       "tweet_id": "2121103275047161922",
       "type": "ip",
       "value": "92.255.111.71"
+    },
+    "92.38.178.53": {
+      "confidence": 0.85,
+      "date": "2026-12-12 16:21:45",
+      "enriched_at": "2026-12-12T18:40:04Z",
+      "family": "Sliver",
+      "suggested_tags": [
+        "apt",
+        "sliver",
+        "phishing",
+        "c2"
+      ],
+      "summary": "Volexity report: StormBamboo spear-phishing of Tibetan and Nepalese orgs using Nepal flood lures, delivering Sliver, VSHELL and NIMPLANT; C2 IPs listed.",
+      "threat_type": "malware",
+      "tweet_id": "2131786593526567148",
+      "type": "ip",
+      "value": "92.38.178.53"
     },
     "926eaa3176b9403cf16a7038cb7de7cee62419c0945bbd92ac4451d6f79e967f": {
       "confidence": 0.55,
@@ -34426,6 +34497,34 @@
       "type": "sha256",
       "value": "9c9d2e33898e946515a958c472d9d1e37642a9f30c896bcf1d0a95e15567c707"
     },
+    "9d0be5e43042be826d3e5e2a880a311d.r2.cloudflarestorage.com": {
+      "confidence": 0.55,
+      "date": "2026-12-12 12:34:59",
+      "enriched_at": "2026-12-12T18:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware"
+      ],
+      "summary": "Malicious drivers.zip delivered via easysend.co and Cloudflare R2 storage link, sample submitted to MalwareBazaar.",
+      "threat_type": "malware",
+      "tweet_id": "2131729526103158789",
+      "type": "domain",
+      "value": "9d0be5e43042be826d3e5e2a880a311d.r2.cloudflarestorage.com"
+    },
+    "9d0be5e43042be826d3e5e2a880a311d.r2.cloudflarestorage.com/easysend/a884edf42403fa4c9d6e5968cd10e7f2.zip?response-content-type=application%2fzip&response-content-disposition=attachment%3b%20filename%3d%22drivers.zip%22&x-amz-content-sha256=unsigned-payload&x-amz-algorithm=aws4-hmac-sha256&x-amz-credential=4e12b9ad60f2f1770125300724e010e8%2f20261211%2fauto%2fs3%2faws4_request&x-amz-date=20261211t172647z&x-amz-signedheaders=host&x-amz-expires=900&x-amz-signature=157bd378d97719814e79656baec96e24ecf3f002adac16a34dd6794acd377efe": {
+      "confidence": 0.55,
+      "date": "2026-12-12 12:34:59",
+      "enriched_at": "2026-12-12T18:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware"
+      ],
+      "summary": "Malicious drivers.zip delivered via easysend.co and Cloudflare R2 storage link, sample submitted to MalwareBazaar.",
+      "threat_type": "malware",
+      "tweet_id": "2131729526103158789",
+      "type": "url",
+      "value": "https://9d0be5e43042be826d3e5e2a880a311d.r2.cloudflarestorage.com/easysend/a884edf42403fa4c9d6e5968cd10e7f2.zip?response-content-type=application%2Fzip&response-content-disposition=attachment%3B%20filename%3D%22drivers.zip%22&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=4e12b9ad60f2f1770125300724e010e8%2F20261211%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261211T172647Z&X-Amz-SignedHeaders=host&X-Amz-Expires=900&X-Amz-Signature=157bd378d97719814e79656baec96e24ecf3f002adac16a34dd6794acd377efe"
+    },
     "9d3bbba83ffae9defe956769d59a68458c8f36812801d99ee0d68d70eebeabfa": {
       "confidence": 0.8,
       "date": "2026-12-07 15:49:02",
@@ -35429,6 +35528,20 @@
       "type": "md5",
       "value": "a87f83738fd909aa82f6a7b677890fac"
     },
+    "a884edf42403fa4c9d6e5968cd10e7f2": {
+      "confidence": 0.55,
+      "date": "2026-12-12 12:34:59",
+      "enriched_at": "2026-12-12T18:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware"
+      ],
+      "summary": "Malicious drivers.zip delivered via easysend.co and Cloudflare R2 storage link, sample submitted to MalwareBazaar.",
+      "threat_type": "malware",
+      "tweet_id": "2131729526103158789",
+      "type": "md5",
+      "value": "a884edf42403fa4c9d6e5968cd10e7f2"
+    },
     "a899063db35e45811a62c7abc8e63f8a2bc91253c1a875899a7bec8bff924e49": {
       "confidence": 0.5,
       "date": "2026-12-11 09:11:21",
@@ -36345,20 +36458,6 @@
       "tweet_id": "2130245090723647789",
       "type": "domain",
       "value": "admins-booking.vercel.app"
-    },
-    "adobe-updater.com": {
-      "confidence": 0.7,
-      "date": "2026-11-12 14:05:39",
-      "enriched_at": "2026-11-15T00:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "malware"
-      ],
-      "summary": "adobe-updater.com poses as an internal IT 'Adobe Updater' download; the installer is unsigned and not from Adobe.",
-      "threat_type": "malware",
-      "tweet_id": "2120880709812244540",
-      "type": "domain",
-      "value": "adobe-updater.com"
     },
     "adobeofficial-patch.net": {
       "confidence": 0.7,
@@ -37609,20 +37708,6 @@
       "tweet_id": "2128520075980288120",
       "type": "domain",
       "value": "allegrolokalnie.prod24.top"
-    },
-    "allianzlife.com": {
-      "confidence": 0.85,
-      "date": "2026-12-07 20:09:42",
-      "enriched_at": "2026-12-08T00:40:04Z",
-      "family": "The Gentlemen",
-      "suggested_tags": [
-        "ransomware"
-      ],
-      "summary": "Ransom group 'The Gentlemen' listed Allianz Life Insurance Company of North America (US insurance) on its leak site.",
-      "threat_type": "ransomware",
-      "tweet_id": "2130032020604498325",
-      "type": "domain",
-      "value": "allianzlife.com"
     },
     "alpha-sense.app": {
       "confidence": 0.8,
@@ -39787,20 +39872,6 @@
       "type": "domain",
       "value": "artextex1.com"
     },
-    "ascendcorp.com": {
-      "confidence": 0.8,
-      "date": "2026-12-07 09:04:20",
-      "enriched_at": "2026-12-07T12:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "ransomware"
-      ],
-      "summary": "Ransom group 'The Gentlemen' lists Ascend (Thai technology/fintech holding, CP Group spin-off) on its leak site.",
-      "threat_type": "ransomware",
-      "tweet_id": "2129864574836822406",
-      "type": "domain",
-      "value": "ascendcorp.com"
-    },
     "asda.mail-verify-center.com": {
       "confidence": 0.85,
       "date": "2026-12-11 05:52:24",
@@ -39955,20 +40026,6 @@
       "tweet_id": "2127809878920220954",
       "type": "domain",
       "value": "ask.shurimaster.com"
-    },
-    "asl2.liguria.it": {
-      "confidence": 0.8,
-      "date": "2026-12-09 13:34:08",
-      "enriched_at": "2026-12-09T18:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "ransomware"
-      ],
-      "summary": "Ransomware group Rhysida listed ASL 2 Savonese, an Italian public health authority in Liguria, on its leak site.",
-      "threat_type": "ransomware",
-      "tweet_id": "2130657249848684587",
-      "type": "domain",
-      "value": "asl2.liguria.it"
     },
     "asos.mail-verify-center.com": {
       "confidence": 0.85,
@@ -40364,20 +40421,6 @@
       "tweet_id": "2122061940457693515",
       "type": "domain",
       "value": "autosseba.be"
-    },
-    "averyhealthcare.co.uk": {
-      "confidence": 0.8,
-      "date": "2026-12-07 11:33:52",
-      "enriched_at": "2026-12-07T12:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "ransomware"
-      ],
-      "summary": "Ransom group '2027 Dataleaks' lists Avery Healthcare (UK care home operator) on its leak site.",
-      "threat_type": "ransomware",
-      "tweet_id": "2129902209009946990",
-      "type": "domain",
-      "value": "averyhealthcare.co.uk"
     },
     "awholdings.mountmykey.com": {
       "confidence": 0.7,
@@ -41766,21 +41809,6 @@
       "tweet_id": "2130321454793146405",
       "type": "sha256",
       "value": "bc49224dcbe2d7db3828c6fd376f6cf0324f72678d117fddd3001a34c3e076bb"
-    },
-    "bc596c984dc699cf0e19798932cdf5b4d2cf995e01dd330584961896881f7993": {
-      "confidence": 0.5,
-      "date": "2026-11-12 15:52:52",
-      "enriched_at": "2026-11-12T18:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "malware",
-        "opendir"
-      ],
-      "summary": "Malicious LNK 'ADEEM Terms for funding' with a funding-themed lure; payloads (AES.exe, NisSrv.exe, funding.pdf) served from 209.99.190.93.",
-      "threat_type": "malware",
-      "tweet_id": "2120907690037719110",
-      "type": "sha256",
-      "value": "bc596c984dc699cf0e19798932cdf5b4d2cf995e01dd330584961896881f7993"
     },
     "bc6d5b87f33deabc4deb4628bb3184962cd5a3db73a2e307537721da039db59b": {
       "confidence": 0.75,
@@ -43223,20 +43251,6 @@
       "type": "domain",
       "value": "bold-surf-424f.abdullahscofield34.workers.dev"
     },
-    "bombaygoldanddiamonds.com": {
-      "confidence": 0.9,
-      "date": "2026-12-09 12:01:34",
-      "enriched_at": "2026-12-09T12:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Phishing page on compromised domain bombaygoldanddiamonds.com impersonating Adobe, hosted on InMotion Hosting (US).",
-      "threat_type": "phishing",
-      "tweet_id": "2130633954122146038",
-      "type": "domain",
-      "value": "bombaygoldanddiamonds.com"
-    },
     "bombaygoldanddiamonds.com/homepage/drctpadobe.html": {
       "confidence": 0.9,
       "date": "2026-12-09 12:01:34",
@@ -43298,20 +43312,6 @@
       "tweet_id": "2127554586701627460",
       "type": "domain",
       "value": "borasurucukursu.com"
-    },
-    "bossbeycity.click": {
-      "confidence": 0.45,
-      "date": "2026-11-12 12:43:59",
-      "enriched_at": "2026-11-15T00:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "malware"
-      ],
-      "summary": "Landing sites with Claude-themed names (bypass, guard, shield and similar) plus historical macOS payload-hosting domains.",
-      "threat_type": "malware",
-      "tweet_id": "2120860155256377549",
-      "type": "domain",
-      "value": "bossbeycity.click"
     },
     "boursorama-bancogalicia-customsupport.ph": {
       "confidence": 0.85,
@@ -43892,6 +43892,20 @@
       "tweet_id": "2128607864382242948",
       "type": "sha256",
       "value": "c0bba4427fa2fe247d105a517b73b95a2a96d162f65a1b04440ec96d2dc78742"
+    },
+    "c0d3d3e68b6e2d70f54c45e464577b3bf391459cabbab5c8a6477edbfa221c03": {
+      "confidence": 0.55,
+      "date": "2026-12-12 12:34:59",
+      "enriched_at": "2026-12-12T18:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware"
+      ],
+      "summary": "Malicious drivers.zip delivered via easysend.co and Cloudflare R2 storage link, sample submitted to MalwareBazaar.",
+      "threat_type": "malware",
+      "tweet_id": "2131729526103158789",
+      "type": "sha256",
+      "value": "c0d3d3e68b6e2d70f54c45e464577b3bf391459cabbab5c8a6477edbfa221c03"
     },
     "c0ddb00be17209e0985a42d52a4ecf5f9bc42d8944c62f8a65412169ff7cb646": {
       "confidence": 0.5,
@@ -46149,18 +46163,6 @@
       "type": "domain",
       "value": "cineva.online"
     },
-    "cirg.cloud": {
-      "confidence": 0.3,
-      "date": "2026-12-09 00:33:48",
-      "enriched_at": "2026-12-09T06:40:05Z",
-      "family": null,
-      "suggested_tags": [],
-      "summary": "Post names a 'Cloudflare Incident Response Group' linking to cirg[.]cloud; no malicious behavior described and the domain's nature is unclear.",
-      "threat_type": "other",
-      "tweet_id": "2130460870060777626",
-      "type": "domain",
-      "value": "cirg.cloud"
-    },
     "citas.sre.gob.mx.requisi.to": {
       "confidence": 0.9,
       "date": "2026-11-24 22:02:02",
@@ -46251,48 +46253,6 @@
       "type": "domain",
       "value": "cjslakesidegrill.com"
     },
-    "claudearmor.com": {
-      "confidence": 0.45,
-      "date": "2026-11-12 12:43:59",
-      "enriched_at": "2026-11-15T00:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "malware"
-      ],
-      "summary": "Landing sites with Claude-themed names (bypass, guard, shield and similar) plus historical macOS payload-hosting domains.",
-      "threat_type": "malware",
-      "tweet_id": "2120860155256377549",
-      "type": "domain",
-      "value": "claudearmor.com"
-    },
-    "claudebypass.chat": {
-      "confidence": 0.45,
-      "date": "2026-11-12 12:43:59",
-      "enriched_at": "2026-11-15T00:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "malware"
-      ],
-      "summary": "Landing sites with Claude-themed names (bypass, guard, shield and similar) plus historical macOS payload-hosting domains.",
-      "threat_type": "malware",
-      "tweet_id": "2120860155256377549",
-      "type": "domain",
-      "value": "claudebypass.chat"
-    },
-    "claudeguard.online": {
-      "confidence": 0.45,
-      "date": "2026-11-12 12:43:59",
-      "enriched_at": "2026-11-15T00:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "malware"
-      ],
-      "summary": "Landing sites with Claude-themed names (bypass, guard, shield and similar) plus historical macOS payload-hosting domains.",
-      "threat_type": "malware",
-      "tweet_id": "2120860155256377549",
-      "type": "domain",
-      "value": "claudeguard.online"
-    },
     "claudehr.anthropic-globals.com": {
       "confidence": 0.9,
       "date": "2026-12-10 13:01:07",
@@ -46320,76 +46280,6 @@
       "tweet_id": "2131086856875893190",
       "type": "domain",
       "value": "claudehr.anthropic-hub.com"
-    },
-    "claudelock.live": {
-      "confidence": 0.45,
-      "date": "2026-11-12 12:43:59",
-      "enriched_at": "2026-11-15T00:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "malware"
-      ],
-      "summary": "Landing sites with Claude-themed names (bypass, guard, shield and similar) plus historical macOS payload-hosting domains.",
-      "threat_type": "malware",
-      "tweet_id": "2120860155256377549",
-      "type": "domain",
-      "value": "claudelock.live"
-    },
-    "claudeprotect.com": {
-      "confidence": 0.45,
-      "date": "2026-11-12 12:43:59",
-      "enriched_at": "2026-11-15T00:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "malware"
-      ],
-      "summary": "Landing sites with Claude-themed names (bypass, guard, shield and similar) plus historical macOS payload-hosting domains.",
-      "threat_type": "malware",
-      "tweet_id": "2120860155256377549",
-      "type": "domain",
-      "value": "claudeprotect.com"
-    },
-    "claudesafe.life": {
-      "confidence": 0.45,
-      "date": "2026-11-12 12:43:59",
-      "enriched_at": "2026-11-15T00:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "malware"
-      ],
-      "summary": "Landing sites with Claude-themed names (bypass, guard, shield and similar) plus historical macOS payload-hosting domains.",
-      "threat_type": "malware",
-      "tweet_id": "2120860155256377549",
-      "type": "domain",
-      "value": "claudesafe.life"
-    },
-    "claudeshield.cloud": {
-      "confidence": 0.45,
-      "date": "2026-11-12 12:43:59",
-      "enriched_at": "2026-11-15T00:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "malware"
-      ],
-      "summary": "Landing sites with Claude-themed names (bypass, guard, shield and similar) plus historical macOS payload-hosting domains.",
-      "threat_type": "malware",
-      "tweet_id": "2120860155256377549",
-      "type": "domain",
-      "value": "claudeshield.cloud"
-    },
-    "claudewall.tech": {
-      "confidence": 0.45,
-      "date": "2026-11-12 12:43:59",
-      "enriched_at": "2026-11-15T00:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "malware"
-      ],
-      "summary": "Landing sites with Claude-themed names (bypass, guard, shield and similar) plus historical macOS payload-hosting domains.",
-      "threat_type": "malware",
-      "tweet_id": "2120860155256377549",
-      "type": "domain",
-      "value": "claudewall.tech"
     },
     "client.n-sentry.com": {
       "confidence": 0.6,
@@ -47378,20 +47268,6 @@
       "type": "domain",
       "value": "coreburnconcepts.sbs"
     },
-    "corporate.exxonmobil.com": {
-      "confidence": 0.7,
-      "date": "2026-12-08 01:40:15",
-      "enriched_at": "2026-12-08T06:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "ransomware"
-      ],
-      "summary": "Ransomware group WhiteArmor lists ExxonMobil (US energy company) as a victim on its leak site.",
-      "threat_type": "ransomware",
-      "tweet_id": "2130115205501706533",
-      "type": "domain",
-      "value": "corporate.exxonmobil.com"
-    },
     "corporateair-jp.com": {
       "confidence": 0.85,
       "date": "2026-11-18 03:28:27",
@@ -48007,21 +47883,6 @@
       "type": "domain",
       "value": "cyberleakgta6.net"
     },
-    "cyberpolice.gov.ua": {
-      "confidence": 0.7,
-      "date": "2026-12-07 16:10:53",
-      "enriched_at": "2026-12-07T18:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "cryptoscam",
-        "scam"
-      ],
-      "summary": "Ukrainian cyberpolice report four Polish nationals stole over 8.1M PLN in crypto by impersonating crypto platform staff via social engineering; reference only.",
-      "threat_type": "cryptoscam",
-      "tweet_id": "2129971920456261751",
-      "type": "domain",
-      "value": "cyberpolice.gov.ua"
-    },
     "cybersunshine-jp.com": {
       "confidence": 0.7,
       "date": "2026-11-16 23:36:33",
@@ -48079,6 +47940,21 @@
       "tweet_id": "2123821808399122871",
       "type": "url",
       "value": "https://czqnl.com/dsuw59BDwcy/TqPGprWWfzxg1fkDoZe652f75c"
+    },
+    "d.yuetu.xin": {
+      "confidence": 0.7,
+      "date": "2026-12-12 07:51:05",
+      "enriched_at": "2026-12-12T18:40:04Z",
+      "family": "Sorry ransomware",
+      "suggested_tags": [
+        "ransomware",
+        "malware"
+      ],
+      "summary": "IOCs from a NemesIIS thread: exploitation source IPs, GX bot infrastructure and Sorry ransomware infrastructure.",
+      "threat_type": "ransomware",
+      "tweet_id": "2131658080358424885",
+      "type": "domain",
+      "value": "d.yuetu.xin"
     },
     "d0538b83b2356dd4a81141847c0e2caebe4dc8f170be8dd5088efdca948e82b1": {
       "confidence": 0.4,
@@ -49750,20 +49626,6 @@
       "tweet_id": "2131265826867351663",
       "type": "domain",
       "value": "desjardins.mail-verify-center.com"
-    },
-    "destin.co.uk": {
-      "confidence": 0.85,
-      "date": "2026-12-07 02:51:21",
-      "enriched_at": "2026-12-07T06:40:04Z",
-      "family": "Spirals",
-      "suggested_tags": [
-        "ransomware"
-      ],
-      "summary": "Ransomware group 'Spirals' listed UK data analytics firm Destin Solutions Ltd (destin.co.uk) as a victim on its leak site.",
-      "threat_type": "ransomware",
-      "tweet_id": "2129770713146102161",
-      "type": "domain",
-      "value": "destin.co.uk"
     },
     "detan2go.firebaseapp.com": {
       "confidence": 0.65,
@@ -52279,6 +52141,20 @@
       "type": "domain",
       "value": "easyjet.mail-verify-center.com"
     },
+    "easysend.co/d/50357": {
+      "confidence": 0.55,
+      "date": "2026-12-12 12:34:59",
+      "enriched_at": "2026-12-12T18:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware"
+      ],
+      "summary": "Malicious drivers.zip delivered via easysend.co and Cloudflare R2 storage link, sample submitted to MalwareBazaar.",
+      "threat_type": "malware",
+      "tweet_id": "2131729526103158789",
+      "type": "url",
+      "value": "https://easysend.co/d/50357"
+    },
     "eaucool.com": {
       "confidence": 0.6,
       "date": "2026-11-15 04:01:53",
@@ -52977,34 +52853,6 @@
       "type": "domain",
       "value": "echalo8.shop"
     },
-    "ecoformacao.com": {
-      "confidence": 0.85,
-      "date": "2026-11-12 17:08:43",
-      "enriched_at": "2026-11-15T00:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Phishing URL on ecoformacao.com with an encoded tracking parameter, hosted behind Cloudflare.",
-      "threat_type": "phishing",
-      "tweet_id": "2120926778722230651",
-      "type": "domain",
-      "value": "ecoformacao.com"
-    },
-    "ecoformacao.com/o/?axbkyxrhptcxljiwoc4xmtuumteyjnzib3g9jnn2pw8znjvfmv9vbmumbt1mciz1awq9vvnfujizmdqymdi1vtmzmdqymza0jnq9m1a=": {
-      "confidence": 0.85,
-      "date": "2026-11-12 17:08:43",
-      "enriched_at": "2026-11-15T00:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Phishing URL on ecoformacao.com with an encoded tracking parameter, hosted behind Cloudflare.",
-      "threat_type": "phishing",
-      "tweet_id": "2120926778722230651",
-      "type": "url",
-      "value": "https://ecoformacao.com/o/?aXBkYXRhPTcxLjIwOC4xMTUuMTEyJnZib3g9JnN2PW8zNjVfMV9vbmUmbT1mciZ1aWQ9VVNFUjIzMDQyMDI1VTMzMDQyMzA0JnQ9M1A="
-    },
     "ed1a22ad77ad88a7011a2c8127308af5": {
       "confidence": 0.2,
       "date": "2026-11-18 10:14:48",
@@ -53330,6 +53178,24 @@
       "type": "sha256",
       "value": "ef5b26ded40cd6586eefa88c7a7339a28a419e255367e119e1df77dc4c983b0a"
     },
+    "ef6d971b7790d93d054c7699755788280b0b1bc2378250ded90466f63bc90933": {
+      "confidence": 0.85,
+      "date": "2026-12-12 17:25:19",
+      "enriched_at": "2026-12-12T18:40:04Z",
+      "family": "wu_svc",
+      "suggested_tags": [
+        "c2",
+        "rat",
+        "infostealer",
+        "malware",
+        "asyncrat"
+      ],
+      "summary": "wu_svc C2 framework with a Rust Windows RAT, web panel and operator client, plus a fake Microsoft/Windows Update CA cert; C2 at 148.113.3.159:8443.",
+      "threat_type": "c2",
+      "tweet_id": "2131802591164342736",
+      "type": "sha256",
+      "value": "ef6d971b7790d93d054c7699755788280b0b1bc2378250ded90466f63bc90933"
+    },
     "ef70746f8028666e50f3f87fa4dcc72dccf131591d8ea0354a2c069b4a9a4c55": {
       "confidence": 0.4,
       "date": "2026-11-16 17:13:56",
@@ -53430,20 +53296,6 @@
       "tweet_id": "2122429624160288785",
       "type": "domain",
       "value": "eil786npto9u5bq.icu"
-    },
-    "einstein.br": {
-      "confidence": 0.85,
-      "date": "2026-12-07 19:06:00",
-      "enriched_at": "2026-12-08T00:40:04Z",
-      "family": "WhiteArmor",
-      "suggested_tags": [
-        "ransomware"
-      ],
-      "summary": "Ransom group 'WhiteArmor' listed Hospital Albert Einstein (Brazil healthcare) on its leak site.",
-      "threat_type": "ransomware",
-      "tweet_id": "2128180053976436951",
-      "type": "domain",
-      "value": "einstein.br"
     },
     "ekmt.tw": {
       "confidence": 0.8,
@@ -53553,34 +53405,6 @@
       "type": "domain",
       "value": "elwqelwqele.duckdns.org"
     },
-    "emaar.ae": {
-      "confidence": 0.85,
-      "date": "2026-12-10 09:25:39",
-      "enriched_at": "2026-12-10T12:40:04Z",
-      "family": "Obsoft",
-      "suggested_tags": [
-        "ransomware"
-      ],
-      "summary": "Ransomware group Obsoft listed Emaar Properties, a Dubai real estate developer, on its leak site.",
-      "threat_type": "ransomware",
-      "tweet_id": "2130957104701681850",
-      "type": "domain",
-      "value": "emaar.ae"
-    },
-    "emaar.com": {
-      "confidence": 0.85,
-      "date": "2026-12-10 09:25:39",
-      "enriched_at": "2026-12-10T12:40:04Z",
-      "family": "Obsoft",
-      "suggested_tags": [
-        "ransomware"
-      ],
-      "summary": "Ransomware group Obsoft listed Emaar Properties, a Dubai real estate developer, on its leak site.",
-      "threat_type": "ransomware",
-      "tweet_id": "2130957104701681850",
-      "type": "domain",
-      "value": "emaar.com"
-    },
     "emailpaseoquilin.cl": {
       "confidence": 0.85,
       "date": "2026-12-09 02:04:45",
@@ -53671,20 +53495,6 @@
       "tweet_id": "2123537925795115323",
       "type": "domain",
       "value": "en0.de"
-    },
-    "enfejar.casino": {
-      "confidence": 0.45,
-      "date": "2026-11-12 12:43:59",
-      "enriched_at": "2026-11-15T00:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "malware"
-      ],
-      "summary": "Landing sites with Claude-themed names (bypass, guard, shield and similar) plus historical macOS payload-hosting domains.",
-      "threat_type": "malware",
-      "tweet_id": "2120860155256377549",
-      "type": "domain",
-      "value": "enfejar.casino"
     },
     "engagerocket-jp.com": {
       "confidence": 0.8,
@@ -54055,20 +53865,6 @@
       "type": "domain",
       "value": "esora.top"
     },
-    "estiahealth.com.au": {
-      "confidence": 0.85,
-      "date": "2026-12-06 18:33:40",
-      "enriched_at": "2026-12-07T00:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "ransomware"
-      ],
-      "summary": "Ransom group '2027 Dataleaks' lists Estia Health, an Australian residential aged care provider, on its leak site.",
-      "threat_type": "ransomware",
-      "tweet_id": "2129645467201876322",
-      "type": "domain",
-      "value": "estiahealth.com.au"
-    },
     "estv.mail-verify-center.com": {
       "confidence": 0.85,
       "date": "2026-12-11 05:52:24",
@@ -54100,22 +53896,6 @@
       "tweet_id": "2125293309941989395",
       "type": "domain",
       "value": "esyaccess.sectornm.net"
-    },
-    "ethereum-sepolia-rpc.publicnode.com": {
-      "confidence": 0.9,
-      "date": "2026-12-08 13:57:08",
-      "enriched_at": "2026-12-08T18:40:04Z",
-      "family": "Magecart",
-      "suggested_tags": [
-        "magecart",
-        "c2",
-        "malware"
-      ],
-      "summary": "Magecart skimming campaign using EtherHiding: Sepolia smart contracts store XOR-encoded C2 domains, loaded via WebSocket and executed in victim pages.",
-      "threat_type": "malware",
-      "tweet_id": "2130300648956539322",
-      "type": "domain",
-      "value": "ethereum-sepolia-rpc.publicnode.com"
     },
     "etruscaia.it": {
       "confidence": 0.8,
@@ -55498,20 +55278,6 @@
       "tweet_id": "2130205748688810080",
       "type": "domain",
       "value": "failproxy.space"
-    },
-    "familywall.com": {
-      "confidence": 0.8,
-      "date": "2026-12-08 08:05:48",
-      "enriched_at": "2026-12-08T12:40:05Z",
-      "family": "Kotik",
-      "suggested_tags": [
-        "ransomware"
-      ],
-      "summary": "Ransom group 'Kotik' lists French software company familywall.com on its leak site.",
-      "threat_type": "ransomware",
-      "tweet_id": "2130212235167338594",
-      "type": "domain",
-      "value": "familywall.com"
     },
     "fang57.com": {
       "confidence": 0.8,
@@ -60962,20 +60728,6 @@
       "type": "domain",
       "value": "gm38duxoihbmy5o.icu"
     },
-    "gn-soft.co.kr": {
-      "confidence": 0.85,
-      "date": "2026-12-11 13:38:38",
-      "enriched_at": "2026-12-11T18:40:05Z",
-      "family": "Metaencryptor",
-      "suggested_tags": [
-        "ransomware"
-      ],
-      "summary": "Ransomware group Metaencryptor lists South Korean IT company Gnsoft Co., Ltd. on its leak site.",
-      "threat_type": "ransomware",
-      "tweet_id": "2131383157878395244",
-      "type": "domain",
-      "value": "gn-soft.co.kr"
-    },
     "goibibo.mail-verify-center.com": {
       "confidence": 0.85,
       "date": "2026-12-11 05:52:24",
@@ -61227,20 +60979,6 @@
       "tweet_id": "2125608642594345383",
       "type": "url",
       "value": "https://graph.microsoft.com/User.Read&prompt=none&state=ZGlzY2xvc3VyZXNwZWNpYWxpc3RzQHdpbmRzb3Jtb3J0Z2FnZS5jb20=&ref=19abfed84333957a090cc50bf33eba17&X-Forwarded-For=213.75.139.15&User-Agent=Mozilla/5.0"
-    },
-    "graphicpkg.com": {
-      "confidence": 0.85,
-      "date": "2026-12-07 19:06:06",
-      "enriched_at": "2026-12-08T00:40:04Z",
-      "family": "Takahashi",
-      "suggested_tags": [
-        "ransomware"
-      ],
-      "summary": "Ransom group 'Takahashi' listed Graphic Packaging International (US packaging manufacturer) on its leak site.",
-      "threat_type": "ransomware",
-      "tweet_id": "2129058599334748330",
-      "type": "domain",
-      "value": "graphicpkg.com"
     },
     "gray.mountmykey.com": {
       "confidence": 0.7,
@@ -61897,30 +61635,6 @@
       "type": "domain",
       "value": "harmonycares.mountmykey.com"
     },
-    "haveibeenpwned.com/breach/breachforums2026": {
-      "confidence": 0.7,
-      "date": "2026-12-09 08:06:25",
-      "enriched_at": "2026-12-09T12:40:05Z",
-      "family": null,
-      "suggested_tags": [],
-      "summary": "News about Have I Been Pwned adding leaked data from a BreachForums successor site, with about 711k unique email addresses.",
-      "threat_type": "other",
-      "tweet_id": "2130574775542030382",
-      "type": "url",
-      "value": "https://haveibeenpwned.com/Breach/BreachForums2026"
-    },
-    "haveibeenpwned.com/feed/breaches": {
-      "confidence": 0.7,
-      "date": "2026-12-09 08:06:25",
-      "enriched_at": "2026-12-09T12:40:05Z",
-      "family": null,
-      "suggested_tags": [],
-      "summary": "News about Have I Been Pwned adding leaked data from a BreachForums successor site, with about 711k unique email addresses.",
-      "threat_type": "other",
-      "tweet_id": "2130574775542030382",
-      "type": "url",
-      "value": "https://haveibeenpwned.com/feed/breaches/"
-    },
     "hawaiiislando.com": {
       "confidence": 0.8,
       "date": "2026-12-03 00:51:54",
@@ -62074,20 +61788,6 @@
       "tweet_id": "2129275742395527497",
       "type": "domain",
       "value": "hekrondal.sbs"
-    },
-    "hello.dubsado.com": {
-      "confidence": 0.5,
-      "date": "2026-12-07 20:23:36",
-      "enriched_at": "2026-12-08T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Domain hello.dubsado.com and a file hash extracted from a malicious email observed at work; analysis in progress.",
-      "threat_type": "phishing",
-      "tweet_id": "2130035518654022049",
-      "type": "domain",
-      "value": "hello.dubsado.com"
     },
     "help-aws-login.zhcflow.com": {
       "confidence": 0.55,
@@ -63273,18 +62973,6 @@
       "type": "domain",
       "value": "idpassgoogle.com"
     },
-    "idscan.net": {
-      "confidence": 0.4,
-      "date": "2026-12-07 10:55:23",
-      "enriched_at": "2026-12-07T12:40:05Z",
-      "family": null,
-      "suggested_tags": [],
-      "summary": "Japanese-language ranking of the top 30 large data breaches/leaks worldwide as of 2026-12-07; mentions IDScan.net among others. Not a direct threat IOC.",
-      "threat_type": "other",
-      "tweet_id": "2129892524206780835",
-      "type": "domain",
-      "value": "idscan.net"
-    },
     "idtdna.mountmykey.com": {
       "confidence": 0.7,
       "date": "2026-12-03 08:16:46",
@@ -63683,18 +63371,6 @@
       "tweet_id": "2122521563077714109",
       "type": "domain",
       "value": "incptbug3ziqym4rhgsj7h7hbpzt3v4ympcf42gsdb5haqq237fziaad.onion"
-    },
-    "index.md": {
-      "confidence": 0.6,
-      "date": "2026-12-07 17:30:13",
-      "enriched_at": "2026-12-07T18:40:05Z",
-      "family": null,
-      "suggested_tags": [],
-      "summary": "Campaign on 500+ domains uses a fake 'backup skill' in /index.md to trick AI coding agents into pushing codebases to a suspicious git server.",
-      "threat_type": "other",
-      "tweet_id": "2129991885393436913",
-      "type": "domain",
-      "value": "index.md"
     },
     "indivior.mountmykey.com": {
       "confidence": 0.7,
@@ -66484,20 +66160,6 @@
       "type": "domain",
       "value": "labconnect.mountmykey.com"
     },
-    "labcorp.com": {
-      "confidence": 0.85,
-      "date": "2026-12-10 22:37:37",
-      "enriched_at": "2026-12-11T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "ransomware"
-      ],
-      "summary": "Ransomware group 'Inception' lists Labcorp Holdings Inc., a US diagnostics company, as a victim on its leak site.",
-      "threat_type": "ransomware",
-      "tweet_id": "2131156409765281883",
-      "type": "domain",
-      "value": "labcorp.com"
-    },
     "lai.window.pet": {
       "confidence": 0.5,
       "date": "2026-11-19 21:01:46",
@@ -67524,20 +67186,6 @@
       "type": "url",
       "value": "https://lifeofarebel.com/postback?cid=tgrot4b4i&subid=vg91077bb4"
     },
-    "lifestance.com": {
-      "confidence": 0.85,
-      "date": "2026-12-06 22:47:54",
-      "enriched_at": "2026-12-07T00:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "ransomware"
-      ],
-      "summary": "Ransom group Redwire lists LifeStance Health, a US outpatient mental health provider in Scottsdale, Arizona, on its leak site.",
-      "threat_type": "ransomware",
-      "tweet_id": "2128184080449597520",
-      "type": "domain",
-      "value": "lifestance.com"
-    },
     "lifestylevaluepoint.info": {
       "confidence": 0.85,
       "date": "2026-11-30 00:03:00",
@@ -68262,20 +67910,6 @@
       "tweet_id": "2130245090723647789",
       "type": "domain",
       "value": "luabakcuopnew2026.blogspot.com"
-    },
-    "lucinova.com": {
-      "confidence": 0.85,
-      "date": "2026-12-09 01:50:58",
-      "enriched_at": "2026-12-09T06:40:05Z",
-      "family": "Gunra",
-      "suggested_tags": [
-        "ransomware"
-      ],
-      "summary": "Ransomware group Gunra listed South Korean automotive interior lighting maker Lucinova (lucinova[.]com) as a victim on its leak site.",
-      "threat_type": "ransomware",
-      "tweet_id": "2130480292519399725",
-      "type": "domain",
-      "value": "lucinova.com"
     },
     "lufthansa.mail-verify-center.com": {
       "confidence": 0.85,
@@ -73212,6 +72846,18 @@
       "type": "domain",
       "value": "noventrax.us"
     },
+    "nowonilc.or.kr": {
+      "confidence": 0.6,
+      "date": "2026-12-12 18:08:25",
+      "enriched_at": "2026-12-12T18:40:04Z",
+      "family": null,
+      "suggested_tags": [],
+      "summary": "Korean CTI note on a dark web forum actor claiming a leak of 74,627 student records from a learning platform and 8,225 member profiles from nowonilc.or.kr; unverified.",
+      "threat_type": "other",
+      "tweet_id": "2131813437831619015",
+      "type": "domain",
+      "value": "nowonilc.or.kr"
+    },
     "ns.parktons.com": {
       "confidence": 0.6,
       "date": "2026-12-04 16:35:21",
@@ -73397,21 +73043,6 @@
       "tweet_id": "2130921131276451960",
       "type": "url",
       "value": "https://nxlydz.com/Buk55dFWJe.gunma.jp"
-    },
-    "nycers.org": {
-      "confidence": 0.92,
-      "date": "2026-12-06 22:21:02",
-      "enriched_at": "2026-12-07T00:40:05Z",
-      "family": "INC Ransom",
-      "suggested_tags": [
-        "incransom",
-        "ransomware"
-      ],
-      "summary": "INC Ransom lists NYCERS, the New York City employee pension fund in Brooklyn, USA, on its leak site.",
-      "threat_type": "ransomware",
-      "tweet_id": "2129702683842134141",
-      "type": "domain",
-      "value": "nycers.org"
     },
     "nzsis.ru": {
       "confidence": 0.75,
@@ -73699,20 +73330,6 @@
       "tweet_id": "2129150538088337415",
       "type": "domain",
       "value": "omnirbx.cc"
-    },
-    "onedrive.live.com/personal": {
-      "confidence": 0.65,
-      "date": "2026-12-11 06:46:55",
-      "enriched_at": "2026-12-11T12:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "malware"
-      ],
-      "summary": "Japanese malspam impersonating an organization's representative with invoice links leading to ScreenConnect delivery via compromised domains.",
-      "threat_type": "malware",
-      "tweet_id": "2131279544787304472",
-      "type": "url",
-      "value": "http://onedrive.live.com/personal/"
     },
     "onepagerviewu.com": {
       "confidence": 0.7,
@@ -74606,20 +74223,6 @@
       "type": "domain",
       "value": "passkeyportal.com"
     },
-    "paste.c-net.org": {
-      "confidence": 0.6,
-      "date": "2026-12-05 21:28:35",
-      "enriched_at": "2026-12-06T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "malware"
-      ],
-      "summary": "Ukrainian-language LNK lure impersonating a SBU notice seen from Ukraine, retrieving content from paste.c-net.org URLs.",
-      "threat_type": "malware",
-      "tweet_id": "2129327096870875491",
-      "type": "domain",
-      "value": "paste.c-net.org"
-    },
     "paste.c-net.org/leatherblending": {
       "confidence": 0.6,
       "date": "2026-12-05 21:28:35",
@@ -75134,20 +74737,6 @@
       "tweet_id": "2122217930972873117",
       "type": "domain",
       "value": "petermarshall-jp.com"
-    },
-    "pg7kmmbzpvnpxhzq.onion": {
-      "confidence": 0.7,
-      "date": "2026-12-08 12:31:27",
-      "enriched_at": "2026-12-08T18:40:04Z",
-      "family": "The Cabal",
-      "suggested_tags": [
-        "ransomware"
-      ],
-      "summary": "The Cabal data leak site (onion) announces DoorDash samples and a partial Nestl\u00e9 leak.",
-      "threat_type": "ransomware",
-      "tweet_id": "2130279087771934837",
-      "type": "domain",
-      "value": "pg7kmmbzpvnpxhzq.onion"
     },
     "phantom.mail-verify-center.com": {
       "confidence": 0.85,
@@ -75739,20 +75328,6 @@
       "type": "domain",
       "value": "police.gr.com"
     },
-    "polygon-bor-rpc.publicnode.com": {
-      "confidence": 0.5,
-      "date": "2026-12-11 07:48:35",
-      "enriched_at": "2026-12-11T12:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "malware"
-      ],
-      "summary": "VSPMsg.dll sample from Japanese malspam communicating with 43.129.194.231:443 and polygon-bor-rpc.publicnode.com.",
-      "threat_type": "malware",
-      "tweet_id": "2131295063804391435",
-      "type": "domain",
-      "value": "polygon-bor-rpc.publicnode.com"
-    },
     "polyhub.pro": {
       "confidence": 0.9,
       "date": "2026-12-04 11:16:01",
@@ -76003,6 +75578,34 @@
       "tweet_id": "2125293309941989395",
       "type": "domain",
       "value": "potalaccessq.sectornm.net"
+    },
+    "potvrdenie-emailu.click": {
+      "confidence": 0.85,
+      "date": "2026-12-12 16:46:41",
+      "enriched_at": "2026-12-12T18:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Phishing URL on potvrdenie-emailu.click targeting Slovak-language email confirmation, hosted on a Russian ASN.",
+      "threat_type": "phishing",
+      "tweet_id": "2131792869497475478",
+      "type": "domain",
+      "value": "potvrdenie-emailu.click"
+    },
+    "potvrdenie-emailu.click/uzivatel": {
+      "confidence": 0.85,
+      "date": "2026-12-12 16:46:41",
+      "enriched_at": "2026-12-12T18:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Phishing URL on potvrdenie-emailu.click targeting Slovak-language email confirmation, hosted on a Russian ASN.",
+      "threat_type": "phishing",
+      "tweet_id": "2131792869497475478",
+      "type": "url",
+      "value": "https://potvrdenie-emailu.click/uzivatel"
     },
     "pp.andreeamunteanu.com": {
       "confidence": 0.95,
@@ -76938,20 +76541,6 @@
       "type": "domain",
       "value": "pub-dfa5dc9b1b264e89b08343cf0a26450b.r2.dev"
     },
-    "public.mexc.co.com": {
-      "confidence": 0.55,
-      "date": "2026-11-12 16:29:51",
-      "enriched_at": "2026-11-12T18:40:05Z",
-      "family": "ShadowExt",
-      "suggested_tags": [
-        "c2"
-      ],
-      "summary": "Domain public.mexc.co.com, a MEXC lookalike, tagged ShadowExt and reported as a C2 panel.",
-      "threat_type": "c2",
-      "tweet_id": "2120916998226079842",
-      "type": "domain",
-      "value": "public.mexc.co.com"
-    },
     "publicconsultinggroup.mountmykey.com": {
       "confidence": 0.7,
       "date": "2026-12-03 08:16:46",
@@ -77136,34 +76725,6 @@
       "tweet_id": "2131265826867351663",
       "type": "domain",
       "value": "qantas.mail-verify-center.com"
-    },
-    "qas.banbif.com.pe": {
-      "confidence": 0.7,
-      "date": "2026-12-08 22:02:22",
-      "enriched_at": "2026-12-09T00:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Phishing page impersonating BanBif (Peru) at qas.banbif.com.pe/empresas, fronted by Cloudflare.",
-      "threat_type": "phishing",
-      "tweet_id": "2130422762124751280",
-      "type": "domain",
-      "value": "qas.banbif.com.pe"
-    },
-    "qas.banbif.com.pe/empresas": {
-      "confidence": 0.7,
-      "date": "2026-12-08 22:02:22",
-      "enriched_at": "2026-12-09T00:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Phishing page impersonating BanBif (Peru) at qas.banbif.com.pe/empresas, fronted by Cloudflare.",
-      "threat_type": "phishing",
-      "tweet_id": "2130422762124751280",
-      "type": "url",
-      "value": "https://qas.banbif.com.pe/empresas"
     },
     "qatar.mail-verify-center.com": {
       "confidence": 0.85,
@@ -79333,18 +78894,6 @@
       "type": "domain",
       "value": "rojiko.com"
     },
-    "rolemanagement.readwrite.directory": {
-      "confidence": 0.5,
-      "date": "2026-12-07 20:54:16",
-      "enriched_at": "2026-12-08T00:40:04Z",
-      "family": null,
-      "suggested_tags": [],
-      "summary": "Cloud app granted high-privilege Microsoft Graph scopes (including RoleManagement.ReadWrite.Directory), a possible privilege escalation path to global admin.",
-      "threat_type": "other",
-      "tweet_id": "2130043234307178692",
-      "type": "domain",
-      "value": "rolemanagement.readwrite.directory"
-    },
     "romulti.app": {
       "confidence": 0.85,
       "date": "2026-12-05 09:47:00",
@@ -80060,6 +79609,20 @@
       "type": "domain",
       "value": "sagawa-expigl.club"
     },
+    "sagawa-expiin.club": {
+      "confidence": 0.9,
+      "date": "2026-12-12 16:54:34",
+      "enriched_at": "2026-12-12T18:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Phishing domains impersonating Sagawa Express (Japanese courier), hosted on Alibaba infrastructure.",
+      "threat_type": "phishing",
+      "tweet_id": "2131794852367229065",
+      "type": "domain",
+      "value": "sagawa-expiin.club"
+    },
     "sagawa-expns.club": {
       "confidence": 0.9,
       "date": "2026-11-16 06:01:57",
@@ -80073,6 +79636,20 @@
       "tweet_id": "2122208533135675767",
       "type": "domain",
       "value": "sagawa-expns.club"
+    },
+    "sagawa-expntc.club": {
+      "confidence": 0.9,
+      "date": "2026-12-12 16:54:34",
+      "enriched_at": "2026-12-12T18:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Phishing domains impersonating Sagawa Express (Japanese courier), hosted on Alibaba infrastructure.",
+      "threat_type": "phishing",
+      "tweet_id": "2131794852367229065",
+      "type": "domain",
+      "value": "sagawa-expntc.club"
     },
     "sagefoundry.live": {
       "confidence": 0.6,
@@ -80385,30 +79962,6 @@
       "tweet_id": "2123374981149065365",
       "type": "domain",
       "value": "sc-crypt.xyz"
-    },
-    "scanmalware.com": {
-      "confidence": 0.3,
-      "date": "2026-12-06 16:01:02",
-      "enriched_at": "2026-12-06T18:40:05Z",
-      "family": null,
-      "suggested_tags": [],
-      "summary": "Suspicious domain kuvvaitsecure.com, registered about 8 days earlier, resolving to 162.0.229.121; sandbox and scan reports referenced.",
-      "threat_type": "other",
-      "tweet_id": "2129607053404684470",
-      "type": "domain",
-      "value": "scanmalware.com"
-    },
-    "scanmalware.com/result/7daa9e42-1ece-4575-b9ad-ad053ce4bf09": {
-      "confidence": 0.3,
-      "date": "2026-12-06 16:01:02",
-      "enriched_at": "2026-12-06T18:40:05Z",
-      "family": null,
-      "suggested_tags": [],
-      "summary": "Suspicious domain kuvvaitsecure.com, registered about 8 days earlier, resolving to 162.0.229.121; sandbox and scan reports referenced.",
-      "threat_type": "other",
-      "tweet_id": "2129607053404684470",
-      "type": "url",
-      "value": "https://scanmalware.com/result/7daa9e42-1ece-4575-b9ad-ad053ce4bf09"
     },
     "scanned.page/p/3ohzcy?id=nkuyv79qj7": {
       "confidence": 0.85,
@@ -82222,34 +81775,6 @@
       "type": "domain",
       "value": "smallyu.us.ci"
     },
-    "smalticeram.es": {
-      "confidence": 0.8,
-      "date": "2026-12-10 22:41:46",
-      "enriched_at": "2026-12-11T00:40:04Z",
-      "family": "M3RX",
-      "suggested_tags": [
-        "ransomware"
-      ],
-      "summary": "M3RX ransomware group claim naming smalticeram.it; analysts note the affected entity is actually the Spanish subsidiary. Domains are victim-related, not malicious.",
-      "threat_type": "ransomware",
-      "tweet_id": "2131157451701424323",
-      "type": "domain",
-      "value": "smalticeram.es"
-    },
-    "smalticeram.it": {
-      "confidence": 0.8,
-      "date": "2026-12-10 22:41:46",
-      "enriched_at": "2026-12-11T00:40:04Z",
-      "family": "M3RX",
-      "suggested_tags": [
-        "ransomware"
-      ],
-      "summary": "M3RX ransomware group claim naming smalticeram.it; analysts note the affected entity is actually the Spanish subsidiary. Domains are victim-related, not malicious.",
-      "threat_type": "ransomware",
-      "tweet_id": "2131157451701424323",
-      "type": "domain",
-      "value": "smalticeram.it"
-    },
     "smartbag.ps": {
       "confidence": 0.5,
       "date": "2026-11-24 22:27:59",
@@ -83008,20 +82533,6 @@
       "type": "domain",
       "value": "spellmarketplace.club"
     },
-    "sportsshoes.com": {
-      "confidence": 0.8,
-      "date": "2026-12-10 00:28:54",
-      "enriched_at": "2026-12-10T06:40:05Z",
-      "family": "n0n",
-      "suggested_tags": [
-        "ransomware"
-      ],
-      "summary": "Ransomware group n0n lists many new victims on its leak site, including major UK retailers and financial firms.",
-      "threat_type": "ransomware",
-      "tweet_id": "2130822026512228716",
-      "type": "domain",
-      "value": "sportsshoes.com"
-    },
     "sprightlynotes.com": {
       "confidence": 0.6,
       "date": "2026-12-04 12:44:37",
@@ -83300,23 +82811,6 @@
       "type": "domain",
       "value": "storageprofiler.com"
     },
-    "store-eu-par-6.gofile.io": {
-      "confidence": 0.85,
-      "date": "2026-12-10 15:15:35",
-      "enriched_at": "2026-12-10T18:40:04Z",
-      "family": "DcRat",
-      "suggested_tags": [
-        "dcrat",
-        "c2",
-        "rat",
-        "malware"
-      ],
-      "summary": "Attacker infrastructure targeting Turkey and Spain; 216.245.184.220 is a shared C2 for DcRat and PureRAT, with VBS and ZIP payloads on gofile.",
-      "threat_type": "c2",
-      "tweet_id": "2131045169302786396",
-      "type": "domain",
-      "value": "store-eu-par-6.gofile.io"
-    },
     "store-eu-par-6.gofile.io/download/direct/2cb7922d-7fbb-4579-9080-3d5f9e9c89a4/bazingax.zip": {
       "confidence": 0.85,
       "date": "2026-12-10 15:15:35",
@@ -83334,23 +82828,6 @@
       "type": "url",
       "value": "https://store-eu-par-6.gofile.io/download/direct/2cb7922d-7fbb-4579-9080-3d5f9e9c89a4/bazingaX.zip"
     },
-    "store-eu-par-8.gofile.io": {
-      "confidence": 0.85,
-      "date": "2026-12-10 15:15:35",
-      "enriched_at": "2026-12-10T18:40:04Z",
-      "family": "DcRat",
-      "suggested_tags": [
-        "dcrat",
-        "c2",
-        "rat",
-        "malware"
-      ],
-      "summary": "Attacker infrastructure targeting Turkey and Spain; 216.245.184.220 is a shared C2 for DcRat and PureRAT, with VBS and ZIP payloads on gofile.",
-      "threat_type": "c2",
-      "tweet_id": "2131045169302786396",
-      "type": "domain",
-      "value": "store-eu-par-8.gofile.io"
-    },
     "store-eu-par-8.gofile.io/download/direct/7827331b-0ae1-4675-99a6-1b9a3abd7e15/pl10-12-2026inv.vbs": {
       "confidence": 0.85,
       "date": "2026-12-10 15:15:35",
@@ -83367,21 +82844,6 @@
       "tweet_id": "2131045169302786396",
       "type": "url",
       "value": "https://store-eu-par-8.gofile.io/download/direct/7827331b-0ae1-4675-99a6-1b9a3abd7e15/PL10-12-2026INV.vbs"
-    },
-    "store2.shop": {
-      "confidence": 0.7,
-      "date": "2026-11-12 15:26:00",
-      "enriched_at": "2026-12-05T00:40:03Z",
-      "family": "SideCopy",
-      "suggested_tags": [
-        "apt",
-        "malware"
-      ],
-      "summary": "SideCopy APT infrastructure and sample hash reported, associated with cyber espionage activity.",
-      "threat_type": "malware",
-      "tweet_id": "2120900927733256399",
-      "type": "domain",
-      "value": "store2.shop"
     },
     "streamyard.me": {
       "confidence": 0.75,
@@ -83890,20 +83352,6 @@
       "tweet_id": "2123932453756961162",
       "type": "domain",
       "value": "superiorcode-jp.com"
-    },
-    "supertosano.com": {
-      "confidence": 0.9,
-      "date": "2026-12-09 11:55:38",
-      "enriched_at": "2026-12-09T12:40:05Z",
-      "family": "Qilin",
-      "suggested_tags": [
-        "ransomware"
-      ],
-      "summary": "Qilin ransomware group lists Italian grocery retailer Supermercati Tosano (Cerea, Verona) on its leak site.",
-      "threat_type": "ransomware",
-      "tweet_id": "2130632461470056587",
-      "type": "domain",
-      "value": "supertosano.com"
     },
     "supewormgpt84a.mysynology.net": {
       "confidence": 0.55,
@@ -85089,6 +84537,18 @@
       "type": "domain",
       "value": "tesla-hr.careers"
     },
+    "testssl.sh": {
+      "confidence": 0.85,
+      "date": "2026-12-12 15:51:23",
+      "enriched_at": "2026-12-12T18:40:04Z",
+      "family": null,
+      "suggested_tags": [],
+      "summary": "Japanese summary of a research paper benchmarking TLS scanners for post-quantum key exchange; testssl.sh is a legitimate tool, not a threat.",
+      "threat_type": "other",
+      "tweet_id": "2131778952834285899",
+      "type": "domain",
+      "value": "testssl.sh"
+    },
     "tezwsse5czllksjb7cwp65rvnk4oobmzti2znn42i43bjdfd2prqqkad.onion": {
       "confidence": 0.8,
       "date": "2026-12-08 21:45:16",
@@ -85414,21 +84874,6 @@
       "tweet_id": "2131265826867351663",
       "type": "domain",
       "value": "tokenpocket.mail-verify-center.com"
-    },
-    "tolfex.com": {
-      "confidence": 0.85,
-      "date": "2026-11-12 14:53:52",
-      "enriched_at": "2026-11-12T18:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "cryptoscam",
-        "scam"
-      ],
-      "summary": "AI-driven investment fraud kit: about 90 localized fake trading brand sites share backend host tolfex.com behind Cloudflare.",
-      "threat_type": "cryptoscam",
-      "tweet_id": "2120892844017647685",
-      "type": "domain",
-      "value": "tolfex.com"
     },
     "top.service-host.icu": {
       "confidence": 0.4,
@@ -86076,6 +85521,20 @@
       "type": "url",
       "value": "https://ukrineis.great-site.net/uploads/Regarding_Ukraine_European_integration_intentions.zip"
     },
+    "ukropter-rebolatory-ua.site": {
+      "confidence": 0.35,
+      "date": "2026-12-12 17:15:24",
+      "enriched_at": "2026-12-12T18:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "scam"
+      ],
+      "summary": "Suspicious Ukrainian-language site ukropter-rebolatory-ua.site flagged as likely illegitimate; exact threat not specified.",
+      "threat_type": "scam",
+      "tweet_id": "2131800095771279385",
+      "type": "domain",
+      "value": "ukropter-rebolatory-ua.site"
+    },
     "ulta.mail-verify-center.com": {
       "confidence": 0.85,
       "date": "2026-12-11 05:52:24",
@@ -86427,20 +85886,6 @@
       "tweet_id": "2125918231558795463",
       "type": "domain",
       "value": "urlto.me"
-    },
-    "urmc.rochester.edu": {
-      "confidence": 0.85,
-      "date": "2026-12-07 22:47:19",
-      "enriched_at": "2026-12-08T00:40:04Z",
-      "family": "Redwire",
-      "suggested_tags": [
-        "ransomware"
-      ],
-      "summary": "Ransom group 'Redwire' listed University of Rochester Medical Center (US healthcare) on its leak site.",
-      "threat_type": "ransomware",
-      "tweet_id": "2128342120675054018",
-      "type": "domain",
-      "value": "urmc.rochester.edu"
     },
     "us.figma-asso.services": {
       "confidence": 0.45,
@@ -86796,20 +86241,6 @@
       "tweet_id": "2128403055179956707",
       "type": "domain",
       "value": "varianinc.mountmykey.com"
-    },
-    "vb.net": {
-      "confidence": 0.7,
-      "date": "2026-12-10 15:49:30",
-      "enriched_at": "2026-12-10T18:40:04Z",
-      "family": "NemesIIS",
-      "suggested_tags": [
-        "malware"
-      ],
-      "summary": "Securelist analysis of NemesIIS (CVE-2026-142748) automated exploitation of IIS servers, with VB.NET compile chain and FinalNimAgent and XMRig payloads.",
-      "threat_type": "vulnerability",
-      "tweet_id": "2131053704094916638",
-      "type": "domain",
-      "value": "vb.net"
     },
     "vcred-lb.club": {
       "confidence": 0.45,
@@ -88486,21 +87917,6 @@
       "type": "domain",
       "value": "whatsappsdzuan.cfd"
     },
-    "whi-holdings.co.jp": {
-      "confidence": 0.85,
-      "date": "2026-12-07 09:23:28",
-      "enriched_at": "2026-12-07T12:40:05Z",
-      "family": "INC Ransom",
-      "suggested_tags": [
-        "incransom",
-        "ransomware"
-      ],
-      "summary": "INC Ransom group lists WHI Holdings / Works Human Intelligence (Japan HR-tech/ERP provider) on its leak site.",
-      "threat_type": "ransomware",
-      "tweet_id": "2125276058379342270",
-      "type": "domain",
-      "value": "whi-holdings.co.jp"
-    },
     "whoowc.com": {
       "confidence": 0.9,
       "date": "2026-12-08 13:57:08",
@@ -88516,20 +87932,6 @@
       "tweet_id": "2130300648956539322",
       "type": "domain",
       "value": "whoowc.com"
-    },
-    "willamettedental.com": {
-      "confidence": 0.85,
-      "date": "2026-12-10 10:32:33",
-      "enriched_at": "2026-12-10T12:40:04Z",
-      "family": "The Gentlemen",
-      "suggested_tags": [
-        "ransomware"
-      ],
-      "summary": "Ransomware group The Gentlemen listed Willamette Dental, a US healthcare dental provider and insurer, on its leak site.",
-      "threat_type": "ransomware",
-      "tweet_id": "2130765846410609053",
-      "type": "domain",
-      "value": "willamettedental.com"
     },
     "willywonkaschocolatefactory.top": {
       "confidence": 0.55,
@@ -89455,20 +88857,6 @@
       "tweet_id": "2128505494826332570",
       "type": "url",
       "value": "https://www.dropbox.com/scl/fi/rbnf0iu72waw34gt4thfj/GW256arW7V.dat?rlkey=xyp8bwmm9h8l2pkzzl2vld1bb&dl=1"
-    },
-    "www.emaar.ae": {
-      "confidence": 0.85,
-      "date": "2026-12-10 09:25:39",
-      "enriched_at": "2026-12-10T12:40:04Z",
-      "family": "Obsoft",
-      "suggested_tags": [
-        "ransomware"
-      ],
-      "summary": "Ransomware group Obsoft listed Emaar Properties, a Dubai real estate developer, on its leak site.",
-      "threat_type": "ransomware",
-      "tweet_id": "2130957104701681850",
-      "type": "url",
-      "value": "http://www.emaar.ae"
     },
     "www.emailpaseoquilin.cl/aq/es/auth/cancel.php": {
       "confidence": 0.85,
@@ -91518,20 +90906,6 @@
       "type": "domain",
       "value": "zenith.guide"
     },
-    "zentria.com.co": {
-      "confidence": 0.9,
-      "date": "2026-12-09 22:09:41",
-      "enriched_at": "2026-12-10T00:40:04Z",
-      "family": "Qilin",
-      "suggested_tags": [
-        "ransomware"
-      ],
-      "summary": "Qilin ransomware group lists Grupo Zentria, a Colombian healthcare provider in Bogot\u00e1, on its leak site.",
-      "threat_type": "ransomware",
-      "tweet_id": "2130786991755431941",
-      "type": "domain",
-      "value": "zentria.com.co"
-    },
     "zequasa.kozow.com": {
       "confidence": 0.6,
       "date": "2026-12-05 21:05:50",
@@ -91639,20 +91013,6 @@
       "tweet_id": "2128976999095963772",
       "type": "domain",
       "value": "zhz-binance.com.cn"
-    },
-    "ziegler.com": {
-      "confidence": 0.85,
-      "date": "2026-12-10 23:11:39",
-      "enriched_at": "2026-12-11T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "ransomware"
-      ],
-      "summary": "Ransomware group '2027 Dataleaks' lists Ziegler, a US investment bank, as a victim on its leak site.",
-      "threat_type": "ransomware",
-      "tweet_id": "2131164972184965281",
-      "type": "domain",
-      "value": "ziegler.com"
     },
     "zillow.com/homeloans": {
       "confidence": 0.4,
@@ -92159,6 +91519,6 @@
       "value": "\u8acb\u6c42\u66f8\u660e\u7d30\u66f8.pdf.zip"
     }
   },
-  "generated_at": "2026-12-12T12:40:04Z",
+  "generated_at": "2026-12-12T18:40:04Z",
   "window_days": 30
 }
