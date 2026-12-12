@@ -54,7 +54,7 @@ If you like the project, please consider:
     </thead>
     <tbody>
     <tr>
-        <th colspan=4>2026-12-12 16:45:31 (UTC)</th>
+        <th colspan=4>2026-12-12 17:00:32 (UTC)</th>
     </tr>
     <tr>
             <th>Today</th>
@@ -187,9 +187,9 @@ Full request/response shapes live in the <a href="https://tweetfeed.live/openapi
 
 | Type | Today | Week | Month | Year |
 | :--- | :---: | :---: | :---: | :---: |
-| **:link: URLs** | 49 | 1146 | 4102 | 43959 |
-| **:globe_with_meridians: Domains** | 24 | 888 | 3026 | 37229 |
-| **:triangular_flag_on_post: IPs** | 32 | 249 | 1307 | 8892 |
+| **:link: URLs** | 53 | 1150 | 4106 | 43963 |
+| **:globe_with_meridians: Domains** | 28 | 892 | 3030 | 37233 |
+| **:triangular_flag_on_post: IPs** | 33 | 250 | 1308 | 8893 |
 | **:1234: SHA256** | 26 | 254 | 1104 | 4268 |
 | **:1234: MD5** | 1 | 70 | 258 | 2128 |
 
@@ -204,7 +204,7 @@ Full request/response shapes live in the <a href="https://tweetfeed.live/openapi
 <!-- TAG_TABLE_START -->
 | Tag | Today | Week | Month | Year |
 | :--- | :---: | :---: | :---: | :---: |
-| **#phishing** | 44 | 380 | 2406 | 30865 |
+| **#phishing** | 51 | 387 | 2413 | 30872 |
 | **#Kimsuky** | 0 | 44 | 135 | 13448 |
 | **#DPRK** | 0 | 8 | 8 | 11695 |
 | **#malware** | 35 | 276 | 1534 | 5815 |
@@ -212,7 +212,7 @@ Full request/response shapes live in the <a href="https://tweetfeed.live/openapi
 | **#scam** | 0 | 0 | 74 | 2017 |
 | **#ClickFix** | 0 | 18 | 417 | 1672 |
 | **#APT** | 0 | 4 | 133 | 1505 |
-| **#ransomware** | 12 | 16 | 42 | 692 |
+| **#ransomware** | 14 | 18 | 44 | 694 |
 | **#opendir** | 2 | 4 | 11 | 677 |
 <!-- TAG_TABLE_END -->
 
@@ -229,16 +229,16 @@ These are the busiest 10 of <!-- TAG_COUNT_START -->95<!-- TAG_COUNT_END --> tag
 <!-- TOP_REPORTERS_START -->
 | Number | User | IOCs |
 | :--- | :---: | :---: |
-| **#1** | [LandscapeThreat](https://x.com/LandscapeThreat) | 20 |
-| **#2** | [patialavii](https://x.com/patialavii) | 19 |
-| **#3** | [skocherhan](https://x.com/skocherhan) | 18 |
+| **#1** | [skocherhan](https://x.com/skocherhan) | 20 |
+| **#2** | [LandscapeThreat](https://x.com/LandscapeThreat) | 20 |
+| **#3** | [patialavii](https://x.com/patialavii) | 19 |
 | **#4** | [harugasumi](https://x.com/harugasumi) | 17 |
 | **#5** | [r3nzsec](https://x.com/r3nzsec) | 12 |
 | **#6** | [smica83](https://x.com/smica83) | 12 |
 | **#7** | [masaomi346](https://x.com/masaomi346) | 11 |
-| **#8** | [kubotaa3](https://x.com/kubotaa3) | 7 |
+| **#8** | [kubotaa3](https://x.com/kubotaa3) | 11 |
 | **#9** | [Fact_Finder03](https://x.com/Fact_Finder03) | 7 |
-| **#10** | [PhishStats](https://x.com/PhishStats) | 3 |
+| **#10** | [PhishStats](https://x.com/PhishStats) | 6 |
 <!-- TOP_REPORTERS_END -->
 
 </div>
