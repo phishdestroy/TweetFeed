@@ -1,6 +1,10 @@
 {
-  "count": 6154,
+  "count": 6160,
   "dead_tweets": {
+    "2123505733123588277": {
+      "attempts": 1,
+      "last_attempt": "2026-12-12T12:40:04Z"
+    },
     "2125172475893817721": {
       "attempts": 2,
       "last_attempt": "2026-12-09T18:40:05Z"
@@ -16,10 +20,6 @@
     "2127675604287860751": {
       "attempts": 2,
       "last_attempt": "2026-12-09T12:40:05Z"
-    },
-    "2129022707195052401": {
-      "attempts": 2,
-      "last_attempt": "2026-12-05T12:40:04Z"
     }
   },
   "entries": {
@@ -1215,22 +1215,6 @@
       "tweet_id": "2129966419848622499",
       "type": "sha256",
       "value": "0ca9d43473d3495633acc71276881791fb92b81b3989a8fc6b6628872c5049b6"
-    },
-    "0cc8e383efcb290a5678a3337519e5ec": {
-      "confidence": 0.8,
-      "date": "2026-11-12 10:05:15",
-      "enriched_at": "2026-11-12T12:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "apt",
-        "c2",
-        "malware"
-      ],
-      "summary": "Sidewinder APT C2 domain mofa-gov-np[.]donwloaad-file[.]org, tied to a malicious Word document lure titled 'Travel Advisory-Iran'.",
-      "threat_type": "c2",
-      "tweet_id": "2120820210064146566",
-      "type": "md5",
-      "value": "0cc8e383efcb290a5678a3337519e5ec"
     },
     "0e15d2dc579bc659fa44d711c0a4fdb4cec8b0db577fee595a3133c508ac10d2": {
       "confidence": 0.75,
@@ -7455,21 +7439,6 @@
       "type": "ip",
       "value": "154.53.74.130"
     },
-    "154.62.226.92": {
-      "confidence": 0.65,
-      "date": "2026-11-12 11:37:50",
-      "enriched_at": "2026-11-12T18:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "malware",
-        "c2"
-      ],
-      "summary": "Fake invoice PDF is a Windows shortcut running PowerShell that tries to inject into RuntimeBroker or explorer; C2 at 154.62.226.92, payload missing.",
-      "threat_type": "malware",
-      "tweet_id": "2120843509489914080",
-      "type": "url",
-      "value": "http://154.62.226.92"
-    },
     "154.81.181.2": {
       "confidence": 0.9,
       "date": "2026-12-01 14:50:43",
@@ -11961,6 +11930,23 @@
       "type": "ip",
       "value": "193.239.166.54"
     },
+    "193.239.84.190": {
+      "confidence": 0.7,
+      "date": "2026-12-12 09:56:14",
+      "enriched_at": "2026-12-12T12:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "stealer",
+        "c2",
+        "infostealer",
+        "malware"
+      ],
+      "summary": "Stealer malware C2 panel reported at 193.239.84.190 on port 8000.",
+      "threat_type": "c2",
+      "tweet_id": "2131689576955838936",
+      "type": "ip",
+      "value": "193.239.84.190"
+    },
     "193.29.57.28": {
       "confidence": 0.3,
       "date": "2026-12-11 12:09:49",
@@ -12725,20 +12711,6 @@
       "type": "sha256",
       "value": "19e1b44520669be6269a485a3f361de95e800e68cb6d880285f5d5f4b34bf10f"
     },
-    "19e4b21665ccdd0286877992cf909bb2": {
-      "confidence": 0.6,
-      "date": "2026-11-12 08:55:01",
-      "enriched_at": "2026-11-15T00:40:05Z",
-      "family": "Silver Fox",
-      "suggested_tags": [
-        "malware"
-      ],
-      "summary": "Vulnerable kernel driver dropped by Silver Fox that abuses kernel privileges to terminate security products, including Huorong Security.",
-      "threat_type": "malware",
-      "tweet_id": "2120801037984600524",
-      "type": "md5",
-      "value": "19e4b21665ccdd0286877992cf909bb2"
-    },
     "1a25dea62bf65fa114dafa548023a9fbbf06961e72b7015a3b03b75f0bdde413": {
       "confidence": 0.55,
       "date": "2026-12-05 21:21:57",
@@ -13007,20 +12979,6 @@
       "type": "sha256",
       "value": "1ce5778a35996db7a68adf9d4aaaecac0d4a4715d6b624f547e4ce314af559ae"
     },
-    "1d13d3e576123bb0d46bea9f06382615fc1a8a21e59e603aa52b35ce8327858e": {
-      "confidence": 0.7,
-      "date": "2026-11-12 10:44:56",
-      "enriched_at": "2026-11-15T00:40:05Z",
-      "family": "RGBLoader",
-      "suggested_tags": [
-        "malware"
-      ],
-      "summary": "New RGBLoader sample using a previously undocumented steganography image named 'FaHaD'.",
-      "threat_type": "malware",
-      "tweet_id": "2120813594589675698",
-      "type": "sha256",
-      "value": "1d13d3e576123bb0d46bea9f06382615fc1a8a21e59e603aa52b35ce8327858e"
-    },
     "1d7beedc2943548ab6c5ea648f229a27": {
       "confidence": 0.85,
       "date": "2026-12-10 07:28:01",
@@ -13067,20 +13025,6 @@
       "tweet_id": "2126430845065920951",
       "type": "sha256",
       "value": "1dcb674d4e76d7cd39aedf1dee01c7f67a93d0f3589085762e106fcf92128b38"
-    },
-    "1def54444cab1fd17fe5acb42dd0d2293bcb9ce72a8e955bf6796d10d662c4ff": {
-      "confidence": 0.3,
-      "date": "2026-11-12 09:58:43",
-      "enriched_at": "2026-11-15T00:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "malware"
-      ],
-      "summary": "Malicious RAR archive 'Strategi_AS_Referensi_April2026.rar' seen from Indonesia on MalwareBazaar.",
-      "threat_type": "malware",
-      "tweet_id": "2047242097460216172",
-      "type": "sha256",
-      "value": "1def54444cab1fd17fe5acb42dd0d2293bcb9ce72a8e955bf6796d10d662c4ff"
     },
     "1dhc8fuc.s3.us-east-1.amazonaws.com": {
       "confidence": 0.8,
@@ -14909,6 +14853,23 @@
       "type": "url",
       "value": "http://212.118.41.197"
     },
+    "212.43.147.164": {
+      "confidence": 0.8,
+      "date": "2026-12-12 09:52:51",
+      "enriched_at": "2026-12-12T12:40:04Z",
+      "family": "Atom Stealer",
+      "suggested_tags": [
+        "stealer",
+        "infostealer",
+        "c2",
+        "malware"
+      ],
+      "summary": "Atom Stealer C2 panel at 212.43.147.164 with an associated malware sample hash.",
+      "threat_type": "c2",
+      "tweet_id": "2131688726661403003",
+      "type": "ip",
+      "value": "212.43.147.164"
+    },
     "213.139.206.223": {
       "confidence": 0.4,
       "date": "2026-11-27 21:28:37",
@@ -15052,20 +15013,6 @@
       "tweet_id": "2128950791020957862",
       "type": "ip",
       "value": "217.15.164.147"
-    },
-    "217.151.99.216": {
-      "confidence": 0.85,
-      "date": "2026-11-12 08:56:20",
-      "enriched_at": "2026-11-15T00:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Phishing page imitating the STP Mexico SPEI login portal on a lookalike domain, hosted on M247.",
-      "threat_type": "phishing",
-      "tweet_id": "2120802864914145520",
-      "type": "ip",
-      "value": "217.151.99.216"
     },
     "217.160.0.32": {
       "confidence": 0.8,
@@ -16420,18 +16367,6 @@
       "type": "sha256",
       "value": "2b40490042be6161ce88bd53d0979aa82ecf936e2607697f510c99e8c7c06fbc"
     },
-    "2b420e55cacf0a6cdb04f13e6c16c79b": {
-      "confidence": 0.2,
-      "date": "2026-11-12 07:16:32",
-      "enriched_at": "2026-11-15T00:40:05Z",
-      "family": null,
-      "suggested_tags": [],
-      "summary": "List of file hashes shared as IOCs with a VirusTotal collection and graph link; no malware family or context given.",
-      "threat_type": "other",
-      "tweet_id": "2120777748796891213",
-      "type": "md5",
-      "value": "2b420e55cacf0a6cdb04f13e6c16c79b"
-    },
     "2b54da0c9fd123b94aa8ad862d3bb666a004c9426c3a415ecc663b47b1fbc517": {
       "confidence": 0.4,
       "date": "2026-11-26 11:53:18",
@@ -17309,6 +17244,22 @@
       "tweet_id": "2125517856762671267",
       "type": "ip",
       "value": "31.56.209.48"
+    },
+    "31.57.147.144": {
+      "confidence": 0.8,
+      "date": "2026-12-12 12:02:33",
+      "enriched_at": "2026-12-12T12:40:04Z",
+      "family": "Zorex",
+      "suggested_tags": [
+        "rat",
+        "c2",
+        "malware"
+      ],
+      "summary": "Zorex RAT command-and-control panel reported at 31.57.147.144 on port 4444.",
+      "threat_type": "c2",
+      "tweet_id": "2131721364545638430",
+      "type": "ip",
+      "value": "31.57.147.144"
     },
     "31.57.216.102": {
       "confidence": 0.6,
@@ -18798,6 +18749,36 @@
       "tweet_id": "2127728292627128583",
       "type": "url",
       "value": "http://38.22.89.117"
+    },
+    "38.240.37.21": {
+      "confidence": 0.65,
+      "date": "2026-12-12 09:18:27",
+      "enriched_at": "2026-12-12T12:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware",
+        "c2"
+      ],
+      "summary": "Malicious zip posing as a GateHub account recovery report, with C2 at 38.240.37.21:8041 and domain shidobaby.com.",
+      "threat_type": "malware",
+      "tweet_id": "2131680066614575586",
+      "type": "ip",
+      "value": "38.240.37.21"
+    },
+    "38.240.37.21:8041": {
+      "confidence": 0.65,
+      "date": "2026-12-12 09:18:27",
+      "enriched_at": "2026-12-12T12:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware",
+        "c2"
+      ],
+      "summary": "Malicious zip posing as a GateHub account recovery report, with C2 at 38.240.37.21:8041 and domain shidobaby.com.",
+      "threat_type": "malware",
+      "tweet_id": "2131680066614575586",
+      "type": "url",
+      "value": "http://38.240.37.21:8041"
     },
     "38.33.137.165": {
       "confidence": 0.9,
@@ -20370,6 +20351,20 @@
       "type": "ip",
       "value": "43.167.84.113"
     },
+    "43.167.86.238": {
+      "confidence": 0.5,
+      "date": "2026-12-12 06:19:40",
+      "enriched_at": "2026-12-12T12:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Cluster of suspicious domains serving main.html landing pages, linked to IP 43.167.86.238, likely a phishing or scam campaign.",
+      "threat_type": "phishing",
+      "tweet_id": "2131635075238551565",
+      "type": "ip",
+      "value": "43.167.86.238"
+    },
     "43.167.88.107": {
       "confidence": 0.8,
       "date": "2026-12-05 12:04:13",
@@ -21387,6 +21382,20 @@
       "tweet_id": "2127337113402171802",
       "type": "url",
       "value": "http://45.61.136.233"
+    },
+    "45.61.158.64": {
+      "confidence": 0.5,
+      "date": "2026-12-12 10:49:41",
+      "enriched_at": "2026-12-12T12:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "ransomware"
+      ],
+      "summary": "Darknet marketplace 'The Russian Bot Market' advertising botnet infrastructure, ransomware kits and Tor domain provisioning, hosted at 45.61.158.64:8081.",
+      "threat_type": "other",
+      "tweet_id": "2131703028566856113",
+      "type": "ip",
+      "value": "45.61.158.64"
     },
     "45.61.164.38": {
       "confidence": 0.65,
@@ -24495,18 +24504,6 @@
       "type": "sha256",
       "value": "546140b9405c86b719eb25a2f0ac841e051a7b16e835601a5caced975bd9842e"
     },
-    "54715f6d79797cadc8ccbcd8e8bd22d0": {
-      "confidence": 0.2,
-      "date": "2026-11-12 07:16:32",
-      "enriched_at": "2026-11-15T00:40:05Z",
-      "family": null,
-      "suggested_tags": [],
-      "summary": "List of file hashes shared as IOCs with a VirusTotal collection and graph link; no malware family or context given.",
-      "threat_type": "other",
-      "tweet_id": "2120777748796891213",
-      "type": "md5",
-      "value": "54715f6d79797cadc8ccbcd8e8bd22d0"
-    },
     "547f1d276cd76d8cb9c9930a68b73b84": {
       "confidence": 0.85,
       "date": "2026-11-30 05:53:14",
@@ -24909,6 +24906,20 @@
       "tweet_id": "2130784472417120596",
       "type": "sha256",
       "value": "590ab01503759a6e23f924d0812bb5e16e927561ba628f2761b6d55f72eee7c5"
+    },
+    "592fd15b64b98395b159853b0343863f8fba74a5356d5c5c7a38622f2619aaca": {
+      "confidence": 0.6,
+      "date": "2026-12-12 06:18:22",
+      "enriched_at": "2026-12-12T12:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Japanese phishing campaign with a redirector and a download URL on an AWS Lambda endpoint, tied to a malicious file hash.",
+      "threat_type": "phishing",
+      "tweet_id": "2131634747894063202",
+      "type": "sha256",
+      "value": "592fd15b64b98395b159853b0343863f8fba74a5356d5c5c7a38622f2619aaca"
     },
     "597ed061ac707ed539f7a30d5edca5149bfe50f4dcb736e34fec29e4f139f702": {
       "confidence": 0.85,
@@ -26921,6 +26932,20 @@
       "type": "ip",
       "value": "68.178.201.55"
     },
+    "68.178.207.42": {
+      "confidence": 0.85,
+      "date": "2026-12-12 12:01:07",
+      "enriched_at": "2026-12-12T12:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Phishing URL hosted on a compromised WordPress path at localauthoritymethod.com, served from a GoDaddy US IP.",
+      "threat_type": "phishing",
+      "tweet_id": "2131721005198381084",
+      "type": "ip",
+      "value": "68.178.207.42"
+    },
     "68.210.36.164": {
       "confidence": 0.9,
       "date": "2026-11-18 03:56:52",
@@ -28149,6 +28174,21 @@
       "type": "sha256",
       "value": "734e406ddf673286706294a98556c1bd0a04b240e1403edfa2cacf832b22f620"
     },
+    "7355870322539f33a58149570442173756cc5a6162d1b2bcc11cc022509133da": {
+      "confidence": 0.65,
+      "date": "2026-12-12 09:18:27",
+      "enriched_at": "2026-12-12T12:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware",
+        "c2"
+      ],
+      "summary": "Malicious zip posing as a GateHub account recovery report, with C2 at 38.240.37.21:8041 and domain shidobaby.com.",
+      "threat_type": "malware",
+      "tweet_id": "2131680066614575586",
+      "type": "sha256",
+      "value": "7355870322539f33a58149570442173756cc5a6162d1b2bcc11cc022509133da"
+    },
     "737410c3c9a21bc85fe9946fe1e8f50f7e35862bec37ba3e19eff579492d196e": {
       "confidence": 0.85,
       "date": "2026-12-10 06:08:11",
@@ -28622,6 +28662,22 @@
       "type": "sha256",
       "value": "774adcef9cebc4b12c2c10d0a05ed3d4f59f739db38700e4a763085b8146137e"
     },
+    "77c30bba5dfd378c9250c107e644b54f5014abf528ab6f70801b669a2bbcd721": {
+      "confidence": 0.75,
+      "date": "2026-12-12 09:22:12",
+      "enriched_at": "2026-12-12T12:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "android",
+        "phishing",
+        "malware"
+      ],
+      "summary": "Android malware disguised as Amazon, distributed via a phishing site at yuhbvfd.eu.cc.",
+      "threat_type": "malware",
+      "tweet_id": "2131681010719101052",
+      "type": "sha256",
+      "value": "77c30bba5dfd378c9250c107e644b54f5014abf528ab6f70801b669a2bbcd721"
+    },
     "77cf93a664941199adc06f39316cb83a9b53652bed162a85fa5014dc8dbd4add": {
       "confidence": 0.55,
       "date": "2026-12-01 21:10:15",
@@ -29086,18 +29142,6 @@
       "tweet_id": "2123698422519865763",
       "type": "md5",
       "value": "7cac82fce4ee36764ac0882801e9485d"
-    },
-    "7cc4698bc503d7e9a0cbe0d340776df1": {
-      "confidence": 0.2,
-      "date": "2026-11-12 07:16:32",
-      "enriched_at": "2026-11-15T00:40:05Z",
-      "family": null,
-      "suggested_tags": [],
-      "summary": "List of file hashes shared as IOCs with a VirusTotal collection and graph link; no malware family or context given.",
-      "threat_type": "other",
-      "tweet_id": "2120777748796891213",
-      "type": "md5",
-      "value": "7cc4698bc503d7e9a0cbe0d340776df1"
     },
     "7d0038a2e934200ab9eb7ad8eed5eb651ac5a9f878c41b1a9ddd11d6f0485fc4": {
       "confidence": 0.9,
@@ -30147,21 +30191,6 @@
       "tweet_id": "2122208533135675767",
       "type": "ip",
       "value": "8.216.43.137"
-    },
-    "8.216.50.3": {
-      "confidence": 0.6,
-      "date": "2026-11-12 09:18:33",
-      "enriched_at": "2026-11-12T12:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing",
-        "malware"
-      ],
-      "summary": "Phishing/malware site nzxaxcj[.]cn impersonating Japanese card brands SMBC/SMCC/Mitsui Sumitomo, hosted on Alibaba IP, redirecting /verify/ to update.html.",
-      "threat_type": "phishing",
-      "tweet_id": "2120808458018820466",
-      "type": "ip",
-      "value": "8.216.50.3"
     },
     "8.216.59.211": {
       "confidence": 0.6,
@@ -33660,18 +33689,6 @@
       "type": "sha256",
       "value": "956293f1b3c755e23bf63c55ab8c611a2936f0ad7ca6acdc29af5128c7ff0858"
     },
-    "95977ade6a6df5dc3abad813490fa855": {
-      "confidence": 0.2,
-      "date": "2026-11-12 07:16:32",
-      "enriched_at": "2026-11-15T00:40:05Z",
-      "family": null,
-      "suggested_tags": [],
-      "summary": "List of file hashes shared as IOCs with a VirusTotal collection and graph link; no malware family or context given.",
-      "threat_type": "other",
-      "tweet_id": "2120777748796891213",
-      "type": "md5",
-      "value": "95977ade6a6df5dc3abad813490fa855"
-    },
     "95a6a4b638cfdfbe3afc883d593a1f87": {
       "confidence": 0.4,
       "date": "2026-12-04 11:38:33",
@@ -36933,6 +36950,34 @@
       "tweet_id": "2123694938752000452",
       "type": "url",
       "value": "http://aisikeen.com/download/RKM-20260904-1514"
+    },
+    "aistylesdvagent.com": {
+      "confidence": 0.5,
+      "date": "2026-12-12 06:19:40",
+      "enriched_at": "2026-12-12T12:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Cluster of suspicious domains serving main.html landing pages, linked to IP 43.167.86.238, likely a phishing or scam campaign.",
+      "threat_type": "phishing",
+      "tweet_id": "2131635075238551565",
+      "type": "domain",
+      "value": "aistylesdvagent.com"
+    },
+    "aistylesdvagent.com/main.html": {
+      "confidence": 0.5,
+      "date": "2026-12-12 06:19:40",
+      "enriched_at": "2026-12-12T12:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Cluster of suspicious domains serving main.html landing pages, linked to IP 43.167.86.238, likely a phishing or scam campaign.",
+      "threat_type": "phishing",
+      "tweet_id": "2131635075238551565",
+      "type": "url",
+      "value": "https://aistylesdvagent.com/main.html"
     },
     "aiusbinance.com": {
       "confidence": 0.85,
@@ -41191,6 +41236,23 @@
       "type": "sha256",
       "value": "b87b7ed970297913571aebb1c12123e9645ec39c6c1ce1772141967e7a9068e8"
     },
+    "b891211bc6d894ef9b71b63fa4ddfa2b3f0ad95eab27fe7d6c5e840b55e65f7c": {
+      "confidence": 0.8,
+      "date": "2026-12-12 09:52:51",
+      "enriched_at": "2026-12-12T12:40:04Z",
+      "family": "Atom Stealer",
+      "suggested_tags": [
+        "stealer",
+        "infostealer",
+        "c2",
+        "malware"
+      ],
+      "summary": "Atom Stealer C2 panel at 212.43.147.164 with an associated malware sample hash.",
+      "threat_type": "c2",
+      "tweet_id": "2131688726661403003",
+      "type": "sha256",
+      "value": "b891211bc6d894ef9b71b63fa4ddfa2b3f0ad95eab27fe7d6c5e840b55e65f7c"
+    },
     "b8a8d5da2a20e6d3395f5a160483d5e4e780acdcd9f6cef91c8de9c6738cdcfa": {
       "confidence": 0.75,
       "date": "2026-12-09 09:53:54",
@@ -41548,18 +41610,6 @@
       "tweet_id": "2125023995175080005",
       "type": "domain",
       "value": "basequill9.com"
-    },
-    "bb24a56a74aef6c04dc6546c531d9dfe": {
-      "confidence": 0.2,
-      "date": "2026-11-12 07:16:32",
-      "enriched_at": "2026-11-15T00:40:05Z",
-      "family": null,
-      "suggested_tags": [],
-      "summary": "List of file hashes shared as IOCs with a VirusTotal collection and graph link; no malware family or context given.",
-      "threat_type": "other",
-      "tweet_id": "2120777748796891213",
-      "type": "md5",
-      "value": "bb24a56a74aef6c04dc6546c531d9dfe"
     },
     "bb3822d58ab4fd600ca93560053e1fab9358dbf29b7c561b220aed7d44aed097": {
       "confidence": 0.35,
@@ -47519,6 +47569,34 @@
       "type": "domain",
       "value": "coveragemyway-jp.com"
     },
+    "coveragemywayo.com": {
+      "confidence": 0.5,
+      "date": "2026-12-12 06:19:40",
+      "enriched_at": "2026-12-12T12:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Cluster of suspicious domains serving main.html landing pages, linked to IP 43.167.86.238, likely a phishing or scam campaign.",
+      "threat_type": "phishing",
+      "tweet_id": "2131635075238551565",
+      "type": "domain",
+      "value": "coveragemywayo.com"
+    },
+    "coveragemywayo.com/main.html": {
+      "confidence": 0.5,
+      "date": "2026-12-12 06:19:40",
+      "enriched_at": "2026-12-12T12:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Cluster of suspicious domains serving main.html landing pages, linked to IP 43.167.86.238, likely a phishing or scam campaign.",
+      "threat_type": "phishing",
+      "tweet_id": "2131635075238551565",
+      "type": "url",
+      "value": "https://coveragemywayo.com/main.html"
+    },
     "coveragsywayo.com": {
       "confidence": 0.8,
       "date": "2026-12-11 00:32:27",
@@ -51463,6 +51541,22 @@
       "tweet_id": "2128980007162630527",
       "type": "sha256",
       "value": "e0fa5d6d5d7c7e6d0f47fafce80683a880a5d5ce329e1c772c2ae474a460f1f9"
+    },
+    "e15a516bf49e620ad620ad72d9ad4c5a04bec6ca96dc0ffdb54b19b4393a06ff": {
+      "confidence": 0.75,
+      "date": "2026-12-12 08:55:56",
+      "enriched_at": "2026-12-12T12:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "android",
+        "phishing",
+        "malware"
+      ],
+      "summary": "Android malware disguised as Panasonic, distributed via a phishing site at lifemerovia.com.",
+      "threat_type": "malware",
+      "tweet_id": "2131674401167094056",
+      "type": "sha256",
+      "value": "e15a516bf49e620ad620ad72d9ad4c5a04bec6ca96dc0ffdb54b19b4393a06ff"
     },
     "e16dd747d80343519a83d205191c9cb7d7169fb21453bb566981c91efd1d78ed": {
       "confidence": 0.4,
@@ -55874,6 +55968,20 @@
       "tweet_id": "2124844952622395484",
       "type": "sha256",
       "value": "ff0cac8007f194c9ddf6e7577171347a8a9ac9053017b7b94dca54a08cfbc0bd"
+    },
+    "ff0e2978c55d10c9b000b0ce937894a2762046b0ed098550a0c8e2fdc950ab11": {
+      "confidence": 0.5,
+      "date": "2026-12-12 11:08:52",
+      "enriched_at": "2026-12-12T12:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware"
+      ],
+      "summary": "Malicious zip sample posing as an India IMPS receipt reconciliation document, submitted to MalwareBazaar from India.",
+      "threat_type": "malware",
+      "tweet_id": "2131707854327337172",
+      "type": "sha256",
+      "value": "ff0e2978c55d10c9b000b0ce937894a2762046b0ed098550a0c8e2fdc950ab11"
     },
     "ff4ec1cca4746e33d1205ed434e1e2ac9cee71fec477b032f56d3bde577626d2": {
       "confidence": 0.85,
@@ -64395,20 +64503,6 @@
       "type": "domain",
       "value": "issues.fshipment.com"
     },
-    "itau-unibanco.sbs": {
-      "confidence": 0.9,
-      "date": "2026-11-12 08:01:17",
-      "enriched_at": "2026-11-15T00:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Ita\u00fa Unibanco phishing domain on .sbs registered 2026-11-10 and behind Cloudflare.",
-      "threat_type": "phishing",
-      "tweet_id": "2120789013233570160",
-      "type": "domain",
-      "value": "itau-unibanco.sbs"
-    },
     "itau.mail-verify-center.com": {
       "confidence": 0.85,
       "date": "2026-12-11 05:52:24",
@@ -67386,6 +67480,22 @@
       "type": "domain",
       "value": "lifemanagement-jp.com"
     },
+    "lifemerovia.com": {
+      "confidence": 0.75,
+      "date": "2026-12-12 08:55:56",
+      "enriched_at": "2026-12-12T12:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "android",
+        "phishing",
+        "malware"
+      ],
+      "summary": "Android malware disguised as Panasonic, distributed via a phishing site at lifemerovia.com.",
+      "threat_type": "malware",
+      "tweet_id": "2131674401167094056",
+      "type": "domain",
+      "value": "lifemerovia.com"
+    },
     "lifeofarebel.com": {
       "confidence": 0.5,
       "date": "2026-11-18 19:46:31",
@@ -67809,6 +67919,34 @@
       "tweet_id": "2121392371741155590",
       "type": "domain",
       "value": "loanfairfield.com"
+    },
+    "localauthoritymethod.com": {
+      "confidence": 0.85,
+      "date": "2026-12-12 12:01:07",
+      "enriched_at": "2026-12-12T12:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Phishing URL hosted on a compromised WordPress path at localauthoritymethod.com, served from a GoDaddy US IP.",
+      "threat_type": "phishing",
+      "tweet_id": "2131721005198381084",
+      "type": "domain",
+      "value": "localauthoritymethod.com"
+    },
+    "localauthoritymethod.com/wp-includes/id3/mailboxmt": {
+      "confidence": 0.85,
+      "date": "2026-12-12 12:01:07",
+      "enriched_at": "2026-12-12T12:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Phishing URL hosted on a compromised WordPress path at localauthoritymethod.com, served from a GoDaddy US IP.",
+      "threat_type": "phishing",
+      "tweet_id": "2131721005198381084",
+      "type": "url",
+      "value": "https://localauthoritymethod.com/wp-includes/ID3/mailboxmt/"
     },
     "location.pansy.pw": {
       "confidence": 0.8,
@@ -70202,22 +70340,6 @@
       "type": "domain",
       "value": "modernwatches-jp.com"
     },
-    "mofa-gov-np.donwloaad-file.org": {
-      "confidence": 0.8,
-      "date": "2026-11-12 10:05:15",
-      "enriched_at": "2026-11-12T12:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "apt",
-        "c2",
-        "malware"
-      ],
-      "summary": "Sidewinder APT C2 domain mofa-gov-np[.]donwloaad-file[.]org, tied to a malicious Word document lure titled 'Travel Advisory-Iran'.",
-      "threat_type": "c2",
-      "tweet_id": "2120820210064146566",
-      "type": "domain",
-      "value": "mofa-gov-np.donwloaad-file.org"
-    },
     "moggydaytrainer.com": {
       "confidence": 0.8,
       "date": "2026-12-05 09:42:53",
@@ -72073,6 +72195,20 @@
       "type": "domain",
       "value": "newbuesirnesskit.com"
     },
+    "newbuesirnesskit.com/main.html": {
+      "confidence": 0.5,
+      "date": "2026-12-12 06:19:40",
+      "enriched_at": "2026-12-12T12:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Cluster of suspicious domains serving main.html landing pages, linked to IP 43.167.86.238, likely a phishing or scam campaign.",
+      "threat_type": "phishing",
+      "tweet_id": "2131635075238551565",
+      "type": "url",
+      "value": "https://newbuesirnesskit.com/main.html"
+    },
     "newbuesirnesskit.com/sp": {
       "confidence": 0.85,
       "date": "2026-12-05 01:04:41",
@@ -73304,51 +73440,6 @@
       "tweet_id": "2127351683672138047",
       "type": "domain",
       "value": "nzsiscontact.ru"
-    },
-    "nzxaxcj.cn": {
-      "confidence": 0.6,
-      "date": "2026-11-12 09:18:33",
-      "enriched_at": "2026-11-12T12:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing",
-        "malware"
-      ],
-      "summary": "Phishing/malware site nzxaxcj[.]cn impersonating Japanese card brands SMBC/SMCC/Mitsui Sumitomo, hosted on Alibaba IP, redirecting /verify/ to update.html.",
-      "threat_type": "phishing",
-      "tweet_id": "2120808458018820466",
-      "type": "domain",
-      "value": "nzxaxcj.cn"
-    },
-    "nzxaxcj.cn/verify": {
-      "confidence": 0.6,
-      "date": "2026-11-12 09:18:33",
-      "enriched_at": "2026-11-12T12:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing",
-        "malware"
-      ],
-      "summary": "Phishing/malware site nzxaxcj[.]cn impersonating Japanese card brands SMBC/SMCC/Mitsui Sumitomo, hosted on Alibaba IP, redirecting /verify/ to update.html.",
-      "threat_type": "phishing",
-      "tweet_id": "2120808458018820466",
-      "type": "url",
-      "value": "https://nzxaxcj.cn/verify/"
-    },
-    "nzxaxcj.cn/verify/update.html": {
-      "confidence": 0.6,
-      "date": "2026-11-12 09:18:33",
-      "enriched_at": "2026-11-12T12:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing",
-        "malware"
-      ],
-      "summary": "Phishing/malware site nzxaxcj[.]cn impersonating Japanese card brands SMBC/SMCC/Mitsui Sumitomo, hosted on Alibaba IP, redirecting /verify/ to update.html.",
-      "threat_type": "phishing",
-      "tweet_id": "2120808458018820466",
-      "type": "url",
-      "value": "https://nzxaxcj.cn/verify/update.html"
     },
     "o9tq2b08.onlinewebshop.net": {
       "confidence": 0.7,
@@ -75835,34 +75926,6 @@
       "tweet_id": "2128507717761589472",
       "type": "domain",
       "value": "portal.paydayloans-lawtonok.com"
-    },
-    "portal.stpmex.br.com": {
-      "confidence": 0.85,
-      "date": "2026-11-12 08:56:20",
-      "enriched_at": "2026-11-15T00:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Phishing page imitating the STP Mexico SPEI login portal on a lookalike domain, hosted on M247.",
-      "threat_type": "phishing",
-      "tweet_id": "2120802864914145520",
-      "type": "domain",
-      "value": "portal.stpmex.br.com"
-    },
-    "portal.stpmex.br.com/spei/login": {
-      "confidence": 0.85,
-      "date": "2026-11-12 08:56:20",
-      "enriched_at": "2026-11-15T00:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Phishing page imitating the STP Mexico SPEI login portal on a lookalike domain, hosted on M247.",
-      "threat_type": "phishing",
-      "tweet_id": "2120802864914145520",
-      "type": "url",
-      "value": "https://portal.stpmex.br.com/spei/login/"
     },
     "portaldownload.sectornm.net": {
       "confidence": 0.85,
@@ -78452,23 +78515,6 @@
       "tweet_id": "2121711407897137302",
       "type": "url",
       "value": "http://reallifeaccounting.com/themelist0.html"
-    },
-    "realmadridistats.org": {
-      "confidence": 0.8,
-      "date": "2026-11-12 10:39:01",
-      "enriched_at": "2026-11-12T12:40:04Z",
-      "family": "Akira Stealer",
-      "suggested_tags": [
-        "infostealer",
-        "stealer",
-        "malware",
-        "akira"
-      ],
-      "summary": "Fake VS Code installer (vscode-bootstrap.cmd) abuses Node.js to fetch an obfuscated .mjs from realmadridistats[.]org, delivering an Akira Stealer-like Go infostealer.",
-      "threat_type": "malware",
-      "tweet_id": "2120828707296145426",
-      "type": "domain",
-      "value": "realmadridistats.org"
     },
     "receitafederal.mail-verify-center.com": {
       "confidence": 0.85,
@@ -81552,6 +81598,21 @@
       "tweet_id": "2130942770579996950",
       "type": "domain",
       "value": "sherryprosser.com"
+    },
+    "shidobaby.com": {
+      "confidence": 0.65,
+      "date": "2026-12-12 09:18:27",
+      "enriched_at": "2026-12-12T12:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware",
+        "c2"
+      ],
+      "summary": "Malicious zip posing as a GateHub account recovery report, with C2 at 38.240.37.21:8041 and domain shidobaby.com.",
+      "threat_type": "malware",
+      "tweet_id": "2131680066614575586",
+      "type": "domain",
+      "value": "shidobaby.com"
     },
     "shinhan.mail-verify-center.com": {
       "confidence": 0.85,
@@ -90549,6 +90610,34 @@
       "type": "domain",
       "value": "xycmd.com"
     },
+    "xyj121.com": {
+      "confidence": 0.5,
+      "date": "2026-12-12 06:19:40",
+      "enriched_at": "2026-12-12T12:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Cluster of suspicious domains serving main.html landing pages, linked to IP 43.167.86.238, likely a phishing or scam campaign.",
+      "threat_type": "phishing",
+      "tweet_id": "2131635075238551565",
+      "type": "domain",
+      "value": "xyj121.com"
+    },
+    "xyj121.com/vc35ekxdz2.jp": {
+      "confidence": 0.5,
+      "date": "2026-12-12 06:19:40",
+      "enriched_at": "2026-12-12T12:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Cluster of suspicious domains serving main.html landing pages, linked to IP 43.167.86.238, likely a phishing or scam campaign.",
+      "threat_type": "phishing",
+      "tweet_id": "2131635075238551565",
+      "type": "url",
+      "value": "https://xyj121.com/vC35EKxDZ2.jp"
+    },
     "xyzandthehomebois.com": {
       "confidence": 0.2,
       "date": "2026-11-30 14:30:39",
@@ -90987,6 +91076,22 @@
       "tweet_id": "2124634303057527050",
       "type": "domain",
       "value": "yugernaut.com"
+    },
+    "yuhbvfd.eu.cc": {
+      "confidence": 0.75,
+      "date": "2026-12-12 09:22:12",
+      "enriched_at": "2026-12-12T12:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "android",
+        "phishing",
+        "malware"
+      ],
+      "summary": "Android malware disguised as Amazon, distributed via a phishing site at yuhbvfd.eu.cc.",
+      "threat_type": "malware",
+      "tweet_id": "2131681010719101052",
+      "type": "domain",
+      "value": "yuhbvfd.eu.cc"
     },
     "yummyhomebase.com": {
       "confidence": 0.85,
@@ -92054,6 +92159,6 @@
       "value": "\u8acb\u6c42\u66f8\u660e\u7d30\u66f8.pdf.zip"
     }
   },
-  "generated_at": "2026-12-12T06:40:05Z",
+  "generated_at": "2026-12-12T12:40:04Z",
   "window_days": 30
 }
