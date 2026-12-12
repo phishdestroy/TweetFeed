@@ -54,7 +54,7 @@ If you like the project, please consider:
     </thead>
     <tbody>
     <tr>
-        <th colspan=4>2026-12-12 15:45:29 (UTC)</th>
+        <th colspan=4>2026-12-12 16:00:36 (UTC)</th>
     </tr>
     <tr>
             <th>Today</th>
@@ -187,10 +187,10 @@ Full request/response shapes live in the <a href="https://tweetfeed.live/openapi
 
 | Type | Today | Week | Month | Year |
 | :--- | :---: | :---: | :---: | :---: |
-| **:link: URLs** | 42 | 1139 | 4095 | 43952 |
-| **:globe_with_meridians: Domains** | 22 | 886 | 3024 | 37227 |
-| **:triangular_flag_on_post: IPs** | 23 | 240 | 1298 | 8883 |
-| **:1234: SHA256** | 23 | 251 | 1101 | 4265 |
+| **:link: URLs** | 47 | 1144 | 4100 | 43957 |
+| **:globe_with_meridians: Domains** | 23 | 887 | 3025 | 37228 |
+| **:triangular_flag_on_post: IPs** | 26 | 243 | 1301 | 8886 |
+| **:1234: SHA256** | 24 | 252 | 1102 | 4266 |
 | **:1234: MD5** | 1 | 70 | 258 | 2128 |
 
 </div>
@@ -207,8 +207,8 @@ Full request/response shapes live in the <a href="https://tweetfeed.live/openapi
 | **#phishing** | 43 | 379 | 2405 | 30864 |
 | **#Kimsuky** | 0 | 44 | 135 | 13448 |
 | **#DPRK** | 0 | 8 | 8 | 11695 |
-| **#malware** | 28 | 269 | 1527 | 5808 |
-| **#C2** | 4 | 66 | 189 | 2161 |
+| **#malware** | 34 | 275 | 1533 | 5814 |
+| **#C2** | 10 | 72 | 195 | 2167 |
 | **#scam** | 0 | 0 | 74 | 2017 |
 | **#ClickFix** | 0 | 18 | 417 | 1672 |
 | **#APT** | 0 | 4 | 133 | 1505 |
@@ -235,9 +235,9 @@ These are the busiest 10 of <!-- TAG_COUNT_START -->95<!-- TAG_COUNT_END --> tag
 | **#4** | [r3nzsec](https://x.com/r3nzsec) | 12 |
 | **#5** | [smica83](https://x.com/smica83) | 12 |
 | **#6** | [masaomi346](https://x.com/masaomi346) | 11 |
-| **#7** | [kubotaa3](https://x.com/kubotaa3) | 7 |
-| **#8** | [Fact_Finder03](https://x.com/Fact_Finder03) | 5 |
-| **#9** | [skocherhan](https://x.com/skocherhan) | 4 |
+| **#7** | [skocherhan](https://x.com/skocherhan) | 9 |
+| **#8** | [kubotaa3](https://x.com/kubotaa3) | 7 |
+| **#9** | [Fact_Finder03](https://x.com/Fact_Finder03) | 5 |
 | **#10** | [PhishStats](https://x.com/PhishStats) | 3 |
 <!-- TOP_REPORTERS_END -->
 

@@ -1,7 +1,7 @@
 ; TweetFeed blocklist - Response Policy Zone (BIND/Unbound/PowerDNS Recursor)
 ; Window: 30 days
-; Entries: 2734
-; Updated: 2026-12-12T15:32:30Z
+; Entries: 2735
+; Updated: 2026-12-12T16:00:35Z
 ; Regenerated every 15 min - poll at most every 15 min
 ; Send If-None-Match (ETag) or If-Modified-Since to receive 304 Not Modified
 ; License: CC0
@@ -10,7 +10,7 @@
 ; Community-reported IOCs. Use at your own risk.
 
 $TTL 300
-@ IN SOA localhost. root.localhost. (1797089550 43200 3600 259200 300)
+@ IN SOA localhost. root.localhost. (1797091235 43200 3600 259200 300)
 @ IN NS localhost.
 
 ; == entries ==
@@ -4862,6 +4862,8 @@ tesco.mail-verify-center.com CNAME .
 *.tesco.mail-verify-center.com CNAME .
 tesla-hr.careers CNAME .
 *.tesla-hr.careers CNAME .
+testssl.sh CNAME .
+*.testssl.sh CNAME .
 tezwsse5czllksjb7cwp65rvnk4oobmzti2znn42i43bjdfd2prqqkad.onion CNAME .
 *.tezwsse5czllksjb7cwp65rvnk4oobmzti2znn42i43bjdfd2prqqkad.onion CNAME .
 tfinr.me CNAME .
