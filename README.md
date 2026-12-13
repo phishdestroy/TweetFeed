@@ -54,7 +54,7 @@ If you like the project, please consider:
     </thead>
     <tbody>
     <tr>
-        <th colspan=4>2026-12-13 13:45:30 (UTC)</th>
+        <th colspan=4>2026-12-13 14:00:34 (UTC)</th>
     </tr>
     <tr>
             <th>Today</th>
@@ -187,8 +187,8 @@ Full request/response shapes live in the <a href="https://tweetfeed.live/openapi
 
 | Type | Today | Week | Month | Year |
 | :--- | :---: | :---: | :---: | :---: |
-| **:link: URLs** | 29 | 1157 | 4086 | 43898 |
-| **:globe_with_meridians: Domains** | 15 | 886 | 3012 | 37146 |
+| **:link: URLs** | 37 | 1165 | 4094 | 43906 |
+| **:globe_with_meridians: Domains** | 23 | 894 | 3020 | 37154 |
 | **:triangular_flag_on_post: IPs** | 17 | 265 | 1306 | 8915 |
 | **:1234: SHA256** | 12 | 270 | 1109 | 4291 |
 | **:1234: MD5** | 0 | 70 | 251 | 2128 |
@@ -204,7 +204,7 @@ Full request/response shapes live in the <a href="https://tweetfeed.live/openapi
 <!-- TAG_TABLE_START -->
 | Tag | Today | Week | Month | Year |
 | :--- | :---: | :---: | :---: | :---: |
-| **#phishing** | 22 | 405 | 2386 | 30899 |
+| **#phishing** | 24 | 407 | 2388 | 30901 |
 | **#Kimsuky** | 0 | 44 | 135 | 13448 |
 | **#DPRK** | 0 | 8 | 8 | 11695 |
 | **#malware** | 11 | 304 | 1503 | 5846 |
@@ -230,15 +230,15 @@ These are the busiest 10 of <!-- TAG_COUNT_START -->95<!-- TAG_COUNT_END --> tag
 | Number | User | IOCs |
 | :--- | :---: | :---: |
 | **#1** | [harugasumi](https://x.com/harugasumi) | 30 |
-| **#2** | [skocherhan](https://x.com/skocherhan) | 9 |
-| **#3** | [orlof_v](https://x.com/orlof_v) | 8 |
-| **#4** | [LupovisDefence](https://x.com/LupovisDefence) | 7 |
-| **#5** | [PhishStats](https://x.com/PhishStats) | 5 |
-| **#6** | [momomopas](https://x.com/momomopas) | 4 |
-| **#7** | [masaomi346](https://x.com/masaomi346) | 3 |
-| **#8** | [SquiblydooBlog](https://x.com/SquiblydooBlog) | 2 |
-| **#9** | [TKemmerling](https://x.com/TKemmerling) | 2 |
-| **#10** | [TIE__SUN](https://x.com/TIE__SUN) | 1 |
+| **#2** | [KirkDerpca](https://x.com/KirkDerpca) | 14 |
+| **#3** | [skocherhan](https://x.com/skocherhan) | 9 |
+| **#4** | [orlof_v](https://x.com/orlof_v) | 8 |
+| **#5** | [LupovisDefence](https://x.com/LupovisDefence) | 7 |
+| **#6** | [masaomi346](https://x.com/masaomi346) | 5 |
+| **#7** | [PhishStats](https://x.com/PhishStats) | 5 |
+| **#8** | [momomopas](https://x.com/momomopas) | 4 |
+| **#9** | [SquiblydooBlog](https://x.com/SquiblydooBlog) | 2 |
+| **#10** | [TKemmerling](https://x.com/TKemmerling) | 2 |
 <!-- TOP_REPORTERS_END -->
 
 </div>
