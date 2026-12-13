@@ -54,7 +54,7 @@ If you like the project, please consider:
     </thead>
     <tbody>
     <tr>
-        <th colspan=4>2026-12-13 18:15:30 (UTC)</th>
+        <th colspan=4>2026-12-13 18:30:31 (UTC)</th>
     </tr>
     <tr>
             <th>Today</th>
@@ -187,10 +187,10 @@ Full request/response shapes live in the <a href="https://tweetfeed.live/openapi
 
 | Type | Today | Week | Month | Year |
 | :--- | :---: | :---: | :---: | :---: |
-| **:link: URLs** | 50 | 1178 | 4107 | 43919 |
-| **:globe_with_meridians: Domains** | 30 | 901 | 3027 | 37161 |
+| **:link: URLs** | 53 | 1181 | 4110 | 43922 |
+| **:globe_with_meridians: Domains** | 32 | 903 | 3029 | 37163 |
 | **:triangular_flag_on_post: IPs** | 19 | 267 | 1308 | 8917 |
-| **:1234: SHA256** | 18 | 276 | 1115 | 4297 |
+| **:1234: SHA256** | 20 | 278 | 1117 | 4299 |
 | **:1234: MD5** | 1 | 71 | 252 | 2129 |
 
 </div>
@@ -207,10 +207,10 @@ Full request/response shapes live in the <a href="https://tweetfeed.live/openapi
 | **#phishing** | 28 | 411 | 2392 | 30905 |
 | **#Kimsuky** | 0 | 44 | 135 | 13448 |
 | **#DPRK** | 0 | 8 | 8 | 11695 |
-| **#malware** | 11 | 304 | 1503 | 5846 |
+| **#malware** | 18 | 311 | 1510 | 5853 |
 | **#C2** | 5 | 91 | 204 | 2187 |
 | **#scam** | 0 | 0 | 74 | 2009 |
-| **#ClickFix** | 0 | 18 | 417 | 1672 |
+| **#ClickFix** | 7 | 25 | 424 | 1679 |
 | **#APT** | 11 | 14 | 132 | 1516 |
 | **#ransomware** | 7 | 25 | 49 | 699 |
 | **#opendir** | 5 | 7 | 16 | 682 |
@@ -237,8 +237,8 @@ These are the busiest 10 of <!-- TAG_COUNT_START -->95<!-- TAG_COUNT_END --> tag
 | **#6** | [volrant136](https://x.com/volrant136) | 8 |
 | **#7** | [orlof_v](https://x.com/orlof_v) | 8 |
 | **#8** | [LupovisDefence](https://x.com/LupovisDefence) | 7 |
-| **#9** | [byrne_emmy12099](https://x.com/byrne_emmy12099) | 6 |
-| **#10** | [masaomi346](https://x.com/masaomi346) | 5 |
+| **#9** | [Malwarehunterr](https://x.com/Malwarehunterr) | 7 |
+| **#10** | [byrne_emmy12099](https://x.com/byrne_emmy12099) | 6 |
 <!-- TOP_REPORTERS_END -->
 
 </div>
