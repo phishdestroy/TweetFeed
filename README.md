@@ -54,7 +54,7 @@ If you like the project, please consider:
     </thead>
     <tbody>
     <tr>
-        <th colspan=4>2026-12-13 16:15:30 (UTC)</th>
+        <th colspan=4>2026-12-13 16:30:35 (UTC)</th>
     </tr>
     <tr>
             <th>Today</th>
@@ -187,11 +187,11 @@ Full request/response shapes live in the <a href="https://tweetfeed.live/openapi
 
 | Type | Today | Week | Month | Year |
 | :--- | :---: | :---: | :---: | :---: |
-| **:link: URLs** | 44 | 1172 | 4101 | 43913 |
-| **:globe_with_meridians: Domains** | 25 | 896 | 3022 | 37156 |
+| **:link: URLs** | 47 | 1175 | 4104 | 43916 |
+| **:globe_with_meridians: Domains** | 28 | 899 | 3025 | 37159 |
 | **:triangular_flag_on_post: IPs** | 19 | 267 | 1308 | 8917 |
 | **:1234: SHA256** | 14 | 272 | 1111 | 4293 |
-| **:1234: MD5** | 0 | 70 | 251 | 2128 |
+| **:1234: MD5** | 1 | 71 | 252 | 2129 |
 
 </div>
 
@@ -204,14 +204,14 @@ Full request/response shapes live in the <a href="https://tweetfeed.live/openapi
 <!-- TAG_TABLE_START -->
 | Tag | Today | Week | Month | Year |
 | :--- | :---: | :---: | :---: | :---: |
-| **#phishing** | 26 | 409 | 2390 | 30903 |
+| **#phishing** | 28 | 411 | 2392 | 30905 |
 | **#Kimsuky** | 0 | 44 | 135 | 13448 |
 | **#DPRK** | 0 | 8 | 8 | 11695 |
 | **#malware** | 11 | 304 | 1503 | 5846 |
 | **#C2** | 5 | 91 | 204 | 2187 |
 | **#scam** | 0 | 0 | 74 | 2009 |
 | **#ClickFix** | 0 | 18 | 417 | 1672 |
-| **#APT** | 6 | 9 | 127 | 1511 |
+| **#APT** | 11 | 14 | 132 | 1516 |
 | **#ransomware** | 7 | 25 | 49 | 699 |
 | **#opendir** | 5 | 7 | 16 | 682 |
 <!-- TAG_TABLE_END -->
@@ -232,13 +232,13 @@ These are the busiest 10 of <!-- TAG_COUNT_START -->95<!-- TAG_COUNT_END --> tag
 | **#1** | [harugasumi](https://x.com/harugasumi) | 30 |
 | **#2** | [KirkDerpca](https://x.com/KirkDerpca) | 14 |
 | **#3** | [skocherhan](https://x.com/skocherhan) | 11 |
-| **#4** | [orlof_v](https://x.com/orlof_v) | 8 |
-| **#5** | [PhishStats](https://x.com/PhishStats) | 7 |
-| **#6** | [LupovisDefence](https://x.com/LupovisDefence) | 7 |
-| **#7** | [byrne_emmy12099](https://x.com/byrne_emmy12099) | 6 |
-| **#8** | [masaomi346](https://x.com/masaomi346) | 5 |
-| **#9** | [momomopas](https://x.com/momomopas) | 4 |
-| **#10** | [volrant136](https://x.com/volrant136) | 3 |
+| **#4** | [PhishStats](https://x.com/PhishStats) | 9 |
+| **#5** | [volrant136](https://x.com/volrant136) | 8 |
+| **#6** | [orlof_v](https://x.com/orlof_v) | 8 |
+| **#7** | [LupovisDefence](https://x.com/LupovisDefence) | 7 |
+| **#8** | [byrne_emmy12099](https://x.com/byrne_emmy12099) | 6 |
+| **#9** | [masaomi346](https://x.com/masaomi346) | 5 |
+| **#10** | [momomopas](https://x.com/momomopas) | 4 |
 <!-- TOP_REPORTERS_END -->
 
 </div>
