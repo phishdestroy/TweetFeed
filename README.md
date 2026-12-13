@@ -54,7 +54,7 @@ If you like the project, please consider:
     </thead>
     <tbody>
     <tr>
-        <th colspan=4>2026-12-13 15:00:33 (UTC)</th>
+        <th colspan=4>2026-12-13 15:15:32 (UTC)</th>
     </tr>
     <tr>
             <th>Today</th>
@@ -187,10 +187,10 @@ Full request/response shapes live in the <a href="https://tweetfeed.live/openapi
 
 | Type | Today | Week | Month | Year |
 | :--- | :---: | :---: | :---: | :---: |
-| **:link: URLs** | 43 | 1171 | 4100 | 43912 |
+| **:link: URLs** | 44 | 1172 | 4101 | 43913 |
 | **:globe_with_meridians: Domains** | 25 | 896 | 3022 | 37156 |
-| **:triangular_flag_on_post: IPs** | 18 | 266 | 1307 | 8916 |
-| **:1234: SHA256** | 13 | 271 | 1110 | 4292 |
+| **:triangular_flag_on_post: IPs** | 19 | 267 | 1308 | 8917 |
+| **:1234: SHA256** | 14 | 272 | 1111 | 4293 |
 | **:1234: MD5** | 0 | 70 | 251 | 2128 |
 
 </div>
@@ -211,7 +211,7 @@ Full request/response shapes live in the <a href="https://tweetfeed.live/openapi
 | **#C2** | 5 | 91 | 204 | 2187 |
 | **#scam** | 0 | 0 | 74 | 2009 |
 | **#ClickFix** | 0 | 18 | 417 | 1672 |
-| **#APT** | 3 | 6 | 124 | 1508 |
+| **#APT** | 6 | 9 | 127 | 1511 |
 | **#ransomware** | 7 | 25 | 49 | 699 |
 | **#opendir** | 5 | 7 | 16 | 682 |
 <!-- TAG_TABLE_END -->
@@ -235,10 +235,10 @@ These are the busiest 10 of <!-- TAG_COUNT_START -->95<!-- TAG_COUNT_END --> tag
 | **#4** | [orlof_v](https://x.com/orlof_v) | 8 |
 | **#5** | [PhishStats](https://x.com/PhishStats) | 7 |
 | **#6** | [LupovisDefence](https://x.com/LupovisDefence) | 7 |
-| **#7** | [masaomi346](https://x.com/masaomi346) | 5 |
-| **#8** | [momomopas](https://x.com/momomopas) | 4 |
-| **#9** | [volrant136](https://x.com/volrant136) | 3 |
-| **#10** | [byrne_emmy12099](https://x.com/byrne_emmy12099) | 3 |
+| **#7** | [byrne_emmy12099](https://x.com/byrne_emmy12099) | 6 |
+| **#8** | [masaomi346](https://x.com/masaomi346) | 5 |
+| **#9** | [momomopas](https://x.com/momomopas) | 4 |
+| **#10** | [volrant136](https://x.com/volrant136) | 3 |
 <!-- TOP_REPORTERS_END -->
 
 </div>
