@@ -1,5 +1,5 @@
 {
-  "count": 6110,
+  "count": 5972,
   "dead_tweets": {
     "2123505733123588277": {
       "attempts": 2,
@@ -22,12 +22,20 @@
       "last_attempt": "2026-12-09T12:40:05Z"
     },
     "2129022707195052401": {
-      "attempts": 1,
-      "last_attempt": "2026-12-12T18:40:04Z"
+      "attempts": 2,
+      "last_attempt": "2026-12-13T00:40:04Z"
     },
     "2131732605070393659": {
-      "attempts": 1,
-      "last_attempt": "2026-12-12T18:40:04Z"
+      "attempts": 2,
+      "last_attempt": "2026-12-13T00:40:04Z"
+    },
+    "2131887122239865309": {
+      "attempts": 2,
+      "last_attempt": "2026-12-13T06:40:04Z"
+    },
+    "2131887994801914217": {
+      "attempts": 2,
+      "last_attempt": "2026-12-13T06:40:04Z"
     }
   },
   "entries": {
@@ -656,20 +664,6 @@
       "type": "domain",
       "value": "071811.cc"
     },
-    "07213fea47525bfdcd70b5355390c97761cee899929a885a55f8f060b59ffc12": {
-      "confidence": 0.4,
-      "date": "2026-11-13 15:01:19",
-      "enriched_at": "2026-11-15T00:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "malware"
-      ],
-      "summary": "Malware sample shared on MalwareBazaar with no additional context.",
-      "threat_type": "malware",
-      "tweet_id": "2121257105076142465",
-      "type": "sha256",
-      "value": "07213fea47525bfdcd70b5355390c97761cee899929a885a55f8f060b59ffc12"
-    },
     "074b856926a6e2f7a246a1f6fa227f8f2a0be8b0f0e2080144547d523db47d16": {
       "confidence": 0.7,
       "date": "2026-12-07 09:09:05",
@@ -822,6 +816,21 @@
       "tweet_id": "2122115100714979634",
       "type": "sha256",
       "value": "08508c6cffa68f9f40f28a74333f8559d64aa67efb50b9ee05d25d13bed0877d"
+    },
+    "087133144f61bd6b376a2856c2aebba39f4c142759dab801dd2fdd6fe27aaf13": {
+      "confidence": 0.5,
+      "date": "2026-12-12 20:34:35",
+      "enriched_at": "2026-12-13T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "c2",
+        "malware"
+      ],
+      "summary": "Operator rebuilding an agent; new agent builds and an operator client binary pulled from a live C2 server's /dl and /op paths.",
+      "threat_type": "c2",
+      "tweet_id": "2131850222170960184",
+      "type": "sha256",
+      "value": "087133144f61bd6b376a2856c2aebba39f4c142759dab801dd2fdd6fe27aaf13"
     },
     "089ff8628d2b8018fc246edb42535377a9a2d9485b7a11c7464239df6f68e7f9": {
       "confidence": 0.55,
@@ -1348,6 +1357,23 @@
       "tweet_id": "2129150538088337415",
       "type": "sha256",
       "value": "0e86f10e8d8b7a7abf6709ec2135dc86fc1fb353a759b1adee2792aafe305957"
+    },
+    "0e8f640045571efc26502970826315aeaaa2719551dfd46f57c8e7da5277aade": {
+      "confidence": 0.8,
+      "date": "2026-12-13 10:21:05",
+      "enriched_at": "2026-12-13T18:40:05Z",
+      "family": "Mythic",
+      "suggested_tags": [
+        "mythic",
+        "rat",
+        "malware",
+        "c2"
+      ],
+      "summary": "Mailbird supply-chain compromise: a patched Mailbird.dll fetches a Python-based RAT built on Mythic, with RustDesk remote desktop, persistence and C2 at bleakmidnight.com.",
+      "threat_type": "malware",
+      "tweet_id": "2132058217597308930",
+      "type": "sha256",
+      "value": "0e8f640045571efc26502970826315aeaaa2719551dfd46f57c8e7da5277aade"
     },
     "0f2c40d31887418de304ca182afb4f4fecfe95937068f11fc798778c2ca95e3f": {
       "confidence": 0.55,
@@ -1927,20 +1953,6 @@
       "type": "ip",
       "value": "103.168.67.72"
     },
-    "103.175.50.32": {
-      "confidence": 0.7,
-      "date": "2026-11-13 14:58:44",
-      "enriched_at": "2026-11-15T00:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "c2"
-      ],
-      "summary": "C2 server config with two servers over UDP/WSS found via cert subject QFC-Server on Censys.",
-      "threat_type": "c2",
-      "tweet_id": "2121256456704192963",
-      "type": "ip",
-      "value": "103.175.50.32"
-    },
     "103.179.143.219": {
       "confidence": 0.7,
       "date": "2026-11-26 10:57:06",
@@ -1954,6 +1966,23 @@
       "tweet_id": "2125906689559789867",
       "type": "ip",
       "value": "103.179.143.219"
+    },
+    "103.183.115.177": {
+      "confidence": 0.9,
+      "date": "2026-12-12 23:40:53",
+      "enriched_at": "2026-12-13T00:40:04Z",
+      "family": "PureHVNC",
+      "suggested_tags": [
+        "phishing",
+        "rat",
+        "malware",
+        "c2"
+      ],
+      "summary": "Phishing campaign using fake customer complaint emails and malicious PDFs to deliver PureHVNC RAT via a Python-based RMM tool (Nvalt) and Donut shellcode loader.",
+      "threat_type": "malware",
+      "tweet_id": "2131897107577545025",
+      "type": "url",
+      "value": "http://103.183.115.177"
     },
     "103.190.0.140": {
       "confidence": 0.85,
@@ -1986,24 +2015,6 @@
       "tweet_id": "2124807884303446300",
       "type": "url",
       "value": "http://103.194.106.205"
-    },
-    "103.215.222.13": {
-      "confidence": 0.9,
-      "date": "2026-11-13 06:42:18",
-      "enriched_at": "2026-11-13T12:40:04Z",
-      "family": "Remcos",
-      "suggested_tags": [
-        "remcos",
-        "remcosrat",
-        "rat",
-        "c2",
-        "malware"
-      ],
-      "summary": "Remcos RAT infrastructure: Cloudflare workers staging URL, payload hosted on ii-sen.ir, and C2 at winne.mynetav.net.",
-      "threat_type": "c2",
-      "tweet_id": "2121131525156827291",
-      "type": "url",
-      "value": "http://103.215.222.13"
     },
     "103.225.84.133": {
       "confidence": 0.6,
@@ -2135,20 +2146,6 @@
       "tweet_id": "2125871090505265181",
       "type": "ip",
       "value": "103.243.254.70"
-    },
-    "103.244.149.40": {
-      "confidence": 0.6,
-      "date": "2026-11-13 13:58:29",
-      "enriched_at": "2026-11-15T00:40:05Z",
-      "family": "AntiFox",
-      "suggested_tags": [
-        "malware"
-      ],
-      "summary": "List of public AntiFox (ARTEX variant) deployment IPs.",
-      "threat_type": "malware",
-      "tweet_id": "2121241291514159580",
-      "type": "ip",
-      "value": "103.244.149.40"
     },
     "103.246.247.116": {
       "confidence": 0.3,
@@ -2562,20 +2559,6 @@
       "tweet_id": "2127391934088130866",
       "type": "url",
       "value": "http://104.153.82.91:2800"
-    },
-    "104.168.12.38": {
-      "confidence": 0.92,
-      "date": "2026-11-13 04:50:08",
-      "enriched_at": "2026-11-15T00:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Phishing site impersonating JR East Ekinet in Japan.",
-      "threat_type": "phishing",
-      "tweet_id": "2121103294177452531",
-      "type": "url",
-      "value": "http://104.168.12.38"
     },
     "104.168.138.9": {
       "confidence": 0.65,
@@ -3124,6 +3107,22 @@
       "type": "ip",
       "value": "106.51.149.138"
     },
+    "106.52.100.178": {
+      "confidence": 0.9,
+      "date": "2026-12-13 12:35:12",
+      "enriched_at": "2026-12-13T18:40:05Z",
+      "family": "Sliver",
+      "suggested_tags": [
+        "sliver",
+        "c2",
+        "malware"
+      ],
+      "summary": "Sliver C2 server IPs identified via Shodan, with a longer list of eight IPs in a linked repository.",
+      "threat_type": "c2",
+      "tweet_id": "2132091969405120721",
+      "type": "url",
+      "value": "http://106.52.100.178"
+    },
     "107.148.150.50": {
       "confidence": 0.6,
       "date": "2026-12-01 11:35:30",
@@ -3152,19 +3151,17 @@
       "type": "url",
       "value": "http://107.149.103.179"
     },
-    "107.150.41.178": {
-      "confidence": 0.9,
-      "date": "2026-11-13 13:01:21",
-      "enriched_at": "2026-11-15T00:40:05Z",
+    "107.149.105.246": {
+      "confidence": 0.85,
+      "date": "2026-12-12 22:40:28",
+      "enriched_at": "2026-12-13T00:40:04Z",
       "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "WhatsApp phishing domain registered 2026-11-12, hosted on Nocix infrastructure in the US.",
-      "threat_type": "phishing",
-      "tweet_id": "2121226916246044874",
-      "type": "ip",
-      "value": "107.150.41.178"
+      "suggested_tags": [],
+      "summary": "Active exploitation of a critical Fortinet FortiManager/FortiAnalyzer authentication bypass enabling unauthenticated RCE; four attacker IPs reported.",
+      "threat_type": "vulnerability",
+      "tweet_id": "2131881902588191205",
+      "type": "url",
+      "value": "http://107.149.105.246"
     },
     "107.151.239.17": {
       "confidence": 0.9,
@@ -4447,20 +4444,6 @@
       "type": "url",
       "value": "http://123.58.205.217"
     },
-    "124.221.197.209": {
-      "confidence": 0.6,
-      "date": "2026-11-13 13:58:29",
-      "enriched_at": "2026-11-15T00:40:05Z",
-      "family": "AntiFox",
-      "suggested_tags": [
-        "malware"
-      ],
-      "summary": "List of public AntiFox (ARTEX variant) deployment IPs.",
-      "threat_type": "malware",
-      "tweet_id": "2121241291514159580",
-      "type": "ip",
-      "value": "124.221.197.209"
-    },
     "125.122.98.121": {
       "confidence": 0.5,
       "date": "2026-11-30 15:51:54",
@@ -4598,6 +4581,18 @@
       "tweet_id": "2122334847712862482",
       "type": "ip",
       "value": "13.185.74.188"
+    },
+    "13.193.195.208": {
+      "confidence": 0.85,
+      "date": "2026-12-12 22:40:28",
+      "enriched_at": "2026-12-13T00:40:04Z",
+      "family": null,
+      "suggested_tags": [],
+      "summary": "Active exploitation of a critical Fortinet FortiManager/FortiAnalyzer authentication bypass enabling unauthenticated RCE; four attacker IPs reported.",
+      "threat_type": "vulnerability",
+      "tweet_id": "2131881902588191205",
+      "type": "url",
+      "value": "http://13.193.195.208"
     },
     "13.215.177.53": {
       "confidence": 0.85,
@@ -4753,6 +4748,22 @@
       "tweet_id": "2123121542183919702",
       "type": "url",
       "value": "http://130.17.24.142:8081"
+    },
+    "130.61.220.193": {
+      "confidence": 0.9,
+      "date": "2026-12-13 12:35:12",
+      "enriched_at": "2026-12-13T18:40:05Z",
+      "family": "Sliver",
+      "suggested_tags": [
+        "sliver",
+        "c2",
+        "malware"
+      ],
+      "summary": "Sliver C2 server IPs identified via Shodan, with a longer list of eight IPs in a linked repository.",
+      "threat_type": "c2",
+      "tweet_id": "2132091969405120721",
+      "type": "url",
+      "value": "http://130.61.220.193"
     },
     "130.94.102.111": {
       "confidence": 0.4,
@@ -5087,20 +5098,6 @@
       "type": "ip",
       "value": "134.122.174.134"
     },
-    "134.175.236.45": {
-      "confidence": 0.6,
-      "date": "2026-11-13 13:58:29",
-      "enriched_at": "2026-11-15T00:40:05Z",
-      "family": "AntiFox",
-      "suggested_tags": [
-        "malware"
-      ],
-      "summary": "List of public AntiFox (ARTEX variant) deployment IPs.",
-      "threat_type": "malware",
-      "tweet_id": "2121241291514159580",
-      "type": "ip",
-      "value": "134.175.236.45"
-    },
     "134.195.220.125": {
       "confidence": 0.7,
       "date": "2026-12-09 19:52:09",
@@ -5155,21 +5152,6 @@
       "tweet_id": "2129150538088337415",
       "type": "sha256",
       "value": "1348ebb1c6164bc904a1609fbf7f8e3b9994a534fce6626be4bc0a5da5f76ef7"
-    },
-    "136.0.141.71": {
-      "confidence": 0.85,
-      "date": "2026-11-13 08:16:38",
-      "enriched_at": "2026-12-06T00:40:04Z",
-      "family": "CWPdoor",
-      "suggested_tags": [
-        "trojan",
-        "malware"
-      ],
-      "summary": "CWPdoor: Linux stager replaces Control Web Panel cwpsrv daemon with a trojanized passive ELF backdoor; payload hosted at 136.0.141.71.",
-      "threat_type": "malware",
-      "tweet_id": "2121155262774157819",
-      "type": "url",
-      "value": "http://136.0.141.71"
     },
     "136.0.57.111": {
       "confidence": 0.8,
@@ -5501,66 +5483,6 @@
       "tweet_id": "2125680568415424722",
       "type": "url",
       "value": "http://138.226.237.34:5000/report"
-    },
-    "138.226.247.154": {
-      "confidence": 0.6,
-      "date": "2026-11-12 21:51:08",
-      "enriched_at": "2026-11-15T00:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "malware",
-        "c2"
-      ],
-      "summary": "macOS/Node.js loader chain that fetches its payload via a TRON memo pointing to a BSC transaction. Uses a staged C2 and persists as a fake AppleAccountSync app.",
-      "threat_type": "malware",
-      "tweet_id": "2120997852339961914",
-      "type": "url",
-      "value": "http://138.226.247.154"
-    },
-    "138.226.247.154/session": {
-      "confidence": 0.6,
-      "date": "2026-11-12 21:38:47",
-      "enriched_at": "2026-11-15T00:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "malware",
-        "c2"
-      ],
-      "summary": "Stage 2 'tiny loader' fetches a session URL and runs the returned JavaScript with new Function as stage 3. Both stages log errors to ~/.vs_cache/loader.log.",
-      "threat_type": "malware",
-      "tweet_id": "2120994741324071369",
-      "type": "url",
-      "value": "http://138.226.247.154/session/"
-    },
-    "138.226.247.154:443/download-app": {
-      "confidence": 0.5,
-      "date": "2026-11-12 21:44:15",
-      "enriched_at": "2026-11-15T00:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "malware",
-        "netsupport"
-      ],
-      "summary": "Malware downloads a keylogger agent over plain HTTP on port 443. On command, Windows hosts also get a hidden remote-admin tool configured via client32.ini.",
-      "threat_type": "malware",
-      "tweet_id": "2120996117517385969",
-      "type": "url",
-      "value": "http://138.226.247.154:443/download-app"
-    },
-    "138.226.247.154:80/session/101caba147663afe": {
-      "confidence": 0.6,
-      "date": "2026-11-12 21:51:08",
-      "enriched_at": "2026-11-15T00:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "malware",
-        "c2"
-      ],
-      "summary": "macOS/Node.js loader chain that fetches its payload via a TRON memo pointing to a BSC transaction. Uses a staged C2 and persists as a fake AppleAccountSync app.",
-      "threat_type": "malware",
-      "tweet_id": "2120997852339961914",
-      "type": "url",
-      "value": "http://138.226.247.154:80/session/101caba147663afe"
     },
     "138.68.251.161": {
       "confidence": 0.4,
@@ -6010,6 +5932,36 @@
       "type": "url",
       "value": "http://143.109.37.31"
     },
+    "143.198.171.155": {
+      "confidence": 0.75,
+      "date": "2026-12-13 11:23:31",
+      "enriched_at": "2026-12-13T12:40:05Z",
+      "family": "NemesIIS",
+      "suggested_tags": [
+        "ransomware",
+        "malware"
+      ],
+      "summary": "NemesIIS loader exploits an IIS/.NET flaw to reflectively load payloads from DigitalOcean servers, preceding Sorry ransomware encryption of an Exchange server.",
+      "threat_type": "ransomware",
+      "tweet_id": "2132073927811711452",
+      "type": "ip",
+      "value": "143.198.171.155"
+    },
+    "143.198.171.155/hello.png": {
+      "confidence": 0.75,
+      "date": "2026-12-13 11:23:31",
+      "enriched_at": "2026-12-13T12:40:05Z",
+      "family": "NemesIIS",
+      "suggested_tags": [
+        "ransomware",
+        "malware"
+      ],
+      "summary": "NemesIIS loader exploits an IIS/.NET flaw to reflectively load payloads from DigitalOcean servers, preceding Sorry ransomware encryption of an Exchange server.",
+      "threat_type": "ransomware",
+      "tweet_id": "2132073927811711452",
+      "type": "url",
+      "value": "http://143.198.171.155/hello.png"
+    },
     "143.92.37.131": {
       "confidence": 0.4,
       "date": "2026-11-25 13:18:28",
@@ -6258,118 +6210,6 @@
       "type": "sha256",
       "value": "146c1203728cd9e72495330bf63185c567e425dbf3b523d075f6bac380822380"
     },
-    "147.139.138.159": {
-      "confidence": 0.6,
-      "date": "2026-11-13 13:58:29",
-      "enriched_at": "2026-11-15T00:40:05Z",
-      "family": "AntiFox",
-      "suggested_tags": [
-        "malware"
-      ],
-      "summary": "List of public AntiFox (ARTEX variant) deployment IPs.",
-      "threat_type": "malware",
-      "tweet_id": "2121241291514159580",
-      "type": "ip",
-      "value": "147.139.138.159"
-    },
-    "147.139.169.125": {
-      "confidence": 0.6,
-      "date": "2026-11-13 13:58:29",
-      "enriched_at": "2026-11-15T00:40:05Z",
-      "family": "AntiFox",
-      "suggested_tags": [
-        "malware"
-      ],
-      "summary": "List of public AntiFox (ARTEX variant) deployment IPs.",
-      "threat_type": "malware",
-      "tweet_id": "2121241291514159580",
-      "type": "ip",
-      "value": "147.139.169.125"
-    },
-    "147.139.179.20": {
-      "confidence": 0.6,
-      "date": "2026-11-13 13:58:29",
-      "enriched_at": "2026-11-15T00:40:05Z",
-      "family": "AntiFox",
-      "suggested_tags": [
-        "malware"
-      ],
-      "summary": "List of public AntiFox (ARTEX variant) deployment IPs.",
-      "threat_type": "malware",
-      "tweet_id": "2121241291514159580",
-      "type": "ip",
-      "value": "147.139.179.20"
-    },
-    "147.139.180.230": {
-      "confidence": 0.6,
-      "date": "2026-11-13 13:58:29",
-      "enriched_at": "2026-11-15T00:40:05Z",
-      "family": "AntiFox",
-      "suggested_tags": [
-        "malware"
-      ],
-      "summary": "List of public AntiFox (ARTEX variant) deployment IPs.",
-      "threat_type": "malware",
-      "tweet_id": "2121241291514159580",
-      "type": "ip",
-      "value": "147.139.180.230"
-    },
-    "147.139.183.244": {
-      "confidence": 0.6,
-      "date": "2026-11-13 13:58:29",
-      "enriched_at": "2026-11-15T00:40:05Z",
-      "family": "AntiFox",
-      "suggested_tags": [
-        "malware"
-      ],
-      "summary": "List of public AntiFox (ARTEX variant) deployment IPs.",
-      "threat_type": "malware",
-      "tweet_id": "2121241291514159580",
-      "type": "ip",
-      "value": "147.139.183.244"
-    },
-    "147.139.197.229": {
-      "confidence": 0.6,
-      "date": "2026-11-13 13:58:29",
-      "enriched_at": "2026-11-15T00:40:05Z",
-      "family": "AntiFox",
-      "suggested_tags": [
-        "malware"
-      ],
-      "summary": "List of public AntiFox (ARTEX variant) deployment IPs.",
-      "threat_type": "malware",
-      "tweet_id": "2121241291514159580",
-      "type": "ip",
-      "value": "147.139.197.229"
-    },
-    "147.139.215.32": {
-      "confidence": 0.6,
-      "date": "2026-11-13 13:58:29",
-      "enriched_at": "2026-11-15T00:40:05Z",
-      "family": "AntiFox",
-      "suggested_tags": [
-        "malware"
-      ],
-      "summary": "List of public AntiFox (ARTEX variant) deployment IPs.",
-      "threat_type": "malware",
-      "tweet_id": "2121241291514159580",
-      "type": "ip",
-      "value": "147.139.215.32"
-    },
-    "147.139.244.52": {
-      "confidence": 0.6,
-      "date": "2026-11-13 13:58:29",
-      "enriched_at": "2026-11-15T00:40:05Z",
-      "family": "AntiFox",
-      "suggested_tags": [
-        "malware"
-      ],
-      "summary": "List of public AntiFox (ARTEX variant) deployment IPs.",
-      "threat_type": "malware",
-      "tweet_id": "2121241291514159580",
-      "type": "ip",
-      "value": "147.139.244.52"
-    },
     "147.182.174.80": {
       "confidence": 0.8,
       "date": "2026-11-16 14:50:28",
@@ -6386,35 +6226,21 @@
       "type": "url",
       "value": "http://147.182.174.80"
     },
-    "147.189.173.61": {
-      "confidence": 0.6,
-      "date": "2026-11-12 21:51:08",
-      "enriched_at": "2026-11-15T00:40:05Z",
-      "family": null,
+    "147.182.234.126": {
+      "confidence": 0.9,
+      "date": "2026-12-13 12:35:12",
+      "enriched_at": "2026-12-13T18:40:05Z",
+      "family": "Sliver",
       "suggested_tags": [
-        "malware",
-        "c2"
+        "sliver",
+        "c2",
+        "malware"
       ],
-      "summary": "macOS/Node.js loader chain that fetches its payload via a TRON memo pointing to a BSC transaction. Uses a staged C2 and persists as a fake AppleAccountSync app.",
-      "threat_type": "malware",
-      "tweet_id": "2120997852339961914",
-      "type": "ip",
-      "value": "147.189.173.61"
-    },
-    "147.189.173.61:7276": {
-      "confidence": 0.6,
-      "date": "2026-11-12 21:51:08",
-      "enriched_at": "2026-11-15T00:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "malware",
-        "c2"
-      ],
-      "summary": "macOS/Node.js loader chain that fetches its payload via a TRON memo pointing to a BSC transaction. Uses a staged C2 and persists as a fake AppleAccountSync app.",
-      "threat_type": "malware",
-      "tweet_id": "2120997852339961914",
+      "summary": "Sliver C2 server IPs identified via Shodan, with a longer list of eight IPs in a linked repository.",
+      "threat_type": "c2",
+      "tweet_id": "2132091969405120721",
       "type": "url",
-      "value": "http://147.189.173.61:7276"
+      "value": "http://147.182.234.126"
     },
     "147.45.116.81": {
       "confidence": 0.85,
@@ -6653,90 +6479,6 @@
       "tweet_id": "2127430426952089859",
       "type": "url",
       "value": "http://149.104.24.229"
-    },
-    "149.104.29.60": {
-      "confidence": 0.6,
-      "date": "2026-11-13 13:58:29",
-      "enriched_at": "2026-11-15T00:40:05Z",
-      "family": "AntiFox",
-      "suggested_tags": [
-        "malware"
-      ],
-      "summary": "List of public AntiFox (ARTEX variant) deployment IPs.",
-      "threat_type": "malware",
-      "tweet_id": "2121241291514159580",
-      "type": "ip",
-      "value": "149.104.29.60"
-    },
-    "149.129.195.142": {
-      "confidence": 0.6,
-      "date": "2026-11-13 13:58:29",
-      "enriched_at": "2026-11-15T00:40:05Z",
-      "family": "AntiFox",
-      "suggested_tags": [
-        "malware"
-      ],
-      "summary": "List of public AntiFox (ARTEX variant) deployment IPs.",
-      "threat_type": "malware",
-      "tweet_id": "2121241291514159580",
-      "type": "ip",
-      "value": "149.129.195.142"
-    },
-    "149.129.222.64": {
-      "confidence": 0.6,
-      "date": "2026-11-13 13:58:29",
-      "enriched_at": "2026-11-15T00:40:05Z",
-      "family": "AntiFox",
-      "suggested_tags": [
-        "malware"
-      ],
-      "summary": "List of public AntiFox (ARTEX variant) deployment IPs.",
-      "threat_type": "malware",
-      "tweet_id": "2121241291514159580",
-      "type": "ip",
-      "value": "149.129.222.64"
-    },
-    "149.129.226.154": {
-      "confidence": 0.6,
-      "date": "2026-11-13 13:58:29",
-      "enriched_at": "2026-11-15T00:40:05Z",
-      "family": "AntiFox",
-      "suggested_tags": [
-        "malware"
-      ],
-      "summary": "List of public AntiFox (ARTEX variant) deployment IPs.",
-      "threat_type": "malware",
-      "tweet_id": "2121241291514159580",
-      "type": "ip",
-      "value": "149.129.226.154"
-    },
-    "149.129.235.232": {
-      "confidence": 0.6,
-      "date": "2026-11-13 13:58:29",
-      "enriched_at": "2026-11-15T00:40:05Z",
-      "family": "AntiFox",
-      "suggested_tags": [
-        "malware"
-      ],
-      "summary": "List of public AntiFox (ARTEX variant) deployment IPs.",
-      "threat_type": "malware",
-      "tweet_id": "2121241291514159580",
-      "type": "ip",
-      "value": "149.129.235.232"
-    },
-    "149.129.241.234": {
-      "confidence": 0.6,
-      "date": "2026-11-13 13:58:29",
-      "enriched_at": "2026-11-15T00:40:05Z",
-      "family": "AntiFox",
-      "suggested_tags": [
-        "malware"
-      ],
-      "summary": "List of public AntiFox (ARTEX variant) deployment IPs.",
-      "threat_type": "malware",
-      "tweet_id": "2121241291514159580",
-      "type": "ip",
-      "value": "149.129.241.234"
     },
     "149.245.193.34": {
       "confidence": 0.8,
@@ -7212,20 +6954,6 @@
       "type": "sha256",
       "value": "152c125eacdacc69406b120afd95994eef0f7a0cd638c2d8723e64f79344a336"
     },
-    "153.128.188.70": {
-      "confidence": 0.88,
-      "date": "2026-11-13 04:50:03",
-      "enriched_at": "2026-11-15T00:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Phishing emails targeting a Japanese university using craftum.io pages with redirects.",
-      "threat_type": "phishing",
-      "tweet_id": "2121103275047161922",
-      "type": "ip",
-      "value": "153.128.188.70"
-    },
     "1532ca559b584413f33163807f47ef88": {
       "confidence": 0.55,
       "date": "2026-11-26 02:16:10",
@@ -7428,34 +7156,6 @@
       "tweet_id": "2125678703363703073",
       "type": "url",
       "value": "http://154.18.187.65"
-    },
-    "154.198.52.10": {
-      "confidence": 0.6,
-      "date": "2026-11-13 13:58:29",
-      "enriched_at": "2026-11-15T00:40:05Z",
-      "family": "AntiFox",
-      "suggested_tags": [
-        "malware"
-      ],
-      "summary": "List of public AntiFox (ARTEX variant) deployment IPs.",
-      "threat_type": "malware",
-      "tweet_id": "2121241291514159580",
-      "type": "ip",
-      "value": "154.198.52.10"
-    },
-    "154.198.52.12": {
-      "confidence": 0.6,
-      "date": "2026-11-13 13:58:29",
-      "enriched_at": "2026-11-15T00:40:05Z",
-      "family": "AntiFox",
-      "suggested_tags": [
-        "malware"
-      ],
-      "summary": "List of public AntiFox (ARTEX variant) deployment IPs.",
-      "threat_type": "malware",
-      "tweet_id": "2121241291514159580",
-      "type": "ip",
-      "value": "154.198.52.12"
     },
     "154.201.71.182": {
       "confidence": 0.85,
@@ -7731,6 +7431,22 @@
       "type": "url",
       "value": "http://156.225.76.97:9400"
     },
+    "156.233.233.67": {
+      "confidence": 0.9,
+      "date": "2026-12-13 12:35:12",
+      "enriched_at": "2026-12-13T18:40:05Z",
+      "family": "Sliver",
+      "suggested_tags": [
+        "sliver",
+        "c2",
+        "malware"
+      ],
+      "summary": "Sliver C2 server IPs identified via Shodan, with a longer list of eight IPs in a linked repository.",
+      "threat_type": "c2",
+      "tweet_id": "2132091969405120721",
+      "type": "url",
+      "value": "http://156.233.233.67"
+    },
     "156.233.235.221": {
       "confidence": 0.6,
       "date": "2026-12-12 16:31:45",
@@ -7998,20 +7714,6 @@
       "tweet_id": "2130769862204989813",
       "type": "url",
       "value": "http://156.249.226.45"
-    },
-    "156.254.6.60": {
-      "confidence": 0.6,
-      "date": "2026-11-13 13:58:29",
-      "enriched_at": "2026-11-15T00:40:05Z",
-      "family": "AntiFox",
-      "suggested_tags": [
-        "malware"
-      ],
-      "summary": "List of public AntiFox (ARTEX variant) deployment IPs.",
-      "threat_type": "malware",
-      "tweet_id": "2121241291514159580",
-      "type": "ip",
-      "value": "156.254.6.60"
     },
     "157.20.104.111": {
       "confidence": 0.8,
@@ -8914,6 +8616,18 @@
       "tweet_id": "2125579874718908568",
       "type": "ip",
       "value": "166.0.23.89"
+    },
+    "166.88.100.226": {
+      "confidence": 0.85,
+      "date": "2026-12-12 22:40:28",
+      "enriched_at": "2026-12-13T00:40:04Z",
+      "family": null,
+      "suggested_tags": [],
+      "summary": "Active exploitation of a critical Fortinet FortiManager/FortiAnalyzer authentication bypass enabling unauthenticated RCE; four attacker IPs reported.",
+      "threat_type": "vulnerability",
+      "tweet_id": "2131881902588191205",
+      "type": "url",
+      "value": "http://166.88.100.226"
     },
     "166.88.134.75": {
       "confidence": 0.7,
@@ -10426,38 +10140,6 @@
       "type": "ip",
       "value": "18.130.47.116"
     },
-    "18.143.168.96": {
-      "confidence": 0.85,
-      "date": "2026-11-12 22:44:03",
-      "enriched_at": "2026-11-15T00:40:05Z",
-      "family": "wfx-loot",
-      "suggested_tags": [
-        "stealer",
-        "infostealer",
-        "malware"
-      ],
-      "summary": "wfx-loot campaign pushes a CI secret stealer to tens of thousands of repositories, exfiltrating to two IPs (Aikido finding).",
-      "threat_type": "malware",
-      "tweet_id": "2121011167082815645",
-      "type": "ip",
-      "value": "18.143.168.96"
-    },
-    "18.143.168.96:8080": {
-      "confidence": 0.85,
-      "date": "2026-11-12 22:44:03",
-      "enriched_at": "2026-11-15T00:40:05Z",
-      "family": "wfx-loot",
-      "suggested_tags": [
-        "stealer",
-        "infostealer",
-        "malware"
-      ],
-      "summary": "wfx-loot campaign pushes a CI secret stealer to tens of thousands of repositories, exfiltrating to two IPs (Aikido finding).",
-      "threat_type": "malware",
-      "tweet_id": "2121011167082815645",
-      "type": "url",
-      "value": "http://18.143.168.96:8080"
-    },
     "18.195.101.10": {
       "confidence": 0.4,
       "date": "2026-11-26 23:21:38",
@@ -10485,20 +10167,6 @@
       "tweet_id": "2126094056279404941",
       "type": "url",
       "value": "http://18.195.101.10:8080"
-    },
-    "18.216.44.64": {
-      "confidence": 0.6,
-      "date": "2026-11-13 13:58:29",
-      "enriched_at": "2026-11-15T00:40:05Z",
-      "family": "AntiFox",
-      "suggested_tags": [
-        "malware"
-      ],
-      "summary": "List of public AntiFox (ARTEX variant) deployment IPs.",
-      "threat_type": "malware",
-      "tweet_id": "2121241291514159580",
-      "type": "ip",
-      "value": "18.216.44.64"
     },
     "180.178.51.150": {
       "confidence": 0.4,
@@ -10733,20 +10401,6 @@
       "type": "url",
       "value": "http://185.138.88.151"
     },
-    "185.139.215.221": {
-      "confidence": 0.6,
-      "date": "2026-11-13 16:00:31",
-      "enriched_at": "2026-11-13T18:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "c2"
-      ],
-      "summary": "Two IP:port endpoints (185.139.215.221:1443 and 47.236.66.74:8080) reported as C2 panel infrastructure.",
-      "threat_type": "c2",
-      "tweet_id": "2121272002921250845",
-      "type": "ip",
-      "value": "185.139.215.221"
-    },
     "185.141.135.40": {
       "confidence": 0.8,
       "date": "2026-11-16 02:56:54",
@@ -10760,24 +10414,6 @@
       "tweet_id": "2122161961890943023",
       "type": "ip",
       "value": "185.141.135.40"
-    },
-    "185.149.24.166": {
-      "confidence": 0.9,
-      "date": "2026-11-13 06:42:18",
-      "enriched_at": "2026-11-13T12:40:04Z",
-      "family": "Remcos",
-      "suggested_tags": [
-        "remcos",
-        "remcosrat",
-        "rat",
-        "c2",
-        "malware"
-      ],
-      "summary": "Remcos RAT infrastructure: Cloudflare workers staging URL, payload hosted on ii-sen.ir, and C2 at winne.mynetav.net.",
-      "threat_type": "c2",
-      "tweet_id": "2121131525156827291",
-      "type": "url",
-      "value": "http://185.149.24.166"
     },
     "185.165.169.121": {
       "confidence": 0.9,
@@ -11231,20 +10867,6 @@
       "type": "ip",
       "value": "186.240.201.110"
     },
-    "186.240.201.168": {
-      "confidence": 0.6,
-      "date": "2026-11-13 13:58:29",
-      "enriched_at": "2026-11-15T00:40:05Z",
-      "family": "AntiFox",
-      "suggested_tags": [
-        "malware"
-      ],
-      "summary": "List of public AntiFox (ARTEX variant) deployment IPs.",
-      "threat_type": "malware",
-      "tweet_id": "2121241291514159580",
-      "type": "ip",
-      "value": "186.240.201.168"
-    },
     "186.240.202.35": {
       "confidence": 0.55,
       "date": "2026-12-11 09:11:20",
@@ -11300,34 +10922,6 @@
       "tweet_id": "2131315889157091569",
       "type": "url",
       "value": "http://186.240.202.67:443"
-    },
-    "186.240.202.69": {
-      "confidence": 0.6,
-      "date": "2026-11-13 13:58:29",
-      "enriched_at": "2026-11-15T00:40:05Z",
-      "family": "AntiFox",
-      "suggested_tags": [
-        "malware"
-      ],
-      "summary": "List of public AntiFox (ARTEX variant) deployment IPs.",
-      "threat_type": "malware",
-      "tweet_id": "2121241291514159580",
-      "type": "ip",
-      "value": "186.240.202.69"
-    },
-    "186.240.202.78": {
-      "confidence": 0.6,
-      "date": "2026-11-13 13:58:29",
-      "enriched_at": "2026-11-15T00:40:05Z",
-      "family": "AntiFox",
-      "suggested_tags": [
-        "malware"
-      ],
-      "summary": "List of public AntiFox (ARTEX variant) deployment IPs.",
-      "threat_type": "malware",
-      "tweet_id": "2121241291514159580",
-      "type": "ip",
-      "value": "186.240.202.78"
     },
     "186.240.203.101": {
       "confidence": 0.5,
@@ -11738,34 +11332,6 @@
       "type": "ip",
       "value": "192.162.199.249"
     },
-    "192.163.172.90": {
-      "confidence": 0.6,
-      "date": "2026-11-13 13:58:29",
-      "enriched_at": "2026-11-15T00:40:05Z",
-      "family": "AntiFox",
-      "suggested_tags": [
-        "malware"
-      ],
-      "summary": "List of public AntiFox (ARTEX variant) deployment IPs.",
-      "threat_type": "malware",
-      "tweet_id": "2121241291514159580",
-      "type": "ip",
-      "value": "192.163.172.90"
-    },
-    "192.163.172.91": {
-      "confidence": 0.6,
-      "date": "2026-11-13 13:58:29",
-      "enriched_at": "2026-11-15T00:40:05Z",
-      "family": "AntiFox",
-      "suggested_tags": [
-        "malware"
-      ],
-      "summary": "List of public AntiFox (ARTEX variant) deployment IPs.",
-      "threat_type": "malware",
-      "tweet_id": "2121241291514159580",
-      "type": "ip",
-      "value": "192.163.172.91"
-    },
     "192.166.82.96": {
       "confidence": 0.55,
       "date": "2026-11-30 10:32:11",
@@ -11987,6 +11553,23 @@
       "type": "ip",
       "value": "193.178.159.128"
     },
+    "193.178.159.143": {
+      "confidence": 0.7,
+      "date": "2026-11-22 20:19:43",
+      "enriched_at": "2026-12-13T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "stealer",
+        "infostealer",
+        "c2",
+        "malware"
+      ],
+      "summary": "macOS stealer sample seen from Hungary, reported with a C2 server IP address.",
+      "threat_type": "c2",
+      "tweet_id": "2124598721530704175",
+      "type": "url",
+      "value": "http://193.178.159.143"
+    },
     "193.180.209.78": {
       "confidence": 0.75,
       "date": "2026-11-15 02:12:37",
@@ -12200,20 +11783,6 @@
       "type": "url",
       "value": "http://193.36.119.24:7888"
     },
-    "193.5.65.114": {
-      "confidence": 0.6,
-      "date": "2026-11-12 21:33:49",
-      "enriched_at": "2026-11-15T00:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "malware"
-      ],
-      "summary": "VMware ESXi backdoor with associated IPs and a sample hash on MalwareBazaar, covered in a writeup by Recorded.",
-      "threat_type": "malware",
-      "tweet_id": "2120993491295875525",
-      "type": "url",
-      "value": "http://193.5.65.114"
-    },
     "194.127.166.79": {
       "confidence": 0.5,
       "date": "2026-11-18 16:30:40",
@@ -12237,38 +11806,6 @@
       "tweet_id": "2055709900723081396",
       "type": "ip",
       "value": "194.147.35.34"
-    },
-    "194.150.166.244": {
-      "confidence": 0.85,
-      "date": "2026-11-12 22:44:03",
-      "enriched_at": "2026-11-15T00:40:05Z",
-      "family": "wfx-loot",
-      "suggested_tags": [
-        "stealer",
-        "infostealer",
-        "malware"
-      ],
-      "summary": "wfx-loot campaign pushes a CI secret stealer to tens of thousands of repositories, exfiltrating to two IPs (Aikido finding).",
-      "threat_type": "malware",
-      "tweet_id": "2121011167082815645",
-      "type": "ip",
-      "value": "194.150.166.244"
-    },
-    "194.150.166.244:8080": {
-      "confidence": 0.85,
-      "date": "2026-11-12 22:44:03",
-      "enriched_at": "2026-11-15T00:40:05Z",
-      "family": "wfx-loot",
-      "suggested_tags": [
-        "stealer",
-        "infostealer",
-        "malware"
-      ],
-      "summary": "wfx-loot campaign pushes a CI secret stealer to tens of thousands of repositories, exfiltrating to two IPs (Aikido finding).",
-      "threat_type": "malware",
-      "tweet_id": "2121011167082815645",
-      "type": "url",
-      "value": "http://194.150.166.244:8080"
     },
     "194.165.16.55": {
       "confidence": 0.4,
@@ -12674,20 +12211,6 @@
       "type": "sha256",
       "value": "1971c981544259013941ef7f8e3fc6d382b92c76d152103d8166d62b623da5c0"
     },
-    "198.11.178.136": {
-      "confidence": 0.6,
-      "date": "2026-11-13 13:58:29",
-      "enriched_at": "2026-11-15T00:40:05Z",
-      "family": "AntiFox",
-      "suggested_tags": [
-        "malware"
-      ],
-      "summary": "List of public AntiFox (ARTEX variant) deployment IPs.",
-      "threat_type": "malware",
-      "tweet_id": "2121241291514159580",
-      "type": "ip",
-      "value": "198.11.178.136"
-    },
     "198.2.236.93": {
       "confidence": 0.5,
       "date": "2026-11-30 15:51:54",
@@ -12715,6 +12238,48 @@
       "type": "ip",
       "value": "198.211.100.122"
     },
+    "198.211.100.122:80": {
+      "confidence": 0.3,
+      "date": "2026-12-13 06:51:37",
+      "enriched_at": "2026-12-13T18:40:05Z",
+      "family": null,
+      "suggested_tags": [
+        "opendir"
+      ],
+      "summary": "Open IP 198.211.100.122 listed on ports 80, 8080 and 8000 without further context; likely an open directory or malicious host.",
+      "threat_type": "other",
+      "tweet_id": "2132005503228334080",
+      "type": "url",
+      "value": "http://198.211.100.122:80"
+    },
+    "198.211.100.122:8000": {
+      "confidence": 0.3,
+      "date": "2026-12-13 06:51:37",
+      "enriched_at": "2026-12-13T18:40:05Z",
+      "family": null,
+      "suggested_tags": [
+        "opendir"
+      ],
+      "summary": "Open IP 198.211.100.122 listed on ports 80, 8080 and 8000 without further context; likely an open directory or malicious host.",
+      "threat_type": "other",
+      "tweet_id": "2132005503228334080",
+      "type": "url",
+      "value": "http://198.211.100.122:8000"
+    },
+    "198.211.100.122:8080": {
+      "confidence": 0.3,
+      "date": "2026-12-13 06:51:37",
+      "enriched_at": "2026-12-13T18:40:05Z",
+      "family": null,
+      "suggested_tags": [
+        "opendir"
+      ],
+      "summary": "Open IP 198.211.100.122 listed on ports 80, 8080 and 8000 without further context; likely an open directory or malicious host.",
+      "threat_type": "other",
+      "tweet_id": "2132005503228334080",
+      "type": "url",
+      "value": "http://198.211.100.122:8080"
+    },
     "198.211.104.54": {
       "confidence": 0.7,
       "date": "2026-12-12 07:51:05",
@@ -12729,6 +12294,21 @@
       "tweet_id": "2131658080358424885",
       "type": "url",
       "value": "http://198.211.104.54"
+    },
+    "198.211.104.54/data.js": {
+      "confidence": 0.75,
+      "date": "2026-12-13 11:23:31",
+      "enriched_at": "2026-12-13T12:40:05Z",
+      "family": "NemesIIS",
+      "suggested_tags": [
+        "ransomware",
+        "malware"
+      ],
+      "summary": "NemesIIS loader exploits an IIS/.NET flaw to reflectively load payloads from DigitalOcean servers, preceding Sorry ransomware encryption of an Exchange server.",
+      "threat_type": "ransomware",
+      "tweet_id": "2132073927811711452",
+      "type": "url",
+      "value": "http://198.211.104.54/data.js"
     },
     "198.37.119.63": {
       "confidence": 0.9,
@@ -13553,34 +13133,6 @@
       "tweet_id": "2124205350417272965",
       "type": "domain",
       "value": "1lotterys.net"
-    },
-    "1nvcjkz.asia": {
-      "confidence": 0.92,
-      "date": "2026-11-13 04:37:04",
-      "enriched_at": "2026-11-15T00:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Phishing site impersonating JCB (MyJCB) in Japan.",
-      "threat_type": "phishing",
-      "tweet_id": "2121100005905953226",
-      "type": "domain",
-      "value": "1nvcjkz.asia"
-    },
-    "1nvcjkz.asia/srantvpp": {
-      "confidence": 0.92,
-      "date": "2026-11-13 04:37:04",
-      "enriched_at": "2026-11-15T00:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Phishing site impersonating JCB (MyJCB) in Japan.",
-      "threat_type": "phishing",
-      "tweet_id": "2121100005905953226",
-      "type": "url",
-      "value": "https://1nvcjkz.asia/srantvpp/"
     },
     "1winance.exchange": {
       "confidence": 0.85,
@@ -14550,62 +14102,6 @@
       "type": "ip",
       "value": "207.174.214.221"
     },
-    "207.57.190.183": {
-      "confidence": 0.6,
-      "date": "2026-11-13 13:58:29",
-      "enriched_at": "2026-11-15T00:40:05Z",
-      "family": "AntiFox",
-      "suggested_tags": [
-        "malware"
-      ],
-      "summary": "List of public AntiFox (ARTEX variant) deployment IPs.",
-      "threat_type": "malware",
-      "tweet_id": "2121241291514159580",
-      "type": "ip",
-      "value": "207.57.190.183"
-    },
-    "207.57.190.200": {
-      "confidence": 0.6,
-      "date": "2026-11-13 13:58:29",
-      "enriched_at": "2026-11-15T00:40:05Z",
-      "family": "AntiFox",
-      "suggested_tags": [
-        "malware"
-      ],
-      "summary": "List of public AntiFox (ARTEX variant) deployment IPs.",
-      "threat_type": "malware",
-      "tweet_id": "2121241291514159580",
-      "type": "ip",
-      "value": "207.57.190.200"
-    },
-    "207.57.190.202": {
-      "confidence": 0.6,
-      "date": "2026-11-13 13:58:29",
-      "enriched_at": "2026-11-15T00:40:05Z",
-      "family": "AntiFox",
-      "suggested_tags": [
-        "malware"
-      ],
-      "summary": "List of public AntiFox (ARTEX variant) deployment IPs.",
-      "threat_type": "malware",
-      "tweet_id": "2121241291514159580",
-      "type": "ip",
-      "value": "207.57.190.202"
-    },
-    "207.57.190.209": {
-      "confidence": 0.6,
-      "date": "2026-11-13 13:58:29",
-      "enriched_at": "2026-11-15T00:40:05Z",
-      "family": "AntiFox",
-      "suggested_tags": [
-        "malware"
-      ],
-      "summary": "List of public AntiFox (ARTEX variant) deployment IPs.",
-      "threat_type": "malware",
-      "tweet_id": "2121241291514159580",
-      "type": "ip",
-      "value": "207.57.190.209"
-    },
     "207.89.18.123": {
       "confidence": 0.5,
       "date": "2026-11-30 10:37:08",
@@ -14741,21 +14237,6 @@
       "tweet_id": "2130678211067760974",
       "type": "url",
       "value": "http://209.97.154.9"
-    },
-    "209.99.184.242": {
-      "confidence": 0.6,
-      "date": "2026-11-13 15:59:04",
-      "enriched_at": "2026-11-13T18:40:04Z",
-      "family": "NEXUS",
-      "suggested_tags": [
-        "c2",
-        "ransomware"
-      ],
-      "summary": "IP:port 209.99.184.242:8080 reported as a C2 panel associated with the NEXUS ransomware-as-a-service operation.",
-      "threat_type": "c2",
-      "tweet_id": "2121271636997656908",
-      "type": "ip",
-      "value": "209.99.184.242"
     },
     "209.99.185.60": {
       "confidence": 0.9,
@@ -15137,20 +14618,6 @@
       "tweet_id": "2124933114551996445",
       "type": "url",
       "value": "http://217.60.102.123"
-    },
-    "217.60.36.109": {
-      "confidence": 0.9,
-      "date": "2026-11-12 21:56:13",
-      "enriched_at": "2026-11-15T00:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Phishing site posing as a dance contest vote that gets WhatsApp to issue a real pairing code, linking the attacker's device and taking over the account.",
-      "threat_type": "phishing",
-      "tweet_id": "2120999128490487876",
-      "type": "url",
-      "value": "http://217.60.36.109"
     },
     "217.69.174.96": {
       "confidence": 0.8,
@@ -16268,21 +15735,6 @@
       "tweet_id": "2124257961472381042",
       "type": "sha256",
       "value": "292fad9247d8111e5c765825e9b1e142be70f53daf2469062d0532ff44b5f4b8"
-    },
-    "2937a4eaa81dbe77e0334b806e06bf65dde68eaea23849bb5da6370c67994266": {
-      "confidence": 0.85,
-      "date": "2026-11-13 08:16:38",
-      "enriched_at": "2026-11-13T12:40:04Z",
-      "family": "CWPdoor",
-      "suggested_tags": [
-        "malware",
-        "trojan"
-      ],
-      "summary": "CWPdoor: Linux backdoor stager replaces the Control Web Panel cwpsrv daemon with a trojanized ELF implant that passively waits for crafted HTTP(S) requests.",
-      "threat_type": "malware",
-      "tweet_id": "2121155262774157819",
-      "type": "sha256",
-      "value": "2937a4eaa81dbe77e0334b806e06bf65dde68eaea23849bb5da6370c67994266"
     },
     "29d2c70d36b5713d4e6523514ee49d0198a8e8aff4ca02ca86ac429dee908be3": {
       "confidence": 0.8,
@@ -17515,20 +16967,6 @@
       "type": "url",
       "value": "http://31.59.166.86"
     },
-    "31.59.184.185": {
-      "confidence": 0.7,
-      "date": "2026-11-13 14:58:44",
-      "enriched_at": "2026-11-15T00:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "c2"
-      ],
-      "summary": "C2 server config with two servers over UDP/WSS found via cert subject QFC-Server on Censys.",
-      "threat_type": "c2",
-      "tweet_id": "2121256456704192963",
-      "type": "ip",
-      "value": "31.59.184.185"
-    },
     "31.59.220.100": {
       "confidence": 0.6,
       "date": "2026-12-05 18:35:04",
@@ -17774,22 +17212,6 @@
       "type": "md5",
       "value": "32b9fd8401a093a2361fd8e240031e29"
     },
-    "32c77d8dd7b64f8cf26ebda293e0809c062dd57d81d853bb56b8aa69cbb24156": {
-      "confidence": 0.85,
-      "date": "2026-11-13 06:06:31",
-      "enriched_at": "2026-11-15T00:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "android",
-        "phishing",
-        "malware"
-      ],
-      "summary": "Android malware disguised as FamilyMart, distributed via a phishing site.",
-      "threat_type": "malware",
-      "tweet_id": "2121122516555227510",
-      "type": "sha256",
-      "value": "32c77d8dd7b64f8cf26ebda293e0809c062dd57d81d853bb56b8aa69cbb24156"
-    },
     "33.3mir3.org": {
       "confidence": 0.65,
       "date": "2026-11-22 13:57:17",
@@ -17921,33 +17343,19 @@
       "type": "ip",
       "value": "34.207.196.78"
     },
-    "34.61.246.29": {
-      "confidence": 0.6,
-      "date": "2026-11-13 13:58:29",
-      "enriched_at": "2026-11-15T00:40:05Z",
-      "family": "AntiFox",
+    "34.76.180.229": {
+      "confidence": 0.85,
+      "date": "2026-12-12 20:09:33",
+      "enriched_at": "2026-12-13T00:40:04Z",
+      "family": null,
       "suggested_tags": [
-        "malware"
+        "phishing"
       ],
-      "summary": "List of public AntiFox (ARTEX variant) deployment IPs.",
-      "threat_type": "malware",
-      "tweet_id": "2121241291514159580",
+      "summary": "Phishing site on website.laraservicestt.com/shop hosted on Google Cloud infrastructure, detected by PhishStats.",
+      "threat_type": "phishing",
+      "tweet_id": "2131843921915363464",
       "type": "ip",
-      "value": "34.61.246.29"
-    },
-    "34.87.21.154": {
-      "confidence": 0.6,
-      "date": "2026-11-13 13:58:29",
-      "enriched_at": "2026-11-15T00:40:05Z",
-      "family": "AntiFox",
-      "suggested_tags": [
-        "malware"
-      ],
-      "summary": "List of public AntiFox (ARTEX variant) deployment IPs.",
-      "threat_type": "malware",
-      "tweet_id": "2121241291514159580",
-      "type": "ip",
-      "value": "34.87.21.154"
+      "value": "34.76.180.229"
     },
     "34.96.240.229": {
       "confidence": 0.7,
@@ -19054,20 +18462,6 @@
       "type": "url",
       "value": "http://38.76.161.95"
     },
-    "38.76.182.7": {
-      "confidence": 0.6,
-      "date": "2026-11-13 13:58:29",
-      "enriched_at": "2026-11-15T00:40:05Z",
-      "family": "AntiFox",
-      "suggested_tags": [
-        "malware"
-      ],
-      "summary": "List of public AntiFox (ARTEX variant) deployment IPs.",
-      "threat_type": "malware",
-      "tweet_id": "2121241291514159580",
-      "type": "ip",
-      "value": "38.76.182.7"
-    },
     "38.76.223.213": {
       "confidence": 0.8,
       "date": "2026-11-24 22:06:58",
@@ -19175,21 +18569,6 @@
       "tweet_id": "2126278176229777503",
       "type": "sha256",
       "value": "393d2f9f05affa88aaa19f29f041d28fe5c3e1fc2fd84c76d1e2f1aa6da74a83"
-    },
-    "398734fdf3782026cdc15b49cf70363064f0a129ebbf0e757e6405216f8a4fdf": {
-      "confidence": 0.6,
-      "date": "2026-11-12 21:51:08",
-      "enriched_at": "2026-11-15T00:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "malware",
-        "c2"
-      ],
-      "summary": "macOS/Node.js loader chain that fetches its payload via a TRON memo pointing to a BSC transaction. Uses a staged C2 and persists as a fake AppleAccountSync app.",
-      "threat_type": "malware",
-      "tweet_id": "2120997852339961914",
-      "type": "sha256",
-      "value": "398734fdf3782026cdc15b49cf70363064f0a129ebbf0e757e6405216f8a4fdf"
     },
     "3987d2ddbdb15b8294dfc0bc10e89210": {
       "confidence": 0.2,
@@ -19791,6 +19170,21 @@
       "type": "sha256",
       "value": "4028d6040fcbe75410869c9615ccda137d77f4c9a81855dc25e368e7677b620c"
     },
+    "407f54e510a3c1e1a780520aff1e0ee4d29ab80091311a7834e9ea66764fab92": {
+      "confidence": 0.45,
+      "date": "2026-12-13 14:41:46",
+      "enriched_at": "2026-12-13T18:40:05Z",
+      "family": null,
+      "suggested_tags": [
+        "apt",
+        "malware"
+      ],
+      "summary": "Suspicious installer.lnk sample tied to dashboard.gsresponder.live, tagged by the reporter as APT activity.",
+      "threat_type": "malware",
+      "tweet_id": "2132123822702936532",
+      "type": "sha256",
+      "value": "407f54e510a3c1e1a780520aff1e0ee4d29ab80091311a7834e9ea66764fab92"
+    },
     "40f55067089a74db73d58d74ca83e29823b2d2ebc5cc8fdc517f88f9d35174ad": {
       "confidence": 0.45,
       "date": "2026-11-19 11:13:01",
@@ -20024,20 +19418,6 @@
       "tweet_id": "2131295063804391435",
       "type": "url",
       "value": "http://43.129.194.231:443"
-    },
-    "43.129.217.56": {
-      "confidence": 0.92,
-      "date": "2026-11-13 04:37:04",
-      "enriched_at": "2026-11-15T00:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Phishing site impersonating JCB (MyJCB) in Japan.",
-      "threat_type": "phishing",
-      "tweet_id": "2121100005905953226",
-      "type": "url",
-      "value": "http://43.129.217.56"
     },
     "43.129.221.97": {
       "confidence": 0.6,
@@ -20400,6 +19780,33 @@
       "type": "ip",
       "value": "43.167.172.155"
     },
+    "43.167.26.104": {
+      "confidence": 0.55,
+      "date": "2026-12-13 06:17:43",
+      "enriched_at": "2026-12-13T12:40:05Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing",
+        "malware"
+      ],
+      "summary": "Japanese phishing campaign with redirector and landing hosts delivering a malicious file from an AWS Lambda URL; sample hash shared.",
+      "threat_type": "phishing",
+      "tweet_id": "2131996970608906312",
+      "type": "ip",
+      "value": "43.167.26.104"
+    },
+    "43.167.44.89": {
+      "confidence": 0.35,
+      "date": "2026-12-13 08:40:20",
+      "enriched_at": "2026-12-13T12:40:05Z",
+      "family": null,
+      "suggested_tags": [],
+      "summary": "Infrastructure list of suspicious domains and IPs (jssdny[.]com, 43.167.44.89 and related hosts) with redirect pages; likely part of a phishing/malware campaign.",
+      "threat_type": "other",
+      "tweet_id": "2132032863822569850",
+      "type": "ip",
+      "value": "43.167.44.89"
+    },
     "43.167.83.40": {
       "confidence": 0.85,
       "date": "2026-12-07 08:21:15",
@@ -20455,6 +19862,21 @@
       "tweet_id": "2129185070359441488",
       "type": "ip",
       "value": "43.167.88.107"
+    },
+    "43.167.92.74": {
+      "confidence": 0.55,
+      "date": "2026-12-13 06:17:43",
+      "enriched_at": "2026-12-13T12:40:05Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing",
+        "malware"
+      ],
+      "summary": "Japanese phishing campaign with redirector and landing hosts delivering a malicious file from an AWS Lambda URL; sample hash shared.",
+      "threat_type": "phishing",
+      "tweet_id": "2131996970608906312",
+      "type": "ip",
+      "value": "43.167.92.74"
     },
     "43.172.40.251": {
       "confidence": 0.4,
@@ -21013,6 +20435,36 @@
       "type": "url",
       "value": "http://45.150.10.89"
     },
+    "45.153.127.249": {
+      "confidence": 0.7,
+      "date": "2026-12-13 01:27:17",
+      "enriched_at": "2026-12-13T06:40:04Z",
+      "family": "Octo",
+      "suggested_tags": [
+        "c2",
+        "android"
+      ],
+      "summary": "Octo MQTT C2 panel identified at 45.153.127.249.",
+      "threat_type": "c2",
+      "tweet_id": "2131923883632771243",
+      "type": "url",
+      "value": "http://45.153.127.249"
+    },
+    "45.153.34.121": {
+      "confidence": 0.6,
+      "date": "2026-12-13 04:36:51",
+      "enriched_at": "2026-12-13T06:40:04Z",
+      "family": "BatiBat",
+      "suggested_tags": [
+        "stealer",
+        "infostealer"
+      ],
+      "summary": "IP address 45.153.34.121 associated with the BatiBat stealer, shared as a CTI indicator.",
+      "threat_type": "malware",
+      "tweet_id": "2131971588686065757",
+      "type": "url",
+      "value": "http://45.153.34.121"
+    },
     "45.153.34.77": {
       "confidence": 0.4,
       "date": "2026-12-02 11:54:16",
@@ -21169,35 +20621,6 @@
       "type": "ip",
       "value": "45.156.87.176"
     },
-    "45.158.196.141": {
-      "confidence": 0.55,
-      "date": "2026-11-12 21:33:49",
-      "enriched_at": "2026-12-12T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "malware",
-        "c2"
-      ],
-      "summary": "VMware ESXi backdoor with associated infrastructure IPs and a sample on MalwareBazaar.",
-      "threat_type": "malware",
-      "tweet_id": "2120993491295875525",
-      "type": "url",
-      "value": "http://45.158.196.141"
-    },
-    "45.158.196.81": {
-      "confidence": 0.6,
-      "date": "2026-11-12 21:33:49",
-      "enriched_at": "2026-11-15T00:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "malware"
-      ],
-      "summary": "VMware ESXi backdoor with associated IPs and a sample hash on MalwareBazaar, covered in a writeup by Recorded.",
-      "threat_type": "malware",
-      "tweet_id": "2120993491295875525",
-      "type": "url",
-      "value": "http://45.158.196.81"
-    },
     "45.192.212.85": {
       "confidence": 0.5,
       "date": "2026-11-30 15:51:54",
@@ -21225,20 +20648,6 @@
       "type": "url",
       "value": "http://45.196.97.119"
     },
-    "45.199.130.20": {
-      "confidence": 0.6,
-      "date": "2026-11-13 13:58:29",
-      "enriched_at": "2026-11-15T00:40:05Z",
-      "family": "AntiFox",
-      "suggested_tags": [
-        "malware"
-      ],
-      "summary": "List of public AntiFox (ARTEX variant) deployment IPs.",
-      "threat_type": "malware",
-      "tweet_id": "2121241291514159580",
-      "type": "ip",
-      "value": "45.199.130.20"
-    },
     "45.199.130.245": {
       "confidence": 0.3,
       "date": "2026-11-16 06:50:43",
@@ -21262,34 +20671,6 @@
       "tweet_id": "2125579874718908568",
       "type": "ip",
       "value": "45.199.130.250"
-    },
-    "45.204.71.168": {
-      "confidence": 0.6,
-      "date": "2026-11-13 13:58:29",
-      "enriched_at": "2026-11-15T00:40:05Z",
-      "family": "AntiFox",
-      "suggested_tags": [
-        "malware"
-      ],
-      "summary": "List of public AntiFox (ARTEX variant) deployment IPs.",
-      "threat_type": "malware",
-      "tweet_id": "2121241291514159580",
-      "type": "ip",
-      "value": "45.204.71.168"
-    },
-    "45.204.71.197": {
-      "confidence": 0.6,
-      "date": "2026-11-13 13:58:29",
-      "enriched_at": "2026-11-15T00:40:05Z",
-      "family": "AntiFox",
-      "suggested_tags": [
-        "malware"
-      ],
-      "summary": "List of public AntiFox (ARTEX variant) deployment IPs.",
-      "threat_type": "malware",
-      "tweet_id": "2121241291514159580",
-      "type": "ip",
-      "value": "45.204.71.197"
     },
     "45.221.114.240": {
       "confidence": 0.8,
@@ -21992,34 +21373,6 @@
       "type": "ip",
       "value": "47.111.107.38"
     },
-    "47.236.178.151": {
-      "confidence": 0.6,
-      "date": "2026-11-13 13:58:29",
-      "enriched_at": "2026-11-15T00:40:05Z",
-      "family": "AntiFox",
-      "suggested_tags": [
-        "malware"
-      ],
-      "summary": "List of public AntiFox (ARTEX variant) deployment IPs.",
-      "threat_type": "malware",
-      "tweet_id": "2121241291514159580",
-      "type": "ip",
-      "value": "47.236.178.151"
-    },
-    "47.236.66.74": {
-      "confidence": 0.6,
-      "date": "2026-11-13 16:00:31",
-      "enriched_at": "2026-11-13T18:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "c2"
-      ],
-      "summary": "Two IP:port endpoints (185.139.215.221:1443 and 47.236.66.74:8080) reported as C2 panel infrastructure.",
-      "threat_type": "c2",
-      "tweet_id": "2121272002921250845",
-      "type": "ip",
-      "value": "47.236.66.74"
-    },
     "47.237.132.138": {
       "confidence": 0.8,
       "date": "2026-11-24 22:06:58",
@@ -22036,48 +21389,6 @@
       "tweet_id": "2125350488296087965",
       "type": "ip",
       "value": "47.237.132.138"
-    },
-    "47.237.14.233": {
-      "confidence": 0.6,
-      "date": "2026-11-13 13:58:29",
-      "enriched_at": "2026-11-15T00:40:05Z",
-      "family": "AntiFox",
-      "suggested_tags": [
-        "malware"
-      ],
-      "summary": "List of public AntiFox (ARTEX variant) deployment IPs.",
-      "threat_type": "malware",
-      "tweet_id": "2121241291514159580",
-      "type": "ip",
-      "value": "47.237.14.233"
-    },
-    "47.237.163.127": {
-      "confidence": 0.6,
-      "date": "2026-11-13 13:58:29",
-      "enriched_at": "2026-11-15T00:40:05Z",
-      "family": "AntiFox",
-      "suggested_tags": [
-        "malware"
-      ],
-      "summary": "List of public AntiFox (ARTEX variant) deployment IPs.",
-      "threat_type": "malware",
-      "tweet_id": "2121241291514159580",
-      "type": "ip",
-      "value": "47.237.163.127"
-    },
-    "47.237.191.103": {
-      "confidence": 0.6,
-      "date": "2026-11-13 13:58:29",
-      "enriched_at": "2026-11-15T00:40:05Z",
-      "family": "AntiFox",
-      "suggested_tags": [
-        "malware"
-      ],
-      "summary": "List of public AntiFox (ARTEX variant) deployment IPs.",
-      "threat_type": "malware",
-      "tweet_id": "2121241291514159580",
-      "type": "ip",
-      "value": "47.237.191.103"
     },
     "47.238.95.11": {
       "confidence": 0.75,
@@ -22096,118 +21407,6 @@
       "type": "url",
       "value": "https://47.238.95.11"
     },
-    "47.245.170.119": {
-      "confidence": 0.6,
-      "date": "2026-11-13 13:58:29",
-      "enriched_at": "2026-11-15T00:40:05Z",
-      "family": "AntiFox",
-      "suggested_tags": [
-        "malware"
-      ],
-      "summary": "List of public AntiFox (ARTEX variant) deployment IPs.",
-      "threat_type": "malware",
-      "tweet_id": "2121241291514159580",
-      "type": "ip",
-      "value": "47.245.170.119"
-    },
-    "47.245.183.196": {
-      "confidence": 0.6,
-      "date": "2026-11-13 13:58:29",
-      "enriched_at": "2026-11-15T00:40:05Z",
-      "family": "AntiFox",
-      "suggested_tags": [
-        "malware"
-      ],
-      "summary": "List of public AntiFox (ARTEX variant) deployment IPs.",
-      "threat_type": "malware",
-      "tweet_id": "2121241291514159580",
-      "type": "ip",
-      "value": "47.245.183.196"
-    },
-    "47.245.32.206": {
-      "confidence": 0.6,
-      "date": "2026-11-13 13:58:29",
-      "enriched_at": "2026-11-15T00:40:05Z",
-      "family": "AntiFox",
-      "suggested_tags": [
-        "malware"
-      ],
-      "summary": "List of public AntiFox (ARTEX variant) deployment IPs.",
-      "threat_type": "malware",
-      "tweet_id": "2121241291514159580",
-      "type": "ip",
-      "value": "47.245.32.206"
-    },
-    "47.250.125.197": {
-      "confidence": 0.6,
-      "date": "2026-11-13 13:58:29",
-      "enriched_at": "2026-11-15T00:40:05Z",
-      "family": "AntiFox",
-      "suggested_tags": [
-        "malware"
-      ],
-      "summary": "List of public AntiFox (ARTEX variant) deployment IPs.",
-      "threat_type": "malware",
-      "tweet_id": "2121241291514159580",
-      "type": "ip",
-      "value": "47.250.125.197"
-    },
-    "47.250.148.61": {
-      "confidence": 0.6,
-      "date": "2026-11-13 13:58:29",
-      "enriched_at": "2026-11-15T00:40:05Z",
-      "family": "AntiFox",
-      "suggested_tags": [
-        "malware"
-      ],
-      "summary": "List of public AntiFox (ARTEX variant) deployment IPs.",
-      "threat_type": "malware",
-      "tweet_id": "2121241291514159580",
-      "type": "ip",
-      "value": "47.250.148.61"
-    },
-    "47.250.178.17": {
-      "confidence": 0.6,
-      "date": "2026-11-13 13:58:29",
-      "enriched_at": "2026-11-15T00:40:05Z",
-      "family": "AntiFox",
-      "suggested_tags": [
-        "malware"
-      ],
-      "summary": "List of public AntiFox (ARTEX variant) deployment IPs.",
-      "threat_type": "malware",
-      "tweet_id": "2121241291514159580",
-      "type": "ip",
-      "value": "47.250.178.17"
-    },
-    "47.250.213.142": {
-      "confidence": 0.6,
-      "date": "2026-11-13 13:58:29",
-      "enriched_at": "2026-11-15T00:40:05Z",
-      "family": "AntiFox",
-      "suggested_tags": [
-        "malware"
-      ],
-      "summary": "List of public AntiFox (ARTEX variant) deployment IPs.",
-      "threat_type": "malware",
-      "tweet_id": "2121241291514159580",
-      "type": "ip",
-      "value": "47.250.213.142"
-    },
-    "47.251.36.196": {
-      "confidence": 0.6,
-      "date": "2026-11-13 13:58:29",
-      "enriched_at": "2026-11-15T00:40:05Z",
-      "family": "AntiFox",
-      "suggested_tags": [
-        "malware"
-      ],
-      "summary": "List of public AntiFox (ARTEX variant) deployment IPs.",
-      "threat_type": "malware",
-      "tweet_id": "2121241291514159580",
-      "type": "ip",
-      "value": "47.251.36.196"
-    },
     "47.252.41.23": {
       "confidence": 0.5,
       "date": "2026-11-30 15:51:54",
@@ -22219,34 +21418,6 @@
       "tweet_id": "2127430426952089859",
       "type": "url",
       "value": "http://47.252.41.23"
-    },
-    "47.253.150.248": {
-      "confidence": 0.6,
-      "date": "2026-11-13 13:58:29",
-      "enriched_at": "2026-11-15T00:40:05Z",
-      "family": "AntiFox",
-      "suggested_tags": [
-        "malware"
-      ],
-      "summary": "List of public AntiFox (ARTEX variant) deployment IPs.",
-      "threat_type": "malware",
-      "tweet_id": "2121241291514159580",
-      "type": "ip",
-      "value": "47.253.150.248"
-    },
-    "47.254.184.9": {
-      "confidence": 0.6,
-      "date": "2026-11-13 13:58:29",
-      "enriched_at": "2026-11-15T00:40:05Z",
-      "family": "AntiFox",
-      "suggested_tags": [
-        "malware"
-      ],
-      "summary": "List of public AntiFox (ARTEX variant) deployment IPs.",
-      "threat_type": "malware",
-      "tweet_id": "2121241291514159580",
-      "type": "ip",
-      "value": "47.254.184.9"
     },
     "47.74.16.38": {
       "confidence": 0.85,
@@ -22261,48 +21432,6 @@
       "tweet_id": "2126224678247350492",
       "type": "ip",
       "value": "47.74.16.38"
-    },
-    "47.74.17.224": {
-      "confidence": 0.6,
-      "date": "2026-11-13 13:58:29",
-      "enriched_at": "2026-11-15T00:40:05Z",
-      "family": "AntiFox",
-      "suggested_tags": [
-        "malware"
-      ],
-      "summary": "List of public AntiFox (ARTEX variant) deployment IPs.",
-      "threat_type": "malware",
-      "tweet_id": "2121241291514159580",
-      "type": "ip",
-      "value": "47.74.17.224"
-    },
-    "47.74.24.35": {
-      "confidence": 0.6,
-      "date": "2026-11-13 13:58:29",
-      "enriched_at": "2026-11-15T00:40:05Z",
-      "family": "AntiFox",
-      "suggested_tags": [
-        "malware"
-      ],
-      "summary": "List of public AntiFox (ARTEX variant) deployment IPs.",
-      "threat_type": "malware",
-      "tweet_id": "2121241291514159580",
-      "type": "ip",
-      "value": "47.74.24.35"
-    },
-    "47.74.42.176": {
-      "confidence": 0.6,
-      "date": "2026-11-13 13:58:29",
-      "enriched_at": "2026-11-15T00:40:05Z",
-      "family": "AntiFox",
-      "suggested_tags": [
-        "malware"
-      ],
-      "summary": "List of public AntiFox (ARTEX variant) deployment IPs.",
-      "threat_type": "malware",
-      "tweet_id": "2121241291514159580",
-      "type": "ip",
-      "value": "47.74.42.176"
     },
     "47.76.174.189": {
       "confidence": 0.6,
@@ -22320,244 +21449,6 @@
       "type": "url",
       "value": "http://47.76.174.189"
     },
-    "47.79.120.30": {
-      "confidence": 0.6,
-      "date": "2026-11-13 13:58:29",
-      "enriched_at": "2026-11-15T00:40:05Z",
-      "family": "AntiFox",
-      "suggested_tags": [
-        "malware"
-      ],
-      "summary": "List of public AntiFox (ARTEX variant) deployment IPs.",
-      "threat_type": "malware",
-      "tweet_id": "2121241291514159580",
-      "type": "ip",
-      "value": "47.79.120.30"
-    },
-    "47.79.232.72": {
-      "confidence": 0.6,
-      "date": "2026-11-13 13:58:29",
-      "enriched_at": "2026-11-15T00:40:05Z",
-      "family": "AntiFox",
-      "suggested_tags": [
-        "malware"
-      ],
-      "summary": "List of public AntiFox (ARTEX variant) deployment IPs.",
-      "threat_type": "malware",
-      "tweet_id": "2121241291514159580",
-      "type": "ip",
-      "value": "47.79.232.72"
-    },
-    "47.79.234.66": {
-      "confidence": 0.6,
-      "date": "2026-11-13 13:58:29",
-      "enriched_at": "2026-11-15T00:40:05Z",
-      "family": "AntiFox",
-      "suggested_tags": [
-        "malware"
-      ],
-      "summary": "List of public AntiFox (ARTEX variant) deployment IPs.",
-      "threat_type": "malware",
-      "tweet_id": "2121241291514159580",
-      "type": "ip",
-      "value": "47.79.234.66"
-    },
-    "47.79.234.79": {
-      "confidence": 0.6,
-      "date": "2026-11-13 13:58:29",
-      "enriched_at": "2026-11-15T00:40:05Z",
-      "family": "AntiFox",
-      "suggested_tags": [
-        "malware"
-      ],
-      "summary": "List of public AntiFox (ARTEX variant) deployment IPs.",
-      "threat_type": "malware",
-      "tweet_id": "2121241291514159580",
-      "type": "ip",
-      "value": "47.79.234.79"
-    },
-    "47.79.236.115": {
-      "confidence": 0.6,
-      "date": "2026-11-13 13:58:29",
-      "enriched_at": "2026-11-15T00:40:05Z",
-      "family": "AntiFox",
-      "suggested_tags": [
-        "malware"
-      ],
-      "summary": "List of public AntiFox (ARTEX variant) deployment IPs.",
-      "threat_type": "malware",
-      "tweet_id": "2121241291514159580",
-      "type": "ip",
-      "value": "47.79.236.115"
-    },
-    "47.79.255.53": {
-      "confidence": 0.6,
-      "date": "2026-11-13 13:58:29",
-      "enriched_at": "2026-11-15T00:40:05Z",
-      "family": "AntiFox",
-      "suggested_tags": [
-        "malware"
-      ],
-      "summary": "List of public AntiFox (ARTEX variant) deployment IPs.",
-      "threat_type": "malware",
-      "tweet_id": "2121241291514159580",
-      "type": "ip",
-      "value": "47.79.255.53"
-    },
-    "47.79.3.173": {
-      "confidence": 0.6,
-      "date": "2026-11-13 13:58:29",
-      "enriched_at": "2026-11-15T00:40:05Z",
-      "family": "AntiFox",
-      "suggested_tags": [
-        "malware"
-      ],
-      "summary": "List of public AntiFox (ARTEX variant) deployment IPs.",
-      "threat_type": "malware",
-      "tweet_id": "2121241291514159580",
-      "type": "ip",
-      "value": "47.79.3.173"
-    },
-    "47.79.32.9": {
-      "confidence": 0.6,
-      "date": "2026-11-13 13:58:29",
-      "enriched_at": "2026-11-15T00:40:05Z",
-      "family": "AntiFox",
-      "suggested_tags": [
-        "malware"
-      ],
-      "summary": "List of public AntiFox (ARTEX variant) deployment IPs.",
-      "threat_type": "malware",
-      "tweet_id": "2121241291514159580",
-      "type": "ip",
-      "value": "47.79.32.9"
-    },
-    "47.79.34.143": {
-      "confidence": 0.6,
-      "date": "2026-11-13 13:58:29",
-      "enriched_at": "2026-11-15T00:40:05Z",
-      "family": "AntiFox",
-      "suggested_tags": [
-        "malware"
-      ],
-      "summary": "List of public AntiFox (ARTEX variant) deployment IPs.",
-      "threat_type": "malware",
-      "tweet_id": "2121241291514159580",
-      "type": "ip",
-      "value": "47.79.34.143"
-    },
-    "47.79.35.92": {
-      "confidence": 0.6,
-      "date": "2026-11-13 13:58:29",
-      "enriched_at": "2026-11-15T00:40:05Z",
-      "family": "AntiFox",
-      "suggested_tags": [
-        "malware"
-      ],
-      "summary": "List of public AntiFox (ARTEX variant) deployment IPs.",
-      "threat_type": "malware",
-      "tweet_id": "2121241291514159580",
-      "type": "ip",
-      "value": "47.79.35.92"
-    },
-    "47.79.38.164": {
-      "confidence": 0.6,
-      "date": "2026-11-13 13:58:29",
-      "enriched_at": "2026-11-15T00:40:05Z",
-      "family": "AntiFox",
-      "suggested_tags": [
-        "malware"
-      ],
-      "summary": "List of public AntiFox (ARTEX variant) deployment IPs.",
-      "threat_type": "malware",
-      "tweet_id": "2121241291514159580",
-      "type": "ip",
-      "value": "47.79.38.164"
-    },
-    "47.79.38.84": {
-      "confidence": 0.6,
-      "date": "2026-11-13 13:58:29",
-      "enriched_at": "2026-11-15T00:40:05Z",
-      "family": "AntiFox",
-      "suggested_tags": [
-        "malware"
-      ],
-      "summary": "List of public AntiFox (ARTEX variant) deployment IPs.",
-      "threat_type": "malware",
-      "tweet_id": "2121241291514159580",
-      "type": "ip",
-      "value": "47.79.38.84"
-    },
-    "47.79.4.33": {
-      "confidence": 0.6,
-      "date": "2026-11-13 13:58:29",
-      "enriched_at": "2026-11-15T00:40:05Z",
-      "family": "AntiFox",
-      "suggested_tags": [
-        "malware"
-      ],
-      "summary": "List of public AntiFox (ARTEX variant) deployment IPs.",
-      "threat_type": "malware",
-      "tweet_id": "2121241291514159580",
-      "type": "ip",
-      "value": "47.79.4.33"
-    },
-    "47.79.40.171": {
-      "confidence": 0.6,
-      "date": "2026-11-13 13:58:29",
-      "enriched_at": "2026-11-15T00:40:05Z",
-      "family": "AntiFox",
-      "suggested_tags": [
-        "malware"
-      ],
-      "summary": "List of public AntiFox (ARTEX variant) deployment IPs.",
-      "threat_type": "malware",
-      "tweet_id": "2121241291514159580",
-      "type": "ip",
-      "value": "47.79.40.171"
-    },
-    "47.79.40.180": {
-      "confidence": 0.6,
-      "date": "2026-11-13 13:58:29",
-      "enriched_at": "2026-11-15T00:40:05Z",
-      "family": "AntiFox",
-      "suggested_tags": [
-        "malware"
-      ],
-      "summary": "List of public AntiFox (ARTEX variant) deployment IPs.",
-      "threat_type": "malware",
-      "tweet_id": "2121241291514159580",
-      "type": "ip",
-      "value": "47.79.40.180"
-    },
-    "47.79.40.208": {
-      "confidence": 0.6,
-      "date": "2026-11-13 13:58:29",
-      "enriched_at": "2026-11-15T00:40:05Z",
-      "family": "AntiFox",
-      "suggested_tags": [
-        "malware"
-      ],
-      "summary": "List of public AntiFox (ARTEX variant) deployment IPs.",
-      "threat_type": "malware",
-      "tweet_id": "2121241291514159580",
-      "type": "ip",
-      "value": "47.79.40.208"
-    },
-    "47.79.40.209": {
-      "confidence": 0.6,
-      "date": "2026-11-13 13:58:29",
-      "enriched_at": "2026-11-15T00:40:05Z",
-      "family": "AntiFox",
-      "suggested_tags": [
-        "malware"
-      ],
-      "summary": "List of public AntiFox (ARTEX variant) deployment IPs.",
-      "threat_type": "malware",
-      "tweet_id": "2121241291514159580",
-      "type": "ip",
-      "value": "47.79.40.209"
-    },
     "47.79.40.236": {
       "confidence": 0.4,
       "date": "2026-11-25 13:18:28",
@@ -22569,146 +21460,6 @@
       "tweet_id": "2125579874718908568",
       "type": "ip",
       "value": "47.79.40.236"
-    },
-    "47.79.40.252": {
-      "confidence": 0.6,
-      "date": "2026-11-13 13:58:29",
-      "enriched_at": "2026-11-15T00:40:05Z",
-      "family": "AntiFox",
-      "suggested_tags": [
-        "malware"
-      ],
-      "summary": "List of public AntiFox (ARTEX variant) deployment IPs.",
-      "threat_type": "malware",
-      "tweet_id": "2121241291514159580",
-      "type": "ip",
-      "value": "47.79.40.252"
-    },
-    "47.79.40.53": {
-      "confidence": 0.6,
-      "date": "2026-11-13 13:58:29",
-      "enriched_at": "2026-11-15T00:40:05Z",
-      "family": "AntiFox",
-      "suggested_tags": [
-        "malware"
-      ],
-      "summary": "List of public AntiFox (ARTEX variant) deployment IPs.",
-      "threat_type": "malware",
-      "tweet_id": "2121241291514159580",
-      "type": "ip",
-      "value": "47.79.40.53"
-    },
-    "47.79.40.77": {
-      "confidence": 0.6,
-      "date": "2026-11-13 13:58:29",
-      "enriched_at": "2026-11-15T00:40:05Z",
-      "family": "AntiFox",
-      "suggested_tags": [
-        "malware"
-      ],
-      "summary": "List of public AntiFox (ARTEX variant) deployment IPs.",
-      "threat_type": "malware",
-      "tweet_id": "2121241291514159580",
-      "type": "ip",
-      "value": "47.79.40.77"
-    },
-    "47.79.41.165": {
-      "confidence": 0.6,
-      "date": "2026-11-13 13:58:29",
-      "enriched_at": "2026-11-15T00:40:05Z",
-      "family": "AntiFox",
-      "suggested_tags": [
-        "malware"
-      ],
-      "summary": "List of public AntiFox (ARTEX variant) deployment IPs.",
-      "threat_type": "malware",
-      "tweet_id": "2121241291514159580",
-      "type": "ip",
-      "value": "47.79.41.165"
-    },
-    "47.79.41.210": {
-      "confidence": 0.6,
-      "date": "2026-11-13 13:58:29",
-      "enriched_at": "2026-11-15T00:40:05Z",
-      "family": "AntiFox",
-      "suggested_tags": [
-        "malware"
-      ],
-      "summary": "List of public AntiFox (ARTEX variant) deployment IPs.",
-      "threat_type": "malware",
-      "tweet_id": "2121241291514159580",
-      "type": "ip",
-      "value": "47.79.41.210"
-    },
-    "47.79.41.212": {
-      "confidence": 0.6,
-      "date": "2026-11-13 13:58:29",
-      "enriched_at": "2026-11-15T00:40:05Z",
-      "family": "AntiFox",
-      "suggested_tags": [
-        "malware"
-      ],
-      "summary": "List of public AntiFox (ARTEX variant) deployment IPs.",
-      "threat_type": "malware",
-      "tweet_id": "2121241291514159580",
-      "type": "ip",
-      "value": "47.79.41.212"
-    },
-    "47.79.41.218": {
-      "confidence": 0.6,
-      "date": "2026-11-13 13:58:29",
-      "enriched_at": "2026-11-15T00:40:05Z",
-      "family": "AntiFox",
-      "suggested_tags": [
-        "malware"
-      ],
-      "summary": "List of public AntiFox (ARTEX variant) deployment IPs.",
-      "threat_type": "malware",
-      "tweet_id": "2121241291514159580",
-      "type": "ip",
-      "value": "47.79.41.218"
-    },
-    "47.79.41.224": {
-      "confidence": 0.6,
-      "date": "2026-11-13 13:58:29",
-      "enriched_at": "2026-11-15T00:40:05Z",
-      "family": "AntiFox",
-      "suggested_tags": [
-        "malware"
-      ],
-      "summary": "List of public AntiFox (ARTEX variant) deployment IPs.",
-      "threat_type": "malware",
-      "tweet_id": "2121241291514159580",
-      "type": "ip",
-      "value": "47.79.41.224"
-    },
-    "47.79.41.246": {
-      "confidence": 0.6,
-      "date": "2026-11-13 13:58:29",
-      "enriched_at": "2026-11-15T00:40:05Z",
-      "family": "AntiFox",
-      "suggested_tags": [
-        "malware"
-      ],
-      "summary": "List of public AntiFox (ARTEX variant) deployment IPs.",
-      "threat_type": "malware",
-      "tweet_id": "2121241291514159580",
-      "type": "ip",
-      "value": "47.79.41.246"
-    },
-    "47.79.85.229": {
-      "confidence": 0.6,
-      "date": "2026-11-13 13:58:29",
-      "enriched_at": "2026-11-15T00:40:05Z",
-      "family": "AntiFox",
-      "suggested_tags": [
-        "malware"
-      ],
-      "summary": "List of public AntiFox (ARTEX variant) deployment IPs.",
-      "threat_type": "malware",
-      "tweet_id": "2121241291514159580",
-      "type": "ip",
-      "value": "47.79.85.229"
     },
     "47.79.86.8": {
       "confidence": 0.9,
@@ -22724,20 +21475,6 @@
       "type": "ip",
       "value": "47.79.86.8"
     },
-    "47.79.88.19": {
-      "confidence": 0.6,
-      "date": "2026-11-13 13:58:29",
-      "enriched_at": "2026-11-15T00:40:05Z",
-      "family": "AntiFox",
-      "suggested_tags": [
-        "malware"
-      ],
-      "summary": "List of public AntiFox (ARTEX variant) deployment IPs.",
-      "threat_type": "malware",
-      "tweet_id": "2121241291514159580",
-      "type": "ip",
-      "value": "47.79.88.19"
-    },
     "47.79.89.122": {
       "confidence": 0.4,
       "date": "2026-11-25 13:18:28",
@@ -22749,34 +21486,6 @@
       "tweet_id": "2125579874718908568",
       "type": "ip",
       "value": "47.79.89.122"
-    },
-    "47.79.89.2": {
-      "confidence": 0.6,
-      "date": "2026-11-13 13:58:29",
-      "enriched_at": "2026-11-15T00:40:05Z",
-      "family": "AntiFox",
-      "suggested_tags": [
-        "malware"
-      ],
-      "summary": "List of public AntiFox (ARTEX variant) deployment IPs.",
-      "threat_type": "malware",
-      "tweet_id": "2121241291514159580",
-      "type": "ip",
-      "value": "47.79.89.2"
-    },
-    "47.79.89.216": {
-      "confidence": 0.6,
-      "date": "2026-11-13 13:58:29",
-      "enriched_at": "2026-11-15T00:40:05Z",
-      "family": "AntiFox",
-      "suggested_tags": [
-        "malware"
-      ],
-      "summary": "List of public AntiFox (ARTEX variant) deployment IPs.",
-      "threat_type": "malware",
-      "tweet_id": "2121241291514159580",
-      "type": "ip",
-      "value": "47.79.89.216"
     },
     "47.79.90.161": {
       "confidence": 0.55,
@@ -22791,62 +21500,6 @@
       "tweet_id": "2122159211010511303",
       "type": "ip",
       "value": "47.79.90.161"
-    },
-    "47.79.90.200": {
-      "confidence": 0.6,
-      "date": "2026-11-13 13:58:29",
-      "enriched_at": "2026-11-15T00:40:05Z",
-      "family": "AntiFox",
-      "suggested_tags": [
-        "malware"
-      ],
-      "summary": "List of public AntiFox (ARTEX variant) deployment IPs.",
-      "threat_type": "malware",
-      "tweet_id": "2121241291514159580",
-      "type": "ip",
-      "value": "47.79.90.200"
-    },
-    "47.79.91.115": {
-      "confidence": 0.6,
-      "date": "2026-11-13 13:58:29",
-      "enriched_at": "2026-11-15T00:40:05Z",
-      "family": "AntiFox",
-      "suggested_tags": [
-        "malware"
-      ],
-      "summary": "List of public AntiFox (ARTEX variant) deployment IPs.",
-      "threat_type": "malware",
-      "tweet_id": "2121241291514159580",
-      "type": "ip",
-      "value": "47.79.91.115"
-    },
-    "47.79.91.22": {
-      "confidence": 0.6,
-      "date": "2026-11-13 13:58:29",
-      "enriched_at": "2026-11-15T00:40:05Z",
-      "family": "AntiFox",
-      "suggested_tags": [
-        "malware"
-      ],
-      "summary": "List of public AntiFox (ARTEX variant) deployment IPs.",
-      "threat_type": "malware",
-      "tweet_id": "2121241291514159580",
-      "type": "ip",
-      "value": "47.79.91.22"
-    },
-    "47.79.91.79": {
-      "confidence": 0.6,
-      "date": "2026-11-13 13:58:29",
-      "enriched_at": "2026-11-15T00:40:05Z",
-      "family": "AntiFox",
-      "suggested_tags": [
-        "malware"
-      ],
-      "summary": "List of public AntiFox (ARTEX variant) deployment IPs.",
-      "threat_type": "malware",
-      "tweet_id": "2121241291514159580",
-      "type": "ip",
-      "value": "47.79.91.79"
     },
     "47.81.35.88": {
       "confidence": 0.65,
@@ -22863,160 +21516,6 @@
       "type": "url",
       "value": "http://47.81.35.88"
     },
-    "47.82.146.159": {
-      "confidence": 0.6,
-      "date": "2026-11-13 13:58:29",
-      "enriched_at": "2026-11-15T00:40:05Z",
-      "family": "AntiFox",
-      "suggested_tags": [
-        "malware"
-      ],
-      "summary": "List of public AntiFox (ARTEX variant) deployment IPs.",
-      "threat_type": "malware",
-      "tweet_id": "2121241291514159580",
-      "type": "ip",
-      "value": "47.82.146.159"
-    },
-    "47.82.146.180": {
-      "confidence": 0.6,
-      "date": "2026-11-13 13:58:29",
-      "enriched_at": "2026-11-15T00:40:05Z",
-      "family": "AntiFox",
-      "suggested_tags": [
-        "malware"
-      ],
-      "summary": "List of public AntiFox (ARTEX variant) deployment IPs.",
-      "threat_type": "malware",
-      "tweet_id": "2121241291514159580",
-      "type": "ip",
-      "value": "47.82.146.180"
-    },
-    "47.82.154.220": {
-      "confidence": 0.6,
-      "date": "2026-11-13 13:58:29",
-      "enriched_at": "2026-11-15T00:40:05Z",
-      "family": "AntiFox",
-      "suggested_tags": [
-        "malware"
-      ],
-      "summary": "List of public AntiFox (ARTEX variant) deployment IPs.",
-      "threat_type": "malware",
-      "tweet_id": "2121241291514159580",
-      "type": "ip",
-      "value": "47.82.154.220"
-    },
-    "47.82.156.105": {
-      "confidence": 0.6,
-      "date": "2026-11-13 13:58:29",
-      "enriched_at": "2026-11-15T00:40:05Z",
-      "family": "AntiFox",
-      "suggested_tags": [
-        "malware"
-      ],
-      "summary": "List of public AntiFox (ARTEX variant) deployment IPs.",
-      "threat_type": "malware",
-      "tweet_id": "2121241291514159580",
-      "type": "ip",
-      "value": "47.82.156.105"
-    },
-    "47.82.156.185": {
-      "confidence": 0.6,
-      "date": "2026-11-13 13:58:29",
-      "enriched_at": "2026-11-15T00:40:05Z",
-      "family": "AntiFox",
-      "suggested_tags": [
-        "malware"
-      ],
-      "summary": "List of public AntiFox (ARTEX variant) deployment IPs.",
-      "threat_type": "malware",
-      "tweet_id": "2121241291514159580",
-      "type": "ip",
-      "value": "47.82.156.185"
-    },
-    "47.82.156.57": {
-      "confidence": 0.6,
-      "date": "2026-11-13 13:58:29",
-      "enriched_at": "2026-11-15T00:40:05Z",
-      "family": "AntiFox",
-      "suggested_tags": [
-        "malware"
-      ],
-      "summary": "List of public AntiFox (ARTEX variant) deployment IPs.",
-      "threat_type": "malware",
-      "tweet_id": "2121241291514159580",
-      "type": "ip",
-      "value": "47.82.156.57"
-    },
-    "47.82.158.158": {
-      "confidence": 0.6,
-      "date": "2026-11-13 13:58:29",
-      "enriched_at": "2026-11-15T00:40:05Z",
-      "family": "AntiFox",
-      "suggested_tags": [
-        "malware"
-      ],
-      "summary": "List of public AntiFox (ARTEX variant) deployment IPs.",
-      "threat_type": "malware",
-      "tweet_id": "2121241291514159580",
-      "type": "ip",
-      "value": "47.82.158.158"
-    },
-    "47.82.158.224": {
-      "confidence": 0.6,
-      "date": "2026-11-13 13:58:29",
-      "enriched_at": "2026-11-15T00:40:05Z",
-      "family": "AntiFox",
-      "suggested_tags": [
-        "malware"
-      ],
-      "summary": "List of public AntiFox (ARTEX variant) deployment IPs.",
-      "threat_type": "malware",
-      "tweet_id": "2121241291514159580",
-      "type": "ip",
-      "value": "47.82.158.224"
-    },
-    "47.82.159.234": {
-      "confidence": 0.6,
-      "date": "2026-11-13 13:58:29",
-      "enriched_at": "2026-11-15T00:40:05Z",
-      "family": "AntiFox",
-      "suggested_tags": [
-        "malware"
-      ],
-      "summary": "List of public AntiFox (ARTEX variant) deployment IPs.",
-      "threat_type": "malware",
-      "tweet_id": "2121241291514159580",
-      "type": "ip",
-      "value": "47.82.159.234"
-    },
-    "47.82.160.160": {
-      "confidence": 0.6,
-      "date": "2026-11-13 13:58:29",
-      "enriched_at": "2026-11-15T00:40:05Z",
-      "family": "AntiFox",
-      "suggested_tags": [
-        "malware"
-      ],
-      "summary": "List of public AntiFox (ARTEX variant) deployment IPs.",
-      "threat_type": "malware",
-      "tweet_id": "2121241291514159580",
-      "type": "ip",
-      "value": "47.82.160.160"
-    },
-    "47.82.2.163": {
-      "confidence": 0.6,
-      "date": "2026-11-13 13:58:29",
-      "enriched_at": "2026-11-15T00:40:05Z",
-      "family": "AntiFox",
-      "suggested_tags": [
-        "malware"
-      ],
-      "summary": "List of public AntiFox (ARTEX variant) deployment IPs.",
-      "threat_type": "malware",
-      "tweet_id": "2121241291514159580",
-      "type": "ip",
-      "value": "47.82.2.163"
-    },
     "47.84.82.39": {
       "confidence": 0.4,
       "date": "2026-11-25 13:18:28",
@@ -23028,20 +21527,6 @@
       "tweet_id": "2125579874718908568",
       "type": "ip",
       "value": "47.84.82.39"
-    },
-    "47.85.161.230": {
-      "confidence": 0.6,
-      "date": "2026-11-13 13:58:29",
-      "enriched_at": "2026-11-15T00:40:05Z",
-      "family": "AntiFox",
-      "suggested_tags": [
-        "malware"
-      ],
-      "summary": "List of public AntiFox (ARTEX variant) deployment IPs.",
-      "threat_type": "malware",
-      "tweet_id": "2121241291514159580",
-      "type": "ip",
-      "value": "47.85.161.230"
     },
     "47.86.228.16": {
       "confidence": 0.8,
@@ -23059,20 +21544,6 @@
       "tweet_id": "2130422234309427569",
       "type": "url",
       "value": "http://47.86.228.16"
-    },
-    "47.91.16.87": {
-      "confidence": 0.6,
-      "date": "2026-11-13 13:58:29",
-      "enriched_at": "2026-11-15T00:40:05Z",
-      "family": "AntiFox",
-      "suggested_tags": [
-        "malware"
-      ],
-      "summary": "List of public AntiFox (ARTEX variant) deployment IPs.",
-      "threat_type": "malware",
-      "tweet_id": "2121241291514159580",
-      "type": "ip",
-      "value": "47.91.16.87"
     },
     "47.97.105.84": {
       "confidence": 0.6,
@@ -23116,22 +21587,6 @@
       "tweet_id": "2128544367291875664",
       "type": "sha256",
       "value": "4732eb4f8a43ed64b3ab2bcc57159e880d89053d8b7c93eb653f480ac7583a8a"
-    },
-    "4748571d98c6af34f4967a3886f73b4421239a1203f048140d3bfdaf8aa78937": {
-      "confidence": 0.8,
-      "date": "2026-11-13 12:47:33",
-      "enriched_at": "2026-11-15T00:40:05Z",
-      "family": "MustangPanda",
-      "suggested_tags": [
-        "mustangpanda",
-        "apt",
-        "malware"
-      ],
-      "summary": "Suspected MustangPanda APT backdoor DLL disguised as PDF software.",
-      "threat_type": "malware",
-      "tweet_id": "2121100399650419150",
-      "type": "sha256",
-      "value": "4748571d98c6af34f4967a3886f73b4421239a1203f048140d3bfdaf8aa78937"
     },
     "478ed7c1f029f317a6859f8b4fab54fc50a9cc72f5e55d772c27da26b1f1868f": {
       "confidence": 0.45,
@@ -25030,6 +23485,23 @@
       "type": "md5",
       "value": "59e4c117cc2dcbc26c842c364c8816d8"
     },
+    "59e8f185e79c45e454748216fcab55cce4108cb699a8a08a895e99e779fd2514": {
+      "confidence": 0.8,
+      "date": "2026-12-13 10:21:05",
+      "enriched_at": "2026-12-13T18:40:05Z",
+      "family": "Mythic",
+      "suggested_tags": [
+        "mythic",
+        "rat",
+        "malware",
+        "c2"
+      ],
+      "summary": "Mailbird supply-chain compromise: a patched Mailbird.dll fetches a Python-based RAT built on Mythic, with RustDesk remote desktop, persistence and C2 at bleakmidnight.com.",
+      "threat_type": "malware",
+      "tweet_id": "2132058217597308930",
+      "type": "sha256",
+      "value": "59e8f185e79c45e454748216fcab55cce4108cb699a8a08a895e99e779fd2514"
+    },
     "5a0b0bae87a464228398696517fcf6f5": {
       "confidence": 0.8,
       "date": "2026-11-23 18:28:28",
@@ -26187,6 +24659,21 @@
       "type": "url",
       "value": "http://64.224.17.231:8041"
     },
+    "64.225.113.131": {
+      "confidence": 0.75,
+      "date": "2026-12-13 11:23:31",
+      "enriched_at": "2026-12-13T12:40:05Z",
+      "family": "NemesIIS",
+      "suggested_tags": [
+        "ransomware",
+        "malware"
+      ],
+      "summary": "NemesIIS loader exploits an IIS/.NET flaw to reflectively load payloads from DigitalOcean servers, preceding Sorry ransomware encryption of an Exchange server.",
+      "threat_type": "ransomware",
+      "tweet_id": "2132073927811711452",
+      "type": "url",
+      "value": "http://64.225.113.131"
+    },
     "64.247.176.56": {
       "confidence": 0.8,
       "date": "2026-11-16 02:56:55",
@@ -26214,34 +24701,6 @@
       "tweet_id": "2122645711875670121",
       "type": "url",
       "value": "http://64.81.30.137"
-    },
-    "64.83.41.91": {
-      "confidence": 0.6,
-      "date": "2026-11-13 13:58:29",
-      "enriched_at": "2026-11-15T00:40:05Z",
-      "family": "AntiFox",
-      "suggested_tags": [
-        "malware"
-      ],
-      "summary": "List of public AntiFox (ARTEX variant) deployment IPs.",
-      "threat_type": "malware",
-      "tweet_id": "2121241291514159580",
-      "type": "ip",
-      "value": "64.83.41.91"
-    },
-    "64.83.42.68": {
-      "confidence": 0.6,
-      "date": "2026-11-13 13:58:29",
-      "enriched_at": "2026-11-15T00:40:05Z",
-      "family": "AntiFox",
-      "suggested_tags": [
-        "malware"
-      ],
-      "summary": "List of public AntiFox (ARTEX variant) deployment IPs.",
-      "threat_type": "malware",
-      "tweet_id": "2121241291514159580",
-      "type": "ip",
-      "value": "64.83.42.68"
     },
     "64.83.42.79": {
       "confidence": 0.3,
@@ -26552,6 +25011,22 @@
       "tweet_id": "2123543144759185729",
       "type": "sha256",
       "value": "654940c76bf6aa7ce5cb0e27dd1bb9306617872e87cf3141f50f96cb91e5b448"
+    },
+    "655d0dba5fdefb9ec8ffb9e4bee15d9ff9289b2907280f38b0777d8dd944c031": {
+      "confidence": 0.65,
+      "date": "2026-12-13 01:28:02",
+      "enriched_at": "2026-12-13T06:40:04Z",
+      "family": "Octo",
+      "suggested_tags": [
+        "c2",
+        "android",
+        "malware"
+      ],
+      "summary": "Samples linked to an Octo MQTT C2 panel hosted at 45.153.127.249; two file hashes shared.",
+      "threat_type": "c2",
+      "tweet_id": "2131924071499919451",
+      "type": "sha256",
+      "value": "655d0dba5fdefb9ec8ffb9e4bee15d9ff9289b2907280f38b0777d8dd944c031"
     },
     "6585e33ab016ca2c68ba7eec691fbeb5": {
       "confidence": 0.7,
@@ -26872,6 +25347,23 @@
       "type": "sha256",
       "value": "67bf04460b177873bf52a5548df9c258f973ae9e41ab25a6fed26ae9b3790cd1"
     },
+    "67d9798210bc4cd697856a794d58589d9a2209254bf036e773c282ab328ce91a": {
+      "confidence": 0.8,
+      "date": "2026-12-13 10:21:05",
+      "enriched_at": "2026-12-13T18:40:05Z",
+      "family": "Mythic",
+      "suggested_tags": [
+        "mythic",
+        "rat",
+        "malware",
+        "c2"
+      ],
+      "summary": "Mailbird supply-chain compromise: a patched Mailbird.dll fetches a Python-based RAT built on Mythic, with RustDesk remote desktop, persistence and C2 at bleakmidnight.com.",
+      "threat_type": "malware",
+      "tweet_id": "2132058217597308930",
+      "type": "sha256",
+      "value": "67d9798210bc4cd697856a794d58589d9a2209254bf036e773c282ab328ce91a"
+    },
     "67e620db4704659b8bcd93a0254673f6a4a2a240043df80f7ee1670b65b0e495": {
       "confidence": 0.55,
       "date": "2026-11-28 11:02:28",
@@ -26998,6 +25490,20 @@
       "tweet_id": "2122901831814988193",
       "type": "ip",
       "value": "68.210.36.164"
+    },
+    "68.66.226.89": {
+      "confidence": 0.9,
+      "date": "2026-12-13 06:01:13",
+      "enriched_at": "2026-12-13T06:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Phishing page impersonating LinkedIn hosted on orientethanol.com, resolving to an A2 Hosting IP in the United States, reported by PhishStats.",
+      "threat_type": "phishing",
+      "tweet_id": "2131992821074710703",
+      "type": "ip",
+      "value": "68.66.226.89"
     },
     "68.68.250.114": {
       "confidence": 0.4,
@@ -27356,6 +25862,20 @@
       "type": "sha256",
       "value": "6ac7a8d860a20aaf2edea1d301f63062f2715093404abe6e5a2184c280a0b702"
     },
+    "6af713846172af820f5133f10c2487743b69a938a8b56ffbfde11e224713e3a7": {
+      "confidence": 0.4,
+      "date": "2026-12-13 13:00:03",
+      "enriched_at": "2026-12-13T18:40:05Z",
+      "family": null,
+      "suggested_tags": [
+        "malware"
+      ],
+      "summary": "Malicious PPT lure related to Nepal aviation operations, seen from Bangladesh and submitted to MalwareBazaar; linked to the Donot-related AWS S3 infrastructure.",
+      "threat_type": "malware",
+      "tweet_id": "2131889061795156304",
+      "type": "sha256",
+      "value": "6af713846172af820f5133f10c2487743b69a938a8b56ffbfde11e224713e3a7"
+    },
     "6afa4283b2164247b05668c063698157f5af9a6449d7f2736758f3fd4d720152": {
       "confidence": 0.6,
       "date": "2026-11-27 19:46:13",
@@ -27520,6 +26040,20 @@
       "tweet_id": "2128730328009228364",
       "type": "sha256",
       "value": "6ca4d28f7456055f0317c72cff0bbd3d8b9329ded1ea61538816bac1ca0fcb95"
+    },
+    "6czlbd2jfiy6765fbnbnzuwuqocg57ebvp3tbm35kib425k4qnmiiiqd.onion": {
+      "confidence": 0.75,
+      "date": "2026-12-12 20:31:20",
+      "enriched_at": "2026-12-13T00:40:04Z",
+      "family": "Kazu",
+      "suggested_tags": [
+        "ransomware"
+      ],
+      "summary": "New Zealand and Moroccan police arrested a key member of the Kazu ransomware gang and disrupted its infrastructure; onion address shared.",
+      "threat_type": "ransomware",
+      "tweet_id": "2131849402461675558",
+      "type": "domain",
+      "value": "6czlbd2jfiy6765fbnbnzuwuqocg57ebvp3tbm35kib425k4qnmiiiqd.onion"
     },
     "6d150500fda6d8138a47a10b3fb5af5d991722547e712adac1cb329662de5a96": {
       "confidence": 0.55,
@@ -28382,20 +26916,6 @@
       "type": "ip",
       "value": "74.255.67.50"
     },
-    "74.82.193.43": {
-      "confidence": 0.6,
-      "date": "2026-11-13 13:58:29",
-      "enriched_at": "2026-11-15T00:40:05Z",
-      "family": "AntiFox",
-      "suggested_tags": [
-        "malware"
-      ],
-      "summary": "List of public AntiFox (ARTEX variant) deployment IPs.",
-      "threat_type": "malware",
-      "tweet_id": "2121241291514159580",
-      "type": "ip",
-      "value": "74.82.193.43"
-    },
     "740b7c9fddb524f86b9532a14c7d1ffb": {
       "confidence": 0.8,
       "date": "2026-12-11 09:43:40",
@@ -28518,21 +27038,6 @@
       "tweet_id": "2122595600717734274",
       "type": "md5",
       "value": "7575d230350299cfde0c4f993d761333"
-    },
-    "75be2dbd8104e792ed67cb722a7bce19bb1bd53bac68d5b8d01395a7c59b4602": {
-      "confidence": 0.85,
-      "date": "2026-11-13 08:16:38",
-      "enriched_at": "2026-11-13T12:40:04Z",
-      "family": "CWPdoor",
-      "suggested_tags": [
-        "malware",
-        "trojan"
-      ],
-      "summary": "CWPdoor: Linux backdoor stager replaces the Control Web Panel cwpsrv daemon with a trojanized ELF implant that passively waits for crafted HTTP(S) requests.",
-      "threat_type": "malware",
-      "tweet_id": "2121155262774157819",
-      "type": "sha256",
-      "value": "75be2dbd8104e792ed67cb722a7bce19bb1bd53bac68d5b8d01395a7c59b4602"
     },
     "75be6f663eb4f64f7b80dfdd30445f9f03e508ac6e07328f5a57e0aa2201e1f3": {
       "confidence": 0.85,
@@ -28835,21 +27340,6 @@
       "tweet_id": "2129345925151658081",
       "type": "sha256",
       "value": "78907d30aea1130358dfd2b69b8efcbddb1aa2af2c1adc4006e1ab344c6e0b1b"
-    },
-    "78d0dcec876573f0f34988613904ea250873332872bef434523a76f460e78696": {
-      "confidence": 0.6,
-      "date": "2026-11-12 21:51:08",
-      "enriched_at": "2026-11-15T00:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "malware",
-        "c2"
-      ],
-      "summary": "macOS/Node.js loader chain that fetches its payload via a TRON memo pointing to a BSC transaction. Uses a staged C2 and persists as a fake AppleAccountSync app.",
-      "threat_type": "malware",
-      "tweet_id": "2120997852339961914",
-      "type": "sha256",
-      "value": "78d0dcec876573f0f34988613904ea250873332872bef434523a76f460e78696"
     },
     "79.112.153.148": {
       "confidence": 0.9,
@@ -29246,22 +27736,6 @@
       "type": "sha256",
       "value": "7d4f9344b87ee23e154b69682306ab41e4dabd68f72a20817a2e429cf00c442a"
     },
-    "7d6bb9676a513f3cd13795367686b82c6b2bdcb9c474118f2d49487f92f589ce": {
-      "confidence": 0.85,
-      "date": "2026-11-12 23:38:50",
-      "enriched_at": "2026-11-15T00:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "android",
-        "phishing",
-        "malware"
-      ],
-      "summary": "Android malware disguised as Sumitomo Mitsui Card, distributed via phishing sites.",
-      "threat_type": "malware",
-      "tweet_id": "2121024952942108952",
-      "type": "sha256",
-      "value": "7d6bb9676a513f3cd13795367686b82c6b2bdcb9c474118f2d49487f92f589ce"
-    },
     "7d833dc0bd6d4369a13df8855e40fc67": {
       "confidence": 0.6,
       "date": "2026-11-15 18:58:00",
@@ -29369,6 +27843,22 @@
       "type": "md5",
       "value": "7ea6da232148571def75eaa03d1eb3bd"
     },
+    "7ef99caf729e11bf2881fe9e47c4a48e8b5dded17e461163c86969b7af1544d8": {
+      "confidence": 0.75,
+      "date": "2026-12-13 02:01:16",
+      "enriched_at": "2026-12-13T06:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "android",
+        "phishing",
+        "malware"
+      ],
+      "summary": "Android malware disguised as Japan's Digital Agency, distributed via a phishing site at accucratetruck.com; associated APK hash provided.",
+      "threat_type": "malware",
+      "tweet_id": "2131932435382403581",
+      "type": "sha256",
+      "value": "7ef99caf729e11bf2881fe9e47c4a48e8b5dded17e461163c86969b7af1544d8"
+    },
     "7efc3771b72213cb2a8be2a0d1a881c3": {
       "confidence": 0.6,
       "date": "2026-11-20 08:02:45",
@@ -29411,6 +27901,21 @@
       "tweet_id": "2125718767347069081",
       "type": "sha256",
       "value": "7f529d546c3c5db2aef5da1772841aa050e11ca4dbfadd3a7c8ac501c9befa52"
+    },
+    "7f557ddd32a033e51839fc5817114b27eaf496b352a4ed48050dba57deb5a2c6": {
+      "confidence": 0.5,
+      "date": "2026-12-12 20:34:35",
+      "enriched_at": "2026-12-13T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "c2",
+        "malware"
+      ],
+      "summary": "Operator rebuilding an agent; new agent builds and an operator client binary pulled from a live C2 server's /dl and /op paths.",
+      "threat_type": "c2",
+      "tweet_id": "2131850222170960184",
+      "type": "sha256",
+      "value": "7f557ddd32a033e51839fc5817114b27eaf496b352a4ed48050dba57deb5a2c6"
     },
     "7f5c0aafeccd39406eafed00eb91fc89d623e9208478ed48678d327c87df9e84": {
       "confidence": 0.65,
@@ -29648,20 +28153,6 @@
       "type": "url",
       "value": "http://8.155.175.151:5000"
     },
-    "8.208.100.41": {
-      "confidence": 0.6,
-      "date": "2026-11-13 13:58:29",
-      "enriched_at": "2026-11-15T00:40:05Z",
-      "family": "AntiFox",
-      "suggested_tags": [
-        "malware"
-      ],
-      "summary": "List of public AntiFox (ARTEX variant) deployment IPs.",
-      "threat_type": "malware",
-      "tweet_id": "2121241291514159580",
-      "type": "ip",
-      "value": "8.208.100.41"
-    },
     "8.208.101.210": {
       "confidence": 0.4,
       "date": "2026-11-25 13:18:28",
@@ -29673,202 +28164,6 @@
       "tweet_id": "2125579874718908568",
       "type": "ip",
       "value": "8.208.101.210"
-    },
-    "8.208.102.33": {
-      "confidence": 0.6,
-      "date": "2026-11-13 13:58:29",
-      "enriched_at": "2026-11-15T00:40:05Z",
-      "family": "AntiFox",
-      "suggested_tags": [
-        "malware"
-      ],
-      "summary": "List of public AntiFox (ARTEX variant) deployment IPs.",
-      "threat_type": "malware",
-      "tweet_id": "2121241291514159580",
-      "type": "ip",
-      "value": "8.208.102.33"
-    },
-    "8.208.20.148": {
-      "confidence": 0.6,
-      "date": "2026-11-13 13:58:29",
-      "enriched_at": "2026-11-15T00:40:05Z",
-      "family": "AntiFox",
-      "suggested_tags": [
-        "malware"
-      ],
-      "summary": "List of public AntiFox (ARTEX variant) deployment IPs.",
-      "threat_type": "malware",
-      "tweet_id": "2121241291514159580",
-      "type": "ip",
-      "value": "8.208.20.148"
-    },
-    "8.208.23.225": {
-      "confidence": 0.6,
-      "date": "2026-11-13 13:58:29",
-      "enriched_at": "2026-11-15T00:40:05Z",
-      "family": "AntiFox",
-      "suggested_tags": [
-        "malware"
-      ],
-      "summary": "List of public AntiFox (ARTEX variant) deployment IPs.",
-      "threat_type": "malware",
-      "tweet_id": "2121241291514159580",
-      "type": "ip",
-      "value": "8.208.23.225"
-    },
-    "8.208.25.55": {
-      "confidence": 0.6,
-      "date": "2026-11-13 13:58:29",
-      "enriched_at": "2026-11-15T00:40:05Z",
-      "family": "AntiFox",
-      "suggested_tags": [
-        "malware"
-      ],
-      "summary": "List of public AntiFox (ARTEX variant) deployment IPs.",
-      "threat_type": "malware",
-      "tweet_id": "2121241291514159580",
-      "type": "ip",
-      "value": "8.208.25.55"
-    },
-    "8.208.27.4": {
-      "confidence": 0.6,
-      "date": "2026-11-13 13:58:29",
-      "enriched_at": "2026-11-15T00:40:05Z",
-      "family": "AntiFox",
-      "suggested_tags": [
-        "malware"
-      ],
-      "summary": "List of public AntiFox (ARTEX variant) deployment IPs.",
-      "threat_type": "malware",
-      "tweet_id": "2121241291514159580",
-      "type": "ip",
-      "value": "8.208.27.4"
-    },
-    "8.208.3.96": {
-      "confidence": 0.6,
-      "date": "2026-11-13 13:58:29",
-      "enriched_at": "2026-11-15T00:40:05Z",
-      "family": "AntiFox",
-      "suggested_tags": [
-        "malware"
-      ],
-      "summary": "List of public AntiFox (ARTEX variant) deployment IPs.",
-      "threat_type": "malware",
-      "tweet_id": "2121241291514159580",
-      "type": "ip",
-      "value": "8.208.3.96"
-    },
-    "8.208.81.152": {
-      "confidence": 0.6,
-      "date": "2026-11-13 13:58:29",
-      "enriched_at": "2026-11-15T00:40:05Z",
-      "family": "AntiFox",
-      "suggested_tags": [
-        "malware"
-      ],
-      "summary": "List of public AntiFox (ARTEX variant) deployment IPs.",
-      "threat_type": "malware",
-      "tweet_id": "2121241291514159580",
-      "type": "ip",
-      "value": "8.208.81.152"
-    },
-    "8.209.199.63": {
-      "confidence": 0.6,
-      "date": "2026-11-13 13:58:29",
-      "enriched_at": "2026-11-15T00:40:05Z",
-      "family": "AntiFox",
-      "suggested_tags": [
-        "malware"
-      ],
-      "summary": "List of public AntiFox (ARTEX variant) deployment IPs.",
-      "threat_type": "malware",
-      "tweet_id": "2121241291514159580",
-      "type": "ip",
-      "value": "8.209.199.63"
-    },
-    "8.209.204.135": {
-      "confidence": 0.6,
-      "date": "2026-11-13 13:58:29",
-      "enriched_at": "2026-11-15T00:40:05Z",
-      "family": "AntiFox",
-      "suggested_tags": [
-        "malware"
-      ],
-      "summary": "List of public AntiFox (ARTEX variant) deployment IPs.",
-      "threat_type": "malware",
-      "tweet_id": "2121241291514159580",
-      "type": "ip",
-      "value": "8.209.204.135"
-    },
-    "8.209.204.86": {
-      "confidence": 0.6,
-      "date": "2026-11-13 13:58:29",
-      "enriched_at": "2026-11-15T00:40:05Z",
-      "family": "AntiFox",
-      "suggested_tags": [
-        "malware"
-      ],
-      "summary": "List of public AntiFox (ARTEX variant) deployment IPs.",
-      "threat_type": "malware",
-      "tweet_id": "2121241291514159580",
-      "type": "ip",
-      "value": "8.209.204.86"
-    },
-    "8.209.211.150": {
-      "confidence": 0.6,
-      "date": "2026-11-13 13:58:29",
-      "enriched_at": "2026-11-15T00:40:05Z",
-      "family": "AntiFox",
-      "suggested_tags": [
-        "malware"
-      ],
-      "summary": "List of public AntiFox (ARTEX variant) deployment IPs.",
-      "threat_type": "malware",
-      "tweet_id": "2121241291514159580",
-      "type": "ip",
-      "value": "8.209.211.150"
-    },
-    "8.209.239.239": {
-      "confidence": 0.6,
-      "date": "2026-11-13 13:58:29",
-      "enriched_at": "2026-11-15T00:40:05Z",
-      "family": "AntiFox",
-      "suggested_tags": [
-        "malware"
-      ],
-      "summary": "List of public AntiFox (ARTEX variant) deployment IPs.",
-      "threat_type": "malware",
-      "tweet_id": "2121241291514159580",
-      "type": "ip",
-      "value": "8.209.239.239"
-    },
-    "8.209.242.152": {
-      "confidence": 0.6,
-      "date": "2026-11-13 13:58:29",
-      "enriched_at": "2026-11-15T00:40:05Z",
-      "family": "AntiFox",
-      "suggested_tags": [
-        "malware"
-      ],
-      "summary": "List of public AntiFox (ARTEX variant) deployment IPs.",
-      "threat_type": "malware",
-      "tweet_id": "2121241291514159580",
-      "type": "ip",
-      "value": "8.209.242.152"
-    },
-    "8.209.78.55": {
-      "confidence": 0.6,
-      "date": "2026-11-13 13:58:29",
-      "enriched_at": "2026-11-15T00:40:05Z",
-      "family": "AntiFox",
-      "suggested_tags": [
-        "malware"
-      ],
-      "summary": "List of public AntiFox (ARTEX variant) deployment IPs.",
-      "threat_type": "malware",
-      "tweet_id": "2121241291514159580",
-      "type": "ip",
-      "value": "8.209.78.55"
     },
     "8.210.69.51": {
       "confidence": 0.55,
@@ -29898,34 +28193,6 @@
       "type": "url",
       "value": "https://8.210.69.51/dl/b2_py39_agent.7z"
     },
-    "8.211.136.255": {
-      "confidence": 0.6,
-      "date": "2026-11-13 13:58:29",
-      "enriched_at": "2026-11-15T00:40:05Z",
-      "family": "AntiFox",
-      "suggested_tags": [
-        "malware"
-      ],
-      "summary": "List of public AntiFox (ARTEX variant) deployment IPs.",
-      "threat_type": "malware",
-      "tweet_id": "2121241291514159580",
-      "type": "ip",
-      "value": "8.211.136.255"
-    },
-    "8.211.152.82": {
-      "confidence": 0.6,
-      "date": "2026-11-13 13:58:29",
-      "enriched_at": "2026-11-15T00:40:05Z",
-      "family": "AntiFox",
-      "suggested_tags": [
-        "malware"
-      ],
-      "summary": "List of public AntiFox (ARTEX variant) deployment IPs.",
-      "threat_type": "malware",
-      "tweet_id": "2121241291514159580",
-      "type": "ip",
-      "value": "8.211.152.82"
-    },
     "8.211.162.242": {
       "confidence": 0.9,
       "date": "2026-11-16 07:11:54",
@@ -29939,90 +28206,6 @@
       "tweet_id": "2122226137741046161",
       "type": "ip",
       "value": "8.211.162.242"
-    },
-    "8.211.166.96": {
-      "confidence": 0.6,
-      "date": "2026-11-13 13:58:29",
-      "enriched_at": "2026-11-15T00:40:05Z",
-      "family": "AntiFox",
-      "suggested_tags": [
-        "malware"
-      ],
-      "summary": "List of public AntiFox (ARTEX variant) deployment IPs.",
-      "threat_type": "malware",
-      "tweet_id": "2121241291514159580",
-      "type": "ip",
-      "value": "8.211.166.96"
-    },
-    "8.211.175.219": {
-      "confidence": 0.6,
-      "date": "2026-11-13 13:58:29",
-      "enriched_at": "2026-11-15T00:40:05Z",
-      "family": "AntiFox",
-      "suggested_tags": [
-        "malware"
-      ],
-      "summary": "List of public AntiFox (ARTEX variant) deployment IPs.",
-      "threat_type": "malware",
-      "tweet_id": "2121241291514159580",
-      "type": "ip",
-      "value": "8.211.175.219"
-    },
-    "8.211.182.18": {
-      "confidence": 0.6,
-      "date": "2026-11-13 13:58:29",
-      "enriched_at": "2026-11-15T00:40:05Z",
-      "family": "AntiFox",
-      "suggested_tags": [
-        "malware"
-      ],
-      "summary": "List of public AntiFox (ARTEX variant) deployment IPs.",
-      "threat_type": "malware",
-      "tweet_id": "2121241291514159580",
-      "type": "ip",
-      "value": "8.211.182.18"
-    },
-    "8.211.197.243": {
-      "confidence": 0.6,
-      "date": "2026-11-13 13:58:29",
-      "enriched_at": "2026-11-15T00:40:05Z",
-      "family": "AntiFox",
-      "suggested_tags": [
-        "malware"
-      ],
-      "summary": "List of public AntiFox (ARTEX variant) deployment IPs.",
-      "threat_type": "malware",
-      "tweet_id": "2121241291514159580",
-      "type": "ip",
-      "value": "8.211.197.243"
-    },
-    "8.211.23.36": {
-      "confidence": 0.6,
-      "date": "2026-11-13 13:58:29",
-      "enriched_at": "2026-11-15T00:40:05Z",
-      "family": "AntiFox",
-      "suggested_tags": [
-        "malware"
-      ],
-      "summary": "List of public AntiFox (ARTEX variant) deployment IPs.",
-      "threat_type": "malware",
-      "tweet_id": "2121241291514159580",
-      "type": "ip",
-      "value": "8.211.23.36"
-    },
-    "8.211.51.136": {
-      "confidence": 0.6,
-      "date": "2026-11-13 13:58:29",
-      "enriched_at": "2026-11-15T00:40:05Z",
-      "family": "AntiFox",
-      "suggested_tags": [
-        "malware"
-      ],
-      "summary": "List of public AntiFox (ARTEX variant) deployment IPs.",
-      "threat_type": "malware",
-      "tweet_id": "2121241291514159580",
-      "type": "ip",
-      "value": "8.211.51.136"
     },
     "8.213.149.29": {
       "confidence": 0.5,
@@ -30064,174 +28247,6 @@
       "type": "url",
       "value": "http://8.215.112.132:8383"
     },
-    "8.215.13.15": {
-      "confidence": 0.6,
-      "date": "2026-11-13 13:58:29",
-      "enriched_at": "2026-11-15T00:40:05Z",
-      "family": "AntiFox",
-      "suggested_tags": [
-        "malware"
-      ],
-      "summary": "List of public AntiFox (ARTEX variant) deployment IPs.",
-      "threat_type": "malware",
-      "tweet_id": "2121241291514159580",
-      "type": "ip",
-      "value": "8.215.13.15"
-    },
-    "8.215.35.53": {
-      "confidence": 0.6,
-      "date": "2026-11-13 13:58:29",
-      "enriched_at": "2026-11-15T00:40:05Z",
-      "family": "AntiFox",
-      "suggested_tags": [
-        "malware"
-      ],
-      "summary": "List of public AntiFox (ARTEX variant) deployment IPs.",
-      "threat_type": "malware",
-      "tweet_id": "2121241291514159580",
-      "type": "ip",
-      "value": "8.215.35.53"
-    },
-    "8.215.36.79": {
-      "confidence": 0.6,
-      "date": "2026-11-13 13:58:29",
-      "enriched_at": "2026-11-15T00:40:05Z",
-      "family": "AntiFox",
-      "suggested_tags": [
-        "malware"
-      ],
-      "summary": "List of public AntiFox (ARTEX variant) deployment IPs.",
-      "threat_type": "malware",
-      "tweet_id": "2121241291514159580",
-      "type": "ip",
-      "value": "8.215.36.79"
-    },
-    "8.215.38.1": {
-      "confidence": 0.6,
-      "date": "2026-11-13 13:58:29",
-      "enriched_at": "2026-11-15T00:40:05Z",
-      "family": "AntiFox",
-      "suggested_tags": [
-        "malware"
-      ],
-      "summary": "List of public AntiFox (ARTEX variant) deployment IPs.",
-      "threat_type": "malware",
-      "tweet_id": "2121241291514159580",
-      "type": "ip",
-      "value": "8.215.38.1"
-    },
-    "8.215.47.74": {
-      "confidence": 0.6,
-      "date": "2026-11-13 13:58:29",
-      "enriched_at": "2026-11-15T00:40:05Z",
-      "family": "AntiFox",
-      "suggested_tags": [
-        "malware"
-      ],
-      "summary": "List of public AntiFox (ARTEX variant) deployment IPs.",
-      "threat_type": "malware",
-      "tweet_id": "2121241291514159580",
-      "type": "ip",
-      "value": "8.215.47.74"
-    },
-    "8.215.61.200": {
-      "confidence": 0.6,
-      "date": "2026-11-13 13:58:29",
-      "enriched_at": "2026-11-15T00:40:05Z",
-      "family": "AntiFox",
-      "suggested_tags": [
-        "malware"
-      ],
-      "summary": "List of public AntiFox (ARTEX variant) deployment IPs.",
-      "threat_type": "malware",
-      "tweet_id": "2121241291514159580",
-      "type": "ip",
-      "value": "8.215.61.200"
-    },
-    "8.216.100.160": {
-      "confidence": 0.6,
-      "date": "2026-11-13 13:58:29",
-      "enriched_at": "2026-11-15T00:40:05Z",
-      "family": "AntiFox",
-      "suggested_tags": [
-        "malware"
-      ],
-      "summary": "List of public AntiFox (ARTEX variant) deployment IPs.",
-      "threat_type": "malware",
-      "tweet_id": "2121241291514159580",
-      "type": "ip",
-      "value": "8.216.100.160"
-    },
-    "8.216.16.224": {
-      "confidence": 0.6,
-      "date": "2026-11-13 13:58:29",
-      "enriched_at": "2026-11-15T00:40:05Z",
-      "family": "AntiFox",
-      "suggested_tags": [
-        "malware"
-      ],
-      "summary": "List of public AntiFox (ARTEX variant) deployment IPs.",
-      "threat_type": "malware",
-      "tweet_id": "2121241291514159580",
-      "type": "ip",
-      "value": "8.216.16.224"
-    },
-    "8.216.23.154": {
-      "confidence": 0.6,
-      "date": "2026-11-13 13:58:29",
-      "enriched_at": "2026-11-15T00:40:05Z",
-      "family": "AntiFox",
-      "suggested_tags": [
-        "malware"
-      ],
-      "summary": "List of public AntiFox (ARTEX variant) deployment IPs.",
-      "threat_type": "malware",
-      "tweet_id": "2121241291514159580",
-      "type": "ip",
-      "value": "8.216.23.154"
-    },
-    "8.216.33.152": {
-      "confidence": 0.6,
-      "date": "2026-11-13 13:58:29",
-      "enriched_at": "2026-11-15T00:40:05Z",
-      "family": "AntiFox",
-      "suggested_tags": [
-        "malware"
-      ],
-      "summary": "List of public AntiFox (ARTEX variant) deployment IPs.",
-      "threat_type": "malware",
-      "tweet_id": "2121241291514159580",
-      "type": "ip",
-      "value": "8.216.33.152"
-    },
-    "8.216.35.241": {
-      "confidence": 0.6,
-      "date": "2026-11-13 13:58:29",
-      "enriched_at": "2026-11-15T00:40:05Z",
-      "family": "AntiFox",
-      "suggested_tags": [
-        "malware"
-      ],
-      "summary": "List of public AntiFox (ARTEX variant) deployment IPs.",
-      "threat_type": "malware",
-      "tweet_id": "2121241291514159580",
-      "type": "ip",
-      "value": "8.216.35.241"
-    },
-    "8.216.37.13": {
-      "confidence": 0.6,
-      "date": "2026-11-13 13:58:29",
-      "enriched_at": "2026-11-15T00:40:05Z",
-      "family": "AntiFox",
-      "suggested_tags": [
-        "malware"
-      ],
-      "summary": "List of public AntiFox (ARTEX variant) deployment IPs.",
-      "threat_type": "malware",
-      "tweet_id": "2121241291514159580",
-      "type": "ip",
-      "value": "8.216.37.13"
-    },
     "8.216.43.137": {
       "confidence": 0.85,
       "date": "2026-11-16 06:01:57",
@@ -30245,34 +28260,6 @@
       "tweet_id": "2122208533135675767",
       "type": "ip",
       "value": "8.216.43.137"
-    },
-    "8.216.59.211": {
-      "confidence": 0.6,
-      "date": "2026-11-13 13:58:29",
-      "enriched_at": "2026-11-15T00:40:05Z",
-      "family": "AntiFox",
-      "suggested_tags": [
-        "malware"
-      ],
-      "summary": "List of public AntiFox (ARTEX variant) deployment IPs.",
-      "threat_type": "malware",
-      "tweet_id": "2121241291514159580",
-      "type": "ip",
-      "value": "8.216.59.211"
-    },
-    "8.216.61.75": {
-      "confidence": 0.6,
-      "date": "2026-11-13 13:58:29",
-      "enriched_at": "2026-11-15T00:40:05Z",
-      "family": "AntiFox",
-      "suggested_tags": [
-        "malware"
-      ],
-      "summary": "List of public AntiFox (ARTEX variant) deployment IPs.",
-      "threat_type": "malware",
-      "tweet_id": "2121241291514159580",
-      "type": "ip",
-      "value": "8.216.61.75"
     },
     "8.217.39.181": {
       "confidence": 0.6,
@@ -30288,20 +28275,6 @@
       "tweet_id": "2128549823955570734",
       "type": "url",
       "value": "http://8.217.39.181"
-    },
-    "8.219.65.226": {
-      "confidence": 0.6,
-      "date": "2026-11-13 13:58:29",
-      "enriched_at": "2026-11-15T00:40:05Z",
-      "family": "AntiFox",
-      "suggested_tags": [
-        "malware"
-      ],
-      "summary": "List of public AntiFox (ARTEX variant) deployment IPs.",
-      "threat_type": "malware",
-      "tweet_id": "2121241291514159580",
-      "type": "ip",
-      "value": "8.219.65.226"
     },
     "8.222.148.117": {
       "confidence": 0.4,
@@ -30463,20 +28436,6 @@
       "tweet_id": "2123131868191359374",
       "type": "sha256",
       "value": "80effa5f7306b1cd477f73ae53f188291d3193eac00364dffc1ccc7972139803"
-    },
-    "81.70.170.48": {
-      "confidence": 0.6,
-      "date": "2026-11-13 13:58:29",
-      "enriched_at": "2026-11-15T00:40:05Z",
-      "family": "AntiFox",
-      "suggested_tags": [
-        "malware"
-      ],
-      "summary": "List of public AntiFox (ARTEX variant) deployment IPs.",
-      "threat_type": "malware",
-      "tweet_id": "2121241291514159580",
-      "type": "ip",
-      "value": "81.70.170.48"
     },
     "810739de52d83995aa408c670068395c8b51f302bfd556cf564040fd19fb75fd": {
       "confidence": 0.9,
@@ -31076,20 +29035,6 @@
       "type": "url",
       "value": "http://84.252.113.57"
     },
-    "84.32.217.11": {
-      "confidence": 0.6,
-      "date": "2026-11-13 13:58:29",
-      "enriched_at": "2026-11-15T00:40:05Z",
-      "family": "AntiFox",
-      "suggested_tags": [
-        "malware"
-      ],
-      "summary": "List of public AntiFox (ARTEX variant) deployment IPs.",
-      "threat_type": "malware",
-      "tweet_id": "2121241291514159580",
-      "type": "ip",
-      "value": "84.32.217.11"
-    },
     "84.32.51.80": {
       "confidence": 0.5,
       "date": "2026-11-30 15:51:54",
@@ -31645,6 +29590,21 @@
       "type": "ip",
       "value": "87.76.142.168"
     },
+    "87.76.159.61": {
+      "confidence": 0.65,
+      "date": "2026-12-13 00:32:00",
+      "enriched_at": "2026-12-13T06:40:04Z",
+      "family": "Psychic Stealer",
+      "suggested_tags": [
+        "stealer",
+        "infostealer"
+      ],
+      "summary": "IP address 87.76.159.61 associated with Psychic Stealer, shared as a CTI indicator.",
+      "threat_type": "malware",
+      "tweet_id": "2131909969490632800",
+      "type": "url",
+      "value": "http://87.76.159.61"
+    },
     "87.83.64.84": {
       "confidence": 0.6,
       "date": "2026-12-10 12:59:02",
@@ -31809,6 +29769,22 @@
       "tweet_id": "2129966419848622499",
       "type": "sha256",
       "value": "88850c7b8233443f692d3997da55825a0684ef725e6fa044afb30e931748eada"
+    },
+    "88d03f8ac84467285c8d5730840c69f7ff7eb80d10416b9b4844acd30110838c": {
+      "confidence": 0.65,
+      "date": "2026-12-13 01:28:02",
+      "enriched_at": "2026-12-13T06:40:04Z",
+      "family": "Octo",
+      "suggested_tags": [
+        "c2",
+        "android",
+        "malware"
+      ],
+      "summary": "Samples linked to an Octo MQTT C2 panel hosted at 45.153.127.249; two file hashes shared.",
+      "threat_type": "c2",
+      "tweet_id": "2131924071499919451",
+      "type": "sha256",
+      "value": "88d03f8ac84467285c8d5730840c69f7ff7eb80d10416b9b4844acd30110838c"
     },
     "88e93161d166a8ea801c68cb9e9539faf5965e76fd0520b179f3e20ce85641f6": {
       "confidence": 0.6,
@@ -33045,20 +31021,6 @@
       "type": "ip",
       "value": "92.223.84.254"
     },
-    "92.255.111.71": {
-      "confidence": 0.88,
-      "date": "2026-11-13 04:50:03",
-      "enriched_at": "2026-11-15T00:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Phishing emails targeting a Japanese university using craftum.io pages with redirects.",
-      "threat_type": "phishing",
-      "tweet_id": "2121103275047161922",
-      "type": "ip",
-      "value": "92.255.111.71"
-    },
     "92.38.178.53": {
       "confidence": 0.85,
       "date": "2026-12-12 16:21:45",
@@ -33504,6 +31466,20 @@
       "type": "sha256",
       "value": "94aaf7ddaf9aa9a33f0b3caaff47cd9f566d408427b2e549c659d6b8ddc74971"
     },
+    "94b4d14c10c48311493e13306eb444e3676b5a3e03b0ee063eaea8144257985f": {
+      "confidence": 0.4,
+      "date": "2026-12-12 23:04:17",
+      "enriched_at": "2026-12-13T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware"
+      ],
+      "summary": "Malicious ISO sample reported via MalwareBazaar, with an associated payload URL hosted on a 7moor-fs2 domain. Family not identified.",
+      "threat_type": "malware",
+      "tweet_id": "2131887893987627483",
+      "type": "sha256",
+      "value": "94b4d14c10c48311493e13306eb444e3676b5a3e03b0ee063eaea8144257985f"
+    },
     "94def44ceac19e86d348ea4900fb9c9d7219440cbef278cd131437172821b0f3": {
       "confidence": 0.85,
       "date": "2026-12-05 09:47:00",
@@ -33657,6 +31633,40 @@
       "tweet_id": "2129966419848622499",
       "type": "url",
       "value": "http://95.214.181.16"
+    },
+    "95.217.148.137": {
+      "confidence": 0.8,
+      "date": "2026-12-12 18:27:04",
+      "enriched_at": "2026-12-13T00:40:04Z",
+      "family": "ACRStealer",
+      "suggested_tags": [
+        "opendir",
+        "infostealer",
+        "stealer",
+        "malware"
+      ],
+      "summary": "Open directory with JuicyPotato, a SignDrop privilege-escalation tool, and an EDR-unhooking DLL loading an ACRStealer-like infostealer.",
+      "threat_type": "malware",
+      "tweet_id": "2131818130670288937",
+      "type": "ip",
+      "value": "95.217.148.137"
+    },
+    "95.217.148.137:8888": {
+      "confidence": 0.8,
+      "date": "2026-12-12 18:27:04",
+      "enriched_at": "2026-12-13T00:40:04Z",
+      "family": "ACRStealer",
+      "suggested_tags": [
+        "opendir",
+        "infostealer",
+        "stealer",
+        "malware"
+      ],
+      "summary": "Open directory with JuicyPotato, a SignDrop privilege-escalation tool, and an EDR-unhooking DLL loading an ACRStealer-like infostealer.",
+      "threat_type": "malware",
+      "tweet_id": "2131818130670288937",
+      "type": "url",
+      "value": "http://95.217.148.137:8888"
     },
     "95.85.244.113": {
       "confidence": 0.8,
@@ -33838,6 +31848,18 @@
       "type": "md5",
       "value": "95d6ec3e93e40c79807669981f887d8d"
     },
+    "96.126.191.254": {
+      "confidence": 0.85,
+      "date": "2026-12-12 22:40:28",
+      "enriched_at": "2026-12-13T00:40:04Z",
+      "family": null,
+      "suggested_tags": [],
+      "summary": "Active exploitation of a critical Fortinet FortiManager/FortiAnalyzer authentication bypass enabling unauthenticated RCE; four attacker IPs reported.",
+      "threat_type": "vulnerability",
+      "tweet_id": "2131881902588191205",
+      "type": "url",
+      "value": "http://96.126.191.254"
+    },
     "960d22e38c18ae79012e403316c58a7559f4bb4fac3296c8f3fb2ed5a178dd33": {
       "confidence": 0.3,
       "date": "2026-11-17 22:20:23",
@@ -33866,23 +31888,6 @@
       "tweet_id": "2128439519116476817",
       "type": "md5",
       "value": "962b18dbcf516f0f6ca7ac761aada0cb"
-    },
-    "968b7458e1bce943c34bdedb25046a233b62ece869eecc8160f618ea98aea892": {
-      "confidence": 0.85,
-      "date": "2026-11-13 06:42:18",
-      "enriched_at": "2026-11-13T12:40:04Z",
-      "family": "Remcos",
-      "suggested_tags": [
-        "remcos",
-        "remcosrat",
-        "rat",
-        "malware"
-      ],
-      "summary": "Japanese-language malspam with a zip containing a JS file posing as a salary increase notice, linked to Remcos RAT delivery.",
-      "threat_type": "malware",
-      "tweet_id": "2121131522594099200",
-      "type": "sha256",
-      "value": "968b7458e1bce943c34bdedb25046a233b62ece869eecc8160f618ea98aea892"
     },
     "96cacca5d1cf67b148ddea3a9f0984941aa772c7a6d7ef1e6b68f2119560dc60": {
       "confidence": 0.75,
@@ -34033,20 +32038,6 @@
       "tweet_id": "2129340864325689596",
       "type": "sha256",
       "value": "97ecd35e4517d63a75c675e0669888e17f20dbf9f90ed21316bf398a5aec496c"
-    },
-    "98.86.118.115": {
-      "confidence": 0.6,
-      "date": "2026-11-13 13:58:29",
-      "enriched_at": "2026-11-15T00:40:05Z",
-      "family": "AntiFox",
-      "suggested_tags": [
-        "malware"
-      ],
-      "summary": "List of public AntiFox (ARTEX variant) deployment IPs.",
-      "threat_type": "malware",
-      "tweet_id": "2121241291514159580",
-      "type": "ip",
-      "value": "98.86.118.115"
     },
     "986a4910dcf21a4a27842e548b98303fde163b9c3e30c6114d0aa0a9c86ac411": {
       "confidence": 0.75,
@@ -34436,20 +32427,20 @@
       "type": "sha256",
       "value": "9c3d82525f656680ff8aee83ba04258218f4f89d0e9405f8d67727b002cde7a9"
     },
-    "9c59f5bd119004e6e335af486ef80df65a3881546e9c85cdd2e4a10ef7d12fa3": {
-      "confidence": 0.6,
-      "date": "2026-11-12 21:51:08",
-      "enriched_at": "2026-11-15T00:40:05Z",
+    "9c4ee7aab60090b3319e0717f4f0ff2942b329d221e7f6dc85035c581b45b750": {
+      "confidence": 0.55,
+      "date": "2026-12-13 08:39:04",
+      "enriched_at": "2026-12-13T12:40:05Z",
       "family": null,
       "suggested_tags": [
-        "malware",
-        "c2"
+        "phishing",
+        "malware"
       ],
-      "summary": "macOS/Node.js loader chain that fetches its payload via a TRON memo pointing to a BSC transaction. Uses a staged C2 and persists as a fake AppleAccountSync app.",
-      "threat_type": "malware",
-      "tweet_id": "2120997852339961914",
+      "summary": "Japanese phishing campaign using a redirector and AWS Lambda URL to distribute a malicious file; sample hash shared with VirusTotal link.",
+      "threat_type": "phishing",
+      "tweet_id": "2132032542773768306",
       "type": "sha256",
-      "value": "9c59f5bd119004e6e335af486ef80df65a3881546e9c85cdd2e4a10ef7d12fa3"
+      "value": "9c4ee7aab60090b3319e0717f4f0ff2942b329d221e7f6dc85035c581b45b750"
     },
     "9c8bc6edf9a03a066e48028d0d8def24f56bbca9c95b64121f4a516906a1a994": {
       "confidence": 0.4,
@@ -34772,34 +32763,6 @@
       "tweet_id": "2128817746351669258",
       "type": "sha256",
       "value": "a030484491ba378c1bcaddb1105e14f58fea0cdb3a857cea8760814d736d8f49"
-    },
-    "a05eae6d07b82e2e5451a72266f21fbaf76486ef4920a820988de93e15353a10": {
-      "confidence": 0.6,
-      "date": "2026-11-12 21:33:49",
-      "enriched_at": "2026-11-15T00:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "malware"
-      ],
-      "summary": "VMware ESXi backdoor with associated IPs and a sample hash on MalwareBazaar, covered in a writeup by Recorded.",
-      "threat_type": "malware",
-      "tweet_id": "2120993491295875525",
-      "type": "sha256",
-      "value": "a05eae6d07b82e2e5451a72266f21fbaf76486ef4920a820988de93e15353a10"
-    },
-    "a065e3e1e86ecae8ddb33d37a2ca4c9469bbb9e65bcebbbdc15519ebf2180782": {
-      "confidence": 0.8,
-      "date": "2026-11-13 13:43:04",
-      "enriched_at": "2026-11-15T00:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "malware"
-      ],
-      "summary": "Malicious document loading a remote template from valisi.ru when opened (attachedTemplate), found via MaldocTrace.",
-      "threat_type": "malware",
-      "tweet_id": "2121220453360447559",
-      "type": "sha256",
-      "value": "a065e3e1e86ecae8ddb33d37a2ca4c9469bbb9e65bcebbbdc15519ebf2180782"
     },
     "a0a3439384e84d83e99a3e555ae783ba71ec796afc2bc17e9183c3ed62fbfbb1": {
       "confidence": 0.65,
@@ -35406,22 +33369,6 @@
       "type": "sha256",
       "value": "a69d65015a03d12c92875baf311ff000f7937089aeda55165d17fc1208dacc6b"
     },
-    "a7b30cf600d474f35a302370b4c6d220687e88d48e7c37f9482f3a0ebb111288": {
-      "confidence": 0.85,
-      "date": "2026-11-12 23:29:34",
-      "enriched_at": "2026-11-15T00:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "android",
-        "phishing",
-        "malware"
-      ],
-      "summary": "Android malware disguised as the DramaTV app, distributed via a phishing site.",
-      "threat_type": "malware",
-      "tweet_id": "2121022621152362997",
-      "type": "sha256",
-      "value": "a7b30cf600d474f35a302370b4c6d220687e88d48e7c37f9482f3a0ebb111288"
-    },
     "a7c847e23006789614742b27ff320ff263d0936ef2a38395dd8fda3adcedf570": {
       "confidence": 0.55,
       "date": "2026-11-19 20:26:47",
@@ -35496,6 +33443,23 @@
       "tweet_id": "2127279769297342892",
       "type": "md5",
       "value": "a807ef286890f45413a7a13f70948633"
+    },
+    "a8391b1f95a3e6f03151b01eef9792068074ec058fe9f52dd4aaf110a44f47b0": {
+      "confidence": 0.8,
+      "date": "2026-12-13 10:21:05",
+      "enriched_at": "2026-12-13T18:40:05Z",
+      "family": "Mythic",
+      "suggested_tags": [
+        "mythic",
+        "rat",
+        "malware",
+        "c2"
+      ],
+      "summary": "Mailbird supply-chain compromise: a patched Mailbird.dll fetches a Python-based RAT built on Mythic, with RustDesk remote desktop, persistence and C2 at bleakmidnight.com.",
+      "threat_type": "malware",
+      "tweet_id": "2132058217597308930",
+      "type": "sha256",
+      "value": "a8391b1f95a3e6f03151b01eef9792068074ec058fe9f52dd4aaf110a44f47b0"
     },
     "a865bf8082915991fa0f5b14d6a02ece": {
       "confidence": 0.75,
@@ -36246,6 +34210,38 @@
       "type": "domain",
       "value": "account.realtybuenosaires.com"
     },
+    "accucratetruck.com": {
+      "confidence": 0.75,
+      "date": "2026-12-13 02:01:16",
+      "enriched_at": "2026-12-13T06:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "android",
+        "phishing",
+        "malware"
+      ],
+      "summary": "Android malware disguised as Japan's Digital Agency, distributed via a phishing site at accucratetruck.com; associated APK hash provided.",
+      "threat_type": "malware",
+      "tweet_id": "2131932435382403581",
+      "type": "domain",
+      "value": "accucratetruck.com"
+    },
+    "accucratetruck.com/sp": {
+      "confidence": 0.8,
+      "date": "2026-12-13 06:16:47",
+      "enriched_at": "2026-12-13T12:40:05Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing",
+        "android",
+        "malware"
+      ],
+      "summary": "Phishing email impersonating Japan's Digital Agency/National Tax Agency redirects Android users from armorrush[.]com to a malicious APK download.",
+      "threat_type": "phishing",
+      "tweet_id": "2131996737321787715",
+      "type": "url",
+      "value": "https://accucratetruck.com/sp/"
+    },
     "acentria.mountmykey.com": {
       "confidence": 0.7,
       "date": "2026-12-03 08:16:46",
@@ -36865,6 +34861,34 @@
       "type": "url",
       "value": "https://ahcztfsy.com/site/dmlx.shtml"
     },
+    "ai-girlfriends.lat": {
+      "confidence": 0.7,
+      "date": "2026-12-13 12:04:02",
+      "enriched_at": "2026-12-13T12:40:05Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Phishing site ai-girlfriends[.]lat reported by PhishStats, hosted behind Cloudflare (AS13335).",
+      "threat_type": "phishing",
+      "tweet_id": "2132084126391972098",
+      "type": "domain",
+      "value": "ai-girlfriends.lat"
+    },
+    "ai-girlfriends.sbs": {
+      "confidence": 0.8,
+      "date": "2026-12-13 14:07:19",
+      "enriched_at": "2026-12-13T18:40:05Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Phishing site ai-girlfriends.sbs hosted behind Cloudflare, detected by PhishStats.",
+      "threat_type": "phishing",
+      "tweet_id": "2132115149515378834",
+      "type": "domain",
+      "value": "ai-girlfriends.sbs"
+    },
     "ai.stacklab.bid": {
       "confidence": 0.75,
       "date": "2026-11-25 13:01:04",
@@ -36961,6 +34985,20 @@
       "tweet_id": "2131265826867351663",
       "type": "domain",
       "value": "airbnb.mail-verify-center.com"
+    },
+    "airc.cn": {
+      "confidence": 0.4,
+      "date": "2026-12-13 13:41:56",
+      "enriched_at": "2026-12-13T18:40:05Z",
+      "family": null,
+      "suggested_tags": [
+        "malware"
+      ],
+      "summary": "Top-100k sites with malicious content: malware dev notes exposed, exploit frames on university hosts, a WebSocket loader, and a crypto wallet address swapper.",
+      "threat_type": "malware",
+      "tweet_id": "2132108764505337904",
+      "type": "domain",
+      "value": "airc.cn"
     },
     "aircastle.mountmykey.com": {
       "confidence": 0.7,
@@ -37471,6 +35509,20 @@
       "type": "domain",
       "value": "allegro.yuwenmi.sbs"
     },
+    "allegrolokalne.nebulaoffers.sbs": {
+      "confidence": 0.9,
+      "date": "2026-12-12 22:01:44",
+      "enriched_at": "2026-12-13T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Phishing site impersonating Allegro Lokalne (Polish marketplace) hosted on a nebulaoffers.sbs subdomain.",
+      "threat_type": "phishing",
+      "tweet_id": "2131872155835253066",
+      "type": "domain",
+      "value": "allegrolokalne.nebulaoffers.sbs"
+    },
     "allegrolokalnie.01097978.sbs": {
       "confidence": 0.9,
       "date": "2026-11-20 22:21:19",
@@ -37821,6 +35873,20 @@
       "tweet_id": "2128403055179956707",
       "type": "domain",
       "value": "alvogen.mountmykey.com"
+    },
+    "ambcrypto.com": {
+      "confidence": 0.4,
+      "date": "2026-12-13 13:41:56",
+      "enriched_at": "2026-12-13T18:40:05Z",
+      "family": null,
+      "suggested_tags": [
+        "malware"
+      ],
+      "summary": "Top-100k sites with malicious content: malware dev notes exposed, exploit frames on university hosts, a WebSocket loader, and a crypto wallet address swapper.",
+      "threat_type": "malware",
+      "tweet_id": "2132108764505337904",
+      "type": "domain",
+      "value": "ambcrypto.com"
     },
     "ambest.mountmykey.com": {
       "confidence": 0.7,
@@ -38830,6 +36896,23 @@
       "type": "domain",
       "value": "api.nailproxy.space"
     },
+    "api.nvalt-manager.com": {
+      "confidence": 0.9,
+      "date": "2026-12-12 23:40:53",
+      "enriched_at": "2026-12-13T00:40:04Z",
+      "family": "PureHVNC",
+      "suggested_tags": [
+        "phishing",
+        "rat",
+        "malware",
+        "c2"
+      ],
+      "summary": "Phishing campaign using fake customer complaint emails and malicious PDFs to deliver PureHVNC RAT via a Python-based RMM tool (Nvalt) and Donut shellcode loader.",
+      "threat_type": "malware",
+      "tweet_id": "2131897107577545025",
+      "type": "domain",
+      "value": "api.nvalt-manager.com"
+    },
     "api.rorun.org": {
       "confidence": 0.85,
       "date": "2026-12-05 09:47:00",
@@ -39776,6 +37859,38 @@
       "type": "domain",
       "value": "arisglobal.mountmykey.com"
     },
+    "armorrush.com": {
+      "confidence": 0.8,
+      "date": "2026-12-13 06:16:47",
+      "enriched_at": "2026-12-13T12:40:05Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing",
+        "android",
+        "malware"
+      ],
+      "summary": "Phishing email impersonating Japan's Digital Agency/National Tax Agency redirects Android users from armorrush[.]com to a malicious APK download.",
+      "threat_type": "phishing",
+      "tweet_id": "2131996737321787715",
+      "type": "domain",
+      "value": "armorrush.com"
+    },
+    "armorrush.com/brand/fabv": {
+      "confidence": 0.8,
+      "date": "2026-12-13 06:16:47",
+      "enriched_at": "2026-12-13T12:40:05Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing",
+        "android",
+        "malware"
+      ],
+      "summary": "Phishing email impersonating Japan's Digital Agency/National Tax Agency redirects Android users from armorrush[.]com to a malicious APK download.",
+      "threat_type": "phishing",
+      "tweet_id": "2131996737321787715",
+      "type": "url",
+      "value": "https://armorrush.com/brand/fabv"
+    },
     "artex-1.com": {
       "confidence": 0.3,
       "date": "2026-12-06 13:15:15",
@@ -39871,6 +37986,38 @@
       "tweet_id": "2129565331974709316",
       "type": "domain",
       "value": "artextex1.com"
+    },
+    "asajg.com": {
+      "confidence": 0.8,
+      "date": "2026-12-13 09:15:27",
+      "enriched_at": "2026-12-13T12:40:05Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing",
+        "android",
+        "malware"
+      ],
+      "summary": "Phishing email impersonating Panasonic leads Android users via asajg[.]com to upensx[.]com, which serves malware APK panasonic.apk.",
+      "threat_type": "phishing",
+      "tweet_id": "2132041698880704559",
+      "type": "domain",
+      "value": "asajg.com"
+    },
+    "asajg.com/gateway/vvgryw": {
+      "confidence": 0.8,
+      "date": "2026-12-13 09:15:27",
+      "enriched_at": "2026-12-13T12:40:05Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing",
+        "android",
+        "malware"
+      ],
+      "summary": "Phishing email impersonating Panasonic leads Android users via asajg[.]com to upensx[.]com, which serves malware APK panasonic.apk.",
+      "threat_type": "phishing",
+      "tweet_id": "2132041698880704559",
+      "type": "url",
+      "value": "https://asajg.com/gateway/vVGRyw"
     },
     "asda.mail-verify-center.com": {
       "confidence": 0.85,
@@ -41141,6 +39288,21 @@
       "type": "sha256",
       "value": "b5c57c808fe4258a8de52fdc315633c8f8cfb2d25be5d0252ceb942426dbe7fe"
     },
+    "b627b5bbae3ea6e10ad2917721444e230fc719192209c34545fcf41e78b7b62a": {
+      "confidence": 0.7,
+      "date": "2026-12-13 01:22:20",
+      "enriched_at": "2026-12-13T06:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "trojan",
+        "malware"
+      ],
+      "summary": "Trojanized version of the Veto VirusTotal client that exfiltrates the user's own files under the guise of scanning them; promoted via a fake Ukrainian-language site.",
+      "threat_type": "malware",
+      "tweet_id": "2131922637995872725",
+      "type": "sha256",
+      "value": "b627b5bbae3ea6e10ad2917721444e230fc719192209c34545fcf41e78b7b62a"
+    },
     "b67163c220ee572c31948f439e4b6e5859fc3993e33113c1c5529b5a7549988c": {
       "confidence": 0.65,
       "date": "2026-12-07 14:06:50",
@@ -41989,6 +40151,22 @@
       "type": "md5",
       "value": "be1feaabddbccbdda8c7dae045f0be46"
     },
+    "be2c2fdf2b9e4362233ebb680f90273b7306e60bb3d02f302695e0dadae7b77e": {
+      "confidence": 0.6,
+      "date": "2026-12-13 09:28:13",
+      "enriched_at": "2026-12-13T12:40:05Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing",
+        "android",
+        "malware"
+      ],
+      "summary": "Japanese phishing campaign delivering a malicious Android APK; download URL not identified, VirusTotal analysis of the APK referenced.",
+      "threat_type": "phishing",
+      "tweet_id": "2132044915026870720",
+      "type": "sha256",
+      "value": "be2c2fdf2b9e4362233ebb680f90273b7306e60bb3d02f302695e0dadae7b77e"
+    },
     "be7fd06fa01387c658133773ef7176ad4acf5461ed28ccc6adb6b302b93facaa": {
       "confidence": 0.6,
       "date": "2026-11-22 20:56:01",
@@ -42264,6 +40442,21 @@
       "tweet_id": "2125774510758543550",
       "type": "sha256",
       "value": "bfbb45bcca95d637c8f2e235636333e5063fb4dc8066d05adc87fa4ed5b2cb73"
+    },
+    "bfc69179a8b163d459398a1a4421bc51bacd3cef6d0bc6b5a50101e82760e27a": {
+      "confidence": 0.5,
+      "date": "2026-12-12 20:34:35",
+      "enriched_at": "2026-12-13T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "c2",
+        "malware"
+      ],
+      "summary": "Operator rebuilding an agent; new agent builds and an operator client binary pulled from a live C2 server's /dl and /op paths.",
+      "threat_type": "c2",
+      "tweet_id": "2131850222170960184",
+      "type": "sha256",
+      "value": "bfc69179a8b163d459398a1a4421bc51bacd3cef6d0bc6b5a50101e82760e27a"
     },
     "bgbmail-gov.dgfiprotocolbd.workers.dev": {
       "confidence": 0.82,
@@ -42795,6 +40988,36 @@
       "type": "domain",
       "value": "bitfinex.mail-verify-center.com"
     },
+    "bitfliyer.digital": {
+      "confidence": 0.9,
+      "date": "2026-12-13 13:50:18",
+      "enriched_at": "2026-12-13T18:40:05Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing",
+        "cryptoscam"
+      ],
+      "summary": "Phishing site impersonating the bitFlyer cryptocurrency exchange at bitfliyer.digital.",
+      "threat_type": "phishing",
+      "tweet_id": "2132110868133630274",
+      "type": "domain",
+      "value": "bitfliyer.digital"
+    },
+    "bitfliyer.digital/app": {
+      "confidence": 0.9,
+      "date": "2026-12-13 13:50:18",
+      "enriched_at": "2026-12-13T18:40:05Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing",
+        "cryptoscam"
+      ],
+      "summary": "Phishing site impersonating the bitFlyer cryptocurrency exchange at bitfliyer.digital.",
+      "threat_type": "phishing",
+      "tweet_id": "2132110868133630274",
+      "type": "url",
+      "value": "https://bitfliyer.digital/app/"
+    },
     "bitflyer.mail-verify-center.com": {
       "confidence": 0.85,
       "date": "2026-12-11 05:52:24",
@@ -42973,6 +41196,40 @@
       "tweet_id": "2126466472906314157",
       "type": "url",
       "value": "https://bjwchyy.com/ALWzhBkH/"
+    },
+    "bleakmidnight.com": {
+      "confidence": 0.8,
+      "date": "2026-12-13 10:21:05",
+      "enriched_at": "2026-12-13T18:40:05Z",
+      "family": "Mythic",
+      "suggested_tags": [
+        "mythic",
+        "rat",
+        "malware",
+        "c2"
+      ],
+      "summary": "Mailbird supply-chain compromise: a patched Mailbird.dll fetches a Python-based RAT built on Mythic, with RustDesk remote desktop, persistence and C2 at bleakmidnight.com.",
+      "threat_type": "malware",
+      "tweet_id": "2132058217597308930",
+      "type": "domain",
+      "value": "bleakmidnight.com"
+    },
+    "bleakmidnight.com/handle/exe": {
+      "confidence": 0.8,
+      "date": "2026-12-13 10:21:05",
+      "enriched_at": "2026-12-13T18:40:05Z",
+      "family": "Mythic",
+      "suggested_tags": [
+        "mythic",
+        "rat",
+        "malware",
+        "c2"
+      ],
+      "summary": "Mailbird supply-chain compromise: a patched Mailbird.dll fetches a Python-based RAT built on Mythic, with RustDesk remote desktop, persistence and C2 at bleakmidnight.com.",
+      "threat_type": "malware",
+      "tweet_id": "2132058217597308930",
+      "type": "url",
+      "value": "https://bleakmidnight.com/handle/exe"
     },
     "blockchain.mail-verify-center.com": {
       "confidence": 0.85,
@@ -44853,6 +43110,20 @@
       "type": "domain",
       "value": "card.zzshu.pro"
     },
+    "cardapioweb.com": {
+      "confidence": 0.4,
+      "date": "2026-12-13 13:41:56",
+      "enriched_at": "2026-12-13T18:40:05Z",
+      "family": null,
+      "suggested_tags": [
+        "malvertising"
+      ],
+      "summary": "Kit server iosusclient.icu is invoked via hidden 1px iframes on hacked adult sites, ad links and cardapioweb.com, forcing visitors' browsers to contact it.",
+      "threat_type": "other",
+      "tweet_id": "2132108762819518626",
+      "type": "domain",
+      "value": "cardapioweb.com"
+    },
     "carelon.mountmykey.com": {
       "confidence": 0.7,
       "date": "2026-12-03 08:16:46",
@@ -45767,21 +44038,6 @@
       "tweet_id": "2122217930972873117",
       "type": "domain",
       "value": "charliegreen-jp.com"
-    },
-    "chase-acess.vercel.app": {
-      "confidence": 0.85,
-      "date": "2026-11-13 11:21:51",
-      "enriched_at": "2026-11-15T00:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing",
-        "scam"
-      ],
-      "summary": "Vercel-hosted site impersonating Chase, flagged as a confirmed scam by a web scan.",
-      "threat_type": "phishing",
-      "tweet_id": "2121201873709367612",
-      "type": "domain",
-      "value": "chase-acess.vercel.app"
     },
     "chaseconnectlivesupport.com": {
       "confidence": 0.8,
@@ -47971,21 +46227,6 @@
       "type": "sha256",
       "value": "d0538b83b2356dd4a81141847c0e2caebe4dc8f170be8dd5088efdca948e82b1"
     },
-    "d0599edfb98dbc82dab92eb6322f53ef39e14aefe5abdb3d1b2ffdf0cf1b9ec5": {
-      "confidence": 0.6,
-      "date": "2026-11-12 21:51:08",
-      "enriched_at": "2026-11-15T00:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "malware",
-        "c2"
-      ],
-      "summary": "macOS/Node.js loader chain that fetches its payload via a TRON memo pointing to a BSC transaction. Uses a staged C2 and persists as a fake AppleAccountSync app.",
-      "threat_type": "malware",
-      "tweet_id": "2120997852339961914",
-      "type": "sha256",
-      "value": "d0599edfb98dbc82dab92eb6322f53ef39e14aefe5abdb3d1b2ffdf0cf1b9ec5"
-    },
     "d0ecc8020e9c7e56270ff4c926b926e0a045ebe5bac7007dbff04b1ec9fd5800": {
       "confidence": 0.7,
       "date": "2026-11-26 18:12:18",
@@ -48196,6 +46437,23 @@
       "type": "md5",
       "value": "d253c7899377b9583ef806a17f559c3c"
     },
+    "d26280c7eae8bba70d2849c13cde9e491fc65fabd69b19d281d226f471691f3f": {
+      "confidence": 0.8,
+      "date": "2026-12-12 18:27:04",
+      "enriched_at": "2026-12-13T00:40:04Z",
+      "family": "ACRStealer",
+      "suggested_tags": [
+        "opendir",
+        "infostealer",
+        "stealer",
+        "malware"
+      ],
+      "summary": "Open directory with JuicyPotato, a SignDrop privilege-escalation tool, and an EDR-unhooking DLL loading an ACRStealer-like infostealer.",
+      "threat_type": "malware",
+      "tweet_id": "2131818130670288937",
+      "type": "sha256",
+      "value": "d26280c7eae8bba70d2849c13cde9e491fc65fabd69b19d281d226f471691f3f"
+    },
     "d2cb163707d417140c87a03652398d8d19d1a9390f8458f87f4d47e55d00466f": {
       "confidence": 0.4,
       "date": "2026-12-07 23:10:07",
@@ -48375,6 +46633,22 @@
       "type": "sha256",
       "value": "d50a3f4d731e89a87a56039151e38c42c5fa9027c57f32bd3c06895d7038c2fb"
     },
+    "d55656969852058552fcdc2244691cd707173690178c260ceb0fe1fbb826a14e": {
+      "confidence": 0.7,
+      "date": "2026-12-13 00:35:01",
+      "enriched_at": "2026-12-13T06:40:04Z",
+      "family": "Psychic Stealer",
+      "suggested_tags": [
+        "stealer",
+        "infostealer",
+        "malware"
+      ],
+      "summary": "Sample tied to Psychic Stealer, with associated infrastructure at 87.76.159.61.",
+      "threat_type": "malware",
+      "tweet_id": "2131910729234072020",
+      "type": "sha256",
+      "value": "d55656969852058552fcdc2244691cd707173690178c260ceb0fe1fbb826a14e"
+    },
     "d55c5dd2286d669b3efb690ca9adcd5488e50b114c472589eaf1fccdfab17e71": {
       "confidence": 0.7,
       "date": "2026-11-23 00:42:33",
@@ -48405,6 +46679,21 @@
       "tweet_id": "2125650208230957116",
       "type": "sha256",
       "value": "d58c014f128fe85e655130472bea95baf284cf1426141039d18bc018b8504e92"
+    },
+    "d599a6b48393a5c086b2588f292b3fcd014e0d55632ad197250902e865ce51ce": {
+      "confidence": 0.55,
+      "date": "2026-12-12 19:57:05",
+      "enriched_at": "2026-12-13T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware",
+        "phishing"
+      ],
+      "summary": "Spanish-language tax certificate lure delivered as a ZIP sample linked to the domain info.cuentafacturas.com.",
+      "threat_type": "malware",
+      "tweet_id": "2131840786559864881",
+      "type": "sha256",
+      "value": "d599a6b48393a5c086b2588f292b3fcd014e0d55632ad197250902e865ce51ce"
     },
     "d5bybeuh.com": {
       "confidence": 0.7,
@@ -48555,6 +46844,21 @@
       "type": "sha256",
       "value": "d8a7dd1961d47068f87ef9c7d5021aec4febce1408bdf83023e5b47efece9ad6"
     },
+    "d8c812d3bbb33b564e776717746eef3c89f695af4ef4975f62550b3d8d30cda1": {
+      "confidence": 0.55,
+      "date": "2026-12-13 06:17:43",
+      "enriched_at": "2026-12-13T12:40:05Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing",
+        "malware"
+      ],
+      "summary": "Japanese phishing campaign with redirector and landing hosts delivering a malicious file from an AWS Lambda URL; sample hash shared.",
+      "threat_type": "phishing",
+      "tweet_id": "2131996970608906312",
+      "type": "sha256",
+      "value": "d8c812d3bbb33b564e776717746eef3c89f695af4ef4975f62550b3d8d30cda1"
+    },
     "d8c85f83d36c8f2ac7c8cf4d09514fcd73b00840e05085ced2c9b00504cf3649": {
       "confidence": 0.75,
       "date": "2026-12-09 09:53:54",
@@ -48666,21 +46970,6 @@
       "tweet_id": "2130611552763998621",
       "type": "sha256",
       "value": "da13d723870f46006f3347aa163bed5216f4e2b308a5cf090f4b8b87b3ce76da"
-    },
-    "da35d98c9a22e8ede93595d21fe7e63e": {
-      "confidence": 0.7,
-      "date": "2026-11-13 11:30:28",
-      "enriched_at": "2026-11-15T00:40:05Z",
-      "family": "SCTPE",
-      "suggested_tags": [
-        "apt",
-        "malware"
-      ],
-      "summary": "Hash of SCTPE sample linked to LIMINAL PANDA / SilentAir research by ENEA (GTPDoor related).",
-      "threat_type": "malware",
-      "tweet_id": "2121204042366148808",
-      "type": "md5",
-      "value": "da35d98c9a22e8ede93595d21fe7e63e"
     },
     "da69864dbf7531885a7f5adfc823a57764d0302c8b38a8f1b1fae4c40f24c5a8": {
       "confidence": 0.8,
@@ -48838,34 +47127,6 @@
       "type": "domain",
       "value": "dainam.bot.cd"
     },
-    "dancejam.cfd": {
-      "confidence": 0.9,
-      "date": "2026-11-12 21:56:13",
-      "enriched_at": "2026-11-15T00:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Phishing site posing as a dance contest vote that gets WhatsApp to issue a real pairing code, linking the attacker's device and taking over the account.",
-      "threat_type": "phishing",
-      "tweet_id": "2120999128490487876",
-      "type": "domain",
-      "value": "dancejam.cfd"
-    },
-    "dancejam.website": {
-      "confidence": 0.6,
-      "date": "2026-11-12 22:01:21",
-      "enriched_at": "2026-11-15T00:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Domains linked to a WhatsApp 'vote for my niece' phishing campaign that tricks victims into linking an attacker's device via a pairing code.",
-      "threat_type": "phishing",
-      "tweet_id": "2121000422194163832",
-      "type": "domain",
-      "value": "dancejam.website"
-    },
     "danoam334iqjo0ap2scg6ofosjxfgqhsa.oast.pro": {
       "confidence": 0.55,
       "date": "2026-11-19 15:58:05",
@@ -48941,6 +47202,21 @@
       "tweet_id": "2123219238962041261",
       "type": "domain",
       "value": "dasge.eu.cc"
+    },
+    "dashboard.gsresponder.live": {
+      "confidence": 0.45,
+      "date": "2026-12-13 14:41:46",
+      "enriched_at": "2026-12-13T18:40:05Z",
+      "family": null,
+      "suggested_tags": [
+        "apt",
+        "malware"
+      ],
+      "summary": "Suspicious installer.lnk sample tied to dashboard.gsresponder.live, tagged by the reporter as APT activity.",
+      "threat_type": "malware",
+      "tweet_id": "2132123822702936532",
+      "type": "domain",
+      "value": "dashboard.gsresponder.live"
     },
     "dashboardkraken.com": {
       "confidence": 0.8,
@@ -50932,22 +49208,6 @@
       "type": "domain",
       "value": "dpr.mountmykey.com"
     },
-    "dramatv.eu.cc": {
-      "confidence": 0.85,
-      "date": "2026-11-12 23:29:34",
-      "enriched_at": "2026-11-15T00:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "android",
-        "phishing",
-        "malware"
-      ],
-      "summary": "Android malware disguised as the DramaTV app, distributed via a phishing site.",
-      "threat_type": "malware",
-      "tweet_id": "2121022621152362997",
-      "type": "domain",
-      "value": "dramatv.eu.cc"
-    },
     "dreadohblesmagfagqup24vw7catlvmqhhce5itz7wxr4vffgemjzaad.onion": {
       "confidence": 0.7,
       "date": "2026-11-25 12:55:33",
@@ -51076,6 +49336,23 @@
       "tweet_id": "2131309856863015141",
       "type": "url",
       "value": "https://drive.google.com/uc?export=download&id=1AtTd3y5K6ala-9Bw_N5TY0F8xM2aYqkT"
+    },
+    "drivewindows.com": {
+      "confidence": 0.9,
+      "date": "2026-12-12 23:40:53",
+      "enriched_at": "2026-12-13T00:40:04Z",
+      "family": "PureHVNC",
+      "suggested_tags": [
+        "phishing",
+        "rat",
+        "malware",
+        "c2"
+      ],
+      "summary": "Phishing campaign using fake customer complaint emails and malicious PDFs to deliver PureHVNC RAT via a Python-based RMM tool (Nvalt) and Donut shellcode loader.",
+      "threat_type": "malware",
+      "tweet_id": "2131897107577545025",
+      "type": "domain",
+      "value": "drivewindows.com"
     },
     "dropboxpdf.com": {
       "confidence": 0.55,
@@ -52288,20 +50565,6 @@
       "type": "sha256",
       "value": "eca7845e2bc8e45deac9e72fc6a90a6e3c344c36b592618c7ba9ebaec5a4e31f"
     },
-    "ecaa3ca51c1e9ec0f81a167909999af9f808515e3c35587955e61c228939aeb0": {
-      "confidence": 0.4,
-      "date": "2026-11-12 23:03:41",
-      "enriched_at": "2026-11-15T00:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "malware"
-      ],
-      "summary": "Sample signed with a certificate from 'BrightMarketer, LLC', likely a malicious signed binary.",
-      "threat_type": "malware",
-      "tweet_id": "2121016107083719071",
-      "type": "sha256",
-      "value": "ecaa3ca51c1e9ec0f81a167909999af9f808515e3c35587955e61c228939aeb0"
-    },
     "echa.qpon": {
       "confidence": 0.9,
       "date": "2026-11-21 12:51:15",
@@ -53224,6 +51487,21 @@
       "type": "sha256",
       "value": "ef92e794624c3ce909ce34ebd7f2277081fc58a7e28c9be092fcab39873df97e"
     },
+    "efc130da610689dbc6c6d79d30f0fdf1": {
+      "confidence": 0.6,
+      "date": "2026-12-13 16:14:14",
+      "enriched_at": "2026-12-13T18:40:05Z",
+      "family": null,
+      "suggested_tags": [
+        "apt",
+        "malware"
+      ],
+      "summary": "Donot APT-linked payload NovaEngine.exe hosted on an AWS S3 bucket, plus a related URL and MD5; related lure PPT targeting Bangladesh seen on MalwareBazaar.",
+      "threat_type": "malware",
+      "tweet_id": "2132147089790648615",
+      "type": "md5",
+      "value": "efc130da610689dbc6c6d79d30f0fdf1"
+    },
     "efe785d1b6f4593915108b6d3b1b4d836f63f61e7ce0e0babbb5ba974a9775ce": {
       "confidence": 0.4,
       "date": "2026-11-27 17:30:22",
@@ -53655,34 +51933,6 @@
       "tweet_id": "2128487658137551215",
       "type": "url",
       "value": "http://envio19-11.duckdns.org:4782"
-    },
-    "eo6263.craftum.io": {
-      "confidence": 0.88,
-      "date": "2026-11-13 04:50:03",
-      "enriched_at": "2026-11-15T00:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Phishing emails targeting a Japanese university using craftum.io pages with redirects.",
-      "threat_type": "phishing",
-      "tweet_id": "2121103275047161922",
-      "type": "domain",
-      "value": "eo6263.craftum.io"
-    },
-    "eo6263.craftum.io/#ywfhyublegftcgxllmpw": {
-      "confidence": 0.88,
-      "date": "2026-11-13 04:50:03",
-      "enriched_at": "2026-11-15T00:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Phishing emails targeting a Japanese university using craftum.io pages with redirects.",
-      "threat_type": "phishing",
-      "tweet_id": "2121103275047161922",
-      "type": "url",
-      "value": "https://eo6263.craftum.io/#YWFhYUBleGFtcGxlLmpw"
     },
     "epaper.dothome.co.kr": {
       "confidence": 0.85,
@@ -54680,6 +52930,21 @@
       "type": "sha256",
       "value": "f5003a20b0e5613fb96568f43f845db14fca35bbd83ea81fa1755dfb977a8f32"
     },
+    "f55da5a1644f748d0fe6b7ee101a81df3f6c061a6e45d887a31f0a33b3b2cb79": {
+      "confidence": 0.7,
+      "date": "2026-12-13 05:41:36",
+      "enriched_at": "2026-12-13T06:40:04Z",
+      "family": "NemesIIS",
+      "suggested_tags": [
+        "malware",
+        "opendir"
+      ],
+      "summary": "SOCRadar reports a second NemesIIS operator: fileless .NET IIS loader on 532 servers, hands-on intrusions into 23 orgs, AD abuse, tunneling; SHA-256 of sync_status.exe given.",
+      "threat_type": "vulnerability",
+      "tweet_id": "2131987885490384927",
+      "type": "sha256",
+      "value": "f55da5a1644f748d0fe6b7ee101a81df3f6c061a6e45d887a31f0a33b3b2cb79"
+    },
     "f603db5a10c3d477355b0949c68ca2c8cfc9fbeae8bd2fc334759bd43d810b6c": {
       "confidence": 0.75,
       "date": "2026-11-30 03:15:46",
@@ -54981,6 +53246,21 @@
       "tweet_id": "2131556541216239689",
       "type": "sha256",
       "value": "fa374b64a6b99e2c4addf32811e54d4e3eacf5e51c9d7661dbc2e0537185fbf6"
+    },
+    "fa3b21e68034c28213f2c8168dfb969443581893c63f6ae65fec8b360313a3a8": {
+      "confidence": 0.65,
+      "date": "2026-12-13 00:57:04",
+      "enriched_at": "2026-12-13T06:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware",
+        "trojan"
+      ],
+      "summary": "Fully undetected signed Tauri-based fake video player installer that downloads and executes shellcode.",
+      "threat_type": "malware",
+      "tweet_id": "2131916278705398054",
+      "type": "sha256",
+      "value": "fa3b21e68034c28213f2c8168dfb969443581893c63f6ae65fec8b360313a3a8"
     },
     "fa5b15.76k.site": {
       "confidence": 0.9,
@@ -56110,34 +54390,6 @@
       "type": "domain",
       "value": "fjksdjfdtitive.net"
     },
-    "fkazwe.com": {
-      "confidence": 0.92,
-      "date": "2026-11-13 04:28:00",
-      "enriched_at": "2026-11-15T00:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Phishing site impersonating Fukuoka Bank.",
-      "threat_type": "phishing",
-      "tweet_id": "2121097723604865500",
-      "type": "domain",
-      "value": "fkazwe.com"
-    },
-    "fkazwe.com/fmbve0og": {
-      "confidence": 0.92,
-      "date": "2026-11-13 04:28:00",
-      "enriched_at": "2026-11-15T00:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Phishing site impersonating Fukuoka Bank.",
-      "threat_type": "phishing",
-      "tweet_id": "2121097723604865500",
-      "type": "url",
-      "value": "https://fkazwe.com/Fmbve0oG/"
-    },
     "fleetdm.robcospa.com": {
       "confidence": 0.8,
       "date": "2026-12-02 07:43:02",
@@ -56737,36 +54989,6 @@
       "tweet_id": "2122714745778434328",
       "type": "domain",
       "value": "fruxgk.sbs"
-    },
-    "ftp.vietnam852.com": {
-      "confidence": 0.8,
-      "date": "2026-11-13 10:35:36",
-      "enriched_at": "2026-11-15T00:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "malware",
-        "c2"
-      ],
-      "summary": "Campaign brute-forcing MSSQL for initial access and deploying an XMR miner, with C2/staging domains reported by Fortinet.",
-      "threat_type": "malware",
-      "tweet_id": "2121190234104729612",
-      "type": "domain",
-      "value": "ftp.vietnam852.com"
-    },
-    "ftp.vietnam852.com:88": {
-      "confidence": 0.8,
-      "date": "2026-11-13 10:35:36",
-      "enriched_at": "2026-11-15T00:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "malware",
-        "c2"
-      ],
-      "summary": "Campaign brute-forcing MSSQL for initial access and deploying an XMR miner, with C2/staging domains reported by Fortinet.",
-      "threat_type": "malware",
-      "tweet_id": "2121190234104729612",
-      "type": "url",
-      "value": "http://ftp.vietnam852.com:88"
     },
     "fudcomcheck.art": {
       "confidence": 0.6,
@@ -60761,6 +58983,20 @@
       "type": "domain",
       "value": "gointeractive-jp.com"
     },
+    "goldsolana.shop": {
+      "confidence": 0.5,
+      "date": "2026-12-13 13:41:55",
+      "enriched_at": "2026-12-13T18:40:05Z",
+      "family": null,
+      "suggested_tags": [
+        "malware"
+      ],
+      "summary": "Attacker-modified tracker.js on Neeco's server beacons device fingerprints to goldsolana.shop; loader files are served and iPhone exploit files fail with HTTP 500.",
+      "threat_type": "malware",
+      "tweet_id": "2132108760181027172",
+      "type": "domain",
+      "value": "goldsolana.shop"
+    },
     "gomeetbridge.com": {
       "confidence": 0.8,
       "date": "2026-11-17 21:06:27",
@@ -62023,20 +60259,6 @@
       "type": "domain",
       "value": "hhedn.top"
     },
-    "hhevzhgcokx6xlzh4o4exuo2kryy6ectpb7trm5ut2g3u4trskptv7ad.onion": {
-      "confidence": 0.85,
-      "date": "2026-11-12 19:04:14",
-      "enriched_at": "2026-11-15T00:40:05Z",
-      "family": "Curious Worm",
-      "suggested_tags": [
-        "ransomware"
-      ],
-      "summary": "New ransomware group 'Curious Worm' reported by Barricade Cyber Solutions, with its leak site on an onion address.",
-      "threat_type": "ransomware",
-      "tweet_id": "2120955850202530041",
-      "type": "domain",
-      "value": "hhevzhgcokx6xlzh4o4exuo2kryy6ectpb7trm5ut2g3u4trskptv7ad.onion"
-    },
     "hindibuddy.co.in": {
       "confidence": 0.7,
       "date": "2026-11-15 15:29:39",
@@ -62781,20 +61003,6 @@
       "type": "domain",
       "value": "huntington.mail-verify-center.com"
     },
-    "hwcps73xdo-zlkyt91nlo-mtvlj84whr-5j2k6g.pages.dev": {
-      "confidence": 0.75,
-      "date": "2026-11-13 01:21:51",
-      "enriched_at": "2026-11-15T00:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "scam"
-      ],
-      "summary": "Pages.dev site flagged by a web scan as a confirmed scam.",
-      "threat_type": "scam",
-      "tweet_id": "2121050880195567646",
-      "type": "domain",
-      "value": "hwcps73xdo-zlkyt91nlo-mtvlj84whr-5j2k6g.pages.dev"
-    },
     "hy78xdcfghyu4rtghj.medianewsonline.com": {
       "confidence": 0.8,
       "date": "2026-11-23 23:28:52",
@@ -63045,42 +61253,6 @@
       "tweet_id": "2131279544787304472",
       "type": "domain",
       "value": "ihealthnmnlink.com"
-    },
-    "ii-sen.ir": {
-      "confidence": 0.9,
-      "date": "2026-11-13 06:42:18",
-      "enriched_at": "2026-11-13T12:40:04Z",
-      "family": "Remcos",
-      "suggested_tags": [
-        "remcos",
-        "remcosrat",
-        "rat",
-        "c2",
-        "malware"
-      ],
-      "summary": "Remcos RAT infrastructure: Cloudflare workers staging URL, payload hosted on ii-sen.ir, and C2 at winne.mynetav.net.",
-      "threat_type": "c2",
-      "tweet_id": "2121131525156827291",
-      "type": "domain",
-      "value": "ii-sen.ir"
-    },
-    "ii-sen.ir/nv/payload_113212.png": {
-      "confidence": 0.9,
-      "date": "2026-11-13 06:42:18",
-      "enriched_at": "2026-11-13T12:40:04Z",
-      "family": "Remcos",
-      "suggested_tags": [
-        "remcos",
-        "remcosrat",
-        "rat",
-        "c2",
-        "malware"
-      ],
-      "summary": "Remcos RAT infrastructure: Cloudflare workers staging URL, payload hosted on ii-sen.ir, and C2 at winne.mynetav.net.",
-      "threat_type": "c2",
-      "tweet_id": "2121131525156827291",
-      "type": "url",
-      "value": "https://ii-sen.ir/nv/payload_113212.png"
     },
     "ik.imagekit.io/r6ufojjbo/ikea_wishlist_sku_259387.xlsx.zip": {
       "confidence": 0.5,
@@ -63402,6 +61574,21 @@
       "tweet_id": "2122217930972873117",
       "type": "domain",
       "value": "infinitynikki-jp.com"
+    },
+    "info.cuentafacturas.com": {
+      "confidence": 0.55,
+      "date": "2026-12-12 19:57:05",
+      "enriched_at": "2026-12-13T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware",
+        "phishing"
+      ],
+      "summary": "Spanish-language tax certificate lure delivered as a ZIP sample linked to the domain info.cuentafacturas.com.",
+      "threat_type": "malware",
+      "tweet_id": "2131840786559864881",
+      "type": "domain",
+      "value": "info.cuentafacturas.com"
     },
     "infomeb.ca": {
       "confidence": 0.35,
@@ -63987,6 +62174,20 @@
       "tweet_id": "2128897118563909990",
       "type": "domain",
       "value": "ios.12ok.cn"
+    },
+    "iosusclient.icu": {
+      "confidence": 0.4,
+      "date": "2026-12-13 13:41:56",
+      "enriched_at": "2026-12-13T18:40:05Z",
+      "family": null,
+      "suggested_tags": [
+        "malvertising"
+      ],
+      "summary": "Kit server iosusclient.icu is invoked via hidden 1px iframes on hacked adult sites, ad links and cardapioweb.com, forcing visitors' browsers to contact it.",
+      "threat_type": "other",
+      "tweet_id": "2132108762819518626",
+      "type": "domain",
+      "value": "iosusclient.icu"
     },
     "iot.pansy.pw": {
       "confidence": 0.8,
@@ -64849,34 +63050,6 @@
       "type": "domain",
       "value": "jpolskn.top"
     },
-    "jreast-ekinet-mypage.help": {
-      "confidence": 0.92,
-      "date": "2026-11-13 04:50:08",
-      "enriched_at": "2026-11-15T00:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Phishing site impersonating JR East Ekinet in Japan.",
-      "threat_type": "phishing",
-      "tweet_id": "2121103294177452531",
-      "type": "domain",
-      "value": "jreast-ekinet-mypage.help"
-    },
-    "jreast-ekinet-mypage.help/_account_login": {
-      "confidence": 0.92,
-      "date": "2026-11-13 04:50:08",
-      "enriched_at": "2026-11-15T00:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Phishing site impersonating JR East Ekinet in Japan.",
-      "threat_type": "phishing",
-      "tweet_id": "2121103294177452531",
-      "type": "url",
-      "value": "https://jreast-ekinet-mypage.help/_account_login"
-    },
     "js-static.live": {
       "confidence": 0.85,
       "date": "2026-11-25 18:13:42",
@@ -65024,6 +63197,30 @@
       "tweet_id": "2125654172901191824",
       "type": "url",
       "value": "http://js-static.world/embed.js"
+    },
+    "jssdny.com": {
+      "confidence": 0.35,
+      "date": "2026-12-13 08:40:20",
+      "enriched_at": "2026-12-13T12:40:05Z",
+      "family": null,
+      "suggested_tags": [],
+      "summary": "Infrastructure list of suspicious domains and IPs (jssdny[.]com, 43.167.44.89 and related hosts) with redirect pages; likely part of a phishing/malware campaign.",
+      "threat_type": "other",
+      "tweet_id": "2132032863822569850",
+      "type": "domain",
+      "value": "jssdny.com"
+    },
+    "jssdny.com/pydld9ra99.ws": {
+      "confidence": 0.35,
+      "date": "2026-12-13 08:40:20",
+      "enriched_at": "2026-12-13T12:40:05Z",
+      "family": null,
+      "suggested_tags": [],
+      "summary": "Infrastructure list of suspicious domains and IPs (jssdny[.]com, 43.167.44.89 and related hosts) with redirect pages; likely part of a phishing/malware campaign.",
+      "threat_type": "other",
+      "tweet_id": "2132032863822569850",
+      "type": "url",
+      "value": "https://jssdny.com/PyDLD9RA99.ws"
     },
     "jucai7.com": {
       "confidence": 0.3,
@@ -67126,22 +65323,6 @@
       "type": "domain",
       "value": "lifeinsurancecoimbatore.com"
     },
-    "lifemanagement-jp.com": {
-      "confidence": 0.85,
-      "date": "2026-11-12 23:38:50",
-      "enriched_at": "2026-11-15T00:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "android",
-        "phishing",
-        "malware"
-      ],
-      "summary": "Android malware disguised as Sumitomo Mitsui Card, distributed via phishing sites.",
-      "threat_type": "malware",
-      "tweet_id": "2121024952942108952",
-      "type": "domain",
-      "value": "lifemanagement-jp.com"
-    },
     "lifemerovia.com": {
       "confidence": 0.75,
       "date": "2026-12-12 08:55:56",
@@ -67525,6 +65706,34 @@
       "tweet_id": "2129848106418385269",
       "type": "url",
       "value": "https://lmitchseelllaw.com/sp/"
+    },
+    "lnpoct.ba9kgc.icu": {
+      "confidence": 0.85,
+      "date": "2026-12-13 16:01:58",
+      "enriched_at": "2026-12-13T18:40:05Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Phishing URL on a .icu domain behind Cloudflare, using an 'oferta' product-offer lure path.",
+      "threat_type": "phishing",
+      "tweet_id": "2132144002942005423",
+      "type": "domain",
+      "value": "lnpoct.ba9kgc.icu"
+    },
+    "lnpoct.ba9kgc.icu/i/5gn1t/oferta/7360897148817664#product": {
+      "confidence": 0.85,
+      "date": "2026-12-13 16:01:58",
+      "enriched_at": "2026-12-13T18:40:05Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Phishing URL on a .icu domain behind Cloudflare, using an 'oferta' product-offer lure path.",
+      "threat_type": "phishing",
+      "tweet_id": "2132144002942005423",
+      "type": "url",
+      "value": "https://lnpoct.ba9kgc.icu/i/5gn1t/oferta/7360897148817664#product"
     },
     "lnternacionalhome.online": {
       "confidence": 0.85,
@@ -68407,6 +66616,23 @@
       "tweet_id": "2123421050767646768",
       "type": "url",
       "value": "https://mail.swoopsworld.com/content/vetrina/it/common/land"
+    },
+    "mailgoogle.app": {
+      "confidence": 0.9,
+      "date": "2026-12-12 23:40:53",
+      "enriched_at": "2026-12-13T00:40:04Z",
+      "family": "PureHVNC",
+      "suggested_tags": [
+        "phishing",
+        "rat",
+        "malware",
+        "c2"
+      ],
+      "summary": "Phishing campaign using fake customer complaint emails and malicious PDFs to deliver PureHVNC RAT via a Python-based RMM tool (Nvalt) and Donut shellcode loader.",
+      "threat_type": "malware",
+      "tweet_id": "2131897107577545025",
+      "type": "domain",
+      "value": "mailgoogle.app"
     },
     "mainsearchtools.com": {
       "confidence": 0.85,
@@ -71107,6 +69333,20 @@
       "type": "domain",
       "value": "myguardstep.click"
     },
+    "myhentaicomics.com": {
+      "confidence": 0.4,
+      "date": "2026-12-13 13:41:56",
+      "enriched_at": "2026-12-13T18:40:05Z",
+      "family": null,
+      "suggested_tags": [
+        "malware"
+      ],
+      "summary": "Top-100k sites with malicious content: malware dev notes exposed, exploit frames on university hosts, a WebSocket loader, and a crypto wallet address swapper.",
+      "threat_type": "malware",
+      "tweet_id": "2132108764505337904",
+      "type": "domain",
+      "value": "myhentaicomics.com"
+    },
     "myntra.mail-verify-center.com": {
       "confidence": 0.85,
       "date": "2026-12-11 05:52:24",
@@ -73612,6 +71852,34 @@
       "type": "domain",
       "value": "orbittwilightx-jp.com"
     },
+    "orientethanol.com": {
+      "confidence": 0.9,
+      "date": "2026-12-13 06:01:13",
+      "enriched_at": "2026-12-13T06:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Phishing page impersonating LinkedIn hosted on orientethanol.com, resolving to an A2 Hosting IP in the United States, reported by PhishStats.",
+      "threat_type": "phishing",
+      "tweet_id": "2131992821074710703",
+      "type": "domain",
+      "value": "orientethanol.com"
+    },
+    "orientethanol.com/htlm/linkedin.html": {
+      "confidence": 0.9,
+      "date": "2026-12-13 06:01:13",
+      "enriched_at": "2026-12-13T06:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Phishing page impersonating LinkedIn hosted on orientethanol.com, resolving to an A2 Hosting IP in the United States, reported by PhishStats.",
+      "threat_type": "phishing",
+      "tweet_id": "2131992821074710703",
+      "type": "url",
+      "value": "https://orientethanol.com/htlm/linkedin.html"
+    },
     "orventa.vu": {
       "confidence": 0.85,
       "date": "2026-11-19 09:17:12",
@@ -75093,6 +73361,36 @@
       "type": "url",
       "value": "https://pixeldrain.com/api/file/VvQQjnAr?download"
     },
+    "pkdpa5q6gqpzcy2rm7resfizci0wyqsl.lambda-url.ap-northeast-1.on.aws": {
+      "confidence": 0.55,
+      "date": "2026-12-13 06:17:43",
+      "enriched_at": "2026-12-13T12:40:05Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing",
+        "malware"
+      ],
+      "summary": "Japanese phishing campaign with redirector and landing hosts delivering a malicious file from an AWS Lambda URL; sample hash shared.",
+      "threat_type": "phishing",
+      "tweet_id": "2131996970608906312",
+      "type": "domain",
+      "value": "pkdpa5q6gqpzcy2rm7resfizci0wyqsl.lambda-url.ap-northeast-1.on.aws"
+    },
+    "pkdpa5q6gqpzcy2rm7resfizci0wyqsl.lambda-url.ap-northeast-1.on.aws/myna": {
+      "confidence": 0.55,
+      "date": "2026-12-13 06:17:43",
+      "enriched_at": "2026-12-13T12:40:05Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing",
+        "malware"
+      ],
+      "summary": "Japanese phishing campaign with redirector and landing hosts delivering a malicious file from an AWS Lambda URL; sample hash shared.",
+      "threat_type": "phishing",
+      "tweet_id": "2131996970608906312",
+      "type": "url",
+      "value": "https://pkdpa5q6gqpzcy2rm7resfizci0wyqsl.lambda-url.ap-northeast-1.on.aws/Myna"
+    },
     "planethomelending.mountmykey.com": {
       "confidence": 0.7,
       "date": "2026-12-03 08:16:46",
@@ -75213,34 +73511,6 @@
       "tweet_id": "2125023995175080005",
       "type": "domain",
       "value": "plume-compass.com"
-    },
-    "pm6892.craftum.io": {
-      "confidence": 0.88,
-      "date": "2026-11-13 04:50:03",
-      "enriched_at": "2026-11-15T00:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Phishing emails targeting a Japanese university using craftum.io pages with redirects.",
-      "threat_type": "phishing",
-      "tweet_id": "2121103275047161922",
-      "type": "domain",
-      "value": "pm6892.craftum.io"
-    },
-    "pm6892.craftum.io/#/l3xpv.ahr0chm6ly9lbzyynjmuy3jhznr1bs5pby8jwvdgaflvqmxlr0z0y0d4bextchc=": {
-      "confidence": 0.88,
-      "date": "2026-11-13 04:50:03",
-      "enriched_at": "2026-11-15T00:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Phishing emails targeting a Japanese university using craftum.io pages with redirects.",
-      "threat_type": "phishing",
-      "tweet_id": "2121103275047161922",
-      "type": "url",
-      "value": "https://pm6892.craftum.io/#/L3XPV.aHR0cHM6Ly9lbzYyNjMuY3JhZnR1bS5pby8jWVdGaFlVQmxlR0Z0Y0d4bExtcHc="
     },
     "pnc.mail-verify-center.com": {
       "confidence": 0.85,
@@ -76223,6 +74493,18 @@
       "type": "domain",
       "value": "protiviti.mountmykey.com"
     },
+    "protrack.neeco.com": {
+      "confidence": 0.4,
+      "date": "2026-12-13 13:41:55",
+      "enriched_at": "2026-12-13T18:40:05Z",
+      "family": null,
+      "suggested_tags": [],
+      "summary": "Compromise of Neeco's ProTrack telecom portal; attacker uploaded files under /public/uploaded/gold/ following a timestamped break-in on 9 Dec.",
+      "threat_type": "other",
+      "tweet_id": "2132108758679748987",
+      "type": "domain",
+      "value": "protrack.neeco.com"
+    },
     "pruvd.org": {
       "confidence": 0.35,
       "date": "2026-11-30 14:02:19",
@@ -76668,6 +74950,23 @@
       "tweet_id": "2125214609678463053",
       "type": "domain",
       "value": "pxyedge.com"
+    },
+    "python.zip": {
+      "confidence": 0.8,
+      "date": "2026-12-13 10:21:05",
+      "enriched_at": "2026-12-13T18:40:05Z",
+      "family": "Mythic",
+      "suggested_tags": [
+        "mythic",
+        "rat",
+        "malware",
+        "c2"
+      ],
+      "summary": "Mailbird supply-chain compromise: a patched Mailbird.dll fetches a Python-based RAT built on Mythic, with RustDesk remote desktop, persistence and C2 at bleakmidnight.com.",
+      "threat_type": "malware",
+      "tweet_id": "2132058217597308930",
+      "type": "domain",
+      "value": "python.zip"
     },
     "q1ls1ho9x7wsxlu.icu": {
       "confidence": 0.3,
@@ -78504,6 +76803,33 @@
       "type": "domain",
       "value": "revvity.mountmykey.com"
     },
+    "rewardsrebtelpoint.com": {
+      "confidence": 0.2,
+      "date": "2026-12-12 22:54:28",
+      "enriched_at": "2026-12-13T00:40:04Z",
+      "family": null,
+      "suggested_tags": [],
+      "summary": "Domain rewardsrebtelpoint.com flagged as related infrastructure with no further context; likely scam or phishing-related.",
+      "threat_type": "other",
+      "tweet_id": "2131885423848980724",
+      "type": "domain",
+      "value": "rewardsrebtelpoint.com"
+    },
+    "rewardsrebtelpoint.com/e5mzq7xrlp2vstkyhj9b": {
+      "confidence": 0.6,
+      "date": "2026-12-13 16:14:14",
+      "enriched_at": "2026-12-13T18:40:05Z",
+      "family": null,
+      "suggested_tags": [
+        "apt",
+        "malware"
+      ],
+      "summary": "Donot APT-linked payload NovaEngine.exe hosted on an AWS S3 bucket, plus a related URL and MD5; related lure PPT targeting Bangladesh seen on MalwareBazaar.",
+      "threat_type": "malware",
+      "tweet_id": "2132147089790648615",
+      "type": "url",
+      "value": "http://rewardsrebtelpoint.com/e5MzQ7XrLp2VsTkYhJ9B"
+    },
     "rfdty.j3.ink": {
       "confidence": 0.55,
       "date": "2026-12-05 21:21:57",
@@ -79010,41 +77336,6 @@
       "tweet_id": "2129150538088337415",
       "type": "domain",
       "value": "roshade.app"
-    },
-    "royal-wood-3c0d.julianosilvasantospiresrosa.workers.dev": {
-      "confidence": 0.85,
-      "date": "2026-11-13 06:42:18",
-      "enriched_at": "2026-12-11T00:40:04Z",
-      "family": "Remcos",
-      "suggested_tags": [
-        "remcos",
-        "remcosrat",
-        "rat",
-        "c2"
-      ],
-      "summary": "Remcos malware chain using a Cloudflare Workers staging URL, a payload disguised as a PNG, and a dynamic DNS C2 domain.",
-      "threat_type": "malware",
-      "tweet_id": "2121131525156827291",
-      "type": "domain",
-      "value": "royal-wood-3c0d.julianosilvasantospiresrosa.workers.dev"
-    },
-    "royal-wood-3c0d.julianosilvasantospiresrosa.workers.dev/prxyb": {
-      "confidence": 0.9,
-      "date": "2026-11-13 06:42:18",
-      "enriched_at": "2026-11-13T12:40:04Z",
-      "family": "Remcos",
-      "suggested_tags": [
-        "remcos",
-        "remcosrat",
-        "rat",
-        "c2",
-        "malware"
-      ],
-      "summary": "Remcos RAT infrastructure: Cloudflare workers staging URL, payload hosted on ii-sen.ir, and C2 at winne.mynetav.net.",
-      "threat_type": "c2",
-      "tweet_id": "2121131525156827291",
-      "type": "url",
-      "value": "https://royal-wood-3c0d.julianosilvasantospiresrosa.workers.dev/prxyb"
     },
     "royalmail.mail-verify-center.com": {
       "confidence": 0.85,
@@ -80507,36 +78798,6 @@
       "type": "domain",
       "value": "servepro9347.com"
     },
-    "server.vietnam852.com": {
-      "confidence": 0.8,
-      "date": "2026-11-13 10:35:36",
-      "enriched_at": "2026-11-15T00:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "malware",
-        "c2"
-      ],
-      "summary": "Campaign brute-forcing MSSQL for initial access and deploying an XMR miner, with C2/staging domains reported by Fortinet.",
-      "threat_type": "malware",
-      "tweet_id": "2121190234104729612",
-      "type": "domain",
-      "value": "server.vietnam852.com"
-    },
-    "server.vietnam852.com:8000": {
-      "confidence": 0.8,
-      "date": "2026-11-13 10:35:36",
-      "enriched_at": "2026-11-15T00:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "malware",
-        "c2"
-      ],
-      "summary": "Campaign brute-forcing MSSQL for initial access and deploying an XMR miner, with C2/staging domains reported by Fortinet.",
-      "threat_type": "malware",
-      "tweet_id": "2121190234104729612",
-      "type": "url",
-      "value": "http://server.vietnam852.com:8000"
-    },
     "sesadisepectaculos.com": {
       "confidence": 0.8,
       "date": "2026-12-03 12:22:07",
@@ -81518,66 +79779,6 @@
       "type": "url",
       "value": "http://site.geratronic.com.br/hello-world/"
     },
-    "site.hfgjjkrewjk.com": {
-      "confidence": 0.8,
-      "date": "2026-11-13 10:35:36",
-      "enriched_at": "2026-11-15T00:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "malware",
-        "c2"
-      ],
-      "summary": "Campaign brute-forcing MSSQL for initial access and deploying an XMR miner, with C2/staging domains reported by Fortinet.",
-      "threat_type": "malware",
-      "tweet_id": "2121190234104729612",
-      "type": "domain",
-      "value": "site.hfgjjkrewjk.com"
-    },
-    "site.jiancai008.com": {
-      "confidence": 0.8,
-      "date": "2026-11-13 10:35:36",
-      "enriched_at": "2026-11-15T00:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "malware",
-        "c2"
-      ],
-      "summary": "Campaign brute-forcing MSSQL for initial access and deploying an XMR miner, with C2/staging domains reported by Fortinet.",
-      "threat_type": "malware",
-      "tweet_id": "2121190234104729612",
-      "type": "domain",
-      "value": "site.jiancai008.com"
-    },
-    "site.vietnam852.com": {
-      "confidence": 0.8,
-      "date": "2026-11-13 10:35:36",
-      "enriched_at": "2026-11-15T00:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "malware",
-        "c2"
-      ],
-      "summary": "Campaign brute-forcing MSSQL for initial access and deploying an XMR miner, with C2/staging domains reported by Fortinet.",
-      "threat_type": "malware",
-      "tweet_id": "2121190234104729612",
-      "type": "domain",
-      "value": "site.vietnam852.com"
-    },
-    "site.vietnam852.com:88": {
-      "confidence": 0.8,
-      "date": "2026-11-13 10:35:36",
-      "enriched_at": "2026-11-15T00:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "malware",
-        "c2"
-      ],
-      "summary": "Campaign brute-forcing MSSQL for initial access and deploying an XMR miner, with C2/staging domains reported by Fortinet.",
-      "threat_type": "malware",
-      "tweet_id": "2121190234104729612",
-      "type": "url",
-      "value": "http://site.vietnam852.com:88"
-    },
     "sjaifue.cfd": {
       "confidence": 0.85,
       "date": "2026-11-30 06:04:50",
@@ -82045,22 +80246,6 @@
       "type": "url",
       "value": "https://smdc.app/smbc.co.jp/?_t="
     },
-    "smokingpussy.store": {
-      "confidence": 0.75,
-      "date": "2026-11-13 06:52:06",
-      "enriched_at": "2026-11-13T12:40:04Z",
-      "family": "Evilginx",
-      "suggested_tags": [
-        "evilginx",
-        "aitm",
-        "phishing"
-      ],
-      "summary": "Domain smokingpussy.store reported as an Evilginx adversary-in-the-middle phishing panel.",
-      "threat_type": "phishing",
-      "tweet_id": "2121133987980800376",
-      "type": "domain",
-      "value": "smokingpussy.store"
-    },
     "smrj.mail-verify-center.com": {
       "confidence": 0.85,
       "date": "2026-12-11 05:52:24",
@@ -82275,21 +80460,6 @@
       "tweet_id": "2131265826867351663",
       "type": "domain",
       "value": "sofi.mail-verify-center.com"
-    },
-    "solar-glide-moss-flaeo.pro": {
-      "confidence": 0.85,
-      "date": "2026-11-13 12:41:12",
-      "enriched_at": "2026-11-15T00:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "clickfix",
-        "malware"
-      ],
-      "summary": "Compromised site leading to a ClickFix malicious domain.",
-      "threat_type": "malware",
-      "tweet_id": "2121221842686103566",
-      "type": "domain",
-      "value": "solar-glide-moss-flaeo.pro"
     },
     "solarwarehouse-jp.com": {
       "confidence": 0.8,
@@ -83650,21 +81820,6 @@
       "tweet_id": "2121983645322014891",
       "type": "domain",
       "value": "swissrdp.com"
-    },
-    "swordaa.com": {
-      "confidence": 0.8,
-      "date": "2026-11-13 10:35:36",
-      "enriched_at": "2026-11-15T00:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "malware",
-        "c2"
-      ],
-      "summary": "Campaign brute-forcing MSSQL for initial access and deploying an XMR miner, with C2/staging domains reported by Fortinet.",
-      "threat_type": "malware",
-      "tweet_id": "2121190234104729612",
-      "type": "domain",
-      "value": "swordaa.com"
     },
     "swzlqtpdvxy44z7sgliqh54fai0vwylr.lambda-url.ap-northeast-1.on.aws": {
       "confidence": 0.85,
@@ -85062,16 +83217,16 @@
       "value": "trivago.mail-verify-center.com"
     },
     "truenorthworks.fun": {
-      "confidence": 0.8,
-      "date": "2026-11-13 02:01:23",
-      "enriched_at": "2026-12-11T06:40:04Z",
+      "confidence": 0.7,
+      "date": "2026-11-15 00:02:33",
+      "enriched_at": "2026-12-13T12:40:05Z",
       "family": null,
       "suggested_tags": [
         "phishing"
       ],
-      "summary": "Phishing alert: quick loan quote lure routes to unrelated host truenorthworks.fun, flagged by threat intelligence providers.",
+      "summary": "Phishing lure about a loan confirmation routes victims to truenorthworks[.]fun, flagged by threat intelligence providers.",
       "threat_type": "phishing",
-      "tweet_id": "2121060827356913914",
+      "tweet_id": "2121755697071395192",
       "type": "domain",
       "value": "truenorthworks.fun"
     },
@@ -85755,6 +83910,22 @@
       "type": "domain",
       "value": "updpkg.net"
     },
+    "upensx.com": {
+      "confidence": 0.8,
+      "date": "2026-12-13 09:15:27",
+      "enriched_at": "2026-12-13T12:40:05Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing",
+        "android",
+        "malware"
+      ],
+      "summary": "Phishing email impersonating Panasonic leads Android users via asajg[.]com to upensx[.]com, which serves malware APK panasonic.apk.",
+      "threat_type": "phishing",
+      "tweet_id": "2132041698880704559",
+      "type": "domain",
+      "value": "upensx.com"
+    },
     "uposp.com": {
       "confidence": 0.9,
       "date": "2026-11-18 03:28:26",
@@ -86182,33 +84353,19 @@
       "type": "url",
       "value": "https://valentimadvocacia.com.br/wp-admin/css/colors/coffee/secured_fstub.ps1"
     },
-    "valisi.ru": {
-      "confidence": 0.8,
-      "date": "2026-11-13 13:43:04",
-      "enriched_at": "2026-11-15T00:40:05Z",
-      "family": null,
+    "valmet.com": {
+      "confidence": 0.85,
+      "date": "2026-12-12 22:09:04",
+      "enriched_at": "2026-12-13T00:40:04Z",
+      "family": "Falcon",
       "suggested_tags": [
-        "malware"
+        "ransomware"
       ],
-      "summary": "Malicious document loading a remote template from valisi.ru when opened (attachedTemplate), found via MaldocTrace.",
-      "threat_type": "malware",
-      "tweet_id": "2121220453360447559",
+      "summary": "Ransomware group 'Falcon' listed Finnish industrial automation company Valmet Oyj as a victim on its leak site.",
+      "threat_type": "ransomware",
+      "tweet_id": "2131873999605178588",
       "type": "domain",
-      "value": "valisi.ru"
-    },
-    "valisi.ru/jfgsdjcnjskdcasdkfnasdfg": {
-      "confidence": 0.8,
-      "date": "2026-11-13 13:43:04",
-      "enriched_at": "2026-11-15T00:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "malware"
-      ],
-      "summary": "Malicious document loading a remote template from valisi.ru when opened (attachedTemplate), found via MaldocTrace.",
-      "threat_type": "malware",
-      "tweet_id": "2121220453360447559",
-      "type": "url",
-      "value": "http://valisi.ru/jfgsdjcnjskdcasdkfnasdfg"
+      "value": "valmet.com"
     },
     "vanguard.mail-verify-center.com": {
       "confidence": 0.85,
@@ -86986,6 +85143,33 @@
       "type": "domain",
       "value": "vistex.mountmykey.com"
     },
+    "visualcreates3.s3.us-east-1.amazonaws.com": {
+      "confidence": 0.2,
+      "date": "2026-12-12 22:53:03",
+      "enriched_at": "2026-12-13T00:40:04Z",
+      "family": null,
+      "suggested_tags": [],
+      "summary": "AWS S3 bucket hostname visualcreates3.s3.us-east-1.amazonaws.com shared as an IOC without context; possibly used to host malicious content.",
+      "threat_type": "other",
+      "tweet_id": "2131885067861704901",
+      "type": "domain",
+      "value": "visualcreates3.s3.us-east-1.amazonaws.com"
+    },
+    "visualcreates3.s3.us-east-1.amazonaws.com/novaengine.exe": {
+      "confidence": 0.6,
+      "date": "2026-12-13 16:14:14",
+      "enriched_at": "2026-12-13T18:40:05Z",
+      "family": null,
+      "suggested_tags": [
+        "apt",
+        "malware"
+      ],
+      "summary": "Donot APT-linked payload NovaEngine.exe hosted on an AWS S3 bucket, plus a related URL and MD5; related lure PPT targeting Bangladesh seen on MalwareBazaar.",
+      "threat_type": "malware",
+      "tweet_id": "2132147089790648615",
+      "type": "url",
+      "value": "https://visualcreates3.s3.us-east-1.amazonaws.com/NovaEngine.exe"
+    },
     "vn99.site": {
       "confidence": 0.9,
       "date": "2026-11-21 12:25:10",
@@ -87058,20 +85242,6 @@
       "tweet_id": "2128403055179956707",
       "type": "domain",
       "value": "volt.mountmykey.com"
-    },
-    "votechamp.sbs": {
-      "confidence": 0.6,
-      "date": "2026-11-12 22:01:21",
-      "enriched_at": "2026-11-15T00:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Domains linked to a WhatsApp 'vote for my niece' phishing campaign that tricks victims into linking an attacker's device via a pairing code.",
-      "threat_type": "phishing",
-      "tweet_id": "2121000422194163832",
-      "type": "domain",
-      "value": "votechamp.sbs"
     },
     "vpn-magren.digital": {
       "confidence": 0.6,
@@ -87353,22 +85523,6 @@
       "tweet_id": "2124106621018067077",
       "type": "url",
       "value": "https://wangty.site/tele.js?v=20261117T234410Z-osY"
-    },
-    "waqfggna.eu.cc": {
-      "confidence": 0.85,
-      "date": "2026-11-13 06:06:31",
-      "enriched_at": "2026-11-15T00:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "android",
-        "phishing",
-        "malware"
-      ],
-      "summary": "Android malware disguised as FamilyMart, distributed via a phishing site.",
-      "threat_type": "malware",
-      "tweet_id": "2121122516555227510",
-      "type": "domain",
-      "value": "waqfggna.eu.cc"
     },
     "warden7xzx54m6xk2zn5wpptekpe5rgewdjkfxnkjuu63fbbvjnljrqd.onion": {
       "confidence": 0.85,
@@ -87657,6 +85811,34 @@
       "type": "domain",
       "value": "webshell.lol"
     },
+    "website.laraservicestt.com": {
+      "confidence": 0.85,
+      "date": "2026-12-12 20:09:33",
+      "enriched_at": "2026-12-13T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Phishing site on website.laraservicestt.com/shop hosted on Google Cloud infrastructure, detected by PhishStats.",
+      "threat_type": "phishing",
+      "tweet_id": "2131843921915363464",
+      "type": "domain",
+      "value": "website.laraservicestt.com"
+    },
+    "website.laraservicestt.com/shop": {
+      "confidence": 0.85,
+      "date": "2026-12-12 20:09:33",
+      "enriched_at": "2026-12-13T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Phishing site on website.laraservicestt.com/shop hosted on Google Cloud infrastructure, detected by PhishStats.",
+      "threat_type": "phishing",
+      "tweet_id": "2131843921915363464",
+      "type": "url",
+      "value": "https://website.laraservicestt.com/shop"
+    },
     "weedstealer.xyz": {
       "confidence": 0.6,
       "date": "2026-11-18 07:33:24",
@@ -87903,20 +86085,6 @@
       "type": "domain",
       "value": "whatsapp.us.org"
     },
-    "whatsappsdzuan.cfd": {
-      "confidence": 0.9,
-      "date": "2026-11-13 13:01:21",
-      "enriched_at": "2026-11-15T00:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "WhatsApp phishing domain registered 2026-11-12, hosted on Nocix infrastructure in the US.",
-      "threat_type": "phishing",
-      "tweet_id": "2121226916246044874",
-      "type": "domain",
-      "value": "whatsappsdzuan.cfd"
-    },
     "whoowc.com": {
       "confidence": 0.9,
       "date": "2026-12-08 13:57:08",
@@ -87963,38 +86131,6 @@
       "tweet_id": "2128032175211581485",
       "type": "domain",
       "value": "windtre.supportassistances.com"
-    },
-    "winne.mynetav.net": {
-      "confidence": 0.9,
-      "date": "2026-11-13 06:42:18",
-      "enriched_at": "2026-11-13T12:40:04Z",
-      "family": "Remcos",
-      "suggested_tags": [
-        "remcos",
-        "remcosrat",
-        "rat",
-        "c2",
-        "malware"
-      ],
-      "summary": "Remcos RAT infrastructure: Cloudflare workers staging URL, payload hosted on ii-sen.ir, and C2 at winne.mynetav.net.",
-      "threat_type": "c2",
-      "tweet_id": "2121131525156827291",
-      "type": "domain",
-      "value": "winne.mynetav.net"
-    },
-    "winnergala.ws": {
-      "confidence": 0.6,
-      "date": "2026-11-12 22:01:21",
-      "enriched_at": "2026-11-15T00:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Domains linked to a WhatsApp 'vote for my niece' phishing campaign that tricks victims into linking an attacker's device via a pairing code.",
-      "threat_type": "phishing",
-      "tweet_id": "2121000422194163832",
-      "type": "domain",
-      "value": "winnergala.ws"
     },
     "wish.mail-verify-center.com": {
       "confidence": 0.85,
@@ -88291,22 +86427,6 @@
       "tweet_id": "2131346076364112309",
       "type": "domain",
       "value": "worktogetherr.com"
-    },
-    "worldwidenews-jp.com": {
-      "confidence": 0.85,
-      "date": "2026-11-12 23:38:50",
-      "enriched_at": "2026-11-15T00:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "android",
-        "phishing",
-        "malware"
-      ],
-      "summary": "Android malware disguised as Sumitomo Mitsui Card, distributed via phishing sites.",
-      "threat_type": "malware",
-      "tweet_id": "2121024952942108952",
-      "type": "domain",
-      "value": "worldwidenews-jp.com"
     },
     "wovplaying.help": {
       "confidence": 0.8,
@@ -89350,21 +87470,6 @@
       "tweet_id": "2125755510825914680",
       "type": "url",
       "value": "https://www.sso.valoreempreendimentos.com.br/cgi-/laid/blob.html"
-    },
-    "www.swordaa.com:8000": {
-      "confidence": 0.8,
-      "date": "2026-11-13 10:35:36",
-      "enriched_at": "2026-11-15T00:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "malware",
-        "c2"
-      ],
-      "summary": "Campaign brute-forcing MSSQL for initial access and deploying an XMR miner, with C2/staging domains reported by Fortinet.",
-      "threat_type": "malware",
-      "tweet_id": "2121190234104729612",
-      "type": "url",
-      "value": "http://www.swordaa.com:8000"
     },
     "www.thailisting.net": {
       "confidence": 0.7,
@@ -90557,34 +88662,6 @@
       "type": "domain",
       "value": "yvettesmallpetcare.com"
     },
-    "yviflx.cfd": {
-      "confidence": 0.92,
-      "date": "2026-11-13 04:24:32",
-      "enriched_at": "2026-11-15T00:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Phishing site impersonating Matsui Securities, behind Cloudflare.",
-      "threat_type": "phishing",
-      "tweet_id": "2121096851688685780",
-      "type": "domain",
-      "value": "yviflx.cfd"
-    },
-    "yviflx.cfd/trade/#/index": {
-      "confidence": 0.92,
-      "date": "2026-11-13 04:24:32",
-      "enriched_at": "2026-11-15T00:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Phishing site impersonating Matsui Securities, behind Cloudflare.",
-      "threat_type": "phishing",
-      "tweet_id": "2121096851688685780",
-      "type": "url",
-      "value": "https://yviflx.cfd/trade/#/index"
-    },
     "yzgszx.com": {
       "confidence": 0.85,
       "date": "2026-12-07 11:51:38",
@@ -91519,6 +89596,6 @@
       "value": "\u8acb\u6c42\u66f8\u660e\u7d30\u66f8.pdf.zip"
     }
   },
-  "generated_at": "2026-12-12T18:40:04Z",
+  "generated_at": "2026-12-13T18:40:05Z",
   "window_days": 30
 }
