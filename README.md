@@ -54,7 +54,7 @@ If you like the project, please consider:
     </thead>
     <tbody>
     <tr>
-        <th colspan=4>2026-12-13 11:30:31 (UTC)</th>
+        <th colspan=4>2026-12-13 11:45:32 (UTC)</th>
     </tr>
     <tr>
             <th>Today</th>
@@ -187,9 +187,9 @@ Full request/response shapes live in the <a href="https://tweetfeed.live/openapi
 
 | Type | Today | Week | Month | Year |
 | :--- | :---: | :---: | :---: | :---: |
-| **:link: URLs** | 19 | 1147 | 4076 | 43888 |
+| **:link: URLs** | 23 | 1151 | 4080 | 43892 |
 | **:globe_with_meridians: Domains** | 14 | 885 | 3011 | 37145 |
-| **:triangular_flag_on_post: IPs** | 9 | 257 | 1298 | 8907 |
+| **:triangular_flag_on_post: IPs** | 12 | 260 | 1301 | 8910 |
 | **:1234: SHA256** | 11 | 269 | 1108 | 4290 |
 | **:1234: MD5** | 0 | 70 | 251 | 2128 |
 
@@ -212,7 +212,7 @@ Full request/response shapes live in the <a href="https://tweetfeed.live/openapi
 | **#scam** | 0 | 0 | 74 | 2009 |
 | **#ClickFix** | 0 | 18 | 417 | 1672 |
 | **#APT** | 0 | 3 | 121 | 1505 |
-| **#ransomware** | 0 | 18 | 42 | 692 |
+| **#ransomware** | 7 | 25 | 49 | 699 |
 | **#opendir** | 0 | 2 | 11 | 677 |
 <!-- TAG_TABLE_END -->
 
@@ -231,12 +231,12 @@ These are the busiest 10 of <!-- TAG_COUNT_START -->95<!-- TAG_COUNT_END --> tag
 | :--- | :---: | :---: |
 | **#1** | [harugasumi](https://x.com/harugasumi) | 30 |
 | **#2** | [skocherhan](https://x.com/skocherhan) | 9 |
-| **#3** | [momomopas](https://x.com/momomopas) | 4 |
-| **#4** | [masaomi346](https://x.com/masaomi346) | 3 |
-| **#5** | [PhishStats](https://x.com/PhishStats) | 3 |
-| **#6** | [SquiblydooBlog](https://x.com/SquiblydooBlog) | 2 |
-| **#7** | [TKemmerling](https://x.com/TKemmerling) | 2 |
-| **#8** | [-](https://x.com/-) | 0 |
+| **#3** | [LupovisDefence](https://x.com/LupovisDefence) | 7 |
+| **#4** | [momomopas](https://x.com/momomopas) | 4 |
+| **#5** | [masaomi346](https://x.com/masaomi346) | 3 |
+| **#6** | [PhishStats](https://x.com/PhishStats) | 3 |
+| **#7** | [SquiblydooBlog](https://x.com/SquiblydooBlog) | 2 |
+| **#8** | [TKemmerling](https://x.com/TKemmerling) | 2 |
 | **#9** | [-](https://x.com/-) | 0 |
 | **#10** | [-](https://x.com/-) | 0 |
 <!-- TOP_REPORTERS_END -->
