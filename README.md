@@ -54,7 +54,7 @@ If you like the project, please consider:
     </thead>
     <tbody>
     <tr>
-        <th colspan=4>2026-12-13 14:15:30 (UTC)</th>
+        <th colspan=4>2026-12-13 14:30:33 (UTC)</th>
     </tr>
     <tr>
             <th>Today</th>
@@ -187,9 +187,9 @@ Full request/response shapes live in the <a href="https://tweetfeed.live/openapi
 
 | Type | Today | Week | Month | Year |
 | :--- | :---: | :---: | :---: | :---: |
-| **:link: URLs** | 38 | 1166 | 4095 | 43907 |
+| **:link: URLs** | 39 | 1167 | 4096 | 43908 |
 | **:globe_with_meridians: Domains** | 24 | 895 | 3021 | 37155 |
-| **:triangular_flag_on_post: IPs** | 17 | 265 | 1306 | 8915 |
+| **:triangular_flag_on_post: IPs** | 18 | 266 | 1307 | 8916 |
 | **:1234: SHA256** | 12 | 270 | 1109 | 4291 |
 | **:1234: MD5** | 0 | 70 | 251 | 2128 |
 
@@ -213,7 +213,7 @@ Full request/response shapes live in the <a href="https://tweetfeed.live/openapi
 | **#ClickFix** | 0 | 18 | 417 | 1672 |
 | **#APT** | 0 | 3 | 121 | 1505 |
 | **#ransomware** | 7 | 25 | 49 | 699 |
-| **#opendir** | 0 | 2 | 11 | 677 |
+| **#opendir** | 2 | 4 | 13 | 679 |
 <!-- TAG_TABLE_END -->
 
 These are the busiest 10 of <!-- TAG_COUNT_START -->95<!-- TAG_COUNT_END --> tags being matched. Every one of them is queryable through the [API](#gear-programmatic-access) and has its own [RSS feed](https://tweetfeed.live/rss/tag/phishing.xml); the highest-volume ones also get a curated landing page at [tweetfeed.live/tags/](https://tweetfeed.live/tags/).
@@ -231,7 +231,7 @@ These are the busiest 10 of <!-- TAG_COUNT_START -->95<!-- TAG_COUNT_END --> tag
 | :--- | :---: | :---: |
 | **#1** | [harugasumi](https://x.com/harugasumi) | 30 |
 | **#2** | [KirkDerpca](https://x.com/KirkDerpca) | 14 |
-| **#3** | [skocherhan](https://x.com/skocherhan) | 9 |
+| **#3** | [skocherhan](https://x.com/skocherhan) | 11 |
 | **#4** | [orlof_v](https://x.com/orlof_v) | 8 |
 | **#5** | [PhishStats](https://x.com/PhishStats) | 7 |
 | **#6** | [LupovisDefence](https://x.com/LupovisDefence) | 7 |
