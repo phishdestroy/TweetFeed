@@ -54,7 +54,7 @@ If you like the project, please consider:
     </thead>
     <tbody>
     <tr>
-        <th colspan=4>2026-12-13 16:45:30 (UTC)</th>
+        <th colspan=4>2026-12-13 17:00:34 (UTC)</th>
     </tr>
     <tr>
             <th>Today</th>
@@ -187,10 +187,10 @@ Full request/response shapes live in the <a href="https://tweetfeed.live/openapi
 
 | Type | Today | Week | Month | Year |
 | :--- | :---: | :---: | :---: | :---: |
-| **:link: URLs** | 47 | 1175 | 4104 | 43916 |
-| **:globe_with_meridians: Domains** | 28 | 899 | 3025 | 37159 |
+| **:link: URLs** | 50 | 1178 | 4107 | 43919 |
+| **:globe_with_meridians: Domains** | 30 | 901 | 3027 | 37161 |
 | **:triangular_flag_on_post: IPs** | 19 | 267 | 1308 | 8917 |
-| **:1234: SHA256** | 14 | 272 | 1111 | 4293 |
+| **:1234: SHA256** | 18 | 276 | 1115 | 4297 |
 | **:1234: MD5** | 1 | 71 | 252 | 2129 |
 
 </div>
@@ -233,12 +233,12 @@ These are the busiest 10 of <!-- TAG_COUNT_START -->95<!-- TAG_COUNT_END --> tag
 | **#2** | [KirkDerpca](https://x.com/KirkDerpca) | 14 |
 | **#3** | [skocherhan](https://x.com/skocherhan) | 11 |
 | **#4** | [PhishStats](https://x.com/PhishStats) | 9 |
-| **#5** | [volrant136](https://x.com/volrant136) | 8 |
-| **#6** | [orlof_v](https://x.com/orlof_v) | 8 |
-| **#7** | [LupovisDefence](https://x.com/LupovisDefence) | 7 |
-| **#8** | [byrne_emmy12099](https://x.com/byrne_emmy12099) | 6 |
-| **#9** | [masaomi346](https://x.com/masaomi346) | 5 |
-| **#10** | [momomopas](https://x.com/momomopas) | 4 |
+| **#5** | [rifteyy](https://x.com/rifteyy) | 9 |
+| **#6** | [volrant136](https://x.com/volrant136) | 8 |
+| **#7** | [orlof_v](https://x.com/orlof_v) | 8 |
+| **#8** | [LupovisDefence](https://x.com/LupovisDefence) | 7 |
+| **#9** | [byrne_emmy12099](https://x.com/byrne_emmy12099) | 6 |
+| **#10** | [masaomi346](https://x.com/masaomi346) | 5 |
 <!-- TOP_REPORTERS_END -->
 
 </div>
