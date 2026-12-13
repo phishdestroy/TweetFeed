@@ -1,5 +1,5 @@
 {
-  "count": 6110,
+  "count": 6106,
   "dead_tweets": {
     "2123505733123588277": {
       "attempts": 2,
@@ -22,12 +22,20 @@
       "last_attempt": "2026-12-09T12:40:05Z"
     },
     "2129022707195052401": {
-      "attempts": 1,
-      "last_attempt": "2026-12-12T18:40:04Z"
+      "attempts": 2,
+      "last_attempt": "2026-12-13T00:40:04Z"
     },
     "2131732605070393659": {
+      "attempts": 2,
+      "last_attempt": "2026-12-13T00:40:04Z"
+    },
+    "2131887122239865309": {
       "attempts": 1,
-      "last_attempt": "2026-12-12T18:40:04Z"
+      "last_attempt": "2026-12-13T00:40:04Z"
+    },
+    "2131887994801914217": {
+      "attempts": 1,
+      "last_attempt": "2026-12-13T00:40:04Z"
     }
   },
   "entries": {
@@ -822,6 +830,21 @@
       "tweet_id": "2122115100714979634",
       "type": "sha256",
       "value": "08508c6cffa68f9f40f28a74333f8559d64aa67efb50b9ee05d25d13bed0877d"
+    },
+    "087133144f61bd6b376a2856c2aebba39f4c142759dab801dd2fdd6fe27aaf13": {
+      "confidence": 0.5,
+      "date": "2026-12-12 20:34:35",
+      "enriched_at": "2026-12-13T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "c2",
+        "malware"
+      ],
+      "summary": "Operator rebuilding an agent; new agent builds and an operator client binary pulled from a live C2 server's /dl and /op paths.",
+      "threat_type": "c2",
+      "tweet_id": "2131850222170960184",
+      "type": "sha256",
+      "value": "087133144f61bd6b376a2856c2aebba39f4c142759dab801dd2fdd6fe27aaf13"
     },
     "089ff8628d2b8018fc246edb42535377a9a2d9485b7a11c7464239df6f68e7f9": {
       "confidence": 0.55,
@@ -1954,6 +1977,23 @@
       "tweet_id": "2125906689559789867",
       "type": "ip",
       "value": "103.179.143.219"
+    },
+    "103.183.115.177": {
+      "confidence": 0.9,
+      "date": "2026-12-12 23:40:53",
+      "enriched_at": "2026-12-13T00:40:04Z",
+      "family": "PureHVNC",
+      "suggested_tags": [
+        "phishing",
+        "rat",
+        "malware",
+        "c2"
+      ],
+      "summary": "Phishing campaign using fake customer complaint emails and malicious PDFs to deliver PureHVNC RAT via a Python-based RMM tool (Nvalt) and Donut shellcode loader.",
+      "threat_type": "malware",
+      "tweet_id": "2131897107577545025",
+      "type": "url",
+      "value": "http://103.183.115.177"
     },
     "103.190.0.140": {
       "confidence": 0.85,
@@ -3151,6 +3191,18 @@
       "tweet_id": "2127430426952089859",
       "type": "url",
       "value": "http://107.149.103.179"
+    },
+    "107.149.105.246": {
+      "confidence": 0.85,
+      "date": "2026-12-12 22:40:28",
+      "enriched_at": "2026-12-13T00:40:04Z",
+      "family": null,
+      "suggested_tags": [],
+      "summary": "Active exploitation of a critical Fortinet FortiManager/FortiAnalyzer authentication bypass enabling unauthenticated RCE; four attacker IPs reported.",
+      "threat_type": "vulnerability",
+      "tweet_id": "2131881902588191205",
+      "type": "url",
+      "value": "http://107.149.105.246"
     },
     "107.150.41.178": {
       "confidence": 0.9,
@@ -4599,6 +4651,18 @@
       "type": "ip",
       "value": "13.185.74.188"
     },
+    "13.193.195.208": {
+      "confidence": 0.85,
+      "date": "2026-12-12 22:40:28",
+      "enriched_at": "2026-12-13T00:40:04Z",
+      "family": null,
+      "suggested_tags": [],
+      "summary": "Active exploitation of a critical Fortinet FortiManager/FortiAnalyzer authentication bypass enabling unauthenticated RCE; four attacker IPs reported.",
+      "threat_type": "vulnerability",
+      "tweet_id": "2131881902588191205",
+      "type": "url",
+      "value": "http://13.193.195.208"
+    },
     "13.215.177.53": {
       "confidence": 0.85,
       "date": "2026-12-12 16:21:45",
@@ -5502,66 +5566,6 @@
       "type": "url",
       "value": "http://138.226.237.34:5000/report"
     },
-    "138.226.247.154": {
-      "confidence": 0.6,
-      "date": "2026-11-12 21:51:08",
-      "enriched_at": "2026-11-15T00:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "malware",
-        "c2"
-      ],
-      "summary": "macOS/Node.js loader chain that fetches its payload via a TRON memo pointing to a BSC transaction. Uses a staged C2 and persists as a fake AppleAccountSync app.",
-      "threat_type": "malware",
-      "tweet_id": "2120997852339961914",
-      "type": "url",
-      "value": "http://138.226.247.154"
-    },
-    "138.226.247.154/session": {
-      "confidence": 0.6,
-      "date": "2026-11-12 21:38:47",
-      "enriched_at": "2026-11-15T00:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "malware",
-        "c2"
-      ],
-      "summary": "Stage 2 'tiny loader' fetches a session URL and runs the returned JavaScript with new Function as stage 3. Both stages log errors to ~/.vs_cache/loader.log.",
-      "threat_type": "malware",
-      "tweet_id": "2120994741324071369",
-      "type": "url",
-      "value": "http://138.226.247.154/session/"
-    },
-    "138.226.247.154:443/download-app": {
-      "confidence": 0.5,
-      "date": "2026-11-12 21:44:15",
-      "enriched_at": "2026-11-15T00:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "malware",
-        "netsupport"
-      ],
-      "summary": "Malware downloads a keylogger agent over plain HTTP on port 443. On command, Windows hosts also get a hidden remote-admin tool configured via client32.ini.",
-      "threat_type": "malware",
-      "tweet_id": "2120996117517385969",
-      "type": "url",
-      "value": "http://138.226.247.154:443/download-app"
-    },
-    "138.226.247.154:80/session/101caba147663afe": {
-      "confidence": 0.6,
-      "date": "2026-11-12 21:51:08",
-      "enriched_at": "2026-11-15T00:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "malware",
-        "c2"
-      ],
-      "summary": "macOS/Node.js loader chain that fetches its payload via a TRON memo pointing to a BSC transaction. Uses a staged C2 and persists as a fake AppleAccountSync app.",
-      "threat_type": "malware",
-      "tweet_id": "2120997852339961914",
-      "type": "url",
-      "value": "http://138.226.247.154:80/session/101caba147663afe"
-    },
     "138.68.251.161": {
       "confidence": 0.4,
       "date": "2026-11-25 06:41:56",
@@ -6385,36 +6389,6 @@
       "tweet_id": "2122341536436551718",
       "type": "url",
       "value": "http://147.182.174.80"
-    },
-    "147.189.173.61": {
-      "confidence": 0.6,
-      "date": "2026-11-12 21:51:08",
-      "enriched_at": "2026-11-15T00:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "malware",
-        "c2"
-      ],
-      "summary": "macOS/Node.js loader chain that fetches its payload via a TRON memo pointing to a BSC transaction. Uses a staged C2 and persists as a fake AppleAccountSync app.",
-      "threat_type": "malware",
-      "tweet_id": "2120997852339961914",
-      "type": "ip",
-      "value": "147.189.173.61"
-    },
-    "147.189.173.61:7276": {
-      "confidence": 0.6,
-      "date": "2026-11-12 21:51:08",
-      "enriched_at": "2026-11-15T00:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "malware",
-        "c2"
-      ],
-      "summary": "macOS/Node.js loader chain that fetches its payload via a TRON memo pointing to a BSC transaction. Uses a staged C2 and persists as a fake AppleAccountSync app.",
-      "threat_type": "malware",
-      "tweet_id": "2120997852339961914",
-      "type": "url",
-      "value": "http://147.189.173.61:7276"
     },
     "147.45.116.81": {
       "confidence": 0.85,
@@ -8915,6 +8889,18 @@
       "type": "ip",
       "value": "166.0.23.89"
     },
+    "166.88.100.226": {
+      "confidence": 0.85,
+      "date": "2026-12-12 22:40:28",
+      "enriched_at": "2026-12-13T00:40:04Z",
+      "family": null,
+      "suggested_tags": [],
+      "summary": "Active exploitation of a critical Fortinet FortiManager/FortiAnalyzer authentication bypass enabling unauthenticated RCE; four attacker IPs reported.",
+      "threat_type": "vulnerability",
+      "tweet_id": "2131881902588191205",
+      "type": "url",
+      "value": "http://166.88.100.226"
+    },
     "166.88.134.75": {
       "confidence": 0.7,
       "date": "2026-11-26 10:57:06",
@@ -10425,38 +10411,6 @@
       "tweet_id": "2124885869207097607",
       "type": "ip",
       "value": "18.130.47.116"
-    },
-    "18.143.168.96": {
-      "confidence": 0.85,
-      "date": "2026-11-12 22:44:03",
-      "enriched_at": "2026-11-15T00:40:05Z",
-      "family": "wfx-loot",
-      "suggested_tags": [
-        "stealer",
-        "infostealer",
-        "malware"
-      ],
-      "summary": "wfx-loot campaign pushes a CI secret stealer to tens of thousands of repositories, exfiltrating to two IPs (Aikido finding).",
-      "threat_type": "malware",
-      "tweet_id": "2121011167082815645",
-      "type": "ip",
-      "value": "18.143.168.96"
-    },
-    "18.143.168.96:8080": {
-      "confidence": 0.85,
-      "date": "2026-11-12 22:44:03",
-      "enriched_at": "2026-11-15T00:40:05Z",
-      "family": "wfx-loot",
-      "suggested_tags": [
-        "stealer",
-        "infostealer",
-        "malware"
-      ],
-      "summary": "wfx-loot campaign pushes a CI secret stealer to tens of thousands of repositories, exfiltrating to two IPs (Aikido finding).",
-      "threat_type": "malware",
-      "tweet_id": "2121011167082815645",
-      "type": "url",
-      "value": "http://18.143.168.96:8080"
     },
     "18.195.101.10": {
       "confidence": 0.4,
@@ -11987,6 +11941,23 @@
       "type": "ip",
       "value": "193.178.159.128"
     },
+    "193.178.159.143": {
+      "confidence": 0.7,
+      "date": "2026-11-22 20:19:43",
+      "enriched_at": "2026-12-13T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "stealer",
+        "infostealer",
+        "c2",
+        "malware"
+      ],
+      "summary": "macOS stealer sample seen from Hungary, reported with a C2 server IP address.",
+      "threat_type": "c2",
+      "tweet_id": "2124598721530704175",
+      "type": "url",
+      "value": "http://193.178.159.143"
+    },
     "193.180.209.78": {
       "confidence": 0.75,
       "date": "2026-11-15 02:12:37",
@@ -12200,20 +12171,6 @@
       "type": "url",
       "value": "http://193.36.119.24:7888"
     },
-    "193.5.65.114": {
-      "confidence": 0.6,
-      "date": "2026-11-12 21:33:49",
-      "enriched_at": "2026-11-15T00:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "malware"
-      ],
-      "summary": "VMware ESXi backdoor with associated IPs and a sample hash on MalwareBazaar, covered in a writeup by Recorded.",
-      "threat_type": "malware",
-      "tweet_id": "2120993491295875525",
-      "type": "url",
-      "value": "http://193.5.65.114"
-    },
     "194.127.166.79": {
       "confidence": 0.5,
       "date": "2026-11-18 16:30:40",
@@ -12237,38 +12194,6 @@
       "tweet_id": "2055709900723081396",
       "type": "ip",
       "value": "194.147.35.34"
-    },
-    "194.150.166.244": {
-      "confidence": 0.85,
-      "date": "2026-11-12 22:44:03",
-      "enriched_at": "2026-11-15T00:40:05Z",
-      "family": "wfx-loot",
-      "suggested_tags": [
-        "stealer",
-        "infostealer",
-        "malware"
-      ],
-      "summary": "wfx-loot campaign pushes a CI secret stealer to tens of thousands of repositories, exfiltrating to two IPs (Aikido finding).",
-      "threat_type": "malware",
-      "tweet_id": "2121011167082815645",
-      "type": "ip",
-      "value": "194.150.166.244"
-    },
-    "194.150.166.244:8080": {
-      "confidence": 0.85,
-      "date": "2026-11-12 22:44:03",
-      "enriched_at": "2026-11-15T00:40:05Z",
-      "family": "wfx-loot",
-      "suggested_tags": [
-        "stealer",
-        "infostealer",
-        "malware"
-      ],
-      "summary": "wfx-loot campaign pushes a CI secret stealer to tens of thousands of repositories, exfiltrating to two IPs (Aikido finding).",
-      "threat_type": "malware",
-      "tweet_id": "2121011167082815645",
-      "type": "url",
-      "value": "http://194.150.166.244:8080"
     },
     "194.165.16.55": {
       "confidence": 0.4,
@@ -15138,20 +15063,6 @@
       "type": "url",
       "value": "http://217.60.102.123"
     },
-    "217.60.36.109": {
-      "confidence": 0.9,
-      "date": "2026-11-12 21:56:13",
-      "enriched_at": "2026-11-15T00:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Phishing site posing as a dance contest vote that gets WhatsApp to issue a real pairing code, linking the attacker's device and taking over the account.",
-      "threat_type": "phishing",
-      "tweet_id": "2120999128490487876",
-      "type": "url",
-      "value": "http://217.60.36.109"
-    },
     "217.69.174.96": {
       "confidence": 0.8,
       "date": "2026-11-19 10:39:27",
@@ -17935,6 +17846,20 @@
       "type": "ip",
       "value": "34.61.246.29"
     },
+    "34.76.180.229": {
+      "confidence": 0.85,
+      "date": "2026-12-12 20:09:33",
+      "enriched_at": "2026-12-13T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Phishing site on website.laraservicestt.com/shop hosted on Google Cloud infrastructure, detected by PhishStats.",
+      "threat_type": "phishing",
+      "tweet_id": "2131843921915363464",
+      "type": "ip",
+      "value": "34.76.180.229"
+    },
     "34.87.21.154": {
       "confidence": 0.6,
       "date": "2026-11-13 13:58:29",
@@ -19175,21 +19100,6 @@
       "tweet_id": "2126278176229777503",
       "type": "sha256",
       "value": "393d2f9f05affa88aaa19f29f041d28fe5c3e1fc2fd84c76d1e2f1aa6da74a83"
-    },
-    "398734fdf3782026cdc15b49cf70363064f0a129ebbf0e757e6405216f8a4fdf": {
-      "confidence": 0.6,
-      "date": "2026-11-12 21:51:08",
-      "enriched_at": "2026-11-15T00:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "malware",
-        "c2"
-      ],
-      "summary": "macOS/Node.js loader chain that fetches its payload via a TRON memo pointing to a BSC transaction. Uses a staged C2 and persists as a fake AppleAccountSync app.",
-      "threat_type": "malware",
-      "tweet_id": "2120997852339961914",
-      "type": "sha256",
-      "value": "398734fdf3782026cdc15b49cf70363064f0a129ebbf0e757e6405216f8a4fdf"
     },
     "3987d2ddbdb15b8294dfc0bc10e89210": {
       "confidence": 0.2,
@@ -21168,35 +21078,6 @@
       "tweet_id": "2128095400460472552",
       "type": "ip",
       "value": "45.156.87.176"
-    },
-    "45.158.196.141": {
-      "confidence": 0.55,
-      "date": "2026-11-12 21:33:49",
-      "enriched_at": "2026-12-12T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "malware",
-        "c2"
-      ],
-      "summary": "VMware ESXi backdoor with associated infrastructure IPs and a sample on MalwareBazaar.",
-      "threat_type": "malware",
-      "tweet_id": "2120993491295875525",
-      "type": "url",
-      "value": "http://45.158.196.141"
-    },
-    "45.158.196.81": {
-      "confidence": 0.6,
-      "date": "2026-11-12 21:33:49",
-      "enriched_at": "2026-11-15T00:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "malware"
-      ],
-      "summary": "VMware ESXi backdoor with associated IPs and a sample hash on MalwareBazaar, covered in a writeup by Recorded.",
-      "threat_type": "malware",
-      "tweet_id": "2120993491295875525",
-      "type": "url",
-      "value": "http://45.158.196.81"
     },
     "45.192.212.85": {
       "confidence": 0.5,
@@ -27521,6 +27402,20 @@
       "type": "sha256",
       "value": "6ca4d28f7456055f0317c72cff0bbd3d8b9329ded1ea61538816bac1ca0fcb95"
     },
+    "6czlbd2jfiy6765fbnbnzuwuqocg57ebvp3tbm35kib425k4qnmiiiqd.onion": {
+      "confidence": 0.75,
+      "date": "2026-12-12 20:31:20",
+      "enriched_at": "2026-12-13T00:40:04Z",
+      "family": "Kazu",
+      "suggested_tags": [
+        "ransomware"
+      ],
+      "summary": "New Zealand and Moroccan police arrested a key member of the Kazu ransomware gang and disrupted its infrastructure; onion address shared.",
+      "threat_type": "ransomware",
+      "tweet_id": "2131849402461675558",
+      "type": "domain",
+      "value": "6czlbd2jfiy6765fbnbnzuwuqocg57ebvp3tbm35kib425k4qnmiiiqd.onion"
+    },
     "6d150500fda6d8138a47a10b3fb5af5d991722547e712adac1cb329662de5a96": {
       "confidence": 0.55,
       "date": "2026-11-26 02:16:10",
@@ -28836,21 +28731,6 @@
       "type": "sha256",
       "value": "78907d30aea1130358dfd2b69b8efcbddb1aa2af2c1adc4006e1ab344c6e0b1b"
     },
-    "78d0dcec876573f0f34988613904ea250873332872bef434523a76f460e78696": {
-      "confidence": 0.6,
-      "date": "2026-11-12 21:51:08",
-      "enriched_at": "2026-11-15T00:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "malware",
-        "c2"
-      ],
-      "summary": "macOS/Node.js loader chain that fetches its payload via a TRON memo pointing to a BSC transaction. Uses a staged C2 and persists as a fake AppleAccountSync app.",
-      "threat_type": "malware",
-      "tweet_id": "2120997852339961914",
-      "type": "sha256",
-      "value": "78d0dcec876573f0f34988613904ea250873332872bef434523a76f460e78696"
-    },
     "79.112.153.148": {
       "confidence": 0.9,
       "date": "2026-11-14 16:01:48",
@@ -29246,22 +29126,6 @@
       "type": "sha256",
       "value": "7d4f9344b87ee23e154b69682306ab41e4dabd68f72a20817a2e429cf00c442a"
     },
-    "7d6bb9676a513f3cd13795367686b82c6b2bdcb9c474118f2d49487f92f589ce": {
-      "confidence": 0.85,
-      "date": "2026-11-12 23:38:50",
-      "enriched_at": "2026-11-15T00:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "android",
-        "phishing",
-        "malware"
-      ],
-      "summary": "Android malware disguised as Sumitomo Mitsui Card, distributed via phishing sites.",
-      "threat_type": "malware",
-      "tweet_id": "2121024952942108952",
-      "type": "sha256",
-      "value": "7d6bb9676a513f3cd13795367686b82c6b2bdcb9c474118f2d49487f92f589ce"
-    },
     "7d833dc0bd6d4369a13df8855e40fc67": {
       "confidence": 0.6,
       "date": "2026-11-15 18:58:00",
@@ -29411,6 +29275,21 @@
       "tweet_id": "2125718767347069081",
       "type": "sha256",
       "value": "7f529d546c3c5db2aef5da1772841aa050e11ca4dbfadd3a7c8ac501c9befa52"
+    },
+    "7f557ddd32a033e51839fc5817114b27eaf496b352a4ed48050dba57deb5a2c6": {
+      "confidence": 0.5,
+      "date": "2026-12-12 20:34:35",
+      "enriched_at": "2026-12-13T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "c2",
+        "malware"
+      ],
+      "summary": "Operator rebuilding an agent; new agent builds and an operator client binary pulled from a live C2 server's /dl and /op paths.",
+      "threat_type": "c2",
+      "tweet_id": "2131850222170960184",
+      "type": "sha256",
+      "value": "7f557ddd32a033e51839fc5817114b27eaf496b352a4ed48050dba57deb5a2c6"
     },
     "7f5c0aafeccd39406eafed00eb91fc89d623e9208478ed48678d327c87df9e84": {
       "confidence": 0.65,
@@ -33504,6 +33383,20 @@
       "type": "sha256",
       "value": "94aaf7ddaf9aa9a33f0b3caaff47cd9f566d408427b2e549c659d6b8ddc74971"
     },
+    "94b4d14c10c48311493e13306eb444e3676b5a3e03b0ee063eaea8144257985f": {
+      "confidence": 0.4,
+      "date": "2026-12-12 23:04:17",
+      "enriched_at": "2026-12-13T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware"
+      ],
+      "summary": "Malicious ISO sample reported via MalwareBazaar, with an associated payload URL hosted on a 7moor-fs2 domain. Family not identified.",
+      "threat_type": "malware",
+      "tweet_id": "2131887893987627483",
+      "type": "sha256",
+      "value": "94b4d14c10c48311493e13306eb444e3676b5a3e03b0ee063eaea8144257985f"
+    },
     "94def44ceac19e86d348ea4900fb9c9d7219440cbef278cd131437172821b0f3": {
       "confidence": 0.85,
       "date": "2026-12-05 09:47:00",
@@ -33657,6 +33550,40 @@
       "tweet_id": "2129966419848622499",
       "type": "url",
       "value": "http://95.214.181.16"
+    },
+    "95.217.148.137": {
+      "confidence": 0.8,
+      "date": "2026-12-12 18:27:04",
+      "enriched_at": "2026-12-13T00:40:04Z",
+      "family": "ACRStealer",
+      "suggested_tags": [
+        "opendir",
+        "infostealer",
+        "stealer",
+        "malware"
+      ],
+      "summary": "Open directory with JuicyPotato, a SignDrop privilege-escalation tool, and an EDR-unhooking DLL loading an ACRStealer-like infostealer.",
+      "threat_type": "malware",
+      "tweet_id": "2131818130670288937",
+      "type": "ip",
+      "value": "95.217.148.137"
+    },
+    "95.217.148.137:8888": {
+      "confidence": 0.8,
+      "date": "2026-12-12 18:27:04",
+      "enriched_at": "2026-12-13T00:40:04Z",
+      "family": "ACRStealer",
+      "suggested_tags": [
+        "opendir",
+        "infostealer",
+        "stealer",
+        "malware"
+      ],
+      "summary": "Open directory with JuicyPotato, a SignDrop privilege-escalation tool, and an EDR-unhooking DLL loading an ACRStealer-like infostealer.",
+      "threat_type": "malware",
+      "tweet_id": "2131818130670288937",
+      "type": "url",
+      "value": "http://95.217.148.137:8888"
     },
     "95.85.244.113": {
       "confidence": 0.8,
@@ -33837,6 +33764,18 @@
       "tweet_id": "2123609715448168622",
       "type": "md5",
       "value": "95d6ec3e93e40c79807669981f887d8d"
+    },
+    "96.126.191.254": {
+      "confidence": 0.85,
+      "date": "2026-12-12 22:40:28",
+      "enriched_at": "2026-12-13T00:40:04Z",
+      "family": null,
+      "suggested_tags": [],
+      "summary": "Active exploitation of a critical Fortinet FortiManager/FortiAnalyzer authentication bypass enabling unauthenticated RCE; four attacker IPs reported.",
+      "threat_type": "vulnerability",
+      "tweet_id": "2131881902588191205",
+      "type": "url",
+      "value": "http://96.126.191.254"
     },
     "960d22e38c18ae79012e403316c58a7559f4bb4fac3296c8f3fb2ed5a178dd33": {
       "confidence": 0.3,
@@ -34436,21 +34375,6 @@
       "type": "sha256",
       "value": "9c3d82525f656680ff8aee83ba04258218f4f89d0e9405f8d67727b002cde7a9"
     },
-    "9c59f5bd119004e6e335af486ef80df65a3881546e9c85cdd2e4a10ef7d12fa3": {
-      "confidence": 0.6,
-      "date": "2026-11-12 21:51:08",
-      "enriched_at": "2026-11-15T00:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "malware",
-        "c2"
-      ],
-      "summary": "macOS/Node.js loader chain that fetches its payload via a TRON memo pointing to a BSC transaction. Uses a staged C2 and persists as a fake AppleAccountSync app.",
-      "threat_type": "malware",
-      "tweet_id": "2120997852339961914",
-      "type": "sha256",
-      "value": "9c59f5bd119004e6e335af486ef80df65a3881546e9c85cdd2e4a10ef7d12fa3"
-    },
     "9c8bc6edf9a03a066e48028d0d8def24f56bbca9c95b64121f4a516906a1a994": {
       "confidence": 0.4,
       "date": "2026-12-01 20:13:16",
@@ -34772,20 +34696,6 @@
       "tweet_id": "2128817746351669258",
       "type": "sha256",
       "value": "a030484491ba378c1bcaddb1105e14f58fea0cdb3a857cea8760814d736d8f49"
-    },
-    "a05eae6d07b82e2e5451a72266f21fbaf76486ef4920a820988de93e15353a10": {
-      "confidence": 0.6,
-      "date": "2026-11-12 21:33:49",
-      "enriched_at": "2026-11-15T00:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "malware"
-      ],
-      "summary": "VMware ESXi backdoor with associated IPs and a sample hash on MalwareBazaar, covered in a writeup by Recorded.",
-      "threat_type": "malware",
-      "tweet_id": "2120993491295875525",
-      "type": "sha256",
-      "value": "a05eae6d07b82e2e5451a72266f21fbaf76486ef4920a820988de93e15353a10"
     },
     "a065e3e1e86ecae8ddb33d37a2ca4c9469bbb9e65bcebbbdc15519ebf2180782": {
       "confidence": 0.8,
@@ -35405,22 +35315,6 @@
       "tweet_id": "2130006732785287267",
       "type": "sha256",
       "value": "a69d65015a03d12c92875baf311ff000f7937089aeda55165d17fc1208dacc6b"
-    },
-    "a7b30cf600d474f35a302370b4c6d220687e88d48e7c37f9482f3a0ebb111288": {
-      "confidence": 0.85,
-      "date": "2026-11-12 23:29:34",
-      "enriched_at": "2026-11-15T00:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "android",
-        "phishing",
-        "malware"
-      ],
-      "summary": "Android malware disguised as the DramaTV app, distributed via a phishing site.",
-      "threat_type": "malware",
-      "tweet_id": "2121022621152362997",
-      "type": "sha256",
-      "value": "a7b30cf600d474f35a302370b4c6d220687e88d48e7c37f9482f3a0ebb111288"
     },
     "a7c847e23006789614742b27ff320ff263d0936ef2a38395dd8fda3adcedf570": {
       "confidence": 0.55,
@@ -37471,6 +37365,20 @@
       "type": "domain",
       "value": "allegro.yuwenmi.sbs"
     },
+    "allegrolokalne.nebulaoffers.sbs": {
+      "confidence": 0.9,
+      "date": "2026-12-12 22:01:44",
+      "enriched_at": "2026-12-13T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Phishing site impersonating Allegro Lokalne (Polish marketplace) hosted on a nebulaoffers.sbs subdomain.",
+      "threat_type": "phishing",
+      "tweet_id": "2131872155835253066",
+      "type": "domain",
+      "value": "allegrolokalne.nebulaoffers.sbs"
+    },
     "allegrolokalnie.01097978.sbs": {
       "confidence": 0.9,
       "date": "2026-11-20 22:21:19",
@@ -38829,6 +38737,23 @@
       "tweet_id": "2130205748688810080",
       "type": "domain",
       "value": "api.nailproxy.space"
+    },
+    "api.nvalt-manager.com": {
+      "confidence": 0.9,
+      "date": "2026-12-12 23:40:53",
+      "enriched_at": "2026-12-13T00:40:04Z",
+      "family": "PureHVNC",
+      "suggested_tags": [
+        "phishing",
+        "rat",
+        "malware",
+        "c2"
+      ],
+      "summary": "Phishing campaign using fake customer complaint emails and malicious PDFs to deliver PureHVNC RAT via a Python-based RMM tool (Nvalt) and Donut shellcode loader.",
+      "threat_type": "malware",
+      "tweet_id": "2131897107577545025",
+      "type": "domain",
+      "value": "api.nvalt-manager.com"
     },
     "api.rorun.org": {
       "confidence": 0.85,
@@ -42264,6 +42189,21 @@
       "tweet_id": "2125774510758543550",
       "type": "sha256",
       "value": "bfbb45bcca95d637c8f2e235636333e5063fb4dc8066d05adc87fa4ed5b2cb73"
+    },
+    "bfc69179a8b163d459398a1a4421bc51bacd3cef6d0bc6b5a50101e82760e27a": {
+      "confidence": 0.5,
+      "date": "2026-12-12 20:34:35",
+      "enriched_at": "2026-12-13T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "c2",
+        "malware"
+      ],
+      "summary": "Operator rebuilding an agent; new agent builds and an operator client binary pulled from a live C2 server's /dl and /op paths.",
+      "threat_type": "c2",
+      "tweet_id": "2131850222170960184",
+      "type": "sha256",
+      "value": "bfc69179a8b163d459398a1a4421bc51bacd3cef6d0bc6b5a50101e82760e27a"
     },
     "bgbmail-gov.dgfiprotocolbd.workers.dev": {
       "confidence": 0.82,
@@ -47971,21 +47911,6 @@
       "type": "sha256",
       "value": "d0538b83b2356dd4a81141847c0e2caebe4dc8f170be8dd5088efdca948e82b1"
     },
-    "d0599edfb98dbc82dab92eb6322f53ef39e14aefe5abdb3d1b2ffdf0cf1b9ec5": {
-      "confidence": 0.6,
-      "date": "2026-11-12 21:51:08",
-      "enriched_at": "2026-11-15T00:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "malware",
-        "c2"
-      ],
-      "summary": "macOS/Node.js loader chain that fetches its payload via a TRON memo pointing to a BSC transaction. Uses a staged C2 and persists as a fake AppleAccountSync app.",
-      "threat_type": "malware",
-      "tweet_id": "2120997852339961914",
-      "type": "sha256",
-      "value": "d0599edfb98dbc82dab92eb6322f53ef39e14aefe5abdb3d1b2ffdf0cf1b9ec5"
-    },
     "d0ecc8020e9c7e56270ff4c926b926e0a045ebe5bac7007dbff04b1ec9fd5800": {
       "confidence": 0.7,
       "date": "2026-11-26 18:12:18",
@@ -48196,6 +48121,23 @@
       "type": "md5",
       "value": "d253c7899377b9583ef806a17f559c3c"
     },
+    "d26280c7eae8bba70d2849c13cde9e491fc65fabd69b19d281d226f471691f3f": {
+      "confidence": 0.8,
+      "date": "2026-12-12 18:27:04",
+      "enriched_at": "2026-12-13T00:40:04Z",
+      "family": "ACRStealer",
+      "suggested_tags": [
+        "opendir",
+        "infostealer",
+        "stealer",
+        "malware"
+      ],
+      "summary": "Open directory with JuicyPotato, a SignDrop privilege-escalation tool, and an EDR-unhooking DLL loading an ACRStealer-like infostealer.",
+      "threat_type": "malware",
+      "tweet_id": "2131818130670288937",
+      "type": "sha256",
+      "value": "d26280c7eae8bba70d2849c13cde9e491fc65fabd69b19d281d226f471691f3f"
+    },
     "d2cb163707d417140c87a03652398d8d19d1a9390f8458f87f4d47e55d00466f": {
       "confidence": 0.4,
       "date": "2026-12-07 23:10:07",
@@ -48405,6 +48347,21 @@
       "tweet_id": "2125650208230957116",
       "type": "sha256",
       "value": "d58c014f128fe85e655130472bea95baf284cf1426141039d18bc018b8504e92"
+    },
+    "d599a6b48393a5c086b2588f292b3fcd014e0d55632ad197250902e865ce51ce": {
+      "confidence": 0.55,
+      "date": "2026-12-12 19:57:05",
+      "enriched_at": "2026-12-13T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware",
+        "phishing"
+      ],
+      "summary": "Spanish-language tax certificate lure delivered as a ZIP sample linked to the domain info.cuentafacturas.com.",
+      "threat_type": "malware",
+      "tweet_id": "2131840786559864881",
+      "type": "sha256",
+      "value": "d599a6b48393a5c086b2588f292b3fcd014e0d55632ad197250902e865ce51ce"
     },
     "d5bybeuh.com": {
       "confidence": 0.7,
@@ -48837,34 +48794,6 @@
       "tweet_id": "2125203950454370491",
       "type": "domain",
       "value": "dainam.bot.cd"
-    },
-    "dancejam.cfd": {
-      "confidence": 0.9,
-      "date": "2026-11-12 21:56:13",
-      "enriched_at": "2026-11-15T00:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Phishing site posing as a dance contest vote that gets WhatsApp to issue a real pairing code, linking the attacker's device and taking over the account.",
-      "threat_type": "phishing",
-      "tweet_id": "2120999128490487876",
-      "type": "domain",
-      "value": "dancejam.cfd"
-    },
-    "dancejam.website": {
-      "confidence": 0.6,
-      "date": "2026-11-12 22:01:21",
-      "enriched_at": "2026-11-15T00:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Domains linked to a WhatsApp 'vote for my niece' phishing campaign that tricks victims into linking an attacker's device via a pairing code.",
-      "threat_type": "phishing",
-      "tweet_id": "2121000422194163832",
-      "type": "domain",
-      "value": "dancejam.website"
     },
     "danoam334iqjo0ap2scg6ofosjxfgqhsa.oast.pro": {
       "confidence": 0.55,
@@ -50932,22 +50861,6 @@
       "type": "domain",
       "value": "dpr.mountmykey.com"
     },
-    "dramatv.eu.cc": {
-      "confidence": 0.85,
-      "date": "2026-11-12 23:29:34",
-      "enriched_at": "2026-11-15T00:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "android",
-        "phishing",
-        "malware"
-      ],
-      "summary": "Android malware disguised as the DramaTV app, distributed via a phishing site.",
-      "threat_type": "malware",
-      "tweet_id": "2121022621152362997",
-      "type": "domain",
-      "value": "dramatv.eu.cc"
-    },
     "dreadohblesmagfagqup24vw7catlvmqhhce5itz7wxr4vffgemjzaad.onion": {
       "confidence": 0.7,
       "date": "2026-11-25 12:55:33",
@@ -51076,6 +50989,23 @@
       "tweet_id": "2131309856863015141",
       "type": "url",
       "value": "https://drive.google.com/uc?export=download&id=1AtTd3y5K6ala-9Bw_N5TY0F8xM2aYqkT"
+    },
+    "drivewindows.com": {
+      "confidence": 0.9,
+      "date": "2026-12-12 23:40:53",
+      "enriched_at": "2026-12-13T00:40:04Z",
+      "family": "PureHVNC",
+      "suggested_tags": [
+        "phishing",
+        "rat",
+        "malware",
+        "c2"
+      ],
+      "summary": "Phishing campaign using fake customer complaint emails and malicious PDFs to deliver PureHVNC RAT via a Python-based RMM tool (Nvalt) and Donut shellcode loader.",
+      "threat_type": "malware",
+      "tweet_id": "2131897107577545025",
+      "type": "domain",
+      "value": "drivewindows.com"
     },
     "dropboxpdf.com": {
       "confidence": 0.55,
@@ -52287,20 +52217,6 @@
       "tweet_id": "2125361151349232000",
       "type": "sha256",
       "value": "eca7845e2bc8e45deac9e72fc6a90a6e3c344c36b592618c7ba9ebaec5a4e31f"
-    },
-    "ecaa3ca51c1e9ec0f81a167909999af9f808515e3c35587955e61c228939aeb0": {
-      "confidence": 0.4,
-      "date": "2026-11-12 23:03:41",
-      "enriched_at": "2026-11-15T00:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "malware"
-      ],
-      "summary": "Sample signed with a certificate from 'BrightMarketer, LLC', likely a malicious signed binary.",
-      "threat_type": "malware",
-      "tweet_id": "2121016107083719071",
-      "type": "sha256",
-      "value": "ecaa3ca51c1e9ec0f81a167909999af9f808515e3c35587955e61c228939aeb0"
     },
     "echa.qpon": {
       "confidence": 0.9,
@@ -62023,20 +61939,6 @@
       "type": "domain",
       "value": "hhedn.top"
     },
-    "hhevzhgcokx6xlzh4o4exuo2kryy6ectpb7trm5ut2g3u4trskptv7ad.onion": {
-      "confidence": 0.85,
-      "date": "2026-11-12 19:04:14",
-      "enriched_at": "2026-11-15T00:40:05Z",
-      "family": "Curious Worm",
-      "suggested_tags": [
-        "ransomware"
-      ],
-      "summary": "New ransomware group 'Curious Worm' reported by Barricade Cyber Solutions, with its leak site on an onion address.",
-      "threat_type": "ransomware",
-      "tweet_id": "2120955850202530041",
-      "type": "domain",
-      "value": "hhevzhgcokx6xlzh4o4exuo2kryy6ectpb7trm5ut2g3u4trskptv7ad.onion"
-    },
     "hindibuddy.co.in": {
       "confidence": 0.7,
       "date": "2026-11-15 15:29:39",
@@ -63402,6 +63304,21 @@
       "tweet_id": "2122217930972873117",
       "type": "domain",
       "value": "infinitynikki-jp.com"
+    },
+    "info.cuentafacturas.com": {
+      "confidence": 0.55,
+      "date": "2026-12-12 19:57:05",
+      "enriched_at": "2026-12-13T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware",
+        "phishing"
+      ],
+      "summary": "Spanish-language tax certificate lure delivered as a ZIP sample linked to the domain info.cuentafacturas.com.",
+      "threat_type": "malware",
+      "tweet_id": "2131840786559864881",
+      "type": "domain",
+      "value": "info.cuentafacturas.com"
     },
     "infomeb.ca": {
       "confidence": 0.35,
@@ -67126,22 +67043,6 @@
       "type": "domain",
       "value": "lifeinsurancecoimbatore.com"
     },
-    "lifemanagement-jp.com": {
-      "confidence": 0.85,
-      "date": "2026-11-12 23:38:50",
-      "enriched_at": "2026-11-15T00:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "android",
-        "phishing",
-        "malware"
-      ],
-      "summary": "Android malware disguised as Sumitomo Mitsui Card, distributed via phishing sites.",
-      "threat_type": "malware",
-      "tweet_id": "2121024952942108952",
-      "type": "domain",
-      "value": "lifemanagement-jp.com"
-    },
     "lifemerovia.com": {
       "confidence": 0.75,
       "date": "2026-12-12 08:55:56",
@@ -68407,6 +68308,23 @@
       "tweet_id": "2123421050767646768",
       "type": "url",
       "value": "https://mail.swoopsworld.com/content/vetrina/it/common/land"
+    },
+    "mailgoogle.app": {
+      "confidence": 0.9,
+      "date": "2026-12-12 23:40:53",
+      "enriched_at": "2026-12-13T00:40:04Z",
+      "family": "PureHVNC",
+      "suggested_tags": [
+        "phishing",
+        "rat",
+        "malware",
+        "c2"
+      ],
+      "summary": "Phishing campaign using fake customer complaint emails and malicious PDFs to deliver PureHVNC RAT via a Python-based RMM tool (Nvalt) and Donut shellcode loader.",
+      "threat_type": "malware",
+      "tweet_id": "2131897107577545025",
+      "type": "domain",
+      "value": "mailgoogle.app"
     },
     "mainsearchtools.com": {
       "confidence": 0.85,
@@ -78504,6 +78422,18 @@
       "type": "domain",
       "value": "revvity.mountmykey.com"
     },
+    "rewardsrebtelpoint.com": {
+      "confidence": 0.2,
+      "date": "2026-12-12 22:54:28",
+      "enriched_at": "2026-12-13T00:40:04Z",
+      "family": null,
+      "suggested_tags": [],
+      "summary": "Domain rewardsrebtelpoint.com flagged as related infrastructure with no further context; likely scam or phishing-related.",
+      "threat_type": "other",
+      "tweet_id": "2131885423848980724",
+      "type": "domain",
+      "value": "rewardsrebtelpoint.com"
+    },
     "rfdty.j3.ink": {
       "confidence": 0.55,
       "date": "2026-12-05 21:21:57",
@@ -86210,6 +86140,20 @@
       "type": "url",
       "value": "http://valisi.ru/jfgsdjcnjskdcasdkfnasdfg"
     },
+    "valmet.com": {
+      "confidence": 0.85,
+      "date": "2026-12-12 22:09:04",
+      "enriched_at": "2026-12-13T00:40:04Z",
+      "family": "Falcon",
+      "suggested_tags": [
+        "ransomware"
+      ],
+      "summary": "Ransomware group 'Falcon' listed Finnish industrial automation company Valmet Oyj as a victim on its leak site.",
+      "threat_type": "ransomware",
+      "tweet_id": "2131873999605178588",
+      "type": "domain",
+      "value": "valmet.com"
+    },
     "vanguard.mail-verify-center.com": {
       "confidence": 0.85,
       "date": "2026-12-11 05:52:24",
@@ -86986,6 +86930,18 @@
       "type": "domain",
       "value": "vistex.mountmykey.com"
     },
+    "visualcreates3.s3.us-east-1.amazonaws.com": {
+      "confidence": 0.2,
+      "date": "2026-12-12 22:53:03",
+      "enriched_at": "2026-12-13T00:40:04Z",
+      "family": null,
+      "suggested_tags": [],
+      "summary": "AWS S3 bucket hostname visualcreates3.s3.us-east-1.amazonaws.com shared as an IOC without context; possibly used to host malicious content.",
+      "threat_type": "other",
+      "tweet_id": "2131885067861704901",
+      "type": "domain",
+      "value": "visualcreates3.s3.us-east-1.amazonaws.com"
+    },
     "vn99.site": {
       "confidence": 0.9,
       "date": "2026-11-21 12:25:10",
@@ -87058,20 +87014,6 @@
       "tweet_id": "2128403055179956707",
       "type": "domain",
       "value": "volt.mountmykey.com"
-    },
-    "votechamp.sbs": {
-      "confidence": 0.6,
-      "date": "2026-11-12 22:01:21",
-      "enriched_at": "2026-11-15T00:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Domains linked to a WhatsApp 'vote for my niece' phishing campaign that tricks victims into linking an attacker's device via a pairing code.",
-      "threat_type": "phishing",
-      "tweet_id": "2121000422194163832",
-      "type": "domain",
-      "value": "votechamp.sbs"
     },
     "vpn-magren.digital": {
       "confidence": 0.6,
@@ -87657,6 +87599,34 @@
       "type": "domain",
       "value": "webshell.lol"
     },
+    "website.laraservicestt.com": {
+      "confidence": 0.85,
+      "date": "2026-12-12 20:09:33",
+      "enriched_at": "2026-12-13T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Phishing site on website.laraservicestt.com/shop hosted on Google Cloud infrastructure, detected by PhishStats.",
+      "threat_type": "phishing",
+      "tweet_id": "2131843921915363464",
+      "type": "domain",
+      "value": "website.laraservicestt.com"
+    },
+    "website.laraservicestt.com/shop": {
+      "confidence": 0.85,
+      "date": "2026-12-12 20:09:33",
+      "enriched_at": "2026-12-13T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Phishing site on website.laraservicestt.com/shop hosted on Google Cloud infrastructure, detected by PhishStats.",
+      "threat_type": "phishing",
+      "tweet_id": "2131843921915363464",
+      "type": "url",
+      "value": "https://website.laraservicestt.com/shop"
+    },
     "weedstealer.xyz": {
       "confidence": 0.6,
       "date": "2026-11-18 07:33:24",
@@ -87982,20 +87952,6 @@
       "type": "domain",
       "value": "winne.mynetav.net"
     },
-    "winnergala.ws": {
-      "confidence": 0.6,
-      "date": "2026-11-12 22:01:21",
-      "enriched_at": "2026-11-15T00:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Domains linked to a WhatsApp 'vote for my niece' phishing campaign that tricks victims into linking an attacker's device via a pairing code.",
-      "threat_type": "phishing",
-      "tweet_id": "2121000422194163832",
-      "type": "domain",
-      "value": "winnergala.ws"
-    },
     "wish.mail-verify-center.com": {
       "confidence": 0.85,
       "date": "2026-12-11 05:52:24",
@@ -88291,22 +88247,6 @@
       "tweet_id": "2131346076364112309",
       "type": "domain",
       "value": "worktogetherr.com"
-    },
-    "worldwidenews-jp.com": {
-      "confidence": 0.85,
-      "date": "2026-11-12 23:38:50",
-      "enriched_at": "2026-11-15T00:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "android",
-        "phishing",
-        "malware"
-      ],
-      "summary": "Android malware disguised as Sumitomo Mitsui Card, distributed via phishing sites.",
-      "threat_type": "malware",
-      "tweet_id": "2121024952942108952",
-      "type": "domain",
-      "value": "worldwidenews-jp.com"
     },
     "wovplaying.help": {
       "confidence": 0.8,
@@ -91519,6 +91459,6 @@
       "value": "\u8acb\u6c42\u66f8\u660e\u7d30\u66f8.pdf.zip"
     }
   },
-  "generated_at": "2026-12-12T18:40:04Z",
+  "generated_at": "2026-12-13T00:40:04Z",
   "window_days": 30
 }
