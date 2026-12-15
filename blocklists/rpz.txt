@@ -1,7 +1,7 @@
 ; TweetFeed blocklist - Response Policy Zone (BIND/Unbound/PowerDNS Recursor)
 ; Window: 30 days
-; Entries: 2774
-; Updated: 2026-12-15T00:00:38Z
+; Entries: 2775
+; Updated: 2026-12-15T00:15:31Z
 ; Regenerated every 15 min - poll at most every 15 min
 ; Send If-None-Match (ETag) or If-Modified-Since to receive 304 Not Modified
 ; License: CC0
@@ -10,7 +10,7 @@
 ; Community-reported IOCs. Use at your own risk.
 
 $TTL 300
-@ IN SOA localhost. root.localhost. (1797292838 43200 3600 259200 300)
+@ IN SOA localhost. root.localhost. (1797293731 43200 3600 259200 300)
 @ IN NS localhost.
 
 ; == entries ==
@@ -1552,6 +1552,8 @@ dychhm.com CNAME .
 *.dychhm.com CNAME .
 dynavax.mountmykey.com CNAME .
 *.dynavax.mountmykey.com CNAME .
+eaeasarra.com CNAME .
+*.eaeasarra.com CNAME .
 easternheritage-jp.com CNAME .
 *.easternheritage-jp.com CNAME .
 easyjet.mail-verify-center.com CNAME .
