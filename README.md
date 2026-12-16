@@ -54,7 +54,7 @@ If you like the project, please consider:
     </thead>
     <tbody>
     <tr>
-        <th colspan=4>2026-12-16 10:30:31 (UTC)</th>
+        <th colspan=4>2026-12-16 10:45:30 (UTC)</th>
     </tr>
     <tr>
             <th>Today</th>
@@ -190,8 +190,8 @@ Full request/response shapes live in the <a href="https://tweetfeed.live/openapi
 | **:link: URLs** | 45 | 993 | 4253 | 43809 |
 | **:globe_with_meridians: Domains** | 26 | 758 | 3153 | 37010 |
 | **:triangular_flag_on_post: IPs** | 11 | 243 | 1200 | 8987 |
-| **:1234: SHA256** | 9 | 239 | 1195 | 4389 |
-| **:1234: MD5** | 12 | 77 | 254 | 2157 |
+| **:1234: SHA256** | 10 | 240 | 1196 | 4390 |
+| **:1234: MD5** | 13 | 78 | 255 | 2158 |
 
 </div>
 
@@ -211,7 +211,7 @@ Full request/response shapes live in the <a href="https://tweetfeed.live/openapi
 | **#C2** | 0 | 82 | 200 | 2205 |
 | **#scam** | 0 | 0 | 58 | 1967 |
 | **#ClickFix** | 0 | 13 | 403 | 1681 |
-| **#APT** | 18 | 41 | 150 | 1542 |
+| **#APT** | 19 | 42 | 151 | 1543 |
 | **#ransomware** | 0 | 22 | 45 | 692 |
 | **#opendir** | 0 | 7 | 16 | 678 |
 <!-- TAG_TABLE_END -->
@@ -237,8 +237,8 @@ These are the busiest 10 of <!-- TAG_COUNT_START -->95<!-- TAG_COUNT_END --> tag
 | **#6** | [patialavii](https://x.com/patialavii) | 8 |
 | **#7** | [Metemcyber](https://x.com/Metemcyber) | 8 |
 | **#8** | [fbgwls245](https://x.com/fbgwls245) | 6 |
-| **#9** | [Now_on_VT](https://x.com/Now_on_VT) | 1 |
-| **#10** | [skocherhan](https://x.com/skocherhan) | 1 |
+| **#9** | [skocherhan](https://x.com/skocherhan) | 2 |
+| **#10** | [smica83](https://x.com/smica83) | 2 |
 <!-- TOP_REPORTERS_END -->
 
 </div>
