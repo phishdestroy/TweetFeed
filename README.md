@@ -54,7 +54,7 @@ If you like the project, please consider:
     </thead>
     <tbody>
     <tr>
-        <th colspan=4>2026-12-16 11:30:32 (UTC)</th>
+        <th colspan=4>2026-12-16 11:45:32 (UTC)</th>
     </tr>
     <tr>
             <th>Today</th>
@@ -187,9 +187,9 @@ Full request/response shapes live in the <a href="https://tweetfeed.live/openapi
 
 | Type | Today | Week | Month | Year |
 | :--- | :---: | :---: | :---: | :---: |
-| **:link: URLs** | 49 | 997 | 4257 | 43813 |
-| **:globe_with_meridians: Domains** | 29 | 761 | 3156 | 37013 |
-| **:triangular_flag_on_post: IPs** | 12 | 244 | 1201 | 8988 |
+| **:link: URLs** | 53 | 1001 | 4261 | 43817 |
+| **:globe_with_meridians: Domains** | 33 | 765 | 3160 | 37017 |
+| **:triangular_flag_on_post: IPs** | 13 | 245 | 1202 | 8989 |
 | **:1234: SHA256** | 10 | 240 | 1196 | 4390 |
 | **:1234: MD5** | 13 | 78 | 255 | 2158 |
 
@@ -207,7 +207,7 @@ Full request/response shapes live in the <a href="https://tweetfeed.live/openapi
 | **#phishing** | 39 | 527 | 2462 | 31126 |
 | **#Kimsuky** | 0 | 12 | 147 | 13460 |
 | **#DPRK** | 0 | 8 | 8 | 11695 |
-| **#malware** | 29 | 290 | 1546 | 5954 |
+| **#malware** | 30 | 291 | 1547 | 5955 |
 | **#C2** | 0 | 82 | 200 | 2205 |
 | **#scam** | 0 | 0 | 58 | 1967 |
 | **#ClickFix** | 0 | 13 | 403 | 1681 |
@@ -232,12 +232,12 @@ These are the busiest 10 of <!-- TAG_COUNT_START -->95<!-- TAG_COUNT_END --> tag
 | **#1** | [bomccss](https://x.com/bomccss) | 28 |
 | **#2** | [Cyberteam008](https://x.com/Cyberteam008) | 18 |
 | **#3** | [PhishStats](https://x.com/PhishStats) | 14 |
-| **#4** | [masaomi346](https://x.com/masaomi346) | 9 |
-| **#5** | [suyog41](https://x.com/suyog41) | 9 |
-| **#6** | [patialavii](https://x.com/patialavii) | 8 |
-| **#7** | [Metemcyber](https://x.com/Metemcyber) | 8 |
-| **#8** | [fbgwls245](https://x.com/fbgwls245) | 6 |
-| **#9** | [skocherhan](https://x.com/skocherhan) | 4 |
+| **#4** | [skocherhan](https://x.com/skocherhan) | 12 |
+| **#5** | [masaomi346](https://x.com/masaomi346) | 9 |
+| **#6** | [suyog41](https://x.com/suyog41) | 9 |
+| **#7** | [patialavii](https://x.com/patialavii) | 8 |
+| **#8** | [Metemcyber](https://x.com/Metemcyber) | 8 |
+| **#9** | [fbgwls245](https://x.com/fbgwls245) | 6 |
 | **#10** | [malwrhunterteam](https://x.com/malwrhunterteam) | 4 |
 <!-- TOP_REPORTERS_END -->
 
