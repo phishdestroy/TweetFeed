@@ -54,7 +54,7 @@ If you like the project, please consider:
     </thead>
     <tbody>
     <tr>
-        <th colspan=4>2026-12-16 14:15:30 (UTC)</th>
+        <th colspan=4>2026-12-16 14:30:33 (UTC)</th>
     </tr>
     <tr>
             <th>Today</th>
@@ -187,10 +187,10 @@ Full request/response shapes live in the <a href="https://tweetfeed.live/openapi
 
 | Type | Today | Week | Month | Year |
 | :--- | :---: | :---: | :---: | :---: |
-| **:link: URLs** | 86 | 1034 | 4294 | 43850 |
-| **:globe_with_meridians: Domains** | 59 | 791 | 3186 | 37043 |
-| **:triangular_flag_on_post: IPs** | 20 | 252 | 1209 | 8996 |
-| **:1234: SHA256** | 16 | 246 | 1202 | 4396 |
+| **:link: URLs** | 89 | 1037 | 4297 | 43853 |
+| **:globe_with_meridians: Domains** | 62 | 794 | 3189 | 37046 |
+| **:triangular_flag_on_post: IPs** | 22 | 254 | 1211 | 8998 |
+| **:1234: SHA256** | 17 | 247 | 1203 | 4397 |
 | **:1234: MD5** | 14 | 79 | 256 | 2159 |
 
 </div>
@@ -204,7 +204,7 @@ Full request/response shapes live in the <a href="https://tweetfeed.live/openapi
 <!-- TAG_TABLE_START -->
 | Tag | Today | Week | Month | Year |
 | :--- | :---: | :---: | :---: | :---: |
-| **#phishing** | 43 | 531 | 2466 | 31130 |
+| **#phishing** | 49 | 537 | 2472 | 31136 |
 | **#Kimsuky** | 0 | 12 | 147 | 13460 |
 | **#DPRK** | 0 | 8 | 8 | 11695 |
 | **#malware** | 30 | 291 | 1547 | 5955 |
@@ -213,7 +213,7 @@ Full request/response shapes live in the <a href="https://tweetfeed.live/openapi
 | **#ClickFix** | 0 | 13 | 403 | 1681 |
 | **#APT** | 19 | 42 | 151 | 1543 |
 | **#ransomware** | 0 | 22 | 45 | 692 |
-| **#opendir** | 0 | 7 | 16 | 678 |
+| **#opendir** | 1 | 8 | 17 | 679 |
 <!-- TAG_TABLE_END -->
 
 These are the busiest 10 of <!-- TAG_COUNT_START -->95<!-- TAG_COUNT_END --> tags being matched. Every one of them is queryable through the [API](#gear-programmatic-access) and has its own [RSS feed](https://tweetfeed.live/rss/tag/phishing.xml); the highest-volume ones also get a curated landing page at [tweetfeed.live/tags/](https://tweetfeed.live/tags/).
@@ -231,7 +231,7 @@ These are the busiest 10 of <!-- TAG_COUNT_START -->95<!-- TAG_COUNT_END --> tag
 | :--- | :---: | :---: |
 | **#1** | [TheM3gatr0n](https://x.com/TheM3gatr0n) | 34 |
 | **#2** | [bomccss](https://x.com/bomccss) | 28 |
-| **#3** | [skocherhan](https://x.com/skocherhan) | 23 |
+| **#3** | [skocherhan](https://x.com/skocherhan) | 24 |
 | **#4** | [Cyberteam008](https://x.com/Cyberteam008) | 18 |
 | **#5** | [PhishStats](https://x.com/PhishStats) | 15 |
 | **#6** | [500mk500](https://x.com/500mk500) | 11 |
