@@ -54,7 +54,7 @@ If you like the project, please consider:
     </thead>
     <tbody>
     <tr>
-        <th colspan=4>2026-12-16 03:00:32 (UTC)</th>
+        <th colspan=4>2026-12-16 03:15:31 (UTC)</th>
     </tr>
     <tr>
             <th>Today</th>
@@ -187,11 +187,11 @@ Full request/response shapes live in the <a href="https://tweetfeed.live/openapi
 
 | Type | Today | Week | Month | Year |
 | :--- | :---: | :---: | :---: | :---: |
-| **:link: URLs** | 8 | 956 | 4216 | 43772 |
+| **:link: URLs** | 18 | 966 | 4226 | 43782 |
 | **:globe_with_meridians: Domains** | 5 | 737 | 3132 | 36989 |
-| **:triangular_flag_on_post: IPs** | 3 | 235 | 1192 | 8979 |
+| **:triangular_flag_on_post: IPs** | 5 | 237 | 1194 | 8981 |
 | **:1234: SHA256** | 2 | 232 | 1188 | 4382 |
-| **:1234: MD5** | 0 | 65 | 242 | 2145 |
+| **:1234: MD5** | 6 | 71 | 248 | 2151 |
 
 </div>
 
@@ -207,11 +207,11 @@ Full request/response shapes live in the <a href="https://tweetfeed.live/openapi
 | **#phishing** | 10 | 498 | 2433 | 31097 |
 | **#Kimsuky** | 0 | 12 | 147 | 13460 |
 | **#DPRK** | 0 | 8 | 8 | 11695 |
-| **#malware** | 3 | 264 | 1520 | 5928 |
+| **#malware** | 21 | 282 | 1538 | 5946 |
 | **#C2** | 0 | 82 | 200 | 2205 |
 | **#scam** | 0 | 0 | 58 | 1967 |
 | **#ClickFix** | 0 | 13 | 403 | 1681 |
-| **#APT** | 0 | 23 | 132 | 1524 |
+| **#APT** | 18 | 41 | 150 | 1542 |
 | **#ransomware** | 0 | 22 | 45 | 692 |
 | **#opendir** | 0 | 7 | 16 | 678 |
 <!-- TAG_TABLE_END -->
@@ -229,10 +229,10 @@ These are the busiest 10 of <!-- TAG_COUNT_START -->95<!-- TAG_COUNT_END --> tag
 <!-- TOP_REPORTERS_START -->
 | Number | User | IOCs |
 | :--- | :---: | :---: |
-| **#1** | [bomccss](https://x.com/bomccss) | 8 |
-| **#2** | [PhishStats](https://x.com/PhishStats) | 7 |
-| **#3** | [masaomi346](https://x.com/masaomi346) | 3 |
-| **#4** | [-](https://x.com/-) | 0 |
+| **#1** | [Cyberteam008](https://x.com/Cyberteam008) | 18 |
+| **#2** | [bomccss](https://x.com/bomccss) | 8 |
+| **#3** | [PhishStats](https://x.com/PhishStats) | 7 |
+| **#4** | [masaomi346](https://x.com/masaomi346) | 3 |
 | **#5** | [-](https://x.com/-) | 0 |
 | **#6** | [-](https://x.com/-) | 0 |
 | **#7** | [-](https://x.com/-) | 0 |
