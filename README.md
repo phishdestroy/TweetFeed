@@ -54,7 +54,7 @@ If you like the project, please consider:
     </thead>
     <tbody>
     <tr>
-        <th colspan=4>2026-12-16 10:15:31 (UTC)</th>
+        <th colspan=4>2026-12-16 10:30:31 (UTC)</th>
     </tr>
     <tr>
             <th>Today</th>
@@ -187,10 +187,10 @@ Full request/response shapes live in the <a href="https://tweetfeed.live/openapi
 
 | Type | Today | Week | Month | Year |
 | :--- | :---: | :---: | :---: | :---: |
-| **:link: URLs** | 44 | 992 | 4252 | 43808 |
-| **:globe_with_meridians: Domains** | 25 | 757 | 3152 | 37009 |
+| **:link: URLs** | 45 | 993 | 4253 | 43809 |
+| **:globe_with_meridians: Domains** | 26 | 758 | 3153 | 37010 |
 | **:triangular_flag_on_post: IPs** | 11 | 243 | 1200 | 8987 |
-| **:1234: SHA256** | 7 | 237 | 1193 | 4387 |
+| **:1234: SHA256** | 9 | 239 | 1195 | 4389 |
 | **:1234: MD5** | 12 | 77 | 254 | 2157 |
 
 </div>
@@ -204,10 +204,10 @@ Full request/response shapes live in the <a href="https://tweetfeed.live/openapi
 <!-- TAG_TABLE_START -->
 | Tag | Today | Week | Month | Year |
 | :--- | :---: | :---: | :---: | :---: |
-| **#phishing** | 36 | 524 | 2459 | 31123 |
+| **#phishing** | 39 | 527 | 2462 | 31126 |
 | **#Kimsuky** | 0 | 12 | 147 | 13460 |
 | **#DPRK** | 0 | 8 | 8 | 11695 |
-| **#malware** | 24 | 285 | 1541 | 5949 |
+| **#malware** | 27 | 288 | 1544 | 5952 |
 | **#C2** | 0 | 82 | 200 | 2205 |
 | **#scam** | 0 | 0 | 58 | 1967 |
 | **#ClickFix** | 0 | 13 | 403 | 1681 |
@@ -232,10 +232,10 @@ These are the busiest 10 of <!-- TAG_COUNT_START -->95<!-- TAG_COUNT_END --> tag
 | **#1** | [bomccss](https://x.com/bomccss) | 28 |
 | **#2** | [Cyberteam008](https://x.com/Cyberteam008) | 18 |
 | **#3** | [PhishStats](https://x.com/PhishStats) | 14 |
-| **#4** | [suyog41](https://x.com/suyog41) | 9 |
-| **#5** | [patialavii](https://x.com/patialavii) | 8 |
-| **#6** | [Metemcyber](https://x.com/Metemcyber) | 8 |
-| **#7** | [masaomi346](https://x.com/masaomi346) | 6 |
+| **#4** | [masaomi346](https://x.com/masaomi346) | 9 |
+| **#5** | [suyog41](https://x.com/suyog41) | 9 |
+| **#6** | [patialavii](https://x.com/patialavii) | 8 |
+| **#7** | [Metemcyber](https://x.com/Metemcyber) | 8 |
 | **#8** | [fbgwls245](https://x.com/fbgwls245) | 6 |
 | **#9** | [Now_on_VT](https://x.com/Now_on_VT) | 1 |
 | **#10** | [skocherhan](https://x.com/skocherhan) | 1 |
