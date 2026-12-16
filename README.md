@@ -54,7 +54,7 @@ If you like the project, please consider:
     </thead>
     <tbody>
     <tr>
-        <th colspan=4>2026-12-16 12:00:37 (UTC)</th>
+        <th colspan=4>2026-12-16 12:15:34 (UTC)</th>
     </tr>
     <tr>
             <th>Today</th>
@@ -187,10 +187,10 @@ Full request/response shapes live in the <a href="https://tweetfeed.live/openapi
 
 | Type | Today | Week | Month | Year |
 | :--- | :---: | :---: | :---: | :---: |
-| **:link: URLs** | 55 | 1003 | 4263 | 43819 |
+| **:link: URLs** | 57 | 1005 | 4265 | 43821 |
 | **:globe_with_meridians: Domains** | 34 | 766 | 3161 | 37018 |
-| **:triangular_flag_on_post: IPs** | 15 | 247 | 1204 | 8991 |
-| **:1234: SHA256** | 11 | 241 | 1197 | 4391 |
+| **:triangular_flag_on_post: IPs** | 17 | 249 | 1206 | 8993 |
+| **:1234: SHA256** | 12 | 242 | 1198 | 4392 |
 | **:1234: MD5** | 13 | 78 | 255 | 2158 |
 
 </div>
@@ -204,7 +204,7 @@ Full request/response shapes live in the <a href="https://tweetfeed.live/openapi
 <!-- TAG_TABLE_START -->
 | Tag | Today | Week | Month | Year |
 | :--- | :---: | :---: | :---: | :---: |
-| **#phishing** | 39 | 527 | 2462 | 31126 |
+| **#phishing** | 40 | 528 | 2463 | 31127 |
 | **#Kimsuky** | 0 | 12 | 147 | 13460 |
 | **#DPRK** | 0 | 8 | 8 | 11695 |
 | **#malware** | 30 | 291 | 1547 | 5955 |
@@ -232,13 +232,13 @@ These are the busiest 10 of <!-- TAG_COUNT_START -->95<!-- TAG_COUNT_END --> tag
 | **#1** | [bomccss](https://x.com/bomccss) | 28 |
 | **#2** | [Cyberteam008](https://x.com/Cyberteam008) | 18 |
 | **#3** | [skocherhan](https://x.com/skocherhan) | 17 |
-| **#4** | [PhishStats](https://x.com/PhishStats) | 14 |
+| **#4** | [PhishStats](https://x.com/PhishStats) | 15 |
 | **#5** | [masaomi346](https://x.com/masaomi346) | 9 |
 | **#6** | [suyog41](https://x.com/suyog41) | 9 |
 | **#7** | [patialavii](https://x.com/patialavii) | 8 |
 | **#8** | [Metemcyber](https://x.com/Metemcyber) | 8 |
 | **#9** | [fbgwls245](https://x.com/fbgwls245) | 6 |
-| **#10** | [malwrhunterteam](https://x.com/malwrhunterteam) | 4 |
+| **#10** | [smica83](https://x.com/smica83) | 6 |
 <!-- TOP_REPORTERS_END -->
 
 </div>
