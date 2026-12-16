@@ -54,7 +54,7 @@ If you like the project, please consider:
     </thead>
     <tbody>
     <tr>
-        <th colspan=4>2026-12-16 07:45:29 (UTC)</th>
+        <th colspan=4>2026-12-16 08:00:33 (UTC)</th>
     </tr>
     <tr>
             <th>Today</th>
@@ -187,10 +187,10 @@ Full request/response shapes live in the <a href="https://tweetfeed.live/openapi
 
 | Type | Today | Week | Month | Year |
 | :--- | :---: | :---: | :---: | :---: |
-| **:link: URLs** | 33 | 981 | 4241 | 43797 |
-| **:globe_with_meridians: Domains** | 18 | 750 | 3145 | 37002 |
-| **:triangular_flag_on_post: IPs** | 6 | 238 | 1195 | 8982 |
-| **:1234: SHA256** | 6 | 236 | 1192 | 4386 |
+| **:link: URLs** | 38 | 986 | 4246 | 43802 |
+| **:globe_with_meridians: Domains** | 20 | 752 | 3147 | 37004 |
+| **:triangular_flag_on_post: IPs** | 8 | 240 | 1197 | 8984 |
+| **:1234: SHA256** | 7 | 237 | 1193 | 4387 |
 | **:1234: MD5** | 11 | 76 | 253 | 2156 |
 
 </div>
@@ -229,7 +229,7 @@ These are the busiest 10 of <!-- TAG_COUNT_START -->95<!-- TAG_COUNT_END --> tag
 <!-- TOP_REPORTERS_START -->
 | Number | User | IOCs |
 | :--- | :---: | :---: |
-| **#1** | [bomccss](https://x.com/bomccss) | 18 |
+| **#1** | [bomccss](https://x.com/bomccss) | 28 |
 | **#2** | [Cyberteam008](https://x.com/Cyberteam008) | 18 |
 | **#3** | [PhishStats](https://x.com/PhishStats) | 9 |
 | **#4** | [suyog41](https://x.com/suyog41) | 9 |
