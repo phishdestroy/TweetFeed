@@ -54,7 +54,7 @@ If you like the project, please consider:
     </thead>
     <tbody>
     <tr>
-        <th colspan=4>2026-12-16 12:15:34 (UTC)</th>
+        <th colspan=4>2026-12-16 12:30:33 (UTC)</th>
     </tr>
     <tr>
             <th>Today</th>
@@ -187,9 +187,9 @@ Full request/response shapes live in the <a href="https://tweetfeed.live/openapi
 
 | Type | Today | Week | Month | Year |
 | :--- | :---: | :---: | :---: | :---: |
-| **:link: URLs** | 57 | 1005 | 4265 | 43821 |
-| **:globe_with_meridians: Domains** | 34 | 766 | 3161 | 37018 |
-| **:triangular_flag_on_post: IPs** | 17 | 249 | 1206 | 8993 |
+| **:link: URLs** | 75 | 1023 | 4283 | 43839 |
+| **:globe_with_meridians: Domains** | 51 | 783 | 3178 | 37035 |
+| **:triangular_flag_on_post: IPs** | 18 | 250 | 1207 | 8994 |
 | **:1234: SHA256** | 12 | 242 | 1198 | 4392 |
 | **:1234: MD5** | 13 | 78 | 255 | 2158 |
 
@@ -229,16 +229,16 @@ These are the busiest 10 of <!-- TAG_COUNT_START -->95<!-- TAG_COUNT_END --> tag
 <!-- TOP_REPORTERS_START -->
 | Number | User | IOCs |
 | :--- | :---: | :---: |
-| **#1** | [bomccss](https://x.com/bomccss) | 28 |
-| **#2** | [Cyberteam008](https://x.com/Cyberteam008) | 18 |
-| **#3** | [skocherhan](https://x.com/skocherhan) | 17 |
-| **#4** | [PhishStats](https://x.com/PhishStats) | 15 |
-| **#5** | [masaomi346](https://x.com/masaomi346) | 9 |
-| **#6** | [suyog41](https://x.com/suyog41) | 9 |
-| **#7** | [patialavii](https://x.com/patialavii) | 8 |
-| **#8** | [Metemcyber](https://x.com/Metemcyber) | 8 |
-| **#9** | [fbgwls245](https://x.com/fbgwls245) | 6 |
-| **#10** | [smica83](https://x.com/smica83) | 6 |
+| **#1** | [TheM3gatr0n](https://x.com/TheM3gatr0n) | 34 |
+| **#2** | [bomccss](https://x.com/bomccss) | 28 |
+| **#3** | [Cyberteam008](https://x.com/Cyberteam008) | 18 |
+| **#4** | [skocherhan](https://x.com/skocherhan) | 17 |
+| **#5** | [PhishStats](https://x.com/PhishStats) | 15 |
+| **#6** | [masaomi346](https://x.com/masaomi346) | 9 |
+| **#7** | [suyog41](https://x.com/suyog41) | 9 |
+| **#8** | [patialavii](https://x.com/patialavii) | 8 |
+| **#9** | [Metemcyber](https://x.com/Metemcyber) | 8 |
+| **#10** | [fbgwls245](https://x.com/fbgwls245) | 6 |
 <!-- TOP_REPORTERS_END -->
 
 </div>
