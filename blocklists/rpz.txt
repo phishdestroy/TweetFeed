@@ -1,7 +1,7 @@
 ; TweetFeed blocklist - Response Policy Zone (BIND/Unbound/PowerDNS Recursor)
 ; Window: 30 days
-; Entries: 2835
-; Updated: 2026-12-16T11:15:31Z
+; Entries: 2836
+; Updated: 2026-12-16T11:30:31Z
 ; Regenerated every 15 min - poll at most every 15 min
 ; Send If-None-Match (ETag) or If-Modified-Since to receive 304 Not Modified
 ; License: CC0
@@ -10,7 +10,7 @@
 ; Community-reported IOCs. Use at your own risk.
 
 $TTL 300
-@ IN SOA localhost. root.localhost. (1797419731 43200 3600 259200 300)
+@ IN SOA localhost. root.localhost. (1797420631 43200 3600 259200 300)
 @ IN NS localhost.
 
 ; == entries ==
@@ -5226,6 +5226,8 @@ v3.p9a.xyz CNAME .
 *.v3.p9a.xyz CNAME .
 v5.p9a.xyz CNAME .
 *.v5.p9a.xyz CNAME .
+vale.com CNAME .
+*.vale.com CNAME .
 valentimadvocacia.com.br CNAME .
 *.valentimadvocacia.com.br CNAME .
 valmet.com CNAME .
