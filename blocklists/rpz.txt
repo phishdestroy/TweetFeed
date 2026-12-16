@@ -1,7 +1,7 @@
 ; TweetFeed blocklist - Response Policy Zone (BIND/Unbound/PowerDNS Recursor)
 ; Window: 30 days
-; Entries: 2816
-; Updated: 2026-12-16T03:00:31Z
+; Entries: 2818
+; Updated: 2026-12-16T03:30:30Z
 ; Regenerated every 15 min - poll at most every 15 min
 ; Send If-None-Match (ETag) or If-Modified-Since to receive 304 Not Modified
 ; License: CC0
@@ -10,7 +10,7 @@
 ; Community-reported IOCs. Use at your own risk.
 
 $TTL 300
-@ IN SOA localhost. root.localhost. (1797390031 43200 3600 259200 300)
+@ IN SOA localhost. root.localhost. (1797391830 43200 3600 259200 300)
 @ IN NS localhost.
 
 ; == entries ==
@@ -2936,6 +2936,8 @@ kotikkkgwkvwbvsy7ipjn5jvpo4ir7cvqc5w4aiemmjl5hugx5rb5fid.onion CNAME .
 *.kotikkkgwkvwbvsy7ipjn5jvpo4ir7cvqc5w4aiemmjl5hugx5rb5fid.onion CNAME .
 kp4q7-file-serve.s3.ap-southeast-1.amazonaws.com CNAME .
 *.kp4q7-file-serve.s3.ap-southeast-1.amazonaws.com CNAME .
+kqbxsapxab55zxvxg5rlsb463tiudfxion722xl2jd4sxgi5lbueplqd.onion CNAME .
+*.kqbxsapxab55zxvxg5rlsb463tiudfxion722xl2jd4sxgi5lbueplqd.onion CNAME .
 kraken.mail-verify-center.com CNAME .
 *.kraken.mail-verify-center.com CNAME .
 kroll.mountmykey.com CNAME .
@@ -4982,6 +4984,8 @@ telegramkk.com CNAME .
 *.telegramkk.com CNAME .
 telstra.mail-verify-center.com CNAME .
 *.telstra.mail-verify-center.com CNAME .
+tempestransom.com CNAME .
+*.tempestransom.com CNAME .
 temu.mail-verify-center.com CNAME .
 *.temu.mail-verify-center.com CNAME .
 tensealservices.com CNAME .
