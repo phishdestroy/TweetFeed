@@ -54,7 +54,7 @@ If you like the project, please consider:
     </thead>
     <tbody>
     <tr>
-        <th colspan=4>2026-12-16 05:30:29 (UTC)</th>
+        <th colspan=4>2026-12-16 05:45:29 (UTC)</th>
     </tr>
     <tr>
             <th>Today</th>
@@ -187,10 +187,10 @@ Full request/response shapes live in the <a href="https://tweetfeed.live/openapi
 
 | Type | Today | Week | Month | Year |
 | :--- | :---: | :---: | :---: | :---: |
-| **:link: URLs** | 27 | 975 | 4235 | 43791 |
-| **:globe_with_meridians: Domains** | 14 | 746 | 3141 | 36998 |
+| **:link: URLs** | 28 | 976 | 4236 | 43792 |
+| **:globe_with_meridians: Domains** | 15 | 747 | 3142 | 36999 |
 | **:triangular_flag_on_post: IPs** | 5 | 237 | 1194 | 8981 |
-| **:1234: SHA256** | 4 | 234 | 1190 | 4384 |
+| **:1234: SHA256** | 5 | 235 | 1191 | 4385 |
 | **:1234: MD5** | 6 | 71 | 248 | 2151 |
 
 </div>
@@ -204,10 +204,10 @@ Full request/response shapes live in the <a href="https://tweetfeed.live/openapi
 <!-- TAG_TABLE_START -->
 | Tag | Today | Week | Month | Year |
 | :--- | :---: | :---: | :---: | :---: |
-| **#phishing** | 18 | 506 | 2441 | 31105 |
+| **#phishing** | 21 | 509 | 2444 | 31108 |
 | **#Kimsuky** | 0 | 12 | 147 | 13460 |
 | **#DPRK** | 0 | 8 | 8 | 11695 |
-| **#malware** | 21 | 282 | 1538 | 5946 |
+| **#malware** | 24 | 285 | 1541 | 5949 |
 | **#C2** | 0 | 82 | 200 | 2205 |
 | **#scam** | 0 | 0 | 58 | 1967 |
 | **#ClickFix** | 0 | 13 | 403 | 1681 |
@@ -233,8 +233,8 @@ These are the busiest 10 of <!-- TAG_COUNT_START -->95<!-- TAG_COUNT_END --> tag
 | **#2** | [bomccss](https://x.com/bomccss) | 14 |
 | **#3** | [patialavii](https://x.com/patialavii) | 8 |
 | **#4** | [PhishStats](https://x.com/PhishStats) | 7 |
-| **#5** | [fbgwls245](https://x.com/fbgwls245) | 6 |
-| **#6** | [masaomi346](https://x.com/masaomi346) | 3 |
+| **#5** | [masaomi346](https://x.com/masaomi346) | 6 |
+| **#6** | [fbgwls245](https://x.com/fbgwls245) | 6 |
 | **#7** | [-](https://x.com/-) | 0 |
 | **#8** | [-](https://x.com/-) | 0 |
 | **#9** | [-](https://x.com/-) | 0 |
