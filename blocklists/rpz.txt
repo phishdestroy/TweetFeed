@@ -1,7 +1,7 @@
 ; TweetFeed blocklist - Response Policy Zone (BIND/Unbound/PowerDNS Recursor)
 ; Window: 30 days
-; Entries: 2870
-; Updated: 2026-12-16T17:30:31Z
+; Entries: 2872
+; Updated: 2026-12-16T18:00:33Z
 ; Regenerated every 15 min - poll at most every 15 min
 ; Send If-None-Match (ETag) or If-Modified-Since to receive 304 Not Modified
 ; License: CC0
@@ -10,7 +10,7 @@
 ; Community-reported IOCs. Use at your own risk.
 
 $TTL 300
-@ IN SOA localhost. root.localhost. (1797442231 43200 3600 259200 300)
+@ IN SOA localhost. root.localhost. (1797444033 43200 3600 259200 300)
 @ IN NS localhost.
 
 ; == entries ==
@@ -2284,6 +2284,8 @@ githubs4.asia CNAME .
 *.githubs4.asia CNAME .
 githubs8.asia CNAME .
 *.githubs8.asia CNAME .
+githubsecure.com CNAME .
+*.githubsecure.com CNAME .
 githubt3.asia CNAME .
 *.githubt3.asia CNAME .
 githubt9.asia CNAME .
@@ -3140,6 +3142,8 @@ ling.uuun.de CNAME .
 *.ling.uuun.de CNAME .
 linkedin-verificatio-oknf.bolt.host CNAME .
 *.linkedin-verificatio-oknf.bolt.host CNAME .
+links.githubsecure.com CNAME .
+*.links.githubsecure.com CNAME .
 linkt.mail-verify-center.com CNAME .
 *.linkt.mail-verify-center.com CNAME .
 linuxpenguins-jp.com CNAME .
