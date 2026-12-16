@@ -54,7 +54,7 @@ If you like the project, please consider:
     </thead>
     <tbody>
     <tr>
-        <th colspan=4>2026-12-16 10:45:30 (UTC)</th>
+        <th colspan=4>2026-12-16 11:00:32 (UTC)</th>
     </tr>
     <tr>
             <th>Today</th>
@@ -187,8 +187,8 @@ Full request/response shapes live in the <a href="https://tweetfeed.live/openapi
 
 | Type | Today | Week | Month | Year |
 | :--- | :---: | :---: | :---: | :---: |
-| **:link: URLs** | 45 | 993 | 4253 | 43809 |
-| **:globe_with_meridians: Domains** | 26 | 758 | 3153 | 37010 |
+| **:link: URLs** | 46 | 994 | 4254 | 43810 |
+| **:globe_with_meridians: Domains** | 27 | 759 | 3154 | 37011 |
 | **:triangular_flag_on_post: IPs** | 11 | 243 | 1200 | 8987 |
 | **:1234: SHA256** | 10 | 240 | 1196 | 4390 |
 | **:1234: MD5** | 13 | 78 | 255 | 2158 |
@@ -207,7 +207,7 @@ Full request/response shapes live in the <a href="https://tweetfeed.live/openapi
 | **#phishing** | 39 | 527 | 2462 | 31126 |
 | **#Kimsuky** | 0 | 12 | 147 | 13460 |
 | **#DPRK** | 0 | 8 | 8 | 11695 |
-| **#malware** | 27 | 288 | 1544 | 5952 |
+| **#malware** | 29 | 290 | 1546 | 5954 |
 | **#C2** | 0 | 82 | 200 | 2205 |
 | **#scam** | 0 | 0 | 58 | 1967 |
 | **#ClickFix** | 0 | 13 | 403 | 1681 |
@@ -238,7 +238,7 @@ These are the busiest 10 of <!-- TAG_COUNT_START -->95<!-- TAG_COUNT_END --> tag
 | **#7** | [Metemcyber](https://x.com/Metemcyber) | 8 |
 | **#8** | [fbgwls245](https://x.com/fbgwls245) | 6 |
 | **#9** | [skocherhan](https://x.com/skocherhan) | 2 |
-| **#10** | [smica83](https://x.com/smica83) | 2 |
+| **#10** | [Jane_0sint](https://x.com/Jane_0sint) | 2 |
 <!-- TOP_REPORTERS_END -->
 
 </div>
