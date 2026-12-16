@@ -1,7 +1,7 @@
 ; TweetFeed blocklist - Response Policy Zone (BIND/Unbound/PowerDNS Recursor)
 ; Window: 30 days
-; Entries: 2825
-; Updated: 2026-12-16T05:45:28Z
+; Entries: 2826
+; Updated: 2026-12-16T06:00:32Z
 ; Regenerated every 15 min - poll at most every 15 min
 ; Send If-None-Match (ETag) or If-Modified-Since to receive 304 Not Modified
 ; License: CC0
@@ -10,7 +10,7 @@
 ; Community-reported IOCs. Use at your own risk.
 
 $TTL 300
-@ IN SOA localhost. root.localhost. (1797399928 43200 3600 259200 300)
+@ IN SOA localhost. root.localhost. (1797400832 43200 3600 259200 300)
 @ IN NS localhost.
 
 ; == entries ==
@@ -4562,6 +4562,8 @@ sc-cloudservices.com CNAME .
 *.sc-cloudservices.com CNAME .
 sc-crypt.xyz CNAME .
 *.sc-crypt.xyz CNAME .
+scaacsnet.com CNAME .
+*.scaacsnet.com CNAME .
 schubert-kamphausen.de CNAME .
 *.schubert-kamphausen.de CNAME .
 schwab.mail-verify-center.com CNAME .
