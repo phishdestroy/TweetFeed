@@ -1,7 +1,7 @@
 ; TweetFeed blocklist - Response Policy Zone (BIND/Unbound/PowerDNS Recursor)
 ; Window: 30 days
-; Entries: 2773
-; Updated: 2026-12-17T20:15:29Z
+; Entries: 2774
+; Updated: 2026-12-17T21:00:34Z
 ; Regenerated every 15 min - poll at most every 15 min
 ; Send If-None-Match (ETag) or If-Modified-Since to receive 304 Not Modified
 ; License: CC0
@@ -10,7 +10,7 @@
 ; Community-reported IOCs. Use at your own risk.
 
 $TTL 300
-@ IN SOA localhost. root.localhost. (1797538529 43200 3600 259200 300)
+@ IN SOA localhost. root.localhost. (1797541234 43200 3600 259200 300)
 @ IN NS localhost.
 
 ; == entries ==
@@ -3866,6 +3866,8 @@ paofu.one CNAME .
 *.paofu.one CNAME .
 papayaglobal.mountmykey.com CNAME .
 *.papayaglobal.mountmykey.com CNAME .
+paramount.centralus.cloudapp.azure.com CNAME .
+*.paramount.centralus.cloudapp.azure.com CNAME .
 paramount.legal CNAME .
 *.paramount.legal CNAME .
 paraqon28.com CNAME .
