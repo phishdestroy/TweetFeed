@@ -54,7 +54,7 @@ If you like the project, please consider:
     </thead>
     <tbody>
     <tr>
-        <th colspan=4>2026-12-17 18:00:33 (UTC)</th>
+        <th colspan=4>2026-12-17 18:15:30 (UTC)</th>
     </tr>
     <tr>
             <th>Today</th>
@@ -187,9 +187,9 @@ Full request/response shapes live in the <a href="https://tweetfeed.live/openapi
 
 | Type | Today | Week | Month | Year |
 | :--- | :---: | :---: | :---: | :---: |
-| **:link: URLs** | 86 | 991 | 4163 | 43889 |
-| **:globe_with_meridians: Domains** | 66 | 784 | 3076 | 37067 |
-| **:triangular_flag_on_post: IPs** | 18 | 230 | 1187 | 9012 |
+| **:link: URLs** | 87 | 992 | 4164 | 43890 |
+| **:globe_with_meridians: Domains** | 67 | 785 | 3077 | 37068 |
+| **:triangular_flag_on_post: IPs** | 19 | 231 | 1188 | 9013 |
 | **:1234: SHA256** | 31 | 255 | 1130 | 4432 |
 | **:1234: MD5** | 13 | 89 | 263 | 2170 |
 
@@ -204,7 +204,7 @@ Full request/response shapes live in the <a href="https://tweetfeed.live/openapi
 <!-- TAG_TABLE_START -->
 | Tag | Today | Week | Month | Year |
 | :--- | :---: | :---: | :---: | :---: |
-| **#phishing** | 63 | 499 | 2437 | 31183 |
+| **#phishing** | 66 | 502 | 2440 | 31186 |
 | **#Kimsuky** | 0 | 12 | 137 | 13460 |
 | **#DPRK** | 1 | 1 | 9 | 11696 |
 | **#malware** | 17 | 247 | 1509 | 5982 |
@@ -233,12 +233,12 @@ These are the busiest 10 of <!-- TAG_COUNT_START -->95<!-- TAG_COUNT_END --> tag
 | **#2** | [tdatwja](https://x.com/tdatwja) | 24 |
 | **#3** | [Kb4Threatlabs](https://x.com/Kb4Threatlabs) | 20 |
 | **#4** | [smica83](https://x.com/smica83) | 13 |
-| **#5** | [bomccss](https://x.com/bomccss) | 11 |
-| **#6** | [masaomi346](https://x.com/masaomi346) | 11 |
-| **#7** | [patialavii](https://x.com/patialavii) | 11 |
-| **#8** | [sdcyberresearch](https://x.com/sdcyberresearch) | 11 |
-| **#9** | [malwrhunterteam](https://x.com/malwrhunterteam) | 10 |
-| **#10** | [500mk500](https://x.com/500mk500) | 10 |
+| **#5** | [PhishStats](https://x.com/PhishStats) | 11 |
+| **#6** | [bomccss](https://x.com/bomccss) | 11 |
+| **#7** | [masaomi346](https://x.com/masaomi346) | 11 |
+| **#8** | [patialavii](https://x.com/patialavii) | 11 |
+| **#9** | [sdcyberresearch](https://x.com/sdcyberresearch) | 11 |
+| **#10** | [malwrhunterteam](https://x.com/malwrhunterteam) | 10 |
 <!-- TOP_REPORTERS_END -->
 
 </div>
