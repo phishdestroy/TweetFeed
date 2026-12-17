@@ -1,7 +1,7 @@
 ; TweetFeed blocklist - Response Policy Zone (BIND/Unbound/PowerDNS Recursor)
 ; Window: 30 days
-; Entries: 2743
-; Updated: 2026-12-17T12:15:31Z
+; Entries: 2745
+; Updated: 2026-12-17T12:30:33Z
 ; Regenerated every 15 min - poll at most every 15 min
 ; Send If-None-Match (ETag) or If-Modified-Since to receive 304 Not Modified
 ; License: CC0
@@ -10,7 +10,7 @@
 ; Community-reported IOCs. Use at your own risk.
 
 $TTL 300
-@ IN SOA localhost. root.localhost. (1797509731 43200 3600 259200 300)
+@ IN SOA localhost. root.localhost. (1797510633 43200 3600 259200 300)
 @ IN NS localhost.
 
 ; == entries ==
@@ -4682,6 +4682,8 @@ staar.mountmykey.com CNAME .
 *.staar.mountmykey.com CNAME .
 staples.mountmykey.com CNAME .
 *.staples.mountmykey.com CNAME .
+starfishtech.social CNAME .
+*.starfishtech.social CNAME .
 starling.mail-verify-center.com CNAME .
 *.starling.mail-verify-center.com CNAME .
 static.docs-helper.top CNAME .
@@ -5012,6 +5014,8 @@ uob.mail-verify-center.com CNAME .
 *.uob.mail-verify-center.com CNAME .
 upbit.mail-verify-center.com CNAME .
 *.upbit.mail-verify-center.com CNAME .
+update.cavaservice.net CNAME .
+*.update.cavaservice.net CNAME .
 update.chatgpt-aip.one CNAME .
 *.update.chatgpt-aip.one CNAME .
 updateversion.online CNAME .
