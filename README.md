@@ -54,7 +54,7 @@ If you like the project, please consider:
     </thead>
     <tbody>
     <tr>
-        <th colspan=4>2026-12-17 08:15:30 (UTC)</th>
+        <th colspan=4>2026-12-17 08:30:30 (UTC)</th>
     </tr>
     <tr>
             <th>Today</th>
@@ -187,11 +187,11 @@ Full request/response shapes live in the <a href="https://tweetfeed.live/openapi
 
 | Type | Today | Week | Month | Year |
 | :--- | :---: | :---: | :---: | :---: |
-| **:link: URLs** | 26 | 931 | 4103 | 43829 |
-| **:globe_with_meridians: Domains** | 21 | 739 | 3031 | 37022 |
-| **:triangular_flag_on_post: IPs** | 6 | 218 | 1175 | 9000 |
-| **:1234: SHA256** | 10 | 234 | 1109 | 4411 |
-| **:1234: MD5** | 8 | 84 | 258 | 2165 |
+| **:link: URLs** | 31 | 936 | 4108 | 43834 |
+| **:globe_with_meridians: Domains** | 24 | 742 | 3034 | 37025 |
+| **:triangular_flag_on_post: IPs** | 7 | 219 | 1176 | 9001 |
+| **:1234: SHA256** | 11 | 235 | 1110 | 4412 |
+| **:1234: MD5** | 9 | 85 | 259 | 2166 |
 
 </div>
 
@@ -229,15 +229,15 @@ These are the busiest 10 of <!-- TAG_COUNT_START -->95<!-- TAG_COUNT_END --> tag
 <!-- TOP_REPORTERS_START -->
 | Number | User | IOCs |
 | :--- | :---: | :---: |
-| **#1** | [tdatwja](https://x.com/tdatwja) | 19 |
+| **#1** | [tdatwja](https://x.com/tdatwja) | 24 |
 | **#2** | [patialavii](https://x.com/patialavii) | 11 |
 | **#3** | [masaomi346](https://x.com/masaomi346) | 9 |
 | **#4** | [harugasumi](https://x.com/harugasumi) | 9 |
-| **#5** | [TKemmerling](https://x.com/TKemmerling) | 6 |
-| **#6** | [bomccss](https://x.com/bomccss) | 6 |
-| **#7** | [PhishStats](https://x.com/PhishStats) | 3 |
-| **#8** | [suyog41](https://x.com/suyog41) | 3 |
-| **#9** | [skocherhan](https://x.com/skocherhan) | 3 |
+| **#5** | [skocherhan](https://x.com/skocherhan) | 9 |
+| **#6** | [TKemmerling](https://x.com/TKemmerling) | 6 |
+| **#7** | [bomccss](https://x.com/bomccss) | 6 |
+| **#8** | [PhishStats](https://x.com/PhishStats) | 3 |
+| **#9** | [suyog41](https://x.com/suyog41) | 3 |
 | **#10** | [AddressIntel](https://x.com/AddressIntel) | 2 |
 <!-- TOP_REPORTERS_END -->
 
