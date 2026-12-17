@@ -54,7 +54,7 @@ If you like the project, please consider:
     </thead>
     <tbody>
     <tr>
-        <th colspan=4>2026-12-17 10:45:30 (UTC)</th>
+        <th colspan=4>2026-12-17 11:00:34 (UTC)</th>
     </tr>
     <tr>
             <th>Today</th>
@@ -187,10 +187,10 @@ Full request/response shapes live in the <a href="https://tweetfeed.live/openapi
 
 | Type | Today | Week | Month | Year |
 | :--- | :---: | :---: | :---: | :---: |
-| **:link: URLs** | 42 | 947 | 4119 | 43845 |
-| **:globe_with_meridians: Domains** | 29 | 747 | 3039 | 37030 |
+| **:link: URLs** | 46 | 951 | 4123 | 43849 |
+| **:globe_with_meridians: Domains** | 33 | 751 | 3043 | 37034 |
 | **:triangular_flag_on_post: IPs** | 9 | 221 | 1178 | 9003 |
-| **:1234: SHA256** | 13 | 237 | 1112 | 4414 |
+| **:1234: SHA256** | 15 | 239 | 1114 | 4416 |
 | **:1234: MD5** | 9 | 85 | 259 | 2166 |
 
 </div>
@@ -237,8 +237,8 @@ These are the busiest 10 of <!-- TAG_COUNT_START -->95<!-- TAG_COUNT_END --> tag
 | **#6** | [harugasumi](https://x.com/harugasumi) | 9 |
 | **#7** | [PhishStats](https://x.com/PhishStats) | 6 |
 | **#8** | [TKemmerling](https://x.com/TKemmerling) | 6 |
-| **#9** | [suyog41](https://x.com/suyog41) | 3 |
-| **#10** | [AddressIntel](https://x.com/AddressIntel) | 2 |
+| **#9** | [sdcyberresearch](https://x.com/sdcyberresearch) | 6 |
+| **#10** | [suyog41](https://x.com/suyog41) | 3 |
 <!-- TOP_REPORTERS_END -->
 
 </div>
