@@ -1,7 +1,7 @@
 ; TweetFeed blocklist - Response Policy Zone (BIND/Unbound/PowerDNS Recursor)
 ; Window: 30 days
-; Entries: 2756
-; Updated: 2026-12-17T14:30:34Z
+; Entries: 2759
+; Updated: 2026-12-17T14:45:33Z
 ; Regenerated every 15 min - poll at most every 15 min
 ; Send If-None-Match (ETag) or If-Modified-Since to receive 304 Not Modified
 ; License: CC0
@@ -10,7 +10,7 @@
 ; Community-reported IOCs. Use at your own risk.
 
 $TTL 300
-@ IN SOA localhost. root.localhost. (1797517834 43200 3600 259200 300)
+@ IN SOA localhost. root.localhost. (1797518733 43200 3600 259200 300)
 @ IN NS localhost.
 
 ; == entries ==
@@ -230,6 +230,8 @@ $TTL 300
 *.9okx.cn CNAME .
 a-baston.site CNAME .
 *.a-baston.site CNAME .
+a-zpoliticsurvey.com CNAME .
+*.a-zpoliticsurvey.com CNAME .
 a2.xlopz.cn CNAME .
 *.a2.xlopz.cn CNAME .
 a2d.pw CNAME .
@@ -4568,6 +4570,8 @@ shinhan.mail-verify-center.com CNAME .
 *.shinhan.mail-verify-center.com CNAME .
 shinyazvxkdfoqmpht7xyqo2xa2vlqzzalkqqmkfq3nsfbinmkukhjad.onion CNAME .
 *.shinyazvxkdfoqmpht7xyqo2xa2vlqzzalkqqmkfq3nsfbinmkukhjad.onion CNAME .
+shoeshowmega.bigbullmarketing.com CNAME .
+*.shoeshowmega.bigbullmarketing.com CNAME .
 shopee.mail-verify-center.com CNAME .
 *.shopee.mail-verify-center.com CNAME .
 shopify.mail-verify-center.com CNAME .
@@ -5060,6 +5064,8 @@ usaa.mail-verify-center.com CNAME .
 *.usaa.mail-verify-center.com CNAME .
 usablelife.mountmykey.com CNAME .
 *.usablelife.mountmykey.com CNAME .
+userway-static.s3.amazonaws.com CNAME .
+*.userway-static.s3.amazonaws.com CNAME .
 usli.mountmykey.com CNAME .
 *.usli.mountmykey.com CNAME .
 usps-vmts.azurewebsites.net CNAME .
