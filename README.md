@@ -54,7 +54,7 @@ If you like the project, please consider:
     </thead>
     <tbody>
     <tr>
-        <th colspan=4>2026-12-17 01:45:29 (UTC)</th>
+        <th colspan=4>2026-12-17 02:00:33 (UTC)</th>
     </tr>
     <tr>
             <th>Today</th>
@@ -187,10 +187,10 @@ Full request/response shapes live in the <a href="https://tweetfeed.live/openapi
 
 | Type | Today | Week | Month | Year |
 | :--- | :---: | :---: | :---: | :---: |
-| **:link: URLs** | 5 | 910 | 4082 | 43808 |
-| **:globe_with_meridians: Domains** | 5 | 723 | 3015 | 37006 |
+| **:link: URLs** | 7 | 912 | 4084 | 43810 |
+| **:globe_with_meridians: Domains** | 7 | 725 | 3017 | 37008 |
 | **:triangular_flag_on_post: IPs** | 1 | 213 | 1170 | 8995 |
-| **:1234: SHA256** | 1 | 225 | 1100 | 4402 |
+| **:1234: SHA256** | 2 | 226 | 1101 | 4403 |
 | **:1234: MD5** | 0 | 76 | 250 | 2157 |
 
 </div>
@@ -204,10 +204,10 @@ Full request/response shapes live in the <a href="https://tweetfeed.live/openapi
 <!-- TAG_TABLE_START -->
 | Tag | Today | Week | Month | Year |
 | :--- | :---: | :---: | :---: | :---: |
-| **#phishing** | 6 | 442 | 2380 | 31126 |
+| **#phishing** | 11 | 447 | 2385 | 31131 |
 | **#Kimsuky** | 0 | 12 | 137 | 13460 |
 | **#DPRK** | 0 | 0 | 8 | 11695 |
-| **#malware** | 0 | 230 | 1492 | 5965 |
+| **#malware** | 3 | 233 | 1495 | 5968 |
 | **#C2** | 0 | 51 | 196 | 2203 |
 | **#scam** | 0 | 0 | 52 | 1959 |
 | **#ClickFix** | 0 | 11 | 337 | 1681 |
@@ -229,10 +229,10 @@ These are the busiest 10 of <!-- TAG_COUNT_START -->95<!-- TAG_COUNT_END --> tag
 <!-- TOP_REPORTERS_START -->
 | Number | User | IOCs |
 | :--- | :---: | :---: |
-| **#1** | [bomccss](https://x.com/bomccss) | 6 |
-| **#2** | [TKemmerling](https://x.com/TKemmerling) | 4 |
-| **#3** | [PhishStats](https://x.com/PhishStats) | 2 |
-| **#4** | [-](https://x.com/-) | 0 |
+| **#1** | [TKemmerling](https://x.com/TKemmerling) | 6 |
+| **#2** | [bomccss](https://x.com/bomccss) | 6 |
+| **#3** | [masaomi346](https://x.com/masaomi346) | 3 |
+| **#4** | [PhishStats](https://x.com/PhishStats) | 2 |
 | **#5** | [-](https://x.com/-) | 0 |
 | **#6** | [-](https://x.com/-) | 0 |
 | **#7** | [-](https://x.com/-) | 0 |
