@@ -54,7 +54,7 @@ If you like the project, please consider:
     </thead>
     <tbody>
     <tr>
-        <th colspan=4>2026-12-17 17:45:30 (UTC)</th>
+        <th colspan=4>2026-12-17 18:00:33 (UTC)</th>
     </tr>
     <tr>
             <th>Today</th>
@@ -187,9 +187,9 @@ Full request/response shapes live in the <a href="https://tweetfeed.live/openapi
 
 | Type | Today | Week | Month | Year |
 | :--- | :---: | :---: | :---: | :---: |
-| **:link: URLs** | 85 | 990 | 4162 | 43888 |
+| **:link: URLs** | 86 | 991 | 4163 | 43889 |
 | **:globe_with_meridians: Domains** | 66 | 784 | 3076 | 37067 |
-| **:triangular_flag_on_post: IPs** | 17 | 229 | 1186 | 9011 |
+| **:triangular_flag_on_post: IPs** | 18 | 230 | 1187 | 9012 |
 | **:1234: SHA256** | 31 | 255 | 1130 | 4432 |
 | **:1234: MD5** | 13 | 89 | 263 | 2170 |
 
@@ -237,8 +237,8 @@ These are the busiest 10 of <!-- TAG_COUNT_START -->95<!-- TAG_COUNT_END --> tag
 | **#6** | [masaomi346](https://x.com/masaomi346) | 11 |
 | **#7** | [patialavii](https://x.com/patialavii) | 11 |
 | **#8** | [sdcyberresearch](https://x.com/sdcyberresearch) | 11 |
-| **#9** | [500mk500](https://x.com/500mk500) | 10 |
-| **#10** | [harugasumi](https://x.com/harugasumi) | 9 |
+| **#9** | [malwrhunterteam](https://x.com/malwrhunterteam) | 10 |
+| **#10** | [500mk500](https://x.com/500mk500) | 10 |
 <!-- TOP_REPORTERS_END -->
 
 </div>
