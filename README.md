@@ -54,7 +54,7 @@ If you like the project, please consider:
     </thead>
     <tbody>
     <tr>
-        <th colspan=4>2026-12-17 07:45:30 (UTC)</th>
+        <th colspan=4>2026-12-17 08:00:32 (UTC)</th>
     </tr>
     <tr>
             <th>Today</th>
@@ -187,11 +187,11 @@ Full request/response shapes live in the <a href="https://tweetfeed.live/openapi
 
 | Type | Today | Week | Month | Year |
 | :--- | :---: | :---: | :---: | :---: |
-| **:link: URLs** | 24 | 929 | 4101 | 43827 |
-| **:globe_with_meridians: Domains** | 19 | 737 | 3029 | 37020 |
+| **:link: URLs** | 26 | 931 | 4103 | 43829 |
+| **:globe_with_meridians: Domains** | 21 | 739 | 3031 | 37022 |
 | **:triangular_flag_on_post: IPs** | 6 | 218 | 1175 | 9000 |
-| **:1234: SHA256** | 8 | 232 | 1107 | 4409 |
-| **:1234: MD5** | 4 | 80 | 254 | 2161 |
+| **:1234: SHA256** | 10 | 234 | 1109 | 4411 |
+| **:1234: MD5** | 8 | 84 | 258 | 2165 |
 
 </div>
 
@@ -229,10 +229,10 @@ These are the busiest 10 of <!-- TAG_COUNT_START -->95<!-- TAG_COUNT_END --> tag
 <!-- TOP_REPORTERS_START -->
 | Number | User | IOCs |
 | :--- | :---: | :---: |
-| **#1** | [patialavii](https://x.com/patialavii) | 11 |
-| **#2** | [masaomi346](https://x.com/masaomi346) | 9 |
-| **#3** | [harugasumi](https://x.com/harugasumi) | 9 |
-| **#4** | [tdatwja](https://x.com/tdatwja) | 9 |
+| **#1** | [tdatwja](https://x.com/tdatwja) | 19 |
+| **#2** | [patialavii](https://x.com/patialavii) | 11 |
+| **#3** | [masaomi346](https://x.com/masaomi346) | 9 |
+| **#4** | [harugasumi](https://x.com/harugasumi) | 9 |
 | **#5** | [TKemmerling](https://x.com/TKemmerling) | 6 |
 | **#6** | [bomccss](https://x.com/bomccss) | 6 |
 | **#7** | [PhishStats](https://x.com/PhishStats) | 3 |
