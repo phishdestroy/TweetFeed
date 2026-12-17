@@ -54,7 +54,7 @@ If you like the project, please consider:
     </thead>
     <tbody>
     <tr>
-        <th colspan=4>2026-12-17 20:00:32 (UTC)</th>
+        <th colspan=4>2026-12-17 20:15:29 (UTC)</th>
     </tr>
     <tr>
             <th>Today</th>
@@ -187,9 +187,9 @@ Full request/response shapes live in the <a href="https://tweetfeed.live/openapi
 
 | Type | Today | Week | Month | Year |
 | :--- | :---: | :---: | :---: | :---: |
-| **:link: URLs** | 92 | 997 | 4169 | 43895 |
-| **:globe_with_meridians: Domains** | 68 | 786 | 3078 | 37069 |
-| **:triangular_flag_on_post: IPs** | 22 | 234 | 1191 | 9016 |
+| **:link: URLs** | 96 | 1001 | 4173 | 43899 |
+| **:globe_with_meridians: Domains** | 70 | 788 | 3080 | 37071 |
+| **:triangular_flag_on_post: IPs** | 24 | 236 | 1193 | 9018 |
 | **:1234: SHA256** | 35 | 259 | 1134 | 4436 |
 | **:1234: MD5** | 13 | 89 | 263 | 2170 |
 
@@ -204,7 +204,7 @@ Full request/response shapes live in the <a href="https://tweetfeed.live/openapi
 <!-- TAG_TABLE_START -->
 | Tag | Today | Week | Month | Year |
 | :--- | :---: | :---: | :---: | :---: |
-| **#phishing** | 66 | 502 | 2440 | 31186 |
+| **#phishing** | 68 | 504 | 2442 | 31188 |
 | **#Kimsuky** | 0 | 12 | 137 | 13460 |
 | **#DPRK** | 1 | 1 | 9 | 11696 |
 | **#malware** | 21 | 251 | 1513 | 5986 |
@@ -232,13 +232,13 @@ These are the busiest 10 of <!-- TAG_COUNT_START -->95<!-- TAG_COUNT_END --> tag
 | **#1** | [skocherhan](https://x.com/skocherhan) | 41 |
 | **#2** | [tdatwja](https://x.com/tdatwja) | 24 |
 | **#3** | [Kb4Threatlabs](https://x.com/Kb4Threatlabs) | 20 |
-| **#4** | [smica83](https://x.com/smica83) | 13 |
-| **#5** | [PhishStats](https://x.com/PhishStats) | 11 |
-| **#6** | [bomccss](https://x.com/bomccss) | 11 |
-| **#7** | [masaomi346](https://x.com/masaomi346) | 11 |
-| **#8** | [patialavii](https://x.com/patialavii) | 11 |
-| **#9** | [sdcyberresearch](https://x.com/sdcyberresearch) | 11 |
-| **#10** | [malwrhunterteam](https://x.com/malwrhunterteam) | 10 |
+| **#4** | [malwrhunterteam](https://x.com/malwrhunterteam) | 16 |
+| **#5** | [PhishStats](https://x.com/PhishStats) | 13 |
+| **#6** | [smica83](https://x.com/smica83) | 13 |
+| **#7** | [bomccss](https://x.com/bomccss) | 11 |
+| **#8** | [masaomi346](https://x.com/masaomi346) | 11 |
+| **#9** | [patialavii](https://x.com/patialavii) | 11 |
+| **#10** | [sdcyberresearch](https://x.com/sdcyberresearch) | 11 |
 <!-- TOP_REPORTERS_END -->
 
 </div>
