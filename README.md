@@ -54,7 +54,7 @@ If you like the project, please consider:
     </thead>
     <tbody>
     <tr>
-        <th colspan=4>2026-12-17 06:45:30 (UTC)</th>
+        <th colspan=4>2026-12-17 07:00:31 (UTC)</th>
     </tr>
     <tr>
             <th>Today</th>
@@ -187,10 +187,10 @@ Full request/response shapes live in the <a href="https://tweetfeed.live/openapi
 
 | Type | Today | Week | Month | Year |
 | :--- | :---: | :---: | :---: | :---: |
-| **:link: URLs** | 17 | 922 | 4094 | 43820 |
-| **:globe_with_meridians: Domains** | 16 | 734 | 3026 | 37017 |
+| **:link: URLs** | 19 | 924 | 4096 | 43822 |
+| **:globe_with_meridians: Domains** | 18 | 736 | 3028 | 37019 |
 | **:triangular_flag_on_post: IPs** | 5 | 217 | 1174 | 8999 |
-| **:1234: SHA256** | 5 | 229 | 1104 | 4406 |
+| **:1234: SHA256** | 6 | 230 | 1105 | 4407 |
 | **:1234: MD5** | 1 | 77 | 251 | 2158 |
 
 </div>
@@ -204,10 +204,10 @@ Full request/response shapes live in the <a href="https://tweetfeed.live/openapi
 <!-- TAG_TABLE_START -->
 | Tag | Today | Week | Month | Year |
 | :--- | :---: | :---: | :---: | :---: |
-| **#phishing** | 33 | 469 | 2407 | 31153 |
+| **#phishing** | 38 | 474 | 2412 | 31158 |
 | **#Kimsuky** | 0 | 12 | 137 | 13460 |
 | **#DPRK** | 0 | 0 | 8 | 11695 |
-| **#malware** | 6 | 236 | 1498 | 5971 |
+| **#malware** | 9 | 239 | 1501 | 5974 |
 | **#C2** | 0 | 51 | 196 | 2203 |
 | **#scam** | 0 | 0 | 52 | 1959 |
 | **#ClickFix** | 0 | 11 | 337 | 1681 |
@@ -230,13 +230,13 @@ These are the busiest 10 of <!-- TAG_COUNT_START -->95<!-- TAG_COUNT_END --> tag
 | Number | User | IOCs |
 | :--- | :---: | :---: |
 | **#1** | [patialavii](https://x.com/patialavii) | 11 |
-| **#2** | [harugasumi](https://x.com/harugasumi) | 9 |
-| **#3** | [TKemmerling](https://x.com/TKemmerling) | 6 |
-| **#4** | [bomccss](https://x.com/bomccss) | 6 |
-| **#5** | [masaomi346](https://x.com/masaomi346) | 6 |
+| **#2** | [masaomi346](https://x.com/masaomi346) | 9 |
+| **#3** | [harugasumi](https://x.com/harugasumi) | 9 |
+| **#4** | [TKemmerling](https://x.com/TKemmerling) | 6 |
+| **#5** | [bomccss](https://x.com/bomccss) | 6 |
 | **#6** | [PhishStats](https://x.com/PhishStats) | 3 |
 | **#7** | [suyog41](https://x.com/suyog41) | 3 |
-| **#8** | [-](https://x.com/-) | 0 |
+| **#8** | [AddressIntel](https://x.com/AddressIntel) | 2 |
 | **#9** | [-](https://x.com/-) | 0 |
 | **#10** | [-](https://x.com/-) | 0 |
 <!-- TOP_REPORTERS_END -->
