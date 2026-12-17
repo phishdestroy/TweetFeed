@@ -54,7 +54,7 @@ If you like the project, please consider:
     </thead>
     <tbody>
     <tr>
-        <th colspan=4>2026-12-17 09:15:31 (UTC)</th>
+        <th colspan=4>2026-12-17 09:30:33 (UTC)</th>
     </tr>
     <tr>
             <th>Today</th>
@@ -187,8 +187,8 @@ Full request/response shapes live in the <a href="https://tweetfeed.live/openapi
 
 | Type | Today | Week | Month | Year |
 | :--- | :---: | :---: | :---: | :---: |
-| **:link: URLs** | 38 | 943 | 4115 | 43841 |
-| **:globe_with_meridians: Domains** | 25 | 743 | 3035 | 37026 |
+| **:link: URLs** | 41 | 946 | 4118 | 43844 |
+| **:globe_with_meridians: Domains** | 28 | 746 | 3038 | 37029 |
 | **:triangular_flag_on_post: IPs** | 8 | 220 | 1177 | 9002 |
 | **:1234: SHA256** | 11 | 235 | 1110 | 4412 |
 | **:1234: MD5** | 9 | 85 | 259 | 2166 |
@@ -207,10 +207,10 @@ Full request/response shapes live in the <a href="https://tweetfeed.live/openapi
 | **#phishing** | 38 | 474 | 2412 | 31158 |
 | **#Kimsuky** | 0 | 12 | 137 | 13460 |
 | **#DPRK** | 0 | 0 | 8 | 11695 |
-| **#malware** | 9 | 239 | 1501 | 5974 |
+| **#malware** | 11 | 241 | 1503 | 5976 |
 | **#C2** | 0 | 51 | 196 | 2203 |
 | **#scam** | 0 | 0 | 52 | 1959 |
-| **#ClickFix** | 0 | 11 | 337 | 1681 |
+| **#ClickFix** | 2 | 13 | 339 | 1683 |
 | **#APT** | 0 | 42 | 149 | 1543 |
 | **#opendir** | 0 | 8 | 17 | 679 |
 | **#ransomware** | 1 | 23 | 44 | 677 |
@@ -230,10 +230,10 @@ These are the busiest 10 of <!-- TAG_COUNT_START -->95<!-- TAG_COUNT_END --> tag
 | Number | User | IOCs |
 | :--- | :---: | :---: |
 | **#1** | [tdatwja](https://x.com/tdatwja) | 24 |
-| **#2** | [skocherhan](https://x.com/skocherhan) | 12 |
+| **#2** | [skocherhan](https://x.com/skocherhan) | 16 |
 | **#3** | [bomccss](https://x.com/bomccss) | 11 |
-| **#4** | [patialavii](https://x.com/patialavii) | 11 |
-| **#5** | [masaomi346](https://x.com/masaomi346) | 9 |
+| **#4** | [masaomi346](https://x.com/masaomi346) | 11 |
+| **#5** | [patialavii](https://x.com/patialavii) | 11 |
 | **#6** | [harugasumi](https://x.com/harugasumi) | 9 |
 | **#7** | [TKemmerling](https://x.com/TKemmerling) | 6 |
 | **#8** | [PhishStats](https://x.com/PhishStats) | 3 |
