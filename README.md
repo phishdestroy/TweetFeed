@@ -54,7 +54,7 @@ If you like the project, please consider:
     </thead>
     <tbody>
     <tr>
-        <th colspan=4>2026-12-17 18:15:30 (UTC)</th>
+        <th colspan=4>2026-12-17 18:30:32 (UTC)</th>
     </tr>
     <tr>
             <th>Today</th>
@@ -187,10 +187,10 @@ Full request/response shapes live in the <a href="https://tweetfeed.live/openapi
 
 | Type | Today | Week | Month | Year |
 | :--- | :---: | :---: | :---: | :---: |
-| **:link: URLs** | 87 | 992 | 4164 | 43890 |
-| **:globe_with_meridians: Domains** | 67 | 785 | 3077 | 37068 |
-| **:triangular_flag_on_post: IPs** | 19 | 231 | 1188 | 9013 |
-| **:1234: SHA256** | 31 | 255 | 1130 | 4432 |
+| **:link: URLs** | 89 | 994 | 4166 | 43892 |
+| **:globe_with_meridians: Domains** | 68 | 786 | 3078 | 37069 |
+| **:triangular_flag_on_post: IPs** | 20 | 232 | 1189 | 9014 |
+| **:1234: SHA256** | 32 | 256 | 1131 | 4433 |
 | **:1234: MD5** | 13 | 89 | 263 | 2170 |
 
 </div>
@@ -229,7 +229,7 @@ These are the busiest 10 of <!-- TAG_COUNT_START -->95<!-- TAG_COUNT_END --> tag
 <!-- TOP_REPORTERS_START -->
 | Number | User | IOCs |
 | :--- | :---: | :---: |
-| **#1** | [skocherhan](https://x.com/skocherhan) | 33 |
+| **#1** | [skocherhan](https://x.com/skocherhan) | 38 |
 | **#2** | [tdatwja](https://x.com/tdatwja) | 24 |
 | **#3** | [Kb4Threatlabs](https://x.com/Kb4Threatlabs) | 20 |
 | **#4** | [smica83](https://x.com/smica83) | 13 |
