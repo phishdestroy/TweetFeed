@@ -54,7 +54,7 @@ If you like the project, please consider:
     </thead>
     <tbody>
     <tr>
-        <th colspan=4>2026-12-17 12:30:35 (UTC)</th>
+        <th colspan=4>2026-12-17 12:45:33 (UTC)</th>
     </tr>
     <tr>
             <th>Today</th>
@@ -187,10 +187,10 @@ Full request/response shapes live in the <a href="https://tweetfeed.live/openapi
 
 | Type | Today | Week | Month | Year |
 | :--- | :---: | :---: | :---: | :---: |
-| **:link: URLs** | 54 | 959 | 4131 | 43857 |
-| **:globe_with_meridians: Domains** | 41 | 759 | 3051 | 37042 |
-| **:triangular_flag_on_post: IPs** | 9 | 221 | 1178 | 9003 |
-| **:1234: SHA256** | 20 | 244 | 1119 | 4421 |
+| **:link: URLs** | 56 | 961 | 4133 | 43859 |
+| **:globe_with_meridians: Domains** | 42 | 760 | 3052 | 37043 |
+| **:triangular_flag_on_post: IPs** | 10 | 222 | 1179 | 9004 |
+| **:1234: SHA256** | 21 | 245 | 1120 | 4422 |
 | **:1234: MD5** | 10 | 86 | 260 | 2167 |
 
 </div>
@@ -231,11 +231,11 @@ These are the busiest 10 of <!-- TAG_COUNT_START -->95<!-- TAG_COUNT_END --> tag
 | :--- | :---: | :---: |
 | **#1** | [tdatwja](https://x.com/tdatwja) | 24 |
 | **#2** | [skocherhan](https://x.com/skocherhan) | 16 |
-| **#3** | [bomccss](https://x.com/bomccss) | 11 |
-| **#4** | [masaomi346](https://x.com/masaomi346) | 11 |
-| **#5** | [patialavii](https://x.com/patialavii) | 11 |
-| **#6** | [harugasumi](https://x.com/harugasumi) | 9 |
-| **#7** | [smica83](https://x.com/smica83) | 9 |
+| **#3** | [smica83](https://x.com/smica83) | 12 |
+| **#4** | [bomccss](https://x.com/bomccss) | 11 |
+| **#5** | [masaomi346](https://x.com/masaomi346) | 11 |
+| **#6** | [patialavii](https://x.com/patialavii) | 11 |
+| **#7** | [harugasumi](https://x.com/harugasumi) | 9 |
 | **#8** | [PhishStats](https://x.com/PhishStats) | 8 |
 | **#9** | [500mk500](https://x.com/500mk500) | 8 |
 | **#10** | [TKemmerling](https://x.com/TKemmerling) | 6 |
