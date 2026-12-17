@@ -54,7 +54,7 @@ If you like the project, please consider:
     </thead>
     <tbody>
     <tr>
-        <th colspan=4>2026-12-17 07:15:28 (UTC)</th>
+        <th colspan=4>2026-12-17 07:30:34 (UTC)</th>
     </tr>
     <tr>
             <th>Today</th>
@@ -187,11 +187,11 @@ Full request/response shapes live in the <a href="https://tweetfeed.live/openapi
 
 | Type | Today | Week | Month | Year |
 | :--- | :---: | :---: | :---: | :---: |
-| **:link: URLs** | 19 | 924 | 4096 | 43822 |
-| **:globe_with_meridians: Domains** | 18 | 736 | 3028 | 37019 |
-| **:triangular_flag_on_post: IPs** | 5 | 217 | 1174 | 8999 |
-| **:1234: SHA256** | 6 | 230 | 1105 | 4407 |
-| **:1234: MD5** | 1 | 77 | 251 | 2158 |
+| **:link: URLs** | 24 | 929 | 4101 | 43827 |
+| **:globe_with_meridians: Domains** | 19 | 737 | 3029 | 37020 |
+| **:triangular_flag_on_post: IPs** | 6 | 218 | 1175 | 9000 |
+| **:1234: SHA256** | 8 | 232 | 1107 | 4409 |
+| **:1234: MD5** | 4 | 80 | 254 | 2161 |
 
 </div>
 
@@ -213,7 +213,7 @@ Full request/response shapes live in the <a href="https://tweetfeed.live/openapi
 | **#ClickFix** | 0 | 11 | 337 | 1681 |
 | **#APT** | 0 | 42 | 149 | 1543 |
 | **#opendir** | 0 | 8 | 17 | 679 |
-| **#ransomware** | 0 | 22 | 43 | 676 |
+| **#ransomware** | 1 | 23 | 44 | 677 |
 <!-- TAG_TABLE_END -->
 
 These are the busiest 10 of <!-- TAG_COUNT_START -->95<!-- TAG_COUNT_END --> tags being matched. Every one of them is queryable through the [API](#gear-programmatic-access) and has its own [RSS feed](https://tweetfeed.live/rss/tag/phishing.xml); the highest-volume ones also get a curated landing page at [tweetfeed.live/tags/](https://tweetfeed.live/tags/).
@@ -232,13 +232,13 @@ These are the busiest 10 of <!-- TAG_COUNT_START -->95<!-- TAG_COUNT_END --> tag
 | **#1** | [patialavii](https://x.com/patialavii) | 11 |
 | **#2** | [masaomi346](https://x.com/masaomi346) | 9 |
 | **#3** | [harugasumi](https://x.com/harugasumi) | 9 |
-| **#4** | [TKemmerling](https://x.com/TKemmerling) | 6 |
-| **#5** | [bomccss](https://x.com/bomccss) | 6 |
-| **#6** | [PhishStats](https://x.com/PhishStats) | 3 |
-| **#7** | [suyog41](https://x.com/suyog41) | 3 |
-| **#8** | [AddressIntel](https://x.com/AddressIntel) | 2 |
-| **#9** | [-](https://x.com/-) | 0 |
-| **#10** | [-](https://x.com/-) | 0 |
+| **#4** | [tdatwja](https://x.com/tdatwja) | 9 |
+| **#5** | [TKemmerling](https://x.com/TKemmerling) | 6 |
+| **#6** | [bomccss](https://x.com/bomccss) | 6 |
+| **#7** | [PhishStats](https://x.com/PhishStats) | 3 |
+| **#8** | [suyog41](https://x.com/suyog41) | 3 |
+| **#9** | [skocherhan](https://x.com/skocherhan) | 3 |
+| **#10** | [AddressIntel](https://x.com/AddressIntel) | 2 |
 <!-- TOP_REPORTERS_END -->
 
 </div>
