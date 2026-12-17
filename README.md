@@ -54,7 +54,7 @@ If you like the project, please consider:
     </thead>
     <tbody>
     <tr>
-        <th colspan=4>2026-12-17 01:00:33 (UTC)</th>
+        <th colspan=4>2026-12-17 01:15:31 (UTC)</th>
     </tr>
     <tr>
             <th>Today</th>
@@ -187,10 +187,10 @@ Full request/response shapes live in the <a href="https://tweetfeed.live/openapi
 
 | Type | Today | Week | Month | Year |
 | :--- | :---: | :---: | :---: | :---: |
-| **:link: URLs** | 3 | 908 | 4080 | 43806 |
-| **:globe_with_meridians: Domains** | 3 | 721 | 3013 | 37004 |
-| **:triangular_flag_on_post: IPs** | 0 | 212 | 1169 | 8994 |
-| **:1234: SHA256** | 0 | 224 | 1099 | 4401 |
+| **:link: URLs** | 5 | 910 | 4082 | 43808 |
+| **:globe_with_meridians: Domains** | 5 | 723 | 3015 | 37006 |
+| **:triangular_flag_on_post: IPs** | 1 | 213 | 1170 | 8995 |
+| **:1234: SHA256** | 1 | 225 | 1100 | 4402 |
 | **:1234: MD5** | 0 | 76 | 250 | 2157 |
 
 </div>
@@ -229,9 +229,9 @@ These are the busiest 10 of <!-- TAG_COUNT_START -->95<!-- TAG_COUNT_END --> tag
 <!-- TOP_REPORTERS_START -->
 | Number | User | IOCs |
 | :--- | :---: | :---: |
-| **#1** | [TKemmerling](https://x.com/TKemmerling) | 4 |
-| **#2** | [PhishStats](https://x.com/PhishStats) | 2 |
-| **#3** | [-](https://x.com/-) | 0 |
+| **#1** | [bomccss](https://x.com/bomccss) | 6 |
+| **#2** | [TKemmerling](https://x.com/TKemmerling) | 4 |
+| **#3** | [PhishStats](https://x.com/PhishStats) | 2 |
 | **#4** | [-](https://x.com/-) | 0 |
 | **#5** | [-](https://x.com/-) | 0 |
 | **#6** | [-](https://x.com/-) | 0 |

@@ -1,7 +1,7 @@
 ; TweetFeed blocklist - Response Policy Zone (BIND/Unbound/PowerDNS Recursor)
 ; Window: 30 days
-; Entries: 2713
-; Updated: 2026-12-17T01:00:32Z
+; Entries: 2714
+; Updated: 2026-12-17T01:15:29Z
 ; Regenerated every 15 min - poll at most every 15 min
 ; Send If-None-Match (ETag) or If-Modified-Since to receive 304 Not Modified
 ; License: CC0
@@ -10,7 +10,7 @@
 ; Community-reported IOCs. Use at your own risk.
 
 $TTL 300
-@ IN SOA localhost. root.localhost. (1797469232 43200 3600 259200 300)
+@ IN SOA localhost. root.localhost. (1797470129 43200 3600 259200 300)
 @ IN NS localhost.
 
 ; == entries ==
@@ -5164,6 +5164,8 @@ webshell.lol CNAME .
 *.webshell.lol CNAME .
 website.laraservicestt.com CNAME .
 *.website.laraservicestt.com CNAME .
+wecail.com CNAME .
+*.wecail.com CNAME .
 weedstealer.xyz CNAME .
 *.weedstealer.xyz CNAME .
 weex-okx.com.cn CNAME .
