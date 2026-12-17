@@ -54,7 +54,7 @@ If you like the project, please consider:
     </thead>
     <tbody>
     <tr>
-        <th colspan=4>2026-12-17 16:30:32 (UTC)</th>
+        <th colspan=4>2026-12-17 16:45:31 (UTC)</th>
     </tr>
     <tr>
             <th>Today</th>
@@ -187,8 +187,8 @@ Full request/response shapes live in the <a href="https://tweetfeed.live/openapi
 
 | Type | Today | Week | Month | Year |
 | :--- | :---: | :---: | :---: | :---: |
-| **:link: URLs** | 83 | 988 | 4160 | 43886 |
-| **:globe_with_meridians: Domains** | 64 | 782 | 3074 | 37065 |
+| **:link: URLs** | 84 | 989 | 4161 | 43887 |
+| **:globe_with_meridians: Domains** | 65 | 783 | 3075 | 37066 |
 | **:triangular_flag_on_post: IPs** | 17 | 229 | 1186 | 9011 |
 | **:1234: SHA256** | 30 | 254 | 1129 | 4431 |
 | **:1234: MD5** | 12 | 88 | 262 | 2169 |
@@ -237,8 +237,8 @@ These are the busiest 10 of <!-- TAG_COUNT_START -->95<!-- TAG_COUNT_END --> tag
 | **#6** | [masaomi346](https://x.com/masaomi346) | 11 |
 | **#7** | [patialavii](https://x.com/patialavii) | 11 |
 | **#8** | [sdcyberresearch](https://x.com/sdcyberresearch) | 11 |
-| **#9** | [harugasumi](https://x.com/harugasumi) | 9 |
-| **#10** | [PhishStats](https://x.com/PhishStats) | 8 |
+| **#9** | [500mk500](https://x.com/500mk500) | 10 |
+| **#10** | [harugasumi](https://x.com/harugasumi) | 9 |
 <!-- TOP_REPORTERS_END -->
 
 </div>
