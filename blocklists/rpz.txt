@@ -1,7 +1,7 @@
 ; TweetFeed blocklist - Response Policy Zone (BIND/Unbound/PowerDNS Recursor)
 ; Window: 30 days
-; Entries: 2719
-; Updated: 2026-12-17T04:00:31Z
+; Entries: 2721
+; Updated: 2026-12-17T04:15:29Z
 ; Regenerated every 15 min - poll at most every 15 min
 ; Send If-None-Match (ETag) or If-Modified-Since to receive 304 Not Modified
 ; License: CC0
@@ -10,7 +10,7 @@
 ; Community-reported IOCs. Use at your own risk.
 
 $TTL 300
-@ IN SOA localhost. root.localhost. (1797480031 43200 3600 259200 300)
+@ IN SOA localhost. root.localhost. (1797480929 43200 3600 259200 300)
 @ IN NS localhost.
 
 ; == entries ==
@@ -3560,6 +3560,8 @@ neweviteattendd.sbs CNAME .
 *.neweviteattendd.sbs CNAME .
 newforlom.click CNAME .
 *.newforlom.click CNAME .
+newimaceformen.com CNAME .
+*.newimaceformen.com CNAME .
 newmarket.mountmykey.com CNAME .
 *.newmarket.mountmykey.com CNAME .
 newminersage.com CNAME .
@@ -4242,6 +4244,8 @@ require4.dynu.net CNAME .
 *.require4.dynu.net CNAME .
 require5.dynu.org CNAME .
 *.require5.dynu.org CNAME .
+resourcer.club CNAME .
+*.resourcer.club CNAME .
 responditious.com CNAME .
 *.responditious.com CNAME .
 retrieve2u3s.vc02b0.website CNAME .
