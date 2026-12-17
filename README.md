@@ -54,7 +54,7 @@ If you like the project, please consider:
     </thead>
     <tbody>
     <tr>
-        <th colspan=4>2026-12-17 10:00:34 (UTC)</th>
+        <th colspan=4>2026-12-17 10:15:29 (UTC)</th>
     </tr>
     <tr>
             <th>Today</th>
@@ -187,10 +187,10 @@ Full request/response shapes live in the <a href="https://tweetfeed.live/openapi
 
 | Type | Today | Week | Month | Year |
 | :--- | :---: | :---: | :---: | :---: |
-| **:link: URLs** | 41 | 946 | 4118 | 43844 |
-| **:globe_with_meridians: Domains** | 28 | 746 | 3038 | 37029 |
-| **:triangular_flag_on_post: IPs** | 8 | 220 | 1177 | 9002 |
-| **:1234: SHA256** | 11 | 235 | 1110 | 4412 |
+| **:link: URLs** | 42 | 947 | 4119 | 43845 |
+| **:globe_with_meridians: Domains** | 29 | 747 | 3039 | 37030 |
+| **:triangular_flag_on_post: IPs** | 9 | 221 | 1178 | 9003 |
+| **:1234: SHA256** | 13 | 237 | 1112 | 4414 |
 | **:1234: MD5** | 9 | 85 | 259 | 2166 |
 
 </div>
@@ -204,16 +204,16 @@ Full request/response shapes live in the <a href="https://tweetfeed.live/openapi
 <!-- TAG_TABLE_START -->
 | Tag | Today | Week | Month | Year |
 | :--- | :---: | :---: | :---: | :---: |
-| **#phishing** | 38 | 474 | 2412 | 31158 |
+| **#phishing** | 41 | 477 | 2415 | 31161 |
 | **#Kimsuky** | 0 | 12 | 137 | 13460 |
 | **#DPRK** | 0 | 0 | 8 | 11695 |
-| **#malware** | 11 | 241 | 1503 | 5976 |
+| **#malware** | 12 | 242 | 1504 | 5977 |
 | **#C2** | 0 | 51 | 196 | 2203 |
 | **#scam** | 0 | 0 | 52 | 1959 |
 | **#ClickFix** | 2 | 13 | 339 | 1683 |
 | **#APT** | 0 | 42 | 149 | 1543 |
 | **#opendir** | 0 | 8 | 17 | 679 |
-| **#ransomware** | 1 | 23 | 44 | 677 |
+| **#ransomware** | 2 | 24 | 45 | 678 |
 <!-- TAG_TABLE_END -->
 
 These are the busiest 10 of <!-- TAG_COUNT_START -->95<!-- TAG_COUNT_END --> tags being matched. Every one of them is queryable through the [API](#gear-programmatic-access) and has its own [RSS feed](https://tweetfeed.live/rss/tag/phishing.xml); the highest-volume ones also get a curated landing page at [tweetfeed.live/tags/](https://tweetfeed.live/tags/).
@@ -235,8 +235,8 @@ These are the busiest 10 of <!-- TAG_COUNT_START -->95<!-- TAG_COUNT_END --> tag
 | **#4** | [masaomi346](https://x.com/masaomi346) | 11 |
 | **#5** | [patialavii](https://x.com/patialavii) | 11 |
 | **#6** | [harugasumi](https://x.com/harugasumi) | 9 |
-| **#7** | [TKemmerling](https://x.com/TKemmerling) | 6 |
-| **#8** | [PhishStats](https://x.com/PhishStats) | 3 |
+| **#7** | [PhishStats](https://x.com/PhishStats) | 6 |
+| **#8** | [TKemmerling](https://x.com/TKemmerling) | 6 |
 | **#9** | [suyog41](https://x.com/suyog41) | 3 |
 | **#10** | [AddressIntel](https://x.com/AddressIntel) | 2 |
 <!-- TOP_REPORTERS_END -->
