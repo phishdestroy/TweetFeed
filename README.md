@@ -54,7 +54,7 @@ If you like the project, please consider:
     </thead>
     <tbody>
     <tr>
-        <th colspan=4>2026-12-18 10:00:33 (UTC)</th>
+        <th colspan=4>2026-12-18 10:15:31 (UTC)</th>
     </tr>
     <tr>
             <th>Today</th>
@@ -187,10 +187,10 @@ Full request/response shapes live in the <a href="https://tweetfeed.live/openapi
 
 | Type | Today | Week | Month | Year |
 | :--- | :---: | :---: | :---: | :---: |
-| **:link: URLs** | 50 | 674 | 3993 | 43821 |
-| **:globe_with_meridians: Domains** | 41 | 487 | 2938 | 36992 |
-| **:triangular_flag_on_post: IPs** | 7 | 214 | 1150 | 9024 |
-| **:1234: SHA256** | 13 | 235 | 1129 | 4454 |
+| **:link: URLs** | 51 | 675 | 3994 | 43822 |
+| **:globe_with_meridians: Domains** | 42 | 488 | 2939 | 36993 |
+| **:triangular_flag_on_post: IPs** | 8 | 215 | 1151 | 9025 |
+| **:1234: SHA256** | 15 | 237 | 1131 | 4456 |
 | **:1234: MD5** | 14 | 68 | 255 | 2183 |
 
 </div>
@@ -204,11 +204,11 @@ Full request/response shapes live in the <a href="https://tweetfeed.live/openapi
 <!-- TAG_TABLE_START -->
 | Tag | Today | Week | Month | Year |
 | :--- | :---: | :---: | :---: | :---: |
-| **#phishing** | 60 | 515 | 2435 | 31237 |
+| **#phishing** | 62 | 517 | 2437 | 31239 |
 | **#Kimsuky** | 0 | 12 | 102 | 13460 |
 | **#DPRK** | 0 | 1 | 9 | 11696 |
 | **#malware** | 18 | 228 | 1408 | 6007 |
-| **#C2** | 0 | 48 | 189 | 2203 |
+| **#C2** | 1 | 49 | 190 | 2204 |
 | **#scam** | 0 | 0 | 42 | 1939 |
 | **#ClickFix** | 0 | 11 | 310 | 1683 |
 | **#APT** | 0 | 42 | 136 | 1540 |
@@ -234,8 +234,8 @@ These are the busiest 10 of <!-- TAG_COUNT_START -->95<!-- TAG_COUNT_END --> tag
 | **#3** | [tdatwja](https://x.com/tdatwja) | 16 |
 | **#4** | [Malwarehunterr](https://x.com/Malwarehunterr) | 14 |
 | **#5** | [Metemcyber](https://x.com/Metemcyber) | 10 |
-| **#6** | [500mk500](https://x.com/500mk500) | 8 |
-| **#7** | [PhishStats](https://x.com/PhishStats) | 6 |
+| **#6** | [PhishStats](https://x.com/PhishStats) | 8 |
+| **#7** | [500mk500](https://x.com/500mk500) | 8 |
 | **#8** | [volrant136](https://x.com/volrant136) | 6 |
 | **#9** | [bomccss](https://x.com/bomccss) | 6 |
 | **#10** | [masaomi346](https://x.com/masaomi346) | 5 |
