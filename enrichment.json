@@ -1,13 +1,9 @@
 {
-  "count": 5936,
+  "count": 5900,
   "dead_tweets": {
     "2123505733123588277": {
       "attempts": 2,
       "last_attempt": "2026-12-12T18:40:04Z"
-    },
-    "2125008170791641508": {
-      "attempts": 1,
-      "last_attempt": "2026-12-18T00:40:04Z"
     },
     "2125172475893817721": {
       "attempts": 2,
@@ -18,12 +14,12 @@
       "last_attempt": "2026-12-17T06:40:05Z"
     },
     "2125601636097966556": {
-      "attempts": 1,
-      "last_attempt": "2026-12-18T06:40:04Z"
+      "attempts": 2,
+      "last_attempt": "2026-12-18T18:40:04Z"
     },
     "2125635575982293258": {
-      "attempts": 1,
-      "last_attempt": "2026-12-18T12:40:04Z"
+      "attempts": 2,
+      "last_attempt": "2026-12-18T18:40:04Z"
     },
     "2127633087324668119": {
       "attempts": 2,
@@ -1206,6 +1202,20 @@
       "type": "sha256",
       "value": "0ca9d43473d3495633acc71276881791fb92b81b3989a8fc6b6628872c5049b6"
     },
+    "0de1df342ff2b1ffb0594ae755d77f82ccb4dd1143a25e29cefd66f952f9a2e5": {
+      "confidence": 0.5,
+      "date": "2026-12-18 16:48:23",
+      "enriched_at": "2026-12-18T18:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware"
+      ],
+      "summary": "ISO file 'Academic_Administration_Vendor_Compliance_Guide.PDF' disguised as a PDF, uploaded to MalwareBazaar from Singapore; likely malware delivery lure.",
+      "threat_type": "malware",
+      "tweet_id": "2133967622681026740",
+      "type": "sha256",
+      "value": "0de1df342ff2b1ffb0594ae755d77f82ccb4dd1143a25e29cefd66f952f9a2e5"
+    },
     "0deb165601a0118255cc7005933afbaae6b3c3696e22b04105bcbc8c3dd9fe9f": {
       "confidence": 0.75,
       "date": "2026-12-17 15:04:26",
@@ -1719,6 +1729,21 @@
       "type": "ip",
       "value": "102.220.163.156"
     },
+    "102.220.163.79": {
+      "confidence": 0.7,
+      "date": "2026-11-23 11:40:36",
+      "enriched_at": "2026-12-18T18:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "c2",
+        "malware"
+      ],
+      "summary": "Rust backdoor sample with C2 at 102.220.163.79.",
+      "threat_type": "c2",
+      "tweet_id": "2124830470861095414",
+      "type": "ip",
+      "value": "102.220.163.79"
+    },
     "102.220.91.54": {
       "confidence": 0.5,
       "date": "2026-11-30 15:51:54",
@@ -2147,34 +2172,6 @@
       "tweet_id": "2125167341197738011",
       "type": "ip",
       "value": "103.225.84.133"
-    },
-    "103.231.57.172": {
-      "confidence": 0.75,
-      "date": "2026-11-18 18:29:56",
-      "enriched_at": "2026-11-19T00:40:03Z",
-      "family": null,
-      "suggested_tags": [
-        "c2"
-      ],
-      "summary": "C2 infrastructure with 'CoreSync C2 Panel' and 'Sync Console' titles, self-signed cert CN c2.local, plus several klen/map-themed domains and IPs.",
-      "threat_type": "c2",
-      "tweet_id": "2123121542183919702",
-      "type": "ip",
-      "value": "103.231.57.172"
-    },
-    "103.231.57.172:443": {
-      "confidence": 0.75,
-      "date": "2026-11-18 18:29:56",
-      "enriched_at": "2026-11-19T00:40:03Z",
-      "family": null,
-      "suggested_tags": [
-        "c2"
-      ],
-      "summary": "C2 infrastructure with 'CoreSync C2 Panel' and 'Sync Console' titles, self-signed cert CN c2.local, plus several klen/map-themed domains and IPs.",
-      "threat_type": "c2",
-      "tweet_id": "2123121542183919702",
-      "type": "url",
-      "value": "http://103.231.57.172:443"
     },
     "103.234.99.117": {
       "confidence": 0.7,
@@ -3468,6 +3465,21 @@
       "type": "url",
       "value": "http://108.165.95.35"
     },
+    "108.170.52.145": {
+      "confidence": 0.7,
+      "date": "2026-12-18 14:02:44",
+      "enriched_at": "2026-12-18T18:40:04Z",
+      "family": "HexStrikeAI",
+      "suggested_tags": [
+        "mythic",
+        "opendir"
+      ],
+      "summary": "Team Cymru intel: HexStrikeAI agentic offensive framework servers across 29 ASNs, mostly China, with some hosts also running Mythic and open directories.",
+      "threat_type": "other",
+      "tweet_id": "2133925936353460550",
+      "type": "ip",
+      "value": "108.170.52.145"
+    },
     "108.174.56.169": {
       "confidence": 0.85,
       "date": "2026-11-19 11:09:48",
@@ -4298,6 +4310,18 @@
       "type": "sha256",
       "value": "11f1646348cf27259d66e6d8f1bf29e85be08a79c4f6eb7f5a1d54961e7f8d79"
     },
+    "12.1.2.11": {
+      "confidence": 0.9,
+      "date": "2026-12-18 14:29:15",
+      "enriched_at": "2026-12-18T18:40:04Z",
+      "family": null,
+      "suggested_tags": [],
+      "summary": "Commentary on Microsoft 365 data residency changes in Japan. Not a threat; the 'IPs' are ISMAP control numbers, not network indicators.",
+      "threat_type": "other",
+      "tweet_id": "2133932610770620886",
+      "type": "ip",
+      "value": "12.1.2.11"
+    },
     "120.24.65.63": {
       "confidence": 0.85,
       "date": "2026-12-07 11:21:02",
@@ -4526,6 +4550,21 @@
       "type": "url",
       "value": "http://125.253.114.102:5173"
     },
+    "128.14.224.248": {
+      "confidence": 0.85,
+      "date": "2026-12-18 14:40:43",
+      "enriched_at": "2026-12-18T18:40:04Z",
+      "family": "NemesIIS",
+      "suggested_tags": [
+        "malware",
+        "c2"
+      ],
+      "summary": "NemesIIS c05 campaign: IIS-targeted cryptojacking via PowerShell installer deploying XMRig, ASPX backdoor, in-memory PE loading, and miner-killing.",
+      "threat_type": "malware",
+      "tweet_id": "2133935495688155535",
+      "type": "url",
+      "value": "http://128.14.224.248"
+    },
     "129.121.161.99": {
       "confidence": 0.85,
       "date": "2026-12-14 11:08:19",
@@ -4624,18 +4663,6 @@
       "tweet_id": "2125579874718908568",
       "type": "ip",
       "value": "129.80.215.35"
-    },
-    "13.140.43.225": {
-      "confidence": 0.3,
-      "date": "2026-11-18 14:39:46",
-      "enriched_at": "2026-11-18T18:40:04Z",
-      "family": null,
-      "suggested_tags": [],
-      "summary": "Two domains and an IP address shared without context; naming suggests fake CDN/update package infrastructure.",
-      "threat_type": "other",
-      "tweet_id": "2123063621739532639",
-      "type": "url",
-      "value": "http://13.140.43.225"
     },
     "13.140.43.237": {
       "confidence": 0.9,
@@ -4871,34 +4898,6 @@
       "tweet_id": "2126708242445127894",
       "type": "ip",
       "value": "130.12.182.58"
-    },
-    "130.17.24.142": {
-      "confidence": 0.6,
-      "date": "2026-11-18 16:50:53",
-      "enriched_at": "2026-11-18T18:40:04Z",
-      "family": "CoreSync",
-      "suggested_tags": [
-        "c2"
-      ],
-      "summary": "IP address reported as a C2 panel associated with the CoreSync label.",
-      "threat_type": "c2",
-      "tweet_id": "2123096619164041662",
-      "type": "ip",
-      "value": "130.17.24.142"
-    },
-    "130.17.24.142:8081": {
-      "confidence": 0.75,
-      "date": "2026-11-18 18:29:56",
-      "enriched_at": "2026-11-19T00:40:03Z",
-      "family": null,
-      "suggested_tags": [
-        "c2"
-      ],
-      "summary": "C2 infrastructure with 'CoreSync C2 Panel' and 'Sync Console' titles, self-signed cert CN c2.local, plus several klen/map-themed domains and IPs.",
-      "threat_type": "c2",
-      "tweet_id": "2123121542183919702",
-      "type": "url",
-      "value": "http://130.17.24.142:8081"
     },
     "130.61.220.193": {
       "confidence": 0.9,
@@ -5290,6 +5289,21 @@
       "type": "ip",
       "value": "134.222.209.136"
     },
+    "134.65.232.110": {
+      "confidence": 0.8,
+      "date": "2026-12-18 14:02:12",
+      "enriched_at": "2026-12-18T18:40:04Z",
+      "family": "enxame-agente",
+      "suggested_tags": [
+        "c2",
+        "malware"
+      ],
+      "summary": "IOCs for the enxame-agente botnet: host 134.65.232.110 serving delivery on 8080/TCP and C2 on 7777/UDP, plus agent service and web shell artifacts.",
+      "threat_type": "c2",
+      "tweet_id": "2133925804002156552",
+      "type": "url",
+      "value": "http://134.65.232.110"
+    },
     "1348ebb1c6164bc904a1609fbf7f8e3b9994a534fce6626be4bc0a5da5f76ef7": {
       "confidence": 0.85,
       "date": "2026-12-05 09:47:00",
@@ -5306,20 +5320,6 @@
       "tweet_id": "2129150538088337415",
       "type": "sha256",
       "value": "1348ebb1c6164bc904a1609fbf7f8e3b9994a534fce6626be4bc0a5da5f76ef7"
-    },
-    "136.243.107.52": {
-      "confidence": 0.8,
-      "date": "2026-11-18 18:15:33",
-      "enriched_at": "2026-11-19T00:40:03Z",
-      "family": null,
-      "suggested_tags": [
-        "infostealer"
-      ],
-      "summary": "Unauthenticated RCE exploitation of exposed Vite dev servers (GHSA-p4f5-76q4-ffq7) deploying in-memory backdoor and stealing cloud and Claude credentials.",
-      "threat_type": "vulnerability",
-      "tweet_id": "2123117926639157666",
-      "type": "ip",
-      "value": "136.243.107.52"
     },
     "136.244.91.127": {
       "confidence": 0.9,
@@ -6277,18 +6277,6 @@
       "type": "ip",
       "value": "146.70.134.182"
     },
-    "146.70.201.51": {
-      "confidence": 0.5,
-      "date": "2026-11-18 16:30:40",
-      "enriched_at": "2026-11-18T18:40:04Z",
-      "family": null,
-      "suggested_tags": [],
-      "summary": "List of source IP addresses observed sweeping (scanning) so far; no specific malware or exploit identified.",
-      "threat_type": "other",
-      "tweet_id": "2123091529044549711",
-      "type": "ip",
-      "value": "146.70.201.51"
-    },
     "147.182.234.126": {
       "confidence": 0.9,
       "date": "2026-12-13 12:35:12",
@@ -6572,6 +6560,51 @@
       "tweet_id": "2131042343683850428",
       "type": "url",
       "value": "http://149.104.111.71/nw.exe"
+    },
+    "149.104.168.34": {
+      "confidence": 0.7,
+      "date": "2026-12-18 14:02:44",
+      "enriched_at": "2026-12-18T18:40:04Z",
+      "family": "HexStrikeAI",
+      "suggested_tags": [
+        "mythic",
+        "opendir"
+      ],
+      "summary": "Team Cymru intel: HexStrikeAI agentic offensive framework servers across 29 ASNs, mostly China, with some hosts also running Mythic and open directories.",
+      "threat_type": "other",
+      "tweet_id": "2133925936353460550",
+      "type": "ip",
+      "value": "149.104.168.34"
+    },
+    "149.104.168.35": {
+      "confidence": 0.7,
+      "date": "2026-12-18 14:02:44",
+      "enriched_at": "2026-12-18T18:40:04Z",
+      "family": "HexStrikeAI",
+      "suggested_tags": [
+        "mythic",
+        "opendir"
+      ],
+      "summary": "Team Cymru intel: HexStrikeAI agentic offensive framework servers across 29 ASNs, mostly China, with some hosts also running Mythic and open directories.",
+      "threat_type": "other",
+      "tweet_id": "2133925936353460550",
+      "type": "ip",
+      "value": "149.104.168.35"
+    },
+    "149.104.168.36": {
+      "confidence": 0.7,
+      "date": "2026-12-18 14:02:44",
+      "enriched_at": "2026-12-18T18:40:04Z",
+      "family": "HexStrikeAI",
+      "suggested_tags": [
+        "mythic",
+        "opendir"
+      ],
+      "summary": "Team Cymru intel: HexStrikeAI agentic offensive framework servers across 29 ASNs, mostly China, with some hosts also running Mythic and open directories.",
+      "threat_type": "other",
+      "tweet_id": "2133925936353460550",
+      "type": "ip",
+      "value": "149.104.168.36"
     },
     "149.104.24.229": {
       "confidence": 0.5,
@@ -7929,20 +7962,6 @@
       "tweet_id": "2132820008447213704",
       "type": "url",
       "value": "http://157.245.190.94"
-    },
-    "157.245.86.121": {
-      "confidence": 0.8,
-      "date": "2026-11-18 18:15:33",
-      "enriched_at": "2026-11-19T00:40:03Z",
-      "family": null,
-      "suggested_tags": [
-        "infostealer"
-      ],
-      "summary": "Unauthenticated RCE exploitation of exposed Vite dev servers (GHSA-p4f5-76q4-ffq7) deploying in-memory backdoor and stealing cloud and Claude credentials.",
-      "threat_type": "vulnerability",
-      "tweet_id": "2123117926639157666",
-      "type": "ip",
-      "value": "157.245.86.121"
     },
     "157.254.221.36": {
       "confidence": 0.9,
@@ -9879,6 +9898,21 @@
       "type": "url",
       "value": "http://176.118.167.95"
     },
+    "176.124.207.202": {
+      "confidence": 0.7,
+      "date": "2026-12-18 14:02:44",
+      "enriched_at": "2026-12-18T18:40:04Z",
+      "family": "HexStrikeAI",
+      "suggested_tags": [
+        "mythic",
+        "opendir"
+      ],
+      "summary": "Team Cymru intel: HexStrikeAI agentic offensive framework servers across 29 ASNs, mostly China, with some hosts also running Mythic and open directories.",
+      "threat_type": "other",
+      "tweet_id": "2133925936353460550",
+      "type": "ip",
+      "value": "176.124.207.202"
+    },
     "176.53.158.13": {
       "confidence": 0.6,
       "date": "2026-12-03 09:03:35",
@@ -10200,21 +10234,6 @@
       "tweet_id": "2131521672121606309",
       "type": "sha256",
       "value": "17e273d297bea5776c1588ce20ecb300bc76c7ab7a76133bbd172a6058631e95"
-    },
-    "17fec58c9e6e02f7cd35e1c31490db26c0b2dd0970276732cb1e5430ff8d685b": {
-      "confidence": 0.75,
-      "date": "2026-11-18 16:07:25",
-      "enriched_at": "2026-11-18T18:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "malware",
-        "phishing"
-      ],
-      "summary": "Fake Google Docs site auto-downloads a fake PDF Viewer update via ClickOnce; chain uses InstallUtil, AppDomainManager DLL and a disguised MSI. Final payload unknown.",
-      "threat_type": "malware",
-      "tweet_id": "2123085680519852194",
-      "type": "sha256",
-      "value": "17fec58c9e6e02f7cd35e1c31490db26c0b2dd0970276732cb1e5430ff8d685b"
     },
     "18.130.47.116": {
       "confidence": 0.85,
@@ -10687,20 +10706,6 @@
       "tweet_id": "2125350488296087965",
       "type": "ip",
       "value": "185.239.69.96"
-    },
-    "185.242.245.175": {
-      "confidence": 0.6,
-      "date": "2026-11-18 16:50:25",
-      "enriched_at": "2026-11-18T18:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "c2"
-      ],
-      "summary": "Two IP addresses and a domain (freeforgcc.info) reported as C2 panel infrastructure.",
-      "threat_type": "c2",
-      "tweet_id": "2123096498573607190",
-      "type": "ip",
-      "value": "185.242.245.175"
     },
     "185.245.107.152": {
       "confidence": 0.8,
@@ -11825,18 +11830,6 @@
       "type": "url",
       "value": "http://193.36.119.24:7888"
     },
-    "194.127.166.79": {
-      "confidence": 0.5,
-      "date": "2026-11-18 16:30:40",
-      "enriched_at": "2026-11-18T18:40:04Z",
-      "family": null,
-      "suggested_tags": [],
-      "summary": "List of source IP addresses observed sweeping (scanning) so far; no specific malware or exploit identified.",
-      "threat_type": "other",
-      "tweet_id": "2123091529044549711",
-      "type": "ip",
-      "value": "194.127.166.79"
-    },
     "194.147.35.34": {
       "confidence": 0.2,
       "date": "2026-12-11 13:42:30",
@@ -12610,20 +12603,6 @@
       "type": "sha256",
       "value": "1c1704d789332c4d6ce57139d27194ac64c27bfbb1368f1006ffc3c96f3bcb80"
     },
-    "1c2f226a8f95e838d2636b8766fbb2510b311ad6bc2bebea401a291be09643ce": {
-      "confidence": 0.35,
-      "date": "2026-11-18 17:07:50",
-      "enriched_at": "2026-11-18T18:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "malware"
-      ],
-      "summary": "SHA256 of a new file from the api-google-docs.com domain, which has no VT detections and may be a legitimate updater; linked to a fake Google Docs ClickOnce campaign.",
-      "threat_type": "malware",
-      "tweet_id": "2123100882380247228",
-      "type": "sha256",
-      "value": "1c2f226a8f95e838d2636b8766fbb2510b311ad6bc2bebea401a291be09643ce"
-    },
     "1c6659044540667baf219c457bc1ad08549c3de70490c45063f7a435c3782842": {
       "confidence": 0.85,
       "date": "2026-11-27 06:07:23",
@@ -12958,20 +12937,6 @@
       "type": "domain",
       "value": "1wtz.com"
     },
-    "2.152.86.245": {
-      "confidence": 0.6,
-      "date": "2026-11-18 16:50:25",
-      "enriched_at": "2026-11-18T18:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "c2"
-      ],
-      "summary": "Two IP addresses and a domain (freeforgcc.info) reported as C2 panel infrastructure.",
-      "threat_type": "c2",
-      "tweet_id": "2123096498573607190",
-      "type": "ip",
-      "value": "2.152.86.245"
-    },
     "2.26.225.135": {
       "confidence": 0.4,
       "date": "2026-11-25 13:18:28",
@@ -13053,6 +13018,18 @@
       "type": "ip",
       "value": "2.27.62.222"
     },
+    "2.3.0.2": {
+      "confidence": 0.9,
+      "date": "2026-12-18 15:53:38",
+      "enriched_at": "2026-12-18T18:40:04Z",
+      "family": null,
+      "suggested_tags": [],
+      "summary": "Dell patched 9 flaws in Dell System Update, including a CVSS 9.8 stack buffer overflow enabling unauthenticated RCE. The IP is a software version (2.3.0.2), not an IOC.",
+      "threat_type": "vulnerability",
+      "tweet_id": "2133953844652421354",
+      "type": "ip",
+      "value": "2.3.0.2"
+    },
     "2.56.172.206": {
       "confidence": 0.6,
       "date": "2026-11-26 14:58:48",
@@ -13082,6 +13059,21 @@
       "tweet_id": "2131171223862181947",
       "type": "ip",
       "value": "2.57.122.129"
+    },
+    "2.57.122.207": {
+      "confidence": 0.55,
+      "date": "2026-12-18 14:02:22",
+      "enriched_at": "2026-12-18T18:40:04Z",
+      "family": "enxame-agente",
+      "suggested_tags": [
+        "malware",
+        "opendir"
+      ],
+      "summary": "Hunt.io pivot on kit file names (atacar.sh, vitimas.txt, drop.php, gazua) found 7 more servers; 2.57.122.207 appeared Dec 17, possibly the same operator.",
+      "threat_type": "malware",
+      "tweet_id": "2133925843902607797",
+      "type": "url",
+      "value": "http://2.57.122.207"
     },
     "20.112.82.93": {
       "confidence": 0.75,
@@ -13867,20 +13859,6 @@
       "tweet_id": "2128405442032239045",
       "type": "url",
       "value": "http://209.42.24.90"
-    },
-    "209.59.190.236": {
-      "confidence": 0.9,
-      "date": "2026-11-18 16:28:06",
-      "enriched_at": "2026-11-18T18:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Phishing page on webseth.com targeting a corporate account (centrica.com), hosted at Liquid Web in the US.",
-      "threat_type": "phishing",
-      "tweet_id": "2123090884560617808",
-      "type": "ip",
-      "value": "209.59.190.236"
     },
     "209.97.154.9": {
       "confidence": 0.9,
@@ -15208,20 +15186,6 @@
       "type": "sha256",
       "value": "27c7240698f909cee1be878ccb62ad8ce6f1f526ba092ab906e9eff31b0f36ca"
     },
-    "27d96a4a3232f72485e9daec48499090a5cc5d6af43cf0058ee2cbc6a02d3a81": {
-      "confidence": 0.6,
-      "date": "2026-11-18 13:56:20",
-      "enriched_at": "2026-11-18T18:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "malware"
-      ],
-      "summary": "Fully undetected HTA file 'reportedianverificar.hta' seen from Colombia, fetched from a diangovco.net URL; Spanish-language lure.",
-      "threat_type": "malware",
-      "tweet_id": "2123052691492401407",
-      "type": "sha256",
-      "value": "27d96a4a3232f72485e9daec48499090a5cc5d6af43cf0058ee2cbc6a02d3a81"
-    },
     "28023de1650fef198175bf27d6370436": {
       "confidence": 0.5,
       "date": "2026-12-11 09:11:22",
@@ -16457,20 +16421,6 @@
       "type": "url",
       "value": "http://31.57.35.53:8082"
     },
-    "31.57.37.126": {
-      "confidence": 0.9,
-      "date": "2026-11-18 13:02:19",
-      "enriched_at": "2026-11-18T18:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Apple/iCloud phishing page on icloudvsmapalocaliza.click, registered 2026-11-06 and hosted on VPS Dedicated (AS197769).",
-      "threat_type": "phishing",
-      "tweet_id": "2123039096318656657",
-      "type": "ip",
-      "value": "31.57.37.126"
-    },
     "31.59.138.144": {
       "confidence": 0.5,
       "date": "2026-11-23 00:42:15",
@@ -16752,6 +16702,20 @@
       "tweet_id": "2131629015769231664",
       "type": "sha256",
       "value": "32265dba6092b3a07215cf747b4b74b5102c71121dbc517b536d1c8a2dc6e067"
+    },
+    "322fb2c9d098d5f61ebb0ee9b07e94eaa5568a0a155226e254406f2e53f43b48": {
+      "confidence": 0.5,
+      "date": "2026-12-18 13:55:08",
+      "enriched_at": "2026-12-18T18:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware"
+      ],
+      "summary": "ISO named as a Taiwanese business tax filing difference check, uploaded to MalwareBazaar; likely malware lure.",
+      "threat_type": "malware",
+      "tweet_id": "2133924026540015697",
+      "type": "sha256",
+      "value": "322fb2c9d098d5f61ebb0ee9b07e94eaa5568a0a155226e254406f2e53f43b48"
     },
     "324911d9f045eaca8fc5ee292e75416e9f9af91f2833245600926ef0bea8edc6": {
       "confidence": 0.85,
@@ -20055,42 +20019,6 @@
       "type": "ip",
       "value": "45.129.84.133"
     },
-    "45.13.212.205": {
-      "confidence": 0.5,
-      "date": "2026-11-18 16:30:40",
-      "enriched_at": "2026-11-18T18:40:04Z",
-      "family": null,
-      "suggested_tags": [],
-      "summary": "List of source IP addresses observed sweeping (scanning) so far; no specific malware or exploit identified.",
-      "threat_type": "other",
-      "tweet_id": "2123091529044549711",
-      "type": "ip",
-      "value": "45.13.212.205"
-    },
-    "45.13.212.206": {
-      "confidence": 0.5,
-      "date": "2026-11-18 16:30:40",
-      "enriched_at": "2026-11-18T18:40:04Z",
-      "family": null,
-      "suggested_tags": [],
-      "summary": "List of source IP addresses observed sweeping (scanning) so far; no specific malware or exploit identified.",
-      "threat_type": "other",
-      "tweet_id": "2123091529044549711",
-      "type": "ip",
-      "value": "45.13.212.206"
-    },
-    "45.13.212.209": {
-      "confidence": 0.5,
-      "date": "2026-11-18 16:30:40",
-      "enriched_at": "2026-11-18T18:40:04Z",
-      "family": null,
-      "suggested_tags": [],
-      "summary": "List of source IP addresses observed sweeping (scanning) so far; no specific malware or exploit identified.",
-      "threat_type": "other",
-      "tweet_id": "2123091529044549711",
-      "type": "ip",
-      "value": "45.13.212.209"
-    },
     "45.131.244.7": {
       "confidence": 0.3,
       "date": "2026-11-28 00:03:04",
@@ -20287,6 +20215,21 @@
       "tweet_id": "2124567562596000187",
       "type": "url",
       "value": "http://45.150.10.89"
+    },
+    "45.152.149.8": {
+      "confidence": 0.7,
+      "date": "2026-12-18 14:02:44",
+      "enriched_at": "2026-12-18T18:40:04Z",
+      "family": "HexStrikeAI",
+      "suggested_tags": [
+        "mythic",
+        "opendir"
+      ],
+      "summary": "Team Cymru intel: HexStrikeAI agentic offensive framework servers across 29 ASNs, mostly China, with some hosts also running Mythic and open directories.",
+      "threat_type": "other",
+      "tweet_id": "2133925936353460550",
+      "type": "ip",
+      "value": "45.152.149.8"
     },
     "45.153.127.249": {
       "confidence": 0.7,
@@ -20615,30 +20558,6 @@
       "type": "ip",
       "value": "45.227.255.103"
     },
-    "45.227.255.157": {
-      "confidence": 0.5,
-      "date": "2026-11-18 16:30:40",
-      "enriched_at": "2026-11-18T18:40:04Z",
-      "family": null,
-      "suggested_tags": [],
-      "summary": "List of source IP addresses observed sweeping (scanning) so far; no specific malware or exploit identified.",
-      "threat_type": "other",
-      "tweet_id": "2123091529044549711",
-      "type": "ip",
-      "value": "45.227.255.157"
-    },
-    "45.227.255.36": {
-      "confidence": 0.5,
-      "date": "2026-11-18 16:30:40",
-      "enriched_at": "2026-11-18T18:40:04Z",
-      "family": null,
-      "suggested_tags": [],
-      "summary": "List of source IP addresses observed sweeping (scanning) so far; no specific malware or exploit identified.",
-      "threat_type": "other",
-      "tweet_id": "2123091529044549711",
-      "type": "ip",
-      "value": "45.227.255.36"
-    },
     "45.32.117.34": {
       "confidence": 0.75,
       "date": "2026-12-03 23:02:03",
@@ -20678,6 +20597,21 @@
       "tweet_id": "2125579874718908568",
       "type": "ip",
       "value": "45.38.20.153"
+    },
+    "45.39.198.18": {
+      "confidence": 0.85,
+      "date": "2026-12-18 14:40:43",
+      "enriched_at": "2026-12-18T18:40:04Z",
+      "family": "NemesIIS",
+      "suggested_tags": [
+        "malware",
+        "c2"
+      ],
+      "summary": "NemesIIS c05 campaign: IIS-targeted cryptojacking via PowerShell installer deploying XMRig, ASPX backdoor, in-memory PE loading, and miner-killing.",
+      "threat_type": "malware",
+      "tweet_id": "2133935495688155535",
+      "type": "url",
+      "value": "http://45.39.198.18"
     },
     "45.61.136.233": {
       "confidence": 0.85,
@@ -20913,34 +20847,6 @@
       "tweet_id": "2125488661399486488",
       "type": "url",
       "value": "http://45.92.111.116"
-    },
-    "45.93.138.21": {
-      "confidence": 0.75,
-      "date": "2026-11-18 18:29:56",
-      "enriched_at": "2026-11-19T00:40:03Z",
-      "family": null,
-      "suggested_tags": [
-        "c2"
-      ],
-      "summary": "C2 infrastructure with 'CoreSync C2 Panel' and 'Sync Console' titles, self-signed cert CN c2.local, plus several klen/map-themed domains and IPs.",
-      "threat_type": "c2",
-      "tweet_id": "2123121542183919702",
-      "type": "ip",
-      "value": "45.93.138.21"
-    },
-    "45.93.138.21:8080": {
-      "confidence": 0.75,
-      "date": "2026-11-18 18:29:56",
-      "enriched_at": "2026-11-19T00:40:03Z",
-      "family": null,
-      "suggested_tags": [
-        "c2"
-      ],
-      "summary": "C2 infrastructure with 'CoreSync C2 Panel' and 'Sync Console' titles, self-signed cert CN c2.local, plus several klen/map-themed domains and IPs.",
-      "threat_type": "c2",
-      "tweet_id": "2123121542183919702",
-      "type": "url",
-      "value": "http://45.93.138.21:8080"
     },
     "45213acadd52daa622985bc9ac8bdbacf37163a061cec8399dc4ce1f5fda53cc": {
       "confidence": 0.7,
@@ -22401,6 +22307,21 @@
       "type": "ip",
       "value": "51.79.226.248"
     },
+    "51.89.164.107": {
+      "confidence": 0.7,
+      "date": "2026-12-18 14:02:44",
+      "enriched_at": "2026-12-18T18:40:04Z",
+      "family": "HexStrikeAI",
+      "suggested_tags": [
+        "mythic",
+        "opendir"
+      ],
+      "summary": "Team Cymru intel: HexStrikeAI agentic offensive framework servers across 29 ASNs, mostly China, with some hosts also running Mythic and open directories.",
+      "threat_type": "other",
+      "tweet_id": "2133925936353460550",
+      "type": "ip",
+      "value": "51.89.164.107"
+    },
     "512487ba5b72d7e3ec02f84f19c2ae3516b9a62b5f6f5675587bd7d9dd94ae86": {
       "confidence": 0.7,
       "date": "2026-12-08 07:40:02",
@@ -23134,6 +23055,20 @@
       "type": "sha256",
       "value": "592fd15b64b98395b159853b0343863f8fba74a5356d5c5c7a38622f2619aaca"
     },
+    "5964cf420e680e18d62535e66647d781f63b79564be7e48611a0aadac9187abc": {
+      "confidence": 0.5,
+      "date": "2026-12-18 13:43:16",
+      "enriched_at": "2026-12-18T18:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware"
+      ],
+      "summary": "ISO 'PreBid_Tender_Document.iso' seen from Pakistan on MalwareBazaar; tender-document lure likely delivering malware.",
+      "threat_type": "malware",
+      "tweet_id": "2133921036764696961",
+      "type": "sha256",
+      "value": "5964cf420e680e18d62535e66647d781f63b79564be7e48611a0aadac9187abc"
+    },
     "597ed061ac707ed539f7a30d5edca5149bfe50f4dcb736e34fec29e4f139f702": {
       "confidence": 0.85,
       "date": "2026-12-04 11:38:46",
@@ -23773,6 +23708,18 @@
       "type": "domain",
       "value": "5oyn3l3purtznarb3qnmzw37nemg73knotmwuxsitxvuykcga3q5hkad.onion"
     },
+    "6.1.3.3": {
+      "confidence": 0.9,
+      "date": "2026-12-18 14:29:15",
+      "enriched_at": "2026-12-18T18:40:04Z",
+      "family": null,
+      "suggested_tags": [],
+      "summary": "Commentary on Microsoft 365 data residency changes in Japan. Not a threat; the 'IPs' are ISMAP control numbers, not network indicators.",
+      "threat_type": "other",
+      "tweet_id": "2133932610770620886",
+      "type": "ip",
+      "value": "6.1.3.3"
+    },
     "602f0368ef360ef7dd2575fb1e66369c": {
       "confidence": 0.3,
       "date": "2026-12-03 07:21:48",
@@ -24008,18 +23955,6 @@
       "type": "sha256",
       "value": "61f4964b11f94c475fb912eac02b8ceb9fe820c34923ee4e27db7616db09c713"
     },
-    "62.164.177.209": {
-      "confidence": 0.5,
-      "date": "2026-11-18 16:30:40",
-      "enriched_at": "2026-11-18T18:40:04Z",
-      "family": null,
-      "suggested_tags": [],
-      "summary": "List of source IP addresses observed sweeping (scanning) so far; no specific malware or exploit identified.",
-      "threat_type": "other",
-      "tweet_id": "2123091529044549711",
-      "type": "ip",
-      "value": "62.164.177.209"
-    },
     "62.182.84.123": {
       "confidence": 0.6,
       "date": "2026-11-21 12:23:06",
@@ -24147,21 +24082,6 @@
       "type": "md5",
       "value": "62bdb2cd59af038dcddfc8f24fdd40aa"
     },
-    "62c6dd2fe4562d4547d528451422761179638a751003ac9f73e69d4458f85b28": {
-      "confidence": 0.75,
-      "date": "2026-11-18 16:07:25",
-      "enriched_at": "2026-11-18T18:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "malware",
-        "phishing"
-      ],
-      "summary": "Fake Google Docs site auto-downloads a fake PDF Viewer update via ClickOnce; chain uses InstallUtil, AppDomainManager DLL and a disguised MSI. Final payload unknown.",
-      "threat_type": "malware",
-      "tweet_id": "2123085680519852194",
-      "type": "sha256",
-      "value": "62c6dd2fe4562d4547d528451422761179638a751003ac9f73e69d4458f85b28"
-    },
     "62d86cd7e9f9196209ed79ba4403b8f65a4834ab5a06010d6ea33be2f9ebd782": {
       "confidence": 0.9,
       "date": "2026-11-27 16:04:35",
@@ -24219,18 +24139,6 @@
       "tweet_id": "2123808759298265271",
       "type": "sha256",
       "value": "631fc5747dc859d3b060f0d8878cc813e21e260381cbac244c4467b490cbc0d9"
-    },
-    "633f7b552bd9afd5ed85af7bd352206219d92ebb672c67276ad6c44ac994db2f": {
-      "confidence": 0.5,
-      "date": "2026-11-18 15:07:24",
-      "enriched_at": "2026-11-18T18:40:04Z",
-      "family": null,
-      "suggested_tags": [],
-      "summary": "Researchers report a pre-auth RCE in widely used software; a SHA256 of an accompanying image is shared. Product undisclosed.",
-      "threat_type": "vulnerability",
-      "tweet_id": "2123052982929334777",
-      "type": "sha256",
-      "value": "633f7b552bd9afd5ed85af7bd352206219d92ebb672c67276ad6c44ac994db2f"
     },
     "6375d03c5cd8cc16037f7ae832a09291ba36d42bc96850f8723adc0790da93fd": {
       "confidence": 0.5,
@@ -25027,18 +24935,6 @@
       "tweet_id": "2131407920667492709",
       "type": "url",
       "value": "http://67.254.242.39"
-    },
-    "67.43.239.132": {
-      "confidence": 0.5,
-      "date": "2026-11-18 16:30:40",
-      "enriched_at": "2026-11-18T18:40:04Z",
-      "family": null,
-      "suggested_tags": [],
-      "summary": "List of source IP addresses observed sweeping (scanning) so far; no specific malware or exploit identified.",
-      "threat_type": "other",
-      "tweet_id": "2123091529044549711",
-      "type": "ip",
-      "value": "67.43.239.132"
     },
     "677767736363webmaillsuppoooortcontrol7474747883823922.s3.eu-central-3.ionoscloud.com": {
       "confidence": 0.9,
@@ -26421,21 +26317,6 @@
       "type": "ip",
       "value": "72.57.131.24"
     },
-    "7270721d21e7510f669f3bebe9c989d095be9d82ad453501873448546afd3302": {
-      "confidence": 0.75,
-      "date": "2026-11-18 16:07:25",
-      "enriched_at": "2026-11-18T18:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "malware",
-        "phishing"
-      ],
-      "summary": "Fake Google Docs site auto-downloads a fake PDF Viewer update via ClickOnce; chain uses InstallUtil, AppDomainManager DLL and a disguised MSI. Final payload unknown.",
-      "threat_type": "malware",
-      "tweet_id": "2123085680519852194",
-      "type": "sha256",
-      "value": "7270721d21e7510f669f3bebe9c989d095be9d82ad453501873448546afd3302"
-    },
     "7277b3932b6975a59e1df5cb4c386942cc14e328527b52f9f00cdb1161e981ec": {
       "confidence": 0.85,
       "date": "2026-12-05 15:13:18",
@@ -26561,20 +26442,6 @@
       "tweet_id": "2132929870888075706",
       "type": "sha256",
       "value": "73a91c9e7a7ede586e687bce36843a81a8e513606fd56a9c172f620c73f0edb8"
-    },
-    "73b6cd4e05d07dd225a498a6e8ac7e2197a9f6aaa25b45b3780d368213613389": {
-      "confidence": 0.8,
-      "date": "2026-11-18 15:01:29",
-      "enriched_at": "2026-11-18T18:40:04Z",
-      "family": "DarkSword",
-      "suggested_tags": [
-        "malware"
-      ],
-      "summary": "Network of 52+ fake free e-book sites serves an iOS exploit chain (DarkSword-family and Coruna kit) to iPhone visitors based on iOS version.",
-      "threat_type": "malware",
-      "tweet_id": "2123069086137823251",
-      "type": "sha256",
-      "value": "73b6cd4e05d07dd225a498a6e8ac7e2197a9f6aaa25b45b3780d368213613389"
     },
     "73ba34fddcae4cf3310364a47c37f145": {
       "confidence": 0.85,
@@ -27002,21 +26869,6 @@
       "tweet_id": "2123716751938425026",
       "type": "sha256",
       "value": "7746bf4e6c8552bec9cf3d6e7d116cbd6307dab2b98a8526bc4833b23606c885"
-    },
-    "774adcef9cebc4b12c2c10d0a05ed3d4f59f739db38700e4a763085b8146137e": {
-      "confidence": 0.75,
-      "date": "2026-11-18 16:07:25",
-      "enriched_at": "2026-11-18T18:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "malware",
-        "phishing"
-      ],
-      "summary": "Fake Google Docs site auto-downloads a fake PDF Viewer update via ClickOnce; chain uses InstallUtil, AppDomainManager DLL and a disguised MSI. Final payload unknown.",
-      "threat_type": "malware",
-      "tweet_id": "2123085680519852194",
-      "type": "sha256",
-      "value": "774adcef9cebc4b12c2c10d0a05ed3d4f59f739db38700e4a763085b8146137e"
     },
     "7759df9d7d413610bbc214962fa700ebd6dc614b77920d5582da0890488de905": {
       "confidence": 0.7,
@@ -28507,6 +28359,20 @@
       "type": "sha256",
       "value": "8278611c63a252c7ec591ce7b7dc12090331a4183063107d10df4e1e2d9f1a7b"
     },
+    "8291957fd1f0bc36673305625aada07745fdc7a4bdba516238efed6c09069052": {
+      "confidence": 0.55,
+      "date": "2026-12-18 14:36:51",
+      "enriched_at": "2026-12-18T18:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware"
+      ],
+      "summary": "ISO 'Very exciting photos_dcf3.iso' on MalwareBazaar, related to a sample containing 'Very exciting photos.exe'; likely malware lure.",
+      "threat_type": "malware",
+      "tweet_id": "2133934521271586972",
+      "type": "sha256",
+      "value": "8291957fd1f0bc36673305625aada07745fdc7a4bdba516238efed6c09069052"
+    },
     "82d3718c9afd821aa8202f85ad694f0c008c6dffdb8d5e4bd34c1c2344cee366": {
       "confidence": 0.45,
       "date": "2026-11-19 21:39:25",
@@ -28535,36 +28401,6 @@
       "tweet_id": "2129667110322254090",
       "type": "url",
       "value": "http://83.136.209.22"
-    },
-    "83.136.211.208": {
-      "confidence": 0.7,
-      "date": "2026-11-18 13:36:22",
-      "enriched_at": "2026-11-18T18:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "c2",
-        "malware"
-      ],
-      "summary": "Malicious JavaScript 'plugincore' sample seen from Egypt, with C2 at 83.136.211.208:8444.",
-      "threat_type": "c2",
-      "tweet_id": "2123047665139060914",
-      "type": "ip",
-      "value": "83.136.211.208"
-    },
-    "83.136.211.208:8444": {
-      "confidence": 0.7,
-      "date": "2026-11-18 13:36:22",
-      "enriched_at": "2026-11-18T18:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "c2",
-        "malware"
-      ],
-      "summary": "Malicious JavaScript 'plugincore' sample seen from Egypt, with C2 at 83.136.211.208:8444.",
-      "threat_type": "c2",
-      "tweet_id": "2123047665139060914",
-      "type": "url",
-      "value": "http://83.136.211.208:8444"
     },
     "83.141.90.19": {
       "confidence": 0.7,
@@ -28984,6 +28820,21 @@
       "tweet_id": "2128617067834483193",
       "type": "ip",
       "value": "85.137.252.120"
+    },
+    "85.137.62.239": {
+      "confidence": 0.7,
+      "date": "2026-12-18 14:02:44",
+      "enriched_at": "2026-12-18T18:40:04Z",
+      "family": "HexStrikeAI",
+      "suggested_tags": [
+        "mythic",
+        "opendir"
+      ],
+      "summary": "Team Cymru intel: HexStrikeAI agentic offensive framework servers across 29 ASNs, mostly China, with some hosts also running Mythic and open directories.",
+      "threat_type": "other",
+      "tweet_id": "2133925936353460550",
+      "type": "ip",
+      "value": "85.137.62.239"
     },
     "85.155.14.17": {
       "confidence": 0.7,
@@ -31982,6 +31833,20 @@
       "type": "md5",
       "value": "962b18dbcf516f0f6ca7ac761aada0cb"
     },
+    "96e3e66bdc515c0686581c1896b66c516463f621ea6e056a9f1d425d510ba528": {
+      "confidence": 0.5,
+      "date": "2026-12-18 14:05:20",
+      "enriched_at": "2026-12-18T18:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware"
+      ],
+      "summary": "VHD file '56-ST-PPS-512017_E2FBED4C.vhd' seen from the UAE on MalwareBazaar; likely malware delivery container.",
+      "threat_type": "malware",
+      "tweet_id": "2133926591847649408",
+      "type": "sha256",
+      "value": "96e3e66bdc515c0686581c1896b66c516463f621ea6e056a9f1d425d510ba528"
+    },
     "96ea35e40a6318091439058d0dac62feea7eb613c622f76a41d748b9b8cc7845": {
       "confidence": 0.6,
       "date": "2026-11-30 13:18:57",
@@ -32361,6 +32226,21 @@
       "tweet_id": "2129150538088337415",
       "type": "sha256",
       "value": "9ab61b55915b02355652e10dd0445702d2f44105cdef5e78bed99ec1b79177bc"
+    },
+    "9ac6df431c44e065cc23ead15af5ee22": {
+      "confidence": 0.85,
+      "date": "2026-12-18 14:40:43",
+      "enriched_at": "2026-12-18T18:40:04Z",
+      "family": "NemesIIS",
+      "suggested_tags": [
+        "malware",
+        "c2"
+      ],
+      "summary": "NemesIIS c05 campaign: IIS-targeted cryptojacking via PowerShell installer deploying XMRig, ASPX backdoor, in-memory PE loading, and miner-killing.",
+      "threat_type": "malware",
+      "tweet_id": "2133935495688155535",
+      "type": "md5",
+      "value": "9ac6df431c44e065cc23ead15af5ee22"
     },
     "9afa81324d8a35ce233c66a904ea8058": {
       "confidence": 0.6,
@@ -33119,6 +32999,20 @@
       "type": "md5",
       "value": "a351bedadb3e8607553a5d0c63646ded"
     },
+    "a3530d17a17a9a936a8221e8c7833a888d95df7e27c33f5ba68f3a8723c22066": {
+      "confidence": 0.5,
+      "date": "2026-12-18 14:02:58",
+      "enriched_at": "2026-12-18T18:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware"
+      ],
+      "summary": "VHD 'Latest Discounted Items_fd25.vhd' (marked FUD) seen from Malaysia on MalwareBazaar; likely malware delivery container.",
+      "threat_type": "malware",
+      "tweet_id": "2133925995472203972",
+      "type": "sha256",
+      "value": "a3530d17a17a9a936a8221e8c7833a888d95df7e27c33f5ba68f3a8723c22066"
+    },
     "a371f5a4bbf84c08c30567e2211f4e10fe09127a1f65892545e6df2159e22aa2": {
       "confidence": 0.85,
       "date": "2026-12-05 09:47:00",
@@ -33365,21 +33259,6 @@
       "tweet_id": "2124598721530704175",
       "type": "sha256",
       "value": "a66a1b26e99fa607b2241217c1c8fa43017d58e10f48a1c2a15d60bf34784e62"
-    },
-    "a6884a1aac74d205e00bfdc145d99ba60fbc87c3c7c89719bcc21c902bbc234f": {
-      "confidence": 0.7,
-      "date": "2026-11-18 13:36:22",
-      "enriched_at": "2026-11-18T18:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "c2",
-        "malware"
-      ],
-      "summary": "Malicious JavaScript 'plugincore' sample seen from Egypt, with C2 at 83.136.211.208:8444.",
-      "threat_type": "c2",
-      "tweet_id": "2123047665139060914",
-      "type": "sha256",
-      "value": "a6884a1aac74d205e00bfdc145d99ba60fbc87c3c7c89719bcc21c902bbc234f"
     },
     "a69d65015a03d12c92875baf311ff000f7937089aeda55165d17fc1208dacc6b": {
       "confidence": 0.6,
@@ -36515,21 +36394,6 @@
       "type": "domain",
       "value": "api-com.cfd"
     },
-    "api-google-docs.com": {
-      "confidence": 0.75,
-      "date": "2026-11-18 16:07:25",
-      "enriched_at": "2026-11-18T18:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "malware",
-        "phishing"
-      ],
-      "summary": "Fake Google Docs site auto-downloads a fake PDF Viewer update via ClickOnce; chain uses InstallUtil, AppDomainManager DLL and a disguised MSI. Final payload unknown.",
-      "threat_type": "malware",
-      "tweet_id": "2123085680519852194",
-      "type": "domain",
-      "value": "api-google-docs.com"
-    },
     "api.aavcareer.ink": {
       "confidence": 0.45,
       "date": "2026-12-09 16:12:41",
@@ -38062,6 +37926,21 @@
       "type": "domain",
       "value": "assurance-career-coordinated-cohen.trycloudflare.com"
     },
+    "atacar.sh": {
+      "confidence": 0.55,
+      "date": "2026-12-18 14:02:22",
+      "enriched_at": "2026-12-18T18:40:04Z",
+      "family": "enxame-agente",
+      "suggested_tags": [
+        "malware",
+        "opendir"
+      ],
+      "summary": "Hunt.io pivot on kit file names (atacar.sh, vitimas.txt, drop.php, gazua) found 7 more servers; 2.57.122.207 appeared Dec 17, possibly the same operator.",
+      "threat_type": "malware",
+      "tweet_id": "2133925843902607797",
+      "type": "domain",
+      "value": "atacar.sh"
+    },
     "ato.mail-verify-center.com": {
       "confidence": 0.85,
       "date": "2026-12-11 05:52:24",
@@ -38154,96 +38033,6 @@
       "tweet_id": "2131265826867351663",
       "type": "domain",
       "value": "auspost.mail-verify-center.com"
-    },
-    "auth0-google.com": {
-      "confidence": 0.9,
-      "date": "2026-11-18 17:18:56",
-      "enriched_at": "2026-11-18T18:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing",
-        "aitm"
-      ],
-      "summary": "Fake Google sign-in site (auth0-google.com) using lost-device lure; collects passwords and 2FA/TOTP, with exposed operator dashboard; consistent with AiTM phishing.",
-      "threat_type": "phishing",
-      "tweet_id": "2123103677103710649",
-      "type": "domain",
-      "value": "auth0-google.com"
-    },
-    "auth0-google.com/2step.html": {
-      "confidence": 0.9,
-      "date": "2026-11-18 17:18:56",
-      "enriched_at": "2026-11-18T18:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing",
-        "aitm"
-      ],
-      "summary": "Fake Google sign-in site (auth0-google.com) using lost-device lure; collects passwords and 2FA/TOTP, with exposed operator dashboard; consistent with AiTM phishing.",
-      "threat_type": "phishing",
-      "tweet_id": "2123103677103710649",
-      "type": "url",
-      "value": "https://auth0-google.com/2step.html"
-    },
-    "auth0-google.com/index.html": {
-      "confidence": 0.9,
-      "date": "2026-11-18 17:18:56",
-      "enriched_at": "2026-11-18T18:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing",
-        "aitm"
-      ],
-      "summary": "Fake Google sign-in site (auth0-google.com) using lost-device lure; collects passwords and 2FA/TOTP, with exposed operator dashboard; consistent with AiTM phishing.",
-      "threat_type": "phishing",
-      "tweet_id": "2123103677103710649",
-      "type": "url",
-      "value": "https://auth0-google.com/index.html"
-    },
-    "auth0-google.com/password.html": {
-      "confidence": 0.9,
-      "date": "2026-11-18 17:18:56",
-      "enriched_at": "2026-11-18T18:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing",
-        "aitm"
-      ],
-      "summary": "Fake Google sign-in site (auth0-google.com) using lost-device lure; collects passwords and 2FA/TOTP, with exposed operator dashboard; consistent with AiTM phishing.",
-      "threat_type": "phishing",
-      "tweet_id": "2123103677103710649",
-      "type": "url",
-      "value": "https://auth0-google.com/password.html"
-    },
-    "auth0-google.com/v3/signin/challenge/totp": {
-      "confidence": 0.9,
-      "date": "2026-11-18 17:18:56",
-      "enriched_at": "2026-11-18T18:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing",
-        "aitm"
-      ],
-      "summary": "Fake Google sign-in site (auth0-google.com) using lost-device lure; collects passwords and 2FA/TOTP, with exposed operator dashboard; consistent with AiTM phishing.",
-      "threat_type": "phishing",
-      "tweet_id": "2123103677103710649",
-      "type": "url",
-      "value": "https://auth0-google.com/v3/signin/challenge/totp"
-    },
-    "auth0-google.com/verify.html": {
-      "confidence": 0.9,
-      "date": "2026-11-18 17:18:56",
-      "enriched_at": "2026-11-18T18:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing",
-        "aitm"
-      ],
-      "summary": "Fake Google sign-in site (auth0-google.com) using lost-device lure; collects passwords and 2FA/TOTP, with exposed operator dashboard; consistent with AiTM phishing.",
-      "threat_type": "phishing",
-      "tweet_id": "2123103677103710649",
-      "type": "url",
-      "value": "https://auth0-google.com/verify.html"
     },
     "autoc.net": {
       "confidence": 0.8,
@@ -38731,6 +38520,20 @@
       "type": "sha256",
       "value": "b1871fbbcb58fb660e574096bd9c3886cf9254178d99a96e1b0047e717ce12eb"
     },
+    "b1a182bb476d2edbd5ac6f85f8d84be8e83b9d81b7d5b3c508fed369154e6c98": {
+      "confidence": 0.6,
+      "date": "2026-12-18 15:44:43",
+      "enriched_at": "2026-12-18T18:40:04Z",
+      "family": "enxame-agente",
+      "suggested_tags": [
+        "malware"
+      ],
+      "summary": "Linux x86_64 sample named 'enxame-agente', a botnet/worm agent; very recent submission with no VT detections yet.",
+      "threat_type": "malware",
+      "tweet_id": "2133951603874947346",
+      "type": "sha256",
+      "value": "b1a182bb476d2edbd5ac6f85f8d84be8e83b9d81b7d5b3c508fed369154e6c98"
+    },
     "b1a318236de93c9404635ec457080d1f521061d2b3c529fcc2731f44513f1de9": {
       "confidence": 0.6,
       "date": "2026-12-10 22:02:49",
@@ -39112,21 +38915,6 @@
       "tweet_id": "2127857394889707815",
       "type": "sha256",
       "value": "b5859b4729d4ac93f071bb2a0482c59d152734b055f91cdb8adae62684701fc7"
-    },
-    "b58959f0758871c3b51e099caead01d1c69c17ee2e9bc7ac5dcd1bdc99a61cbd": {
-      "confidence": 0.75,
-      "date": "2026-11-18 16:07:25",
-      "enriched_at": "2026-11-18T18:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "malware",
-        "phishing"
-      ],
-      "summary": "Fake Google Docs site auto-downloads a fake PDF Viewer update via ClickOnce; chain uses InstallUtil, AppDomainManager DLL and a disguised MSI. Final payload unknown.",
-      "threat_type": "malware",
-      "tweet_id": "2123085680519852194",
-      "type": "sha256",
-      "value": "b58959f0758871c3b51e099caead01d1c69c17ee2e9bc7ac5dcd1bdc99a61cbd"
     },
     "b591500bf67c50c3699c9cb840693777bb212fcd77bca7f5278d29459978c9e6": {
       "confidence": 0.5,
@@ -40235,20 +40023,6 @@
       "tweet_id": "2133379592807493881",
       "type": "url",
       "value": "https://bestnyzonsites.com/P1.html"
-    },
-    "betlima262.com": {
-      "confidence": 0.8,
-      "date": "2026-11-18 12:56:20",
-      "enriched_at": "2026-11-18T18:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "scam"
-      ],
-      "summary": "Illegal 8XBET gambling chain: 8x-bet.io redirects to m.betlima262.com, a betting and login-harvesting scam; takedown requested.",
-      "threat_type": "scam",
-      "tweet_id": "2123037589716562000",
-      "type": "domain",
-      "value": "betlima262.com"
     },
     "bf.st": {
       "confidence": 0.8,
@@ -41806,20 +41580,6 @@
       "type": "domain",
       "value": "browse-login.info"
     },
-    "bsd-capital.ai": {
-      "confidence": 0.85,
-      "date": "2026-11-18 12:49:39",
-      "enriched_at": "2026-11-18T18:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "scam"
-      ],
-      "summary": "bsd-capital.ai is a fraudulent trading platform flagged by FINMA as investment fraud.",
-      "threat_type": "scam",
-      "tweet_id": "2123035908123570299",
-      "type": "domain",
-      "value": "bsd-capital.ai"
-    },
     "buggergame.onl": {
       "confidence": 0.8,
       "date": "2026-12-04 15:38:47",
@@ -42002,6 +41762,21 @@
       "tweet_id": "2126346454771904642",
       "type": "sha256",
       "value": "c02822545654341c888cce46cb0cb15b300dc7eac246e44ab24154c1ea446c75"
+    },
+    "c05.45-39-198-18.sslip.io": {
+      "confidence": 0.85,
+      "date": "2026-12-18 14:40:43",
+      "enriched_at": "2026-12-18T18:40:04Z",
+      "family": "NemesIIS",
+      "suggested_tags": [
+        "malware",
+        "c2"
+      ],
+      "summary": "NemesIIS c05 campaign: IIS-targeted cryptojacking via PowerShell installer deploying XMRig, ASPX backdoor, in-memory PE loading, and miner-killing.",
+      "threat_type": "malware",
+      "tweet_id": "2133935495688155535",
+      "type": "domain",
+      "value": "c05.45-39-198-18.sslip.io"
     },
     "c08fd45b34f9b0b9fb30c03186e13bd8188733081a61fb42b1753b35d67bb595": {
       "confidence": 0.85,
@@ -43327,6 +43102,22 @@
       "type": "domain",
       "value": "cc-okx.sh.cn"
     },
+    "cc270e44537019fb3e1c3ec440646c006500f71ee6a5753ba6f1267c0a66ee0f": {
+      "confidence": 0.75,
+      "date": "2026-12-18 14:46:01",
+      "enriched_at": "2026-12-18T18:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "android",
+        "phishing",
+        "malware"
+      ],
+      "summary": "Android malware masquerading as the official Takarazuka (Takarazuka Revue) app, distributed via czcaaacca.ccwu.cc; phishing/fraud lure.",
+      "threat_type": "malware",
+      "tweet_id": "2133936831708479883",
+      "type": "sha256",
+      "value": "cc270e44537019fb3e1c3ec440646c006500f71ee6a5753ba6f1267c0a66ee0f"
+    },
     "cc8c4e845fb834f1f5f74005d68484016a05496d7fc95bce59b2712307488b67": {
       "confidence": 0.8,
       "date": "2026-12-10 08:16:09",
@@ -43462,96 +43253,6 @@
       "tweet_id": "2133061342273929487",
       "type": "domain",
       "value": "cdn-gmail.com"
-    },
-    "cdn-pdfviewer.com": {
-      "confidence": 0.75,
-      "date": "2026-11-18 16:07:25",
-      "enriched_at": "2026-11-18T18:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "malware",
-        "phishing"
-      ],
-      "summary": "Fake Google Docs site auto-downloads a fake PDF Viewer update via ClickOnce; chain uses InstallUtil, AppDomainManager DLL and a disguised MSI. Final payload unknown.",
-      "threat_type": "malware",
-      "tweet_id": "2123085680519852194",
-      "type": "domain",
-      "value": "cdn-pdfviewer.com"
-    },
-    "cdn-pdfviewer.com/app/pdfviewerupdate_1_0_0_0/pdfviewerupdate.manifest": {
-      "confidence": 0.75,
-      "date": "2026-11-18 16:07:25",
-      "enriched_at": "2026-11-18T18:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "malware",
-        "phishing"
-      ],
-      "summary": "Fake Google Docs site auto-downloads a fake PDF Viewer update via ClickOnce; chain uses InstallUtil, AppDomainManager DLL and a disguised MSI. Final payload unknown.",
-      "threat_type": "malware",
-      "tweet_id": "2123085680519852194",
-      "type": "url",
-      "value": "https://cdn-pdfviewer.com/app/PDFViewerUpdate_1_0_0_0/PDFViewerUpdate.manifest"
-    },
-    "cdn-pdfviewer.com/docs/document.pdf": {
-      "confidence": 0.75,
-      "date": "2026-11-18 16:07:25",
-      "enriched_at": "2026-11-18T18:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "malware",
-        "phishing"
-      ],
-      "summary": "Fake Google Docs site auto-downloads a fake PDF Viewer update via ClickOnce; chain uses InstallUtil, AppDomainManager DLL and a disguised MSI. Final payload unknown.",
-      "threat_type": "malware",
-      "tweet_id": "2123085680519852194",
-      "type": "url",
-      "value": "https://cdn-pdfviewer.com/docs/Document.pdf"
-    },
-    "cdn-pdfviewer.com/nxok": {
-      "confidence": 0.75,
-      "date": "2026-11-18 16:07:25",
-      "enriched_at": "2026-11-18T18:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "malware",
-        "phishing"
-      ],
-      "summary": "Fake Google Docs site auto-downloads a fake PDF Viewer update via ClickOnce; chain uses InstallUtil, AppDomainManager DLL and a disguised MSI. Final payload unknown.",
-      "threat_type": "malware",
-      "tweet_id": "2123085680519852194",
-      "type": "url",
-      "value": "https://cdn-pdfviewer.com/nxok"
-    },
-    "cdn-pdfviewer.com/nxstatus": {
-      "confidence": 0.75,
-      "date": "2026-11-18 16:07:25",
-      "enriched_at": "2026-11-18T18:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "malware",
-        "phishing"
-      ],
-      "summary": "Fake Google Docs site auto-downloads a fake PDF Viewer update via ClickOnce; chain uses InstallUtil, AppDomainManager DLL and a disguised MSI. Final payload unknown.",
-      "threat_type": "malware",
-      "tweet_id": "2123085680519852194",
-      "type": "url",
-      "value": "https://cdn-pdfviewer.com/nxstatus"
-    },
-    "cdn-pdfviewer.com/pdfviewerupdate.application": {
-      "confidence": 0.75,
-      "date": "2026-11-18 16:07:25",
-      "enriched_at": "2026-11-18T18:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "malware",
-        "phishing"
-      ],
-      "summary": "Fake Google Docs site auto-downloads a fake PDF Viewer update via ClickOnce; chain uses InstallUtil, AppDomainManager DLL and a disguised MSI. Final payload unknown.",
-      "threat_type": "malware",
-      "tweet_id": "2123085680519852194",
-      "type": "url",
-      "value": "https://cdn-pdfviewer.com/PDFViewerUpdate.application"
     },
     "cdn.luuserjup.live": {
       "confidence": 0.65,
@@ -45893,6 +45594,38 @@
       "type": "domain",
       "value": "cyclenetixsecure.com"
     },
+    "czcaaacca.ccwu.cc": {
+      "confidence": 0.75,
+      "date": "2026-12-18 14:46:01",
+      "enriched_at": "2026-12-18T18:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "android",
+        "phishing",
+        "malware"
+      ],
+      "summary": "Android malware masquerading as the official Takarazuka (Takarazuka Revue) app, distributed via czcaaacca.ccwu.cc; phishing/fraud lure.",
+      "threat_type": "malware",
+      "tweet_id": "2133936831708479883",
+      "type": "domain",
+      "value": "czcaaacca.ccwu.cc"
+    },
+    "czcaaacca.ccwu.cc/dbe2baf2": {
+      "confidence": 0.75,
+      "date": "2026-12-18 14:46:01",
+      "enriched_at": "2026-12-18T18:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "android",
+        "phishing",
+        "malware"
+      ],
+      "summary": "Android malware masquerading as the official Takarazuka (Takarazuka Revue) app, distributed via czcaaacca.ccwu.cc; phishing/fraud lure.",
+      "threat_type": "malware",
+      "tweet_id": "2133936831708479883",
+      "type": "url",
+      "value": "https://czcaaacca.ccwu.cc/dbe2baf2"
+    },
     "czccwj.com": {
       "confidence": 0.8,
       "date": "2026-12-17 05:02:15",
@@ -46103,21 +45836,6 @@
       "tweet_id": "2125577903870279825",
       "type": "md5",
       "value": "d1c7876e63fb0b560f2639e5f4cb2542"
-    },
-    "d1ce325cf7f91362063b2d0215ed255043f45decd7402a1b86c3a036b98727db": {
-      "confidence": 0.55,
-      "date": "2026-11-18 14:27:31",
-      "enriched_at": "2026-11-18T18:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "rat",
-        "malware"
-      ],
-      "summary": "Malicious ISO sample posing as a wealth management profile, uploaded to MalwareBazaar and tagged 'rat1'; likely RAT delivery.",
-      "threat_type": "malware",
-      "tweet_id": "2123060536057172280",
-      "type": "sha256",
-      "value": "d1ce325cf7f91362063b2d0215ed255043f45decd7402a1b86c3a036b98727db"
     },
     "d1e78ea3ea5bba52a38cec85d48101519190add5b2ad5b5ac16a0e158771383e": {
       "confidence": 0.55,
@@ -47257,6 +46975,20 @@
       "type": "url",
       "value": "https://dcvbnm.asia/EpdOFRrq/"
     },
+    "dd7f64efe0ad5413fbfd632aadb39f674a5fa95bd2d9379bb702332d85448fcd": {
+      "confidence": 0.6,
+      "date": "2026-12-18 15:33:48",
+      "enriched_at": "2026-12-18T18:40:04Z",
+      "family": "enxame-agente",
+      "suggested_tags": [
+        "malware"
+      ],
+      "summary": "Linux i686 sample 'enxame-agente' (worm/botnet agent); no detections on VT or Triage yet, sandboxes still running.",
+      "threat_type": "malware",
+      "tweet_id": "2133948855615889664",
+      "type": "sha256",
+      "value": "dd7f64efe0ad5413fbfd632aadb39f674a5fa95bd2d9379bb702332d85448fcd"
+    },
     "ddaf8b8e2687f130f04bc69d9ff507bd6adde10c30cf03aac26cb535d5d947ba": {
       "confidence": 0.4,
       "date": "2026-12-02 15:01:27",
@@ -48077,20 +47809,6 @@
       "type": "domain",
       "value": "diamondv.mountmykey.com"
     },
-    "diangovco.net": {
-      "confidence": 0.6,
-      "date": "2026-11-18 13:56:20",
-      "enriched_at": "2026-11-18T18:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "malware"
-      ],
-      "summary": "Fully undetected HTA file 'reportedianverificar.hta' seen from Colombia, fetched from a diangovco.net URL; Spanish-language lure.",
-      "threat_type": "malware",
-      "tweet_id": "2123052691492401407",
-      "type": "domain",
-      "value": "diangovco.net"
-    },
     "diasorin.mountmykey.com": {
       "confidence": 0.7,
       "date": "2026-12-03 08:16:46",
@@ -48196,18 +47914,6 @@
       "tweet_id": "2131265826867351663",
       "type": "domain",
       "value": "discover.mail-verify-center.com"
-    },
-    "dist-cdn.net": {
-      "confidence": 0.3,
-      "date": "2026-11-18 14:39:46",
-      "enriched_at": "2026-11-18T18:40:04Z",
-      "family": null,
-      "suggested_tags": [],
-      "summary": "Two domains and an IP address shared without context; naming suggests fake CDN/update package infrastructure.",
-      "threat_type": "other",
-      "tweet_id": "2123063621739532639",
-      "type": "domain",
-      "value": "dist-cdn.net"
     },
     "djp.mail-verify-center.com": {
       "confidence": 0.85,
@@ -49563,21 +49269,6 @@
       "tweet_id": "2132432493877891545",
       "type": "sha256",
       "value": "e2fa67cb76ba7aeb3d23308627be11723855b050d61fb9f1badcf93aa8a0184e"
-    },
-    "e30781cbb729a4082fc3b922455e1d01db2350d626eb3d6d7415c95a8e586242": {
-      "confidence": 0.6,
-      "date": "2026-11-18 13:15:49",
-      "enriched_at": "2026-11-18T18:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "apt",
-        "malware"
-      ],
-      "summary": "Vietnamese-language employment contract lure document downloading HelpUtility.exe from mai.shayami.store; tagged as APT activity.",
-      "threat_type": "malware",
-      "tweet_id": "2123042494254624892",
-      "type": "sha256",
-      "value": "e30781cbb729a4082fc3b922455e1d01db2350d626eb3d6d7415c95a8e586242"
     },
     "e3237ed7240c4694a9dcfe605e19d1c9c2ee82a2167ccca83f5eb49ae73200ff": {
       "confidence": 0.65,
@@ -52506,6 +52197,20 @@
       "type": "sha256",
       "value": "f8e68cfecbdcae1c8aa78e4107259810c0cc253da4060fecf79e7dd89f576aec"
     },
+    "f92c43fe99f97bcfdbadef577d26ded602070c67c9cefaaf54f555e02eae7f0d": {
+      "confidence": 0.5,
+      "date": "2026-12-18 13:51:37",
+      "enriched_at": "2026-12-18T18:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware"
+      ],
+      "summary": "ISO 'Veles Finance Trading Bot.iso' seen from Romania on MalwareBazaar; trading-bot lure likely delivering malware.",
+      "threat_type": "malware",
+      "tweet_id": "2133923139453149516",
+      "type": "sha256",
+      "value": "f92c43fe99f97bcfdbadef577d26ded602070c67c9cefaaf54f555e02eae7f0d"
+    },
     "f92d40be3b56109901d1ba531783b061c62b03808203b609cc8c09e7c73cb177": {
       "confidence": 0.8,
       "date": "2026-11-20 00:52:49",
@@ -53023,6 +52728,20 @@
       "tweet_id": "2127475518941352006",
       "type": "sha256",
       "value": "fd73c06576785e0ce9aeaee6a9c90e61949c629b934d0792a3f3c6d37f087858"
+    },
+    "fd940d06235f17d3b81b89384ee1fe4e9ed7a8af33cd196c1a11e314dd0b0086": {
+      "confidence": 0.5,
+      "date": "2026-12-18 13:59:08",
+      "enriched_at": "2026-12-18T18:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware"
+      ],
+      "summary": "ISO 'Corporate_Health_Screening_Packages.PDF' disguised as a PDF, seen from Singapore on MalwareBazaar; likely malware lure.",
+      "threat_type": "malware",
+      "tweet_id": "2133925032468312285",
+      "type": "sha256",
+      "value": "fd940d06235f17d3b81b89384ee1fe4e9ed7a8af33cd196c1a11e314dd0b0086"
     },
     "fd9b1b8c331bc4dfa0d5ef0eb36401d5": {
       "confidence": 0.6,
@@ -55078,6 +54797,21 @@
       "tweet_id": "2131129785472704991",
       "type": "url",
       "value": "http://github.com/kaskitdriod/CS/releases/download/1.1/CoinSpot_TaxFile-Docusign.bat"
+    },
+    "github.com/phantom-c2": {
+      "confidence": 0.7,
+      "date": "2026-12-18 13:00:13",
+      "enriched_at": "2026-12-18T18:40:04Z",
+      "family": "Phantom-C2",
+      "suggested_tags": [
+        "c2",
+        "phishing"
+      ],
+      "summary": "Phantom-C2 implant delivered via email lures targeting Ukraine (e-document themes) using buhdoc.com and related domains.",
+      "threat_type": "c2",
+      "tweet_id": "2133910203498377242",
+      "type": "url",
+      "value": "https://github.com/Phantom-C2"
     },
     "github.com/pikapikachu1v-arch/vsv/raw/refs/heads/main/pew.ps1": {
       "confidence": 0.6,
@@ -59626,6 +59360,20 @@
       "type": "domain",
       "value": "homehearthcooks.com"
     },
+    "honolulu.gov": {
+      "confidence": 0.8,
+      "date": "2026-12-18 17:09:10",
+      "enriched_at": "2026-12-18T18:40:04Z",
+      "family": "Shiba",
+      "suggested_tags": [
+        "ransomware"
+      ],
+      "summary": "Ransomware group 'Shiba' claims a leak-site victim: City and County of Honolulu (local government, Hawaii, USA).",
+      "threat_type": "ransomware",
+      "tweet_id": "2133972855616569383",
+      "type": "domain",
+      "value": "honolulu.gov"
+    },
     "hor.kaitorinihon.jp": {
       "confidence": 0.95,
       "date": "2026-12-01 16:59:42",
@@ -60289,34 +60037,6 @@
       "tweet_id": "2130286573631492100",
       "type": "domain",
       "value": "icloud.delacion.com"
-    },
-    "icloudvsmapalocaliza.click": {
-      "confidence": 0.9,
-      "date": "2026-11-18 13:02:19",
-      "enriched_at": "2026-11-18T18:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Apple/iCloud phishing page on icloudvsmapalocaliza.click, registered 2026-11-06 and hosted on VPS Dedicated (AS197769).",
-      "threat_type": "phishing",
-      "tweet_id": "2123039096318656657",
-      "type": "domain",
-      "value": "icloudvsmapalocaliza.click"
-    },
-    "icloudvsmapalocaliza.click/isignesp.php?correo=-&id=172974": {
-      "confidence": 0.9,
-      "date": "2026-11-18 13:02:19",
-      "enriched_at": "2026-11-18T18:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Apple/iCloud phishing page on icloudvsmapalocaliza.click, registered 2026-11-06 and hosted on VPS Dedicated (AS197769).",
-      "threat_type": "phishing",
-      "tweet_id": "2123039096318656657",
-      "type": "url",
-      "value": "http://icloudvsmapalocaliza.click/isignesp.php?correo=-&id=172974"
     },
     "idpassgoogle.com": {
       "confidence": 0.9,
@@ -61452,20 +61172,6 @@
       "type": "url",
       "value": "https://iudfhjiortjhiurjtshjiortsjh0ipoerwjf.com:8443"
     },
-    "iyegjb.cc": {
-      "confidence": 0.8,
-      "date": "2026-11-18 15:01:29",
-      "enriched_at": "2026-11-18T18:40:04Z",
-      "family": "DarkSword",
-      "suggested_tags": [
-        "malware"
-      ],
-      "summary": "Network of 52+ fake free e-book sites serves an iOS exploit chain (DarkSword-family and Coruna kit) to iPhone visitors based on iOS version.",
-      "threat_type": "malware",
-      "tweet_id": "2123069086137823251",
-      "type": "domain",
-      "value": "iyegjb.cc"
-    },
     "j2mkcafd.mywebcommunity.org": {
       "confidence": 0.75,
       "date": "2026-11-19 11:24:09",
@@ -62374,20 +62080,6 @@
       "type": "domain",
       "value": "jucai7.com"
     },
-    "jun8821.ink": {
-      "confidence": 0.6,
-      "date": "2026-11-18 14:39:21",
-      "enriched_at": "2026-11-18T18:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Domain jun8821.ink reported as phishing, registered via NameSilo.",
-      "threat_type": "phishing",
-      "tweet_id": "2123063516714373374",
-      "type": "domain",
-      "value": "jun8821.ink"
-    },
     "justeat.mail-verify-center.com": {
       "confidence": 0.85,
       "date": "2026-12-11 05:52:24",
@@ -62996,20 +62688,6 @@
       "tweet_id": "2132548605332586726",
       "type": "domain",
       "value": "kland.75511.site"
-    },
-    "klenapp.live": {
-      "confidence": 0.75,
-      "date": "2026-11-18 18:29:56",
-      "enriched_at": "2026-11-19T00:40:03Z",
-      "family": null,
-      "suggested_tags": [
-        "c2"
-      ],
-      "summary": "C2 infrastructure with 'CoreSync C2 Panel' and 'Sync Console' titles, self-signed cert CN c2.local, plus several klen/map-themed domains and IPs.",
-      "threat_type": "c2",
-      "tweet_id": "2123121542183919702",
-      "type": "domain",
-      "value": "klenapp.live"
     },
     "klenna.top": {
       "confidence": 0.75,
@@ -65726,36 +65404,6 @@
       "type": "domain",
       "value": "magazzino.robcospa.com"
     },
-    "mai.shayami.store": {
-      "confidence": 0.6,
-      "date": "2026-11-18 13:15:49",
-      "enriched_at": "2026-11-18T18:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "apt",
-        "malware"
-      ],
-      "summary": "Vietnamese-language employment contract lure document downloading HelpUtility.exe from mai.shayami.store; tagged as APT activity.",
-      "threat_type": "malware",
-      "tweet_id": "2123042494254624892",
-      "type": "domain",
-      "value": "mai.shayami.store"
-    },
-    "mai.shayami.store/helputility.exe": {
-      "confidence": 0.6,
-      "date": "2026-11-18 13:15:49",
-      "enriched_at": "2026-11-18T18:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "apt",
-        "malware"
-      ],
-      "summary": "Vietnamese-language employment contract lure document downloading HelpUtility.exe from mai.shayami.store; tagged as APT activity.",
-      "threat_type": "malware",
-      "tweet_id": "2123042494254624892",
-      "type": "url",
-      "value": "http://mai.shayami.store/HelpUtility.exe"
-    },
     "mail-fbr-gov-pk.surge.sh": {
       "confidence": 0.92,
       "date": "2026-12-18 05:03:31",
@@ -66073,20 +65721,6 @@
       "tweet_id": "2128403055179956707",
       "type": "domain",
       "value": "manpower.mountmykey.com"
-    },
-    "map-service.online": {
-      "confidence": 0.75,
-      "date": "2026-11-18 18:29:56",
-      "enriched_at": "2026-11-19T00:40:03Z",
-      "family": null,
-      "suggested_tags": [
-        "c2"
-      ],
-      "summary": "C2 infrastructure with 'CoreSync C2 Panel' and 'Sync Console' titles, self-signed cert CN c2.local, plus several klen/map-themed domains and IPs.",
-      "threat_type": "c2",
-      "tweet_id": "2123121542183919702",
-      "type": "domain",
-      "value": "map-service.online"
     },
     "marksandspencer.mail-verify-center.com": {
       "confidence": 0.85,
@@ -69770,6 +69404,22 @@
       "type": "domain",
       "value": "nexttools2022.com"
     },
+    "nfiles42.dothome.co.kr": {
+      "confidence": 0.85,
+      "date": "2026-11-23 23:26:43",
+      "enriched_at": "2026-12-18T18:40:04Z",
+      "family": "Kimsuky",
+      "suggested_tags": [
+        "kimsuky",
+        "apt",
+        "phishing"
+      ],
+      "summary": "Kimsuky phishing infrastructure on nfiles42.dothome.co.kr hosting Korean-language lure HTML pages (tax and trader documents).",
+      "threat_type": "phishing",
+      "tweet_id": "2125008170791641508",
+      "type": "domain",
+      "value": "nfiles42.dothome.co.kr"
+    },
     "nhanhcloud.com": {
       "confidence": 0.7,
       "date": "2026-11-23 18:50:58",
@@ -69908,6 +69558,34 @@
       "tweet_id": "2129149500031705431",
       "type": "url",
       "value": "https://nimbuskeep.com/api/bootstrap"
+    },
+    "ninanesrandfar.com": {
+      "confidence": 0.85,
+      "date": "2026-12-18 16:03:23",
+      "enriched_at": "2026-12-18T18:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Phishing URL hosted on ninanesrandfar.com/main.html, IP in Tencent network (AS132203), reported by PhishStats.",
+      "threat_type": "phishing",
+      "tweet_id": "2133956297796247790",
+      "type": "domain",
+      "value": "ninanesrandfar.com"
+    },
+    "ninanesrandfar.com/main.html": {
+      "confidence": 0.85,
+      "date": "2026-12-18 16:03:23",
+      "enriched_at": "2026-12-18T18:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Phishing URL hosted on ninanesrandfar.com/main.html, IP in Tencent network (AS132203), reported by PhishStats.",
+      "threat_type": "phishing",
+      "tweet_id": "2133956297796247790",
+      "type": "url",
+      "value": "https://ninanesrandfar.com/main.html"
     },
     "nintendo-legal.com": {
       "confidence": 0.75,
@@ -75617,23 +75295,6 @@
       "type": "url",
       "value": "http://read-tax.top/index.php?tk=794d422d994ae132cfd15ff73ed6953c"
     },
-    "reads5.dynu.org": {
-      "confidence": 0.75,
-      "date": "2026-11-18 15:04:00",
-      "enriched_at": "2026-11-18T18:40:04Z",
-      "family": "Kimsuky",
-      "suggested_tags": [
-        "kimsuky",
-        "apt",
-        "c2",
-        "malware"
-      ],
-      "summary": "Kimsuky-attributed C2 domain on Dynu dynamic DNS, tagged as APT cyber-espionage infrastructure.",
-      "threat_type": "c2",
-      "tweet_id": "2123069718819119395",
-      "type": "domain",
-      "value": "reads5.dynu.org"
-    },
     "receitafederal.mail-verify-center.com": {
       "confidence": 0.85,
       "date": "2026-12-11 05:52:24",
@@ -76052,34 +75713,6 @@
       "tweet_id": "2133413060731965680",
       "type": "url",
       "value": "https://resourcer.club/DJMDesigns/"
-    },
-    "responditious.com": {
-      "confidence": 0.9,
-      "date": "2026-11-18 15:44:55",
-      "enriched_at": "2026-11-18T18:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Amazon-impersonating phishing sites targeting Japanese users.",
-      "threat_type": "phishing",
-      "tweet_id": "2123080018385621109",
-      "type": "domain",
-      "value": "responditious.com"
-    },
-    "responditious.com/n7qx4km9vz2rp8lc5": {
-      "confidence": 0.9,
-      "date": "2026-11-18 15:44:55",
-      "enriched_at": "2026-11-18T18:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Amazon-impersonating phishing sites targeting Japanese users.",
-      "threat_type": "phishing",
-      "tweet_id": "2123080018385621109",
-      "type": "url",
-      "value": "https://responditious.com/n7Qx4Km9Vz2Rp8Lc5"
     },
     "returnpro.mountmykey.com": {
       "confidence": 0.7,
@@ -77526,6 +77159,20 @@
       "type": "url",
       "value": "http://scaacsnet.com/RB/"
     },
+    "scan-vizinhos.sh": {
+      "confidence": 0.75,
+      "date": "2026-12-18 14:02:05",
+      "enriched_at": "2026-12-18T18:40:04Z",
+      "family": "enxame-agente",
+      "suggested_tags": [
+        "malware"
+      ],
+      "summary": "scan-vizinhos.sh is a spreading script of the enxame botnet that scans each target's /24 on ports 22, 23, 2323, 80, 8080, 5555 (ADB) using bash /dev/tcp.",
+      "threat_type": "malware",
+      "tweet_id": "2133925774378037717",
+      "type": "domain",
+      "value": "scan-vizinhos.sh"
+    },
     "schubert-kamphausen.de": {
       "confidence": 0.9,
       "date": "2026-11-26 08:00:50",
@@ -78227,20 +77874,6 @@
       "tweet_id": "2131484761080180935",
       "type": "url",
       "value": "https://setrak.com.tr/zoom/"
-    },
-    "settingsmap.online": {
-      "confidence": 0.75,
-      "date": "2026-11-18 18:29:56",
-      "enriched_at": "2026-11-19T00:40:03Z",
-      "family": null,
-      "suggested_tags": [
-        "c2"
-      ],
-      "summary": "C2 infrastructure with 'CoreSync C2 Panel' and 'Sync Console' titles, self-signed cert CN c2.local, plus several klen/map-themed domains and IPs.",
-      "threat_type": "c2",
-      "tweet_id": "2123121542183919702",
-      "type": "domain",
-      "value": "settingsmap.online"
     },
     "setupkeyms.live": {
       "confidence": 0.82,
@@ -82480,20 +82113,6 @@
       "type": "url",
       "value": "https://uadudb5mnnjuro3eetszwl7nr40mqujn.lambda-url.ap-northeast-1.on.aws/npa"
     },
-    "uamapklenupdate.online": {
-      "confidence": 0.75,
-      "date": "2026-11-18 18:29:56",
-      "enriched_at": "2026-11-19T00:40:03Z",
-      "family": null,
-      "suggested_tags": [
-        "c2"
-      ],
-      "summary": "C2 infrastructure with 'CoreSync C2 Panel' and 'Sync Console' titles, self-signed cert CN c2.local, plus several klen/map-themed domains and IPs.",
-      "threat_type": "c2",
-      "tweet_id": "2123121542183919702",
-      "type": "domain",
-      "value": "uamapklenupdate.online"
-    },
     "uanwgad.eu.cc": {
       "confidence": 0.8,
       "date": "2026-11-26 04:42:31",
@@ -82878,18 +82497,6 @@
       "tweet_id": "2132524367703580752",
       "type": "domain",
       "value": "updateversion.site"
-    },
-    "updpkg.net": {
-      "confidence": 0.3,
-      "date": "2026-11-18 14:39:46",
-      "enriched_at": "2026-11-18T18:40:04Z",
-      "family": null,
-      "suggested_tags": [],
-      "summary": "Two domains and an IP address shared without context; naming suggests fake CDN/update package infrastructure.",
-      "threat_type": "other",
-      "tweet_id": "2123063621739532639",
-      "type": "domain",
-      "value": "updpkg.net"
     },
     "upensx.com": {
       "confidence": 0.8,
@@ -83831,20 +83438,6 @@
       "type": "url",
       "value": "https://violet.maevwd.asia/NmSWcgGq/"
     },
-    "vip-life.vip": {
-      "confidence": 0.8,
-      "date": "2026-11-18 15:01:29",
-      "enriched_at": "2026-11-18T18:40:04Z",
-      "family": "DarkSword",
-      "suggested_tags": [
-        "malware"
-      ],
-      "summary": "Network of 52+ fake free e-book sites serves an iOS exploit chain (DarkSword-family and Coruna kit) to iPhone visitors based on iOS version.",
-      "threat_type": "malware",
-      "tweet_id": "2123069086137823251",
-      "type": "domain",
-      "value": "vip-life.vip"
-    },
     "virginmoney.mail-verify-center.com": {
       "confidence": 0.85,
       "date": "2026-12-11 05:52:24",
@@ -84248,20 +83841,6 @@
       "tweet_id": "2132391024832188883",
       "type": "url",
       "value": "http://vycatwuta.eu.cc/d/39414bad7e3b/"
-    },
-    "w5r3t.com": {
-      "confidence": 0.8,
-      "date": "2026-11-18 15:01:29",
-      "enriched_at": "2026-11-18T18:40:04Z",
-      "family": "DarkSword",
-      "suggested_tags": [
-        "malware"
-      ],
-      "summary": "Network of 52+ fake free e-book sites serves an iOS exploit chain (DarkSword-family and Coruna kit) to iPhone visitors based on iOS version.",
-      "threat_type": "malware",
-      "tweet_id": "2123069086137823251",
-      "type": "domain",
-      "value": "w5r3t.com"
     },
     "w8xrpmn6teo4.s3.ap-northeast-1.amazonaws.com": {
       "confidence": 0.85,
@@ -84687,34 +84266,6 @@
       "type": "domain",
       "value": "webrobt.org"
     },
-    "webseth.com": {
-      "confidence": 0.9,
-      "date": "2026-11-18 16:28:06",
-      "enriched_at": "2026-11-18T18:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Phishing page on webseth.com targeting a corporate account (centrica.com), hosted at Liquid Web in the US.",
-      "threat_type": "phishing",
-      "tweet_id": "2123090884560617808",
-      "type": "domain",
-      "value": "webseth.com"
-    },
-    "webseth.com/vmail08/o%20v%206/#accounts@centrica.com": {
-      "confidence": 0.9,
-      "date": "2026-11-18 16:28:06",
-      "enriched_at": "2026-11-18T18:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Phishing page on webseth.com targeting a corporate account (centrica.com), hosted at Liquid Web in the US.",
-      "threat_type": "phishing",
-      "tweet_id": "2123090884560617808",
-      "type": "url",
-      "value": "https://webseth.com/vmail08/O%20V%206/#accounts@centrica.com"
-    },
     "webshell.lol": {
       "confidence": 0.6,
       "date": "2026-11-24 06:39:12",
@@ -84908,20 +84459,6 @@
       "tweet_id": "2123520689915445369",
       "type": "domain",
       "value": "wekosy.com"
-    },
-    "wenhuaxiangshan.com": {
-      "confidence": 0.9,
-      "date": "2026-11-18 15:44:55",
-      "enriched_at": "2026-11-18T18:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Amazon-impersonating phishing sites targeting Japanese users.",
-      "threat_type": "phishing",
-      "tweet_id": "2123080018385621109",
-      "type": "domain",
-      "value": "wenhuaxiangshan.com"
     },
     "westpac.mail-verify-center.com": {
       "confidence": 0.85,
@@ -85855,20 +85392,6 @@
       "type": "url",
       "value": "https://www.dashboardkraken.com"
     },
-    "www.diangovco.net/yyabslrgqf1/sjhjns74gb1": {
-      "confidence": 0.6,
-      "date": "2026-11-18 13:56:20",
-      "enriched_at": "2026-11-18T18:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "malware"
-      ],
-      "summary": "Fully undetected HTA file 'reportedianverificar.hta' seen from Colombia, fetched from a diangovco.net URL; Spanish-language lure.",
-      "threat_type": "malware",
-      "tweet_id": "2123052691492401407",
-      "type": "url",
-      "value": "https://www.diangovco.net/yYaBslrgqF1/sJhjNs74GB1"
-    },
     "www.dkgwpqxvfnr.com/upgradeapp/android_92399289.apk": {
       "confidence": 0.75,
       "date": "2026-12-04 17:00:00",
@@ -86649,20 +86172,6 @@
       "tweet_id": "2132907683120353293",
       "type": "url",
       "value": "http://www.videosrentalevent.com:4722"
-    },
-    "www.wenhuaxiangshan.com": {
-      "confidence": 0.9,
-      "date": "2026-11-18 15:44:55",
-      "enriched_at": "2026-11-18T18:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Amazon-impersonating phishing sites targeting Japanese users.",
-      "threat_type": "phishing",
-      "tweet_id": "2123080018385621109",
-      "type": "url",
-      "value": "https://www.wenhuaxiangshan.com"
     },
     "www.whydoesnteverybodyliketechno.com": {
       "confidence": 0.8,
@@ -88784,6 +88293,6 @@
       "value": "\u8acb\u6c42\u66f8\u660e\u7d30\u66f8.pdf.zip"
     }
   },
-  "generated_at": "2026-12-18T12:40:04Z",
+  "generated_at": "2026-12-18T18:40:04Z",
   "window_days": 30
 }
