@@ -54,7 +54,7 @@ If you like the project, please consider:
     </thead>
     <tbody>
     <tr>
-        <th colspan=4>2026-12-18 09:00:33 (UTC)</th>
+        <th colspan=4>2026-12-18 09:15:31 (UTC)</th>
     </tr>
     <tr>
             <th>Today</th>
@@ -187,10 +187,10 @@ Full request/response shapes live in the <a href="https://tweetfeed.live/openapi
 
 | Type | Today | Week | Month | Year |
 | :--- | :---: | :---: | :---: | :---: |
-| **:link: URLs** | 38 | 662 | 3981 | 43809 |
-| **:globe_with_meridians: Domains** | 33 | 479 | 2930 | 36984 |
-| **:triangular_flag_on_post: IPs** | 6 | 213 | 1149 | 9023 |
-| **:1234: SHA256** | 7 | 229 | 1123 | 4448 |
+| **:link: URLs** | 46 | 670 | 3989 | 43817 |
+| **:globe_with_meridians: Domains** | 37 | 483 | 2934 | 36988 |
+| **:triangular_flag_on_post: IPs** | 7 | 214 | 1150 | 9024 |
+| **:1234: SHA256** | 11 | 233 | 1127 | 4452 |
 | **:1234: MD5** | 14 | 68 | 255 | 2183 |
 
 </div>
@@ -207,7 +207,7 @@ Full request/response shapes live in the <a href="https://tweetfeed.live/openapi
 | **#phishing** | 60 | 515 | 2435 | 31237 |
 | **#Kimsuky** | 0 | 12 | 102 | 13460 |
 | **#DPRK** | 0 | 1 | 9 | 11696 |
-| **#malware** | 4 | 214 | 1394 | 5993 |
+| **#malware** | 18 | 228 | 1408 | 6007 |
 | **#C2** | 0 | 48 | 189 | 2203 |
 | **#scam** | 0 | 0 | 42 | 1939 |
 | **#ClickFix** | 0 | 11 | 310 | 1683 |
@@ -232,13 +232,13 @@ These are the busiest 10 of <!-- TAG_COUNT_START -->95<!-- TAG_COUNT_END --> tag
 | **#1** | [skocherhan](https://x.com/skocherhan) | 21 |
 | **#2** | [patialavii](https://x.com/patialavii) | 21 |
 | **#3** | [tdatwja](https://x.com/tdatwja) | 16 |
-| **#4** | [Metemcyber](https://x.com/Metemcyber) | 10 |
-| **#5** | [PhishStats](https://x.com/PhishStats) | 6 |
-| **#6** | [volrant136](https://x.com/volrant136) | 6 |
-| **#7** | [masaomi346](https://x.com/masaomi346) | 5 |
-| **#8** | [fj_twt](https://x.com/fj_twt) | 3 |
-| **#9** | [suyog41](https://x.com/suyog41) | 3 |
-| **#10** | [bomccss](https://x.com/bomccss) | 3 |
+| **#4** | [Malwarehunterr](https://x.com/Malwarehunterr) | 14 |
+| **#5** | [Metemcyber](https://x.com/Metemcyber) | 10 |
+| **#6** | [PhishStats](https://x.com/PhishStats) | 6 |
+| **#7** | [volrant136](https://x.com/volrant136) | 6 |
+| **#8** | [bomccss](https://x.com/bomccss) | 6 |
+| **#9** | [masaomi346](https://x.com/masaomi346) | 5 |
+| **#10** | [fj_twt](https://x.com/fj_twt) | 3 |
 <!-- TOP_REPORTERS_END -->
 
 </div>
