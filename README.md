@@ -54,7 +54,7 @@ If you like the project, please consider:
     </thead>
     <tbody>
     <tr>
-        <th colspan=4>2026-12-18 10:45:30 (UTC)</th>
+        <th colspan=4>2026-12-18 11:00:37 (UTC)</th>
     </tr>
     <tr>
             <th>Today</th>
@@ -187,11 +187,11 @@ Full request/response shapes live in the <a href="https://tweetfeed.live/openapi
 
 | Type | Today | Week | Month | Year |
 | :--- | :---: | :---: | :---: | :---: |
-| **:link: URLs** | 51 | 675 | 3994 | 43822 |
-| **:globe_with_meridians: Domains** | 42 | 488 | 2939 | 36993 |
+| **:link: URLs** | 58 | 682 | 4001 | 43829 |
+| **:globe_with_meridians: Domains** | 47 | 493 | 2944 | 36998 |
 | **:triangular_flag_on_post: IPs** | 8 | 215 | 1151 | 9025 |
-| **:1234: SHA256** | 15 | 237 | 1131 | 4456 |
-| **:1234: MD5** | 14 | 68 | 255 | 2183 |
+| **:1234: SHA256** | 19 | 241 | 1135 | 4460 |
+| **:1234: MD5** | 15 | 69 | 256 | 2184 |
 
 </div>
 
@@ -232,13 +232,13 @@ These are the busiest 10 of <!-- TAG_COUNT_START -->95<!-- TAG_COUNT_END --> tag
 | **#1** | [skocherhan](https://x.com/skocherhan) | 23 |
 | **#2** | [patialavii](https://x.com/patialavii) | 21 |
 | **#3** | [tdatwja](https://x.com/tdatwja) | 16 |
-| **#4** | [Malwarehunterr](https://x.com/Malwarehunterr) | 14 |
-| **#5** | [Metemcyber](https://x.com/Metemcyber) | 10 |
-| **#6** | [PhishStats](https://x.com/PhishStats) | 8 |
-| **#7** | [500mk500](https://x.com/500mk500) | 8 |
-| **#8** | [volrant136](https://x.com/volrant136) | 6 |
-| **#9** | [bomccss](https://x.com/bomccss) | 6 |
-| **#10** | [masaomi346](https://x.com/masaomi346) | 5 |
+| **#4** | [smica83](https://x.com/smica83) | 15 |
+| **#5** | [Malwarehunterr](https://x.com/Malwarehunterr) | 14 |
+| **#6** | [Metemcyber](https://x.com/Metemcyber) | 10 |
+| **#7** | [PhishStats](https://x.com/PhishStats) | 8 |
+| **#8** | [bomccss](https://x.com/bomccss) | 8 |
+| **#9** | [500mk500](https://x.com/500mk500) | 8 |
+| **#10** | [volrant136](https://x.com/volrant136) | 6 |
 <!-- TOP_REPORTERS_END -->
 
 </div>
