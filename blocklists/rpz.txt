@@ -1,7 +1,7 @@
 ; TweetFeed blocklist - Response Policy Zone (BIND/Unbound/PowerDNS Recursor)
 ; Window: 30 days
-; Entries: 2661
-; Updated: 2026-12-18T14:15:31Z
+; Entries: 2663
+; Updated: 2026-12-18T15:00:33Z
 ; Regenerated every 15 min - poll at most every 15 min
 ; Send If-None-Match (ETag) or If-Modified-Since to receive 304 Not Modified
 ; License: CC0
@@ -10,7 +10,7 @@
 ; Community-reported IOCs. Use at your own risk.
 
 $TTL 300
-@ IN SOA localhost. root.localhost. (1797603331 43200 3600 259200 300)
+@ IN SOA localhost. root.localhost. (1797606033 43200 3600 259200 300)
 @ IN NS localhost.
 
 ; == entries ==
@@ -926,6 +926,8 @@ bx.legal-setup.com CNAME .
 *.bx.legal-setup.com CNAME .
 bybit.mail-verify-center.com CNAME .
 *.bybit.mail-verify-center.com CNAME .
+c05.45-39-198-18.sslip.io CNAME .
+*.c05.45-39-198-18.sslip.io CNAME .
 c2.rcx38wltshq2gbdz.lofy.cloud CNAME .
 *.c2.rcx38wltshq2gbdz.lofy.cloud CNAME .
 c2.resolvify.xyz CNAME .
@@ -1232,6 +1234,8 @@ cyberleakgta6.net CNAME .
 *.cyberleakgta6.net CNAME .
 cyclenetixsecure.com CNAME .
 *.cyclenetixsecure.com CNAME .
+czcaaacca.ccwu.cc CNAME .
+*.czcaaacca.ccwu.cc CNAME .
 czccwj.com CNAME .
 *.czccwj.com CNAME .
 czqnl.com CNAME .
