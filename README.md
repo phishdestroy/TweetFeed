@@ -54,7 +54,7 @@ If you like the project, please consider:
     </thead>
     <tbody>
     <tr>
-        <th colspan=4>2026-12-18 06:45:30 (UTC)</th>
+        <th colspan=4>2026-12-18 07:00:31 (UTC)</th>
     </tr>
     <tr>
             <th>Today</th>
@@ -187,11 +187,11 @@ Full request/response shapes live in the <a href="https://tweetfeed.live/openapi
 
 | Type | Today | Week | Month | Year |
 | :--- | :---: | :---: | :---: | :---: |
-| **:link: URLs** | 26 | 650 | 3969 | 43797 |
-| **:globe_with_meridians: Domains** | 25 | 471 | 2922 | 36976 |
-| **:triangular_flag_on_post: IPs** | 2 | 209 | 1145 | 9019 |
+| **:link: URLs** | 29 | 653 | 3972 | 43800 |
+| **:globe_with_meridians: Domains** | 27 | 473 | 2924 | 36978 |
+| **:triangular_flag_on_post: IPs** | 3 | 210 | 1146 | 9020 |
 | **:1234: SHA256** | 4 | 226 | 1120 | 4445 |
-| **:1234: MD5** | 1 | 55 | 242 | 2170 |
+| **:1234: MD5** | 2 | 56 | 243 | 2171 |
 
 </div>
 
@@ -204,7 +204,7 @@ Full request/response shapes live in the <a href="https://tweetfeed.live/openapi
 <!-- TAG_TABLE_START -->
 | Tag | Today | Week | Month | Year |
 | :--- | :---: | :---: | :---: | :---: |
-| **#phishing** | 48 | 503 | 2423 | 31225 |
+| **#phishing** | 52 | 507 | 2427 | 31229 |
 | **#Kimsuky** | 0 | 12 | 102 | 13460 |
 | **#DPRK** | 0 | 1 | 9 | 11696 |
 | **#malware** | 4 | 214 | 1394 | 5993 |
@@ -234,11 +234,11 @@ These are the busiest 10 of <!-- TAG_COUNT_START -->95<!-- TAG_COUNT_END --> tag
 | **#3** | [volrant136](https://x.com/volrant136) | 6 |
 | **#4** | [masaomi346](https://x.com/masaomi346) | 5 |
 | **#5** | [PhishStats](https://x.com/PhishStats) | 4 |
-| **#6** | [fj_twt](https://x.com/fj_twt) | 3 |
-| **#7** | [AddressIntel](https://x.com/AddressIntel) | 2 |
-| **#8** | [papa_anniekey](https://x.com/papa_anniekey) | 1 |
-| **#9** | [fbgwls245](https://x.com/fbgwls245) | 1 |
-| **#10** | [-](https://x.com/-) | 0 |
+| **#6** | [Metemcyber](https://x.com/Metemcyber) | 4 |
+| **#7** | [fj_twt](https://x.com/fj_twt) | 3 |
+| **#8** | [suyog41](https://x.com/suyog41) | 3 |
+| **#9** | [AddressIntel](https://x.com/AddressIntel) | 2 |
+| **#10** | [papa_anniekey](https://x.com/papa_anniekey) | 1 |
 <!-- TOP_REPORTERS_END -->
 
 </div>
