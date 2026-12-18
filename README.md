@@ -54,7 +54,7 @@ If you like the project, please consider:
     </thead>
     <tbody>
     <tr>
-        <th colspan=4>2026-12-18 11:45:31 (UTC)</th>
+        <th colspan=4>2026-12-18 12:00:36 (UTC)</th>
     </tr>
     <tr>
             <th>Today</th>
@@ -187,10 +187,10 @@ Full request/response shapes live in the <a href="https://tweetfeed.live/openapi
 
 | Type | Today | Week | Month | Year |
 | :--- | :---: | :---: | :---: | :---: |
-| **:link: URLs** | 73 | 697 | 4016 | 43844 |
-| **:globe_with_meridians: Domains** | 60 | 506 | 2957 | 37011 |
+| **:link: URLs** | 74 | 698 | 4017 | 43845 |
+| **:globe_with_meridians: Domains** | 61 | 507 | 2958 | 37012 |
 | **:triangular_flag_on_post: IPs** | 10 | 217 | 1153 | 9027 |
-| **:1234: SHA256** | 22 | 244 | 1138 | 4463 |
+| **:1234: SHA256** | 23 | 245 | 1139 | 4464 |
 | **:1234: MD5** | 15 | 69 | 256 | 2184 |
 
 </div>
@@ -231,8 +231,8 @@ These are the busiest 10 of <!-- TAG_COUNT_START -->95<!-- TAG_COUNT_END --> tag
 | :--- | :---: | :---: |
 | **#1** | [skocherhan](https://x.com/skocherhan) | 28 |
 | **#2** | [500mk500](https://x.com/500mk500) | 28 |
-| **#3** | [patialavii](https://x.com/patialavii) | 21 |
-| **#4** | [smica83](https://x.com/smica83) | 21 |
+| **#3** | [smica83](https://x.com/smica83) | 22 |
+| **#4** | [patialavii](https://x.com/patialavii) | 21 |
 | **#5** | [tdatwja](https://x.com/tdatwja) | 16 |
 | **#6** | [Malwarehunterr](https://x.com/Malwarehunterr) | 14 |
 | **#7** | [Metemcyber](https://x.com/Metemcyber) | 10 |
