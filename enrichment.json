@@ -1,5 +1,5 @@
 {
-  "count": 5867,
+  "count": 5879,
   "dead_tweets": {
     "2123505733123588277": {
       "attempts": 2,
@@ -17,9 +17,9 @@
       "attempts": 2,
       "last_attempt": "2026-12-17T06:40:05Z"
     },
-    "2125635575982293258": {
-      "attempts": 2,
-      "last_attempt": "2026-12-11T06:40:04Z"
+    "2125601636097966556": {
+      "attempts": 1,
+      "last_attempt": "2026-12-18T06:40:04Z"
     },
     "2127633087324668119": {
       "attempts": 2,
@@ -53,13 +53,9 @@
       "attempts": 2,
       "last_attempt": "2026-12-18T00:40:04Z"
     },
-    "2133671432890790068": {
-      "attempts": 1,
-      "last_attempt": "2026-12-18T00:40:04Z"
-    },
     "2133683186605437095": {
-      "attempts": 1,
-      "last_attempt": "2026-12-18T00:40:04Z"
+      "attempts": 2,
+      "last_attempt": "2026-12-18T06:40:04Z"
     }
   },
   "entries": {
@@ -1704,6 +1700,20 @@
       "type": "ip",
       "value": "102.220.163.156"
     },
+    "102.220.163.79": {
+      "confidence": 0.75,
+      "date": "2026-11-18 10:19:04",
+      "enriched_at": "2026-12-18T06:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "c2"
+      ],
+      "summary": "Sandbox analysis showing a beacon API endpoint on 102.220.163.79:18081, indicating C2 activity.",
+      "threat_type": "c2",
+      "tweet_id": "2122998014600183897",
+      "type": "ip",
+      "value": "102.220.163.79"
+    },
     "102.220.163.79:18081/api/beacon": {
       "confidence": 0.55,
       "date": "2026-11-18 10:19:04",
@@ -2762,22 +2772,6 @@
       "tweet_id": "2123402257655799901",
       "type": "ip",
       "value": "104.198.118.38"
-    },
-    "104.198.122.168": {
-      "confidence": 0.8,
-      "date": "2026-11-18 03:28:27",
-      "enriched_at": "2026-12-16T12:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing",
-        "android",
-        "malware"
-      ],
-      "summary": "Japanese phishing campaign impersonating ANA with CAPTCHA and QR code pages on 104.198.122.168 delivering a malicious Android APK.",
-      "threat_type": "phishing",
-      "tweet_id": "2122894677968089143",
-      "type": "ip",
-      "value": "104.198.122.168"
     },
     "104.199.183.74": {
       "confidence": 0.7,
@@ -4974,20 +4968,6 @@
       "type": "ip",
       "value": "130.94.35.151"
     },
-    "131.112.13.28": {
-      "confidence": 0.9,
-      "date": "2026-11-18 03:54:57",
-      "enriched_at": "2026-11-18T06:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Amazon-themed phishing sites on tortade.net and eservice7-11yjsg.shop with redirect, reported via Japanese university blog.",
-      "threat_type": "phishing",
-      "tweet_id": "2122901346009649441",
-      "type": "ip",
-      "value": "131.112.13.28"
-    },
     "132.243.175.146": {
       "confidence": 0.55,
       "date": "2026-12-10 23:22:58",
@@ -5090,6 +5070,20 @@
       "tweet_id": "2130246121842995384",
       "type": "url",
       "value": "http://134.122.135.99"
+    },
+    "134.122.139.114": {
+      "confidence": 0.6,
+      "date": "2026-11-24 22:58:44",
+      "enriched_at": "2026-12-18T06:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware"
+      ],
+      "summary": "Malicious executable lure about anomalous billing statements reported on MalwareBazaar, associated with IP 134.122.139.114.",
+      "threat_type": "malware",
+      "tweet_id": "2125363517251563902",
+      "type": "url",
+      "value": "http://134.122.139.114"
     },
     "134.122.139.114:8080": {
       "confidence": 0.5,
@@ -9965,6 +9959,20 @@
       "type": "url",
       "value": "http://177.104.169.18"
     },
+    "177.2.17.124": {
+      "confidence": 0.9,
+      "date": "2026-12-18 06:02:01",
+      "enriched_at": "2026-12-18T06:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Phishing site starbucksfans[.]lol reported by PhishStats, hosted on IP 177.2.17.124 (AS8796, Brazil).",
+      "threat_type": "phishing",
+      "tweet_id": "2133804962144756114",
+      "type": "ip",
+      "value": "177.2.17.124"
+    },
     "177.221.180.26": {
       "confidence": 0.2,
       "date": "2026-12-02 02:16:16",
@@ -12447,34 +12455,6 @@
       "type": "sha256",
       "value": "1a25dea62bf65fa114dafa548023a9fbbf06961e72b7015a3b03b75f0bdde413"
     },
-    "1a43b6c2dbf3fcc8.eservice7-11yjsg.shop": {
-      "confidence": 0.9,
-      "date": "2026-11-18 03:56:53",
-      "enriched_at": "2026-11-18T06:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Amazon-themed phishing site on eservice7-11yjsg.shop redirecting to fa5b15.76k.site.",
-      "threat_type": "phishing",
-      "tweet_id": "2122901835786924245",
-      "type": "domain",
-      "value": "1a43b6c2dbf3fcc8.eservice7-11yjsg.shop"
-    },
-    "1a43b6c2dbf3fcc8.tortade.net": {
-      "confidence": 0.9,
-      "date": "2026-11-18 03:56:52",
-      "enriched_at": "2026-11-18T06:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Amazon-themed phishing site on tortade.net reported by a Japanese university blog, with redirect behavior.",
-      "threat_type": "phishing",
-      "tweet_id": "2122901831814988193",
-      "type": "domain",
-      "value": "1a43b6c2dbf3fcc8.tortade.net"
-    },
     "1a5e9475d48d910a590325a1c3561ff7b5b620dcbe9b4ac0507ae90eb01665cf": {
       "confidence": 0.65,
       "date": "2026-12-15 19:01:39",
@@ -13099,20 +13079,6 @@
       "tweet_id": "2127777417171448035",
       "type": "url",
       "value": "http://20.187.149.16"
-    },
-    "20.194.7.206": {
-      "confidence": 0.9,
-      "date": "2026-11-18 03:28:26",
-      "enriched_at": "2026-11-18T06:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "ANA-themed phishing site at uposp.com with redirect and CAPTCHA, reported by a Japanese university blog.",
-      "threat_type": "phishing",
-      "tweet_id": "2122894675577348601",
-      "type": "ip",
-      "value": "20.194.7.206"
     },
     "20.197.178.60": {
       "confidence": 0.9,
@@ -14819,6 +14785,22 @@
       "tweet_id": "2126627170374107542",
       "type": "url",
       "value": "https://251126.ngrok.app/MicrosoftWindowsMosHost.exe"
+    },
+    "2521b4641b7c07a88cc22a631a7b0afa1773daf5532ff87e89f2ca022c6f3133": {
+      "confidence": 0.82,
+      "date": "2026-12-18 02:49:36",
+      "enriched_at": "2026-12-18T06:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "android",
+        "phishing",
+        "malware"
+      ],
+      "summary": "Japanese phishing email impersonating Rakuten (R-Point) that links to a site distributing an Android malware APK.",
+      "threat_type": "malware",
+      "tweet_id": "2133756536765988885",
+      "type": "sha256",
+      "value": "2521b4641b7c07a88cc22a631a7b0afa1773daf5532ff87e89f2ca022c6f3133"
     },
     "253f56d6b4008ffaedee6ee1b889b4dd82403ba8ab8ea559ca6d72d95a045a6b": {
       "confidence": 0.45,
@@ -17430,6 +17412,22 @@
       "type": "sha256",
       "value": "363aa42736f255b390588cdba0ae90bdcfe99ddf0154688d8266fd22b61bebe5"
     },
+    "363da37ea8c885be608e92ee304c7e9b20ddd40b371504a22d1d6847dc2443dc": {
+      "confidence": 0.8,
+      "date": "2026-12-18 04:53:50",
+      "enriched_at": "2026-12-18T06:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "android",
+        "phishing",
+        "malware"
+      ],
+      "summary": "Android malware disguised as Amazon, distributed via a phishing site; associated APK hash reported on VirusTotal.",
+      "threat_type": "malware",
+      "tweet_id": "2133787801598693773",
+      "type": "sha256",
+      "value": "363da37ea8c885be608e92ee304c7e9b20ddd40b371504a22d1d6847dc2443dc"
+    },
     "364d13995b4445349688692ee25e55da": {
       "confidence": 0.3,
       "date": "2026-12-08 10:16:22",
@@ -18985,34 +18983,6 @@
       "type": "url",
       "value": "http://42.98.227.153"
     },
-    "4217eaeef30905fb.eservice7-11yjsg.shop": {
-      "confidence": 0.9,
-      "date": "2026-11-18 03:54:57",
-      "enriched_at": "2026-11-18T06:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Amazon-themed phishing sites on tortade.net and eservice7-11yjsg.shop with redirect, reported via Japanese university blog.",
-      "threat_type": "phishing",
-      "tweet_id": "2122901346009649441",
-      "type": "domain",
-      "value": "4217eaeef30905fb.eservice7-11yjsg.shop"
-    },
-    "4217eaeef30905fb.tortade.net": {
-      "confidence": 0.9,
-      "date": "2026-11-18 03:54:57",
-      "enriched_at": "2026-11-18T06:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Amazon-themed phishing sites on tortade.net and eservice7-11yjsg.shop with redirect, reported via Japanese university blog.",
-      "threat_type": "phishing",
-      "tweet_id": "2122901346009649441",
-      "type": "domain",
-      "value": "4217eaeef30905fb.tortade.net"
-    },
     "427771e87cbc62f64e21e6b6dc28cdea4c24c689f21b76f546066dcc390d324c": {
       "confidence": 0.85,
       "date": "2026-12-05 09:47:00",
@@ -19398,20 +19368,6 @@
       "type": "ip",
       "value": "43.164.196.19"
     },
-    "43.165.128.113": {
-      "confidence": 0.9,
-      "date": "2026-11-18 03:28:26",
-      "enriched_at": "2026-11-18T06:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "ANA-themed phishing site at uposp.com with redirect and CAPTCHA, reported by a Japanese university blog.",
-      "threat_type": "phishing",
-      "tweet_id": "2122894675577348601",
-      "type": "ip",
-      "value": "43.165.128.113"
-    },
     "43.165.128.22": {
       "confidence": 0.9,
       "date": "2026-11-19 02:43:00",
@@ -19498,20 +19454,6 @@
       "tweet_id": "2130888062871974068",
       "type": "url",
       "value": "http://43.165.138.141"
-    },
-    "43.165.166.69": {
-      "confidence": 0.85,
-      "date": "2026-11-18 03:56:53",
-      "enriched_at": "2026-11-18T12:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Amazon-themed phishing at eservice7-11yjsg.shop on 43.165.166.69, redirecting to a second phishing site.",
-      "threat_type": "phishing",
-      "tweet_id": "2122901835786924245",
-      "type": "ip",
-      "value": "43.165.166.69"
     },
     "43.165.167.45": {
       "confidence": 0.85,
@@ -21243,20 +21185,6 @@
       "tweet_id": "2125579874718908568",
       "type": "ip",
       "value": "47.79.40.236"
-    },
-    "47.79.86.8": {
-      "confidence": 0.9,
-      "date": "2026-11-18 03:56:53",
-      "enriched_at": "2026-11-18T06:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Amazon-themed phishing site on eservice7-11yjsg.shop redirecting to fa5b15.76k.site.",
-      "threat_type": "phishing",
-      "tweet_id": "2122901835786924245",
-      "type": "ip",
-      "value": "47.79.86.8"
     },
     "47.79.89.122": {
       "confidence": 0.4,
@@ -25096,20 +25024,6 @@
       "tweet_id": "2126073521902342536",
       "type": "ip",
       "value": "68.178.201.55"
-    },
-    "68.210.36.164": {
-      "confidence": 0.9,
-      "date": "2026-11-18 03:56:52",
-      "enriched_at": "2026-11-18T06:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Amazon-themed phishing site on tortade.net reported by a Japanese university blog, with redirect behavior.",
-      "threat_type": "phishing",
-      "tweet_id": "2122901831814988193",
-      "type": "ip",
-      "value": "68.210.36.164"
     },
     "68.66.226.89": {
       "confidence": 0.9,
@@ -33122,20 +33036,6 @@
       "type": "sha256",
       "value": "a49f43d0ae373cb35df2cb7a5542bc58234764dad15a628d28a5c67fc6834357"
     },
-    "a4d47f8035dcf7cc0c70c52559ec00a5070b85c9a84921aa8c35a80d11cdaae0": {
-      "confidence": 0.8,
-      "date": "2026-11-18 04:11:42",
-      "enriched_at": "2026-11-18T06:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Docusign-themed phishing page at rajasthanagroproduct.com delivering a Nizlo RMM payload.",
-      "threat_type": "phishing",
-      "tweet_id": "2122905564691001810",
-      "type": "sha256",
-      "value": "a4d47f8035dcf7cc0c70c52559ec00a5070b85c9a84921aa8c35a80d11cdaae0"
-    },
     "a4dc7f6ca11bd07162b43f6c6804927569c97c5640b4c3c6dde0c150402a63e1": {
       "confidence": 0.7,
       "date": "2026-11-19 22:54:54",
@@ -34389,6 +34289,20 @@
       "type": "domain",
       "value": "aeat.mail-verify-center.com"
     },
+    "aecid.es": {
+      "confidence": 0.9,
+      "date": "2026-12-18 02:34:29",
+      "enriched_at": "2026-12-18T06:40:04Z",
+      "family": "Hyflock",
+      "suggested_tags": [
+        "ransomware"
+      ],
+      "summary": "Ransom group Hyflock lists AECID, the Spanish Agency for International Development Cooperation, as a victim.",
+      "threat_type": "ransomware",
+      "tweet_id": "2133752733069201709",
+      "type": "domain",
+      "value": "aecid.es"
+    },
     "aed03d17b03fa1337de442eb17d1740db5bac1ca530b9615b520724180933d46": {
       "confidence": 0.85,
       "date": "2026-12-03 00:52:02",
@@ -34832,6 +34746,34 @@
       "type": "domain",
       "value": "aircastle.mountmykey.com"
     },
+    "airconalgarve.com": {
+      "confidence": 0.85,
+      "date": "2026-12-18 04:52:56",
+      "enriched_at": "2026-12-18T06:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Multiple phishing URLs with the /ftx path observed delivering an RMM (remote monitoring and management) payload.",
+      "threat_type": "phishing",
+      "tweet_id": "2133787576536584260",
+      "type": "domain",
+      "value": "airconalgarve.com"
+    },
+    "airconalgarve.com/ftx": {
+      "confidence": 0.85,
+      "date": "2026-12-18 04:52:56",
+      "enriched_at": "2026-12-18T06:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Multiple phishing URLs with the /ftx path observed delivering an RMM (remote monitoring and management) payload.",
+      "threat_type": "phishing",
+      "tweet_id": "2133787576536584260",
+      "type": "url",
+      "value": "https://airconalgarve.com/ftx"
+    },
     "airfrance.mail-verify-center.com": {
       "confidence": 0.85,
       "date": "2026-12-11 05:52:24",
@@ -34964,6 +34906,34 @@
       "tweet_id": "2127905693919265262",
       "type": "domain",
       "value": "aiwax.app"
+    },
+    "akalabar.com.br": {
+      "confidence": 0.88,
+      "date": "2026-12-18 04:40:44",
+      "enriched_at": "2026-12-18T06:40:04Z",
+      "family": "EclipseRMM",
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Adobe-themed phishing page delivering an EclipseRMM remote monitoring payload.",
+      "threat_type": "phishing",
+      "tweet_id": "2133784503298785421",
+      "type": "domain",
+      "value": "akalabar.com.br"
+    },
+    "akalabar.com.br/securedocs/open.adobe.html": {
+      "confidence": 0.88,
+      "date": "2026-12-18 04:40:44",
+      "enriched_at": "2026-12-18T06:40:04Z",
+      "family": "EclipseRMM",
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Adobe-themed phishing page delivering an EclipseRMM remote monitoring payload.",
+      "threat_type": "phishing",
+      "tweet_id": "2133784503298785421",
+      "type": "url",
+      "value": "https://akalabar.com.br/securedocs/open.adobe.html"
     },
     "akingump.secureappsettings.com": {
       "confidence": 0.75,
@@ -35718,6 +35688,34 @@
       "tweet_id": "2123351819292185068",
       "type": "url",
       "value": "https://amendments-grace-suggested-effects.trycloudflare.com/download/update"
+    },
+    "amepiequipamentos.com.br": {
+      "confidence": 0.85,
+      "date": "2026-12-18 04:52:56",
+      "enriched_at": "2026-12-18T06:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Multiple phishing URLs with the /ftx path observed delivering an RMM (remote monitoring and management) payload.",
+      "threat_type": "phishing",
+      "tweet_id": "2133787576536584260",
+      "type": "domain",
+      "value": "amepiequipamentos.com.br"
+    },
+    "amepiequipamentos.com.br/ftx": {
+      "confidence": 0.85,
+      "date": "2026-12-18 04:52:56",
+      "enriched_at": "2026-12-18T06:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Multiple phishing URLs with the /ftx path observed delivering an RMM (remote monitoring and management) payload.",
+      "threat_type": "phishing",
+      "tweet_id": "2133787576536584260",
+      "type": "url",
+      "value": "https://amepiequipamentos.com.br/ftx"
     },
     "ameriben.mountmykey.com": {
       "confidence": 0.7,
@@ -39197,6 +39195,20 @@
       "type": "domain",
       "value": "baincapital.legal-setup.com"
     },
+    "bancosantacruz.com": {
+      "confidence": 0.9,
+      "date": "2026-12-18 02:04:10",
+      "enriched_at": "2026-12-18T06:40:04Z",
+      "family": "The Gentlemen",
+      "suggested_tags": [
+        "ransomware"
+      ],
+      "summary": "Ransom group The Gentlemen lists Banco Santa Cruz (Argentina, banking) as a victim.",
+      "threat_type": "ransomware",
+      "tweet_id": "2133745103097458830",
+      "type": "domain",
+      "value": "bancosantacruz.com"
+    },
     "bandolmeubles.shop": {
       "confidence": 0.6,
       "date": "2026-12-04 12:15:48",
@@ -40999,6 +41011,34 @@
       "tweet_id": "2131265826867351663",
       "type": "domain",
       "value": "bmo.mail-verify-center.com"
+    },
+    "bncs.co.mz": {
+      "confidence": 0.88,
+      "date": "2026-12-18 03:50:49",
+      "enriched_at": "2026-12-18T06:40:04Z",
+      "family": "ScreenConnect",
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Adobe-themed phishing page leading to a ScreenConnect client installer MSI used as an RMM payload.",
+      "threat_type": "phishing",
+      "tweet_id": "2133771944520724631",
+      "type": "domain",
+      "value": "bncs.co.mz"
+    },
+    "bncs.co.mz/adobe_r.html": {
+      "confidence": 0.88,
+      "date": "2026-12-18 03:50:49",
+      "enriched_at": "2026-12-18T06:40:04Z",
+      "family": "ScreenConnect",
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Adobe-themed phishing page leading to a ScreenConnect client installer MSI used as an RMM payload.",
+      "threat_type": "phishing",
+      "tweet_id": "2133771944520724631",
+      "type": "url",
+      "value": "https://bncs.co.mz/Adobe_R.html"
     },
     "bnpparibas.mail-verify-center.com": {
       "confidence": 0.85,
@@ -44640,34 +44680,6 @@
       "type": "domain",
       "value": "commbank.mail-verify-center.com"
     },
-    "conatem.com": {
-      "confidence": 0.8,
-      "date": "2026-11-18 03:56:46",
-      "enriched_at": "2026-11-18T06:40:05Z",
-      "family": "ScreenConnect",
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Adobe-themed phishing page at conatem.com leading to a ScreenConnect RMM client installer download.",
-      "threat_type": "phishing",
-      "tweet_id": "2122901803000099185",
-      "type": "domain",
-      "value": "conatem.com"
-    },
-    "conatem.com/adobestudio.html": {
-      "confidence": 0.8,
-      "date": "2026-11-18 03:56:46",
-      "enriched_at": "2026-11-18T06:40:05Z",
-      "family": "ScreenConnect",
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Adobe-themed phishing page at conatem.com leading to a ScreenConnect RMM client installer download.",
-      "threat_type": "phishing",
-      "tweet_id": "2122901803000099185",
-      "type": "url",
-      "value": "http://conatem.com/adobeStudio.html"
-    },
     "concentra.mountmykey.com": {
       "confidence": 0.7,
       "date": "2026-12-03 08:16:46",
@@ -44946,21 +44958,6 @@
       "tweet_id": "2133490841167487239",
       "type": "domain",
       "value": "corporate.ford.com"
-    },
-    "corporateair-jp.com": {
-      "confidence": 0.85,
-      "date": "2026-11-18 03:28:27",
-      "enriched_at": "2026-11-18T06:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing",
-        "android"
-      ],
-      "summary": "ANA-themed phishing chain on multiple -jp.com domains with CAPTCHA, QR code and fake Android APK download.",
-      "threat_type": "phishing",
-      "tweet_id": "2122894677968089143",
-      "type": "domain",
-      "value": "corporateair-jp.com"
     },
     "corporateairp.com": {
       "confidence": 0.8,
@@ -46922,22 +46919,6 @@
       "tweet_id": "2131091895283576940",
       "type": "sha256",
       "value": "de21a245100afd69c29e6a11bad2c7fc19dc3c94456e6b7c87839c33df165517"
-    },
-    "deamas.eu.cc": {
-      "confidence": 0.7,
-      "date": "2026-11-18 04:54:23",
-      "enriched_at": "2026-11-18T06:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "android",
-        "malware",
-        "phishing"
-      ],
-      "summary": "Android malware masquerading as DramaTV app, distributed via deamas.eu.cc; sample hash reported on VirusTotal.",
-      "threat_type": "malware",
-      "tweet_id": "2122916304273412514",
-      "type": "domain",
-      "value": "deamas.eu.cc"
     },
     "deathorgloryi.com": {
       "confidence": 0.8,
@@ -49096,22 +49077,6 @@
       "type": "md5",
       "value": "e2c9d44c415f4ab8ab66331d78be7438"
     },
-    "e2d751d3167ac94b0b34d5a8e8d061e8785973981cab44e0b64df458d0320b9c": {
-      "confidence": 0.7,
-      "date": "2026-11-18 04:54:23",
-      "enriched_at": "2026-11-18T06:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "android",
-        "malware",
-        "phishing"
-      ],
-      "summary": "Android malware masquerading as DramaTV app, distributed via deamas.eu.cc; sample hash reported on VirusTotal.",
-      "threat_type": "malware",
-      "tweet_id": "2122916304273412514",
-      "type": "sha256",
-      "value": "e2d751d3167ac94b0b34d5a8e8d061e8785973981cab44e0b64df458d0320b9c"
-    },
     "e2fa67cb76ba7aeb3d23308627be11723855b050d61fb9f1badcf93aa8a0184e": {
       "confidence": 0.85,
       "date": "2026-12-14 11:08:19",
@@ -50130,6 +50095,20 @@
       "type": "sha256",
       "value": "ed1df55bbfb9101b28f8b0e3e3a4bab9ad584fe2e63c75c815d3d2f3307291ca"
     },
+    "ed3b3b3dafb43ece1def0ae0aa4d67f3a37c237dc62e921b0ed8b7f0b2591a98": {
+      "confidence": 0.88,
+      "date": "2026-12-18 04:40:44",
+      "enriched_at": "2026-12-18T06:40:04Z",
+      "family": "EclipseRMM",
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Adobe-themed phishing page delivering an EclipseRMM remote monitoring payload.",
+      "threat_type": "phishing",
+      "tweet_id": "2133784503298785421",
+      "type": "sha256",
+      "value": "ed3b3b3dafb43ece1def0ae0aa4d67f3a37c237dc62e921b0ed8b7f0b2591a98"
+    },
     "ed8381e7d14b8df61dc73133c030d1cce3e51c867853f192792cf5f1518516f0": {
       "confidence": 0.6,
       "date": "2026-12-11 15:17:02",
@@ -50416,6 +50395,22 @@
       "tweet_id": "2128628749658685553",
       "type": "sha256",
       "value": "efe95331de71c74f2f415973bba2dbe11e13b82758de9ae49b89e69da6ede61a"
+    },
+    "eghgferr.eu.cc": {
+      "confidence": 0.8,
+      "date": "2026-12-18 04:53:50",
+      "enriched_at": "2026-12-18T06:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "android",
+        "phishing",
+        "malware"
+      ],
+      "summary": "Android malware disguised as Amazon, distributed via a phishing site; associated APK hash reported on VirusTotal.",
+      "threat_type": "malware",
+      "tweet_id": "2133787801598693773",
+      "type": "domain",
+      "value": "eghgferr.eu.cc"
     },
     "elcorteingles.mail-verify-center.com": {
       "confidence": 0.85,
@@ -51167,6 +51162,20 @@
       "tweet_id": "2130770314015670585",
       "type": "url",
       "value": "https://exchange-distrubution.danadexam.ir/32d5b4951938"
+    },
+    "exchange-pral-pk.b-cdn.net": {
+      "confidence": 0.92,
+      "date": "2026-12-18 05:03:31",
+      "enriched_at": "2026-12-18T06:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Fake Outlook/OWA login page on surge.sh impersonating Pakistan's FBR tax authority, exfiltrating credentials to a workers.dev endpoint and served via b-cdn.net.",
+      "threat_type": "phishing",
+      "tweet_id": "2133790239240212522",
+      "type": "domain",
+      "value": "exchange-pral-pk.b-cdn.net"
     },
     "exchangeshop.online": {
       "confidence": 0.85,
@@ -52094,20 +52103,6 @@
       "type": "sha256",
       "value": "fa3b21e68034c28213f2c8168dfb969443581893c63f6ae65fec8b360313a3a8"
     },
-    "fa5b15.76k.site": {
-      "confidence": 0.9,
-      "date": "2026-11-18 03:56:53",
-      "enriched_at": "2026-11-18T06:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Amazon-themed phishing site on eservice7-11yjsg.shop redirecting to fa5b15.76k.site.",
-      "threat_type": "phishing",
-      "tweet_id": "2122901835786924245",
-      "type": "domain",
-      "value": "fa5b15.76k.site"
-    },
     "fa5d9de5992d0140d3fee658baef7f49623799fe4d11406e4737574964d4f135": {
       "confidence": 0.6,
       "date": "2026-12-01 20:05:33",
@@ -52725,6 +52720,23 @@
       "tweet_id": "2131707854327337172",
       "type": "sha256",
       "value": "ff0e2978c55d10c9b000b0ce937894a2762046b0ed098550a0c8e2fdc950ab11"
+    },
+    "ff2db1f757b3c270b9845c0361bc8595": {
+      "confidence": 0.75,
+      "date": "2026-12-18 01:23:23",
+      "enriched_at": "2026-12-18T06:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "android",
+        "phishing",
+        "malware",
+        "c2"
+      ],
+      "summary": "Android malware disguised as Seven-Eleven, with C2 infrastructure details (websocket and HTTP endpoints) and a phishing distribution site.",
+      "threat_type": "malware",
+      "tweet_id": "2133734841116209303",
+      "type": "md5",
+      "value": "ff2db1f757b3c270b9845c0361bc8595"
     },
     "ff4ec1cca4746e33d1205ed434e1e2ac9cee71fec477b032f56d3bde577626d2": {
       "confidence": 0.85,
@@ -54327,6 +54339,34 @@
       "tweet_id": "2125214609678463053",
       "type": "domain",
       "value": "gh.drgdj.top"
+    },
+    "gigarush.com": {
+      "confidence": 0.85,
+      "date": "2026-12-18 04:52:56",
+      "enriched_at": "2026-12-18T06:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Multiple phishing URLs with the /ftx path observed delivering an RMM (remote monitoring and management) payload.",
+      "threat_type": "phishing",
+      "tweet_id": "2133787576536584260",
+      "type": "domain",
+      "value": "gigarush.com"
+    },
+    "gigarush.com/ftx": {
+      "confidence": 0.85,
+      "date": "2026-12-18 04:52:56",
+      "enriched_at": "2026-12-18T06:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Multiple phishing URLs with the /ftx path observed delivering an RMM (remote monitoring and management) payload.",
+      "threat_type": "phishing",
+      "tweet_id": "2133787576536584260",
+      "type": "url",
+      "value": "https://gigarush.com/ftx"
     },
     "github.com/appcloudinstaller/docusign/releases/download/v4.9.0/docusign.bat": {
       "confidence": 0.8,
@@ -60167,34 +60207,6 @@
       "type": "domain",
       "value": "instagram-login.desireblueuniforms.com"
     },
-    "instalprime.com.br": {
-      "confidence": 0.8,
-      "date": "2026-11-18 03:53:41",
-      "enriched_at": "2026-11-18T06:40:05Z",
-      "family": "ScreenConnect",
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Docusign-themed phishing page at instalprime.com.br delivering a ScreenConnect RMM payload hosted on pixeldrain.",
-      "threat_type": "phishing",
-      "tweet_id": "2122901027091513502",
-      "type": "domain",
-      "value": "instalprime.com.br"
-    },
-    "instalprime.com.br/typ.html": {
-      "confidence": 0.8,
-      "date": "2026-11-18 03:53:41",
-      "enriched_at": "2026-11-18T06:40:05Z",
-      "family": "ScreenConnect",
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Docusign-themed phishing page at instalprime.com.br delivering a ScreenConnect RMM payload hosted on pixeldrain.",
-      "threat_type": "phishing",
-      "tweet_id": "2122901027091513502",
-      "type": "url",
-      "value": "https://instalprime.com.br/typ.html"
-    },
     "instance-ct4sfk-relay.screenconnect.com": {
       "confidence": 0.85,
       "date": "2026-11-24 18:19:45",
@@ -62046,21 +62058,6 @@
       "type": "url",
       "value": "https://kerino.vip/p/virusbuster"
     },
-    "kerrleathers-jp.com": {
-      "confidence": 0.85,
-      "date": "2026-11-18 03:28:27",
-      "enriched_at": "2026-11-18T06:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing",
-        "android"
-      ],
-      "summary": "ANA-themed phishing chain on multiple -jp.com domains with CAPTCHA, QR code and fake Android APK download.",
-      "threat_type": "phishing",
-      "tweet_id": "2122894677968089143",
-      "type": "domain",
-      "value": "kerrleathers-jp.com"
-    },
     "kestraaaa7bgmb5cqqq3tyf2oywjagwz7ibcixfefsmsmbdzuy7nfuyd.onion": {
       "confidence": 0.85,
       "date": "2026-12-01 16:30:45",
@@ -63623,34 +63620,6 @@
       "type": "domain",
       "value": "lhvkp.com"
     },
-    "liaisondeparfum.com": {
-      "confidence": 0.85,
-      "date": "2026-11-18 01:35:21",
-      "enriched_at": "2026-11-18T06:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Phishing site impersonating Docomo (Japanese carrier) hosted at liaisondeparfum.com.",
-      "threat_type": "phishing",
-      "tweet_id": "2122866214255145412",
-      "type": "domain",
-      "value": "liaisondeparfum.com"
-    },
-    "liaisondeparfum.com/sfqubhvc": {
-      "confidence": 0.85,
-      "date": "2026-11-18 01:35:21",
-      "enriched_at": "2026-11-18T06:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Phishing site impersonating Docomo (Japanese carrier) hosted at liaisondeparfum.com.",
-      "threat_type": "phishing",
-      "tweet_id": "2122866214255145412",
-      "type": "url",
-      "value": "https://liaisondeparfum.com/SFQubhVC/"
-    },
     "libertyshoppe.com": {
       "confidence": 0.7,
       "date": "2026-12-15 23:14:56",
@@ -64376,6 +64345,34 @@
       "tweet_id": "2132415910522888540",
       "type": "url",
       "value": "https://login.pec-aruba.icu/auth/"
+    },
+    "login.pral-com-pk-483.workers.dev": {
+      "confidence": 0.92,
+      "date": "2026-12-18 05:03:31",
+      "enriched_at": "2026-12-18T06:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Fake Outlook/OWA login page on surge.sh impersonating Pakistan's FBR tax authority, exfiltrating credentials to a workers.dev endpoint and served via b-cdn.net.",
+      "threat_type": "phishing",
+      "tweet_id": "2133790239240212522",
+      "type": "domain",
+      "value": "login.pral-com-pk-483.workers.dev"
+    },
+    "login.pral-com-pk-483.workers.dev/api/login": {
+      "confidence": 0.92,
+      "date": "2026-12-18 05:03:31",
+      "enriched_at": "2026-12-18T06:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Fake Outlook/OWA login page on surge.sh impersonating Pakistan's FBR tax authority, exfiltrating credentials to a workers.dev endpoint and served via b-cdn.net.",
+      "threat_type": "phishing",
+      "tweet_id": "2133790239240212522",
+      "type": "url",
+      "value": "http://login.pral-com-pk-483.workers.dev/api/login"
     },
     "logincardshiipmoney.com": {
       "confidence": 0.8,
@@ -65121,6 +65118,20 @@
       "tweet_id": "2123042494254624892",
       "type": "url",
       "value": "http://mai.shayami.store/HelpUtility.exe"
+    },
+    "mail-fbr-gov-pk.surge.sh": {
+      "confidence": 0.92,
+      "date": "2026-12-18 05:03:31",
+      "enriched_at": "2026-12-18T06:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Fake Outlook/OWA login page on surge.sh impersonating Pakistan's FBR tax authority, exfiltrating credentials to a workers.dev endpoint and served via b-cdn.net.",
+      "threat_type": "phishing",
+      "tweet_id": "2133790239240212522",
+      "type": "domain",
+      "value": "mail-fbr-gov-pk.surge.sh"
     },
     "mail-verify-center.com": {
       "confidence": 0.85,
@@ -65916,6 +65927,36 @@
       "type": "domain",
       "value": "mercadolibre.mail-verify-center.com"
     },
+    "mercadopago.ccldeleted.com": {
+      "confidence": 0.85,
+      "date": "2026-12-18 03:54:46",
+      "enriched_at": "2026-12-18T06:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing",
+        "trojan"
+      ],
+      "summary": "Fake Mercado Pago phishing site delivering a ZIP with an LNK that fetches a password-protected ZIP containing a trojan DLL; low detection.",
+      "threat_type": "phishing",
+      "tweet_id": "2133772937169908025",
+      "type": "domain",
+      "value": "mercadopago.ccldeleted.com"
+    },
+    "mercadopago.ccldeleted.com/web": {
+      "confidence": 0.85,
+      "date": "2026-12-18 03:54:46",
+      "enriched_at": "2026-12-18T06:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing",
+        "trojan"
+      ],
+      "summary": "Fake Mercado Pago phishing site delivering a ZIP with an LNK that fetches a password-protected ZIP containing a trojan DLL; low detection.",
+      "threat_type": "phishing",
+      "tweet_id": "2133772937169908025",
+      "type": "url",
+      "value": "https://mercadopago.cclDELETED.com/web/"
+    },
     "merecorporation.com": {
       "confidence": 0.9,
       "date": "2026-12-03 12:22:06",
@@ -66142,6 +66183,20 @@
       "tweet_id": "2130029952716124446",
       "type": "domain",
       "value": "mgmagaji.com"
+    },
+    "mgrmpinnacle.com": {
+      "confidence": 0.9,
+      "date": "2026-12-18 00:33:43",
+      "enriched_at": "2026-12-18T06:40:04Z",
+      "family": "NightSpire",
+      "suggested_tags": [
+        "ransomware"
+      ],
+      "summary": "Ransom group NightSpire lists MGRM Pinnacle, Inc, a US education software provider, as a victim.",
+      "threat_type": "ransomware",
+      "tweet_id": "2133722339745620241",
+      "type": "domain",
+      "value": "mgrmpinnacle.com"
     },
     "mhb22la2zkfwi3psfc34vp7ydy0xjqhv.lambda-url.ap-northeast-1.on.aws": {
       "confidence": 0.8,
@@ -66920,6 +66975,34 @@
       "tweet_id": "2131265826867351663",
       "type": "domain",
       "value": "mizuho.mail-verify-center.com"
+    },
+    "mncacompany.com": {
+      "confidence": 0.85,
+      "date": "2026-12-18 04:52:56",
+      "enriched_at": "2026-12-18T06:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Multiple phishing URLs with the /ftx path observed delivering an RMM (remote monitoring and management) payload.",
+      "threat_type": "phishing",
+      "tweet_id": "2133787576536584260",
+      "type": "domain",
+      "value": "mncacompany.com"
+    },
+    "mncacompany.com/ftx": {
+      "confidence": 0.85,
+      "date": "2026-12-18 04:52:56",
+      "enriched_at": "2026-12-18T06:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Multiple phishing URLs with the /ftx path observed delivering an RMM (remote monitoring and management) payload.",
+      "threat_type": "phishing",
+      "tweet_id": "2133787576536584260",
+      "type": "url",
+      "value": "https://mncacompany.com/ftx"
     },
     "modahealth.mountmykey.com": {
       "confidence": 0.7,
@@ -70437,6 +70520,34 @@
       "type": "url",
       "value": "https://optonline49.screenconnect.com/Bin/ScreenConnect.ClientSetup.exe"
     },
+    "optonline50.screenconnect.com": {
+      "confidence": 0.88,
+      "date": "2026-12-18 03:50:49",
+      "enriched_at": "2026-12-18T06:40:04Z",
+      "family": "ScreenConnect",
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Adobe-themed phishing page leading to a ScreenConnect client installer MSI used as an RMM payload.",
+      "threat_type": "phishing",
+      "tweet_id": "2133771944520724631",
+      "type": "domain",
+      "value": "optonline50.screenconnect.com"
+    },
+    "optonline50.screenconnect.com/bin/screenconnect.clientsetup.msi": {
+      "confidence": 0.88,
+      "date": "2026-12-18 03:50:49",
+      "enriched_at": "2026-12-18T06:40:04Z",
+      "family": "ScreenConnect",
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Adobe-themed phishing page leading to a ScreenConnect client installer MSI used as an RMM payload.",
+      "threat_type": "phishing",
+      "tweet_id": "2133771944520724631",
+      "type": "url",
+      "value": "https://optonline50.screenconnect.com/Bin/ScreenConnect.ClientSetup.msi"
+    },
     "optus.mail-verify-center.com": {
       "confidence": 0.85,
       "date": "2026-12-11 05:52:24",
@@ -70824,6 +70935,34 @@
       "tweet_id": "2123964165697974667",
       "type": "url",
       "value": "https://p0rtal-stpmex.cfd/spei/login/code"
+    },
+    "padmaelectricals.com": {
+      "confidence": 0.85,
+      "date": "2026-12-18 04:52:56",
+      "enriched_at": "2026-12-18T06:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Multiple phishing URLs with the /ftx path observed delivering an RMM (remote monitoring and management) payload.",
+      "threat_type": "phishing",
+      "tweet_id": "2133787576536584260",
+      "type": "domain",
+      "value": "padmaelectricals.com"
+    },
+    "padmaelectricals.com/ftx": {
+      "confidence": 0.85,
+      "date": "2026-12-18 04:52:56",
+      "enriched_at": "2026-12-18T06:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Multiple phishing URLs with the /ftx path observed delivering an RMM (remote monitoring and management) payload.",
+      "threat_type": "phishing",
+      "tweet_id": "2133787576536584260",
+      "type": "url",
+      "value": "https://padmaelectricals.com/ftx"
     },
     "paduaacademy.screenconnect.com": {
       "confidence": 0.85,
@@ -71855,6 +71994,22 @@
       "type": "domain",
       "value": "pirloz.com"
     },
+    "pisangagkawi.com": {
+      "confidence": 0.82,
+      "date": "2026-12-18 02:49:36",
+      "enriched_at": "2026-12-18T06:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "android",
+        "phishing",
+        "malware"
+      ],
+      "summary": "Japanese phishing email impersonating Rakuten (R-Point) that links to a site distributing an Android malware APK.",
+      "threat_type": "malware",
+      "tweet_id": "2133756536765988885",
+      "type": "domain",
+      "value": "pisangagkawi.com"
+    },
     "pitmasterrecipes.com": {
       "confidence": 0.85,
       "date": "2026-11-19 20:56:00",
@@ -71870,20 +72025,6 @@
       "tweet_id": "2106293721159582168",
       "type": "domain",
       "value": "pitmasterrecipes.com"
-    },
-    "pixeldrain.com/api/file/lvzxd4xc": {
-      "confidence": 0.8,
-      "date": "2026-11-18 03:53:41",
-      "enriched_at": "2026-11-18T06:40:05Z",
-      "family": "ScreenConnect",
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Docusign-themed phishing page at instalprime.com.br delivering a ScreenConnect RMM payload hosted on pixeldrain.",
-      "threat_type": "phishing",
-      "tweet_id": "2122901027091513502",
-      "type": "url",
-      "value": "https://pixeldrain.com/api/file/LVzxd4xC"
     },
     "pixeldrain.com/api/file/vvqqjnar?download": {
       "confidence": 0.6,
@@ -73973,34 +74114,6 @@
       "tweet_id": "2130923044566880384",
       "type": "url",
       "value": "https://rainbowlodges.com/main.html"
-    },
-    "rajasthanagroproduct.com": {
-      "confidence": 0.8,
-      "date": "2026-11-18 04:11:42",
-      "enriched_at": "2026-11-18T06:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Docusign-themed phishing page at rajasthanagroproduct.com delivering a Nizlo RMM payload.",
-      "threat_type": "phishing",
-      "tweet_id": "2122905564691001810",
-      "type": "domain",
-      "value": "rajasthanagroproduct.com"
-    },
-    "rajasthanagroproduct.com/docusign": {
-      "confidence": 0.8,
-      "date": "2026-11-18 04:11:42",
-      "enriched_at": "2026-11-18T06:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Docusign-themed phishing page at rajasthanagroproduct.com delivering a Nizlo RMM payload.",
-      "threat_type": "phishing",
-      "tweet_id": "2122905564691001810",
-      "type": "url",
-      "value": "https://rajasthanagroproduct.com/docusign"
     },
     "randomrandomicanseeyou.com": {
       "confidence": 0.85,
@@ -76210,6 +76323,20 @@
       "type": "domain",
       "value": "sagawa-exp10g.club"
     },
+    "sagawa-expalm.club": {
+      "confidence": 0.9,
+      "date": "2026-12-17 21:11:25",
+      "enriched_at": "2026-12-18T06:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Phishing domains impersonating Sagawa Express (Japan), hosted on Alibaba infrastructure.",
+      "threat_type": "phishing",
+      "tweet_id": "2133671432890790068",
+      "type": "domain",
+      "value": "sagawa-expalm.club"
+    },
     "sagawa-expcpo.club": {
       "confidence": 0.9,
       "date": "2026-12-14 14:15:51",
@@ -76293,6 +76420,34 @@
       "tweet_id": "2131794852367229065",
       "type": "domain",
       "value": "sagawa-expntc.club"
+    },
+    "sagawa-expqnf.club": {
+      "confidence": 0.9,
+      "date": "2026-12-17 21:11:25",
+      "enriched_at": "2026-12-18T06:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Phishing domains impersonating Sagawa Express (Japan), hosted on Alibaba infrastructure.",
+      "threat_type": "phishing",
+      "tweet_id": "2133671432890790068",
+      "type": "domain",
+      "value": "sagawa-expqnf.club"
+    },
+    "sagawa-expxgh.club": {
+      "confidence": 0.9,
+      "date": "2026-12-17 21:11:25",
+      "enriched_at": "2026-12-18T06:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Phishing domains impersonating Sagawa Express (Japan), hosted on Alibaba infrastructure.",
+      "threat_type": "phishing",
+      "tweet_id": "2133671432890790068",
+      "type": "domain",
+      "value": "sagawa-expxgh.club"
     },
     "sagefoundry.live": {
       "confidence": 0.6,
@@ -78963,6 +79118,21 @@
       "type": "domain",
       "value": "staples.mountmykey.com"
     },
+    "starbucksfans.lol": {
+      "confidence": 0.8,
+      "date": "2026-12-18 04:31:29",
+      "enriched_at": "2026-12-18T06:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing",
+        "malware"
+      ],
+      "summary": "Starbucks-themed phishing site that also serves an iOS exploit kit (Coruna/DarkSword/C10).",
+      "threat_type": "phishing",
+      "tweet_id": "2133782175455883345",
+      "type": "domain",
+      "value": "starbucksfans.lol"
+    },
     "starfishtech.social": {
       "confidence": 0.55,
       "date": "2026-12-17 12:18:44",
@@ -79270,34 +79440,6 @@
       "tweet_id": "2128403055179956707",
       "type": "domain",
       "value": "stryker.mountmykey.com"
-    },
-    "studiozambonsnc.screenconnect.com": {
-      "confidence": 0.8,
-      "date": "2026-11-18 03:56:46",
-      "enriched_at": "2026-11-18T06:40:05Z",
-      "family": "ScreenConnect",
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Adobe-themed phishing page at conatem.com leading to a ScreenConnect RMM client installer download.",
-      "threat_type": "phishing",
-      "tweet_id": "2122901803000099185",
-      "type": "domain",
-      "value": "studiozambonsnc.screenconnect.com"
-    },
-    "studiozambonsnc.screenconnect.com/bin/screenconnect.clientsetup.exe": {
-      "confidence": 0.8,
-      "date": "2026-11-18 03:56:46",
-      "enriched_at": "2026-11-18T06:40:05Z",
-      "family": "ScreenConnect",
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Adobe-themed phishing page at conatem.com leading to a ScreenConnect RMM client installer download.",
-      "threat_type": "phishing",
-      "tweet_id": "2122901803000099185",
-      "type": "url",
-      "value": "https://studiozambonsnc.screenconnect.com/Bin/ScreenConnect.ClientSetup.exe"
     },
     "studyineuropes.com": {
       "confidence": 0.7,
@@ -80242,6 +80384,20 @@
       "tweet_id": "2127899771717210604",
       "type": "domain",
       "value": "taiyan8866jituan.com"
+    },
+    "takeovermbi5fpbyxgdda2pj2arpk4al6pw3syrmqs52c2pwtydt37ad.onion": {
+      "confidence": 0.9,
+      "date": "2026-12-18 02:04:40",
+      "enriched_at": "2026-12-18T06:40:04Z",
+      "family": "Takeover",
+      "suggested_tags": [
+        "ransomware"
+      ],
+      "summary": "Announcement of a new ransomware group named Takeover with its onion leak site.",
+      "threat_type": "ransomware",
+      "tweet_id": "2133745230633721948",
+      "type": "domain",
+      "value": "takeovermbi5fpbyxgdda2pj2arpk4al6pw3syrmqs52c2pwtydt37ad.onion"
     },
     "takeup4.dynuddns.net": {
       "confidence": 0.7,
@@ -81473,21 +81629,6 @@
       "type": "domain",
       "value": "turkish.mail-verify-center.com"
     },
-    "twistedfears-jp.com": {
-      "confidence": 0.85,
-      "date": "2026-11-18 03:28:27",
-      "enriched_at": "2026-11-18T06:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing",
-        "android"
-      ],
-      "summary": "ANA-themed phishing chain on multiple -jp.com domains with CAPTCHA, QR code and fake Android APK download.",
-      "threat_type": "phishing",
-      "tweet_id": "2122894677968089143",
-      "type": "domain",
-      "value": "twistedfears-jp.com"
-    },
     "twosigma.mountmykey.com": {
       "confidence": 0.7,
       "date": "2026-12-03 08:16:46",
@@ -82038,34 +82179,6 @@
       "tweet_id": "2132757337022607774",
       "type": "domain",
       "value": "upgrade-passkey.com"
-    },
-    "uposp.com": {
-      "confidence": 0.9,
-      "date": "2026-11-18 03:28:26",
-      "enriched_at": "2026-11-18T06:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "ANA-themed phishing site at uposp.com with redirect and CAPTCHA, reported by a Japanese university blog.",
-      "threat_type": "phishing",
-      "tweet_id": "2122894675577348601",
-      "type": "domain",
-      "value": "uposp.com"
-    },
-    "uposp.com/link-jp-fcjkzxdr": {
-      "confidence": 0.9,
-      "date": "2026-11-18 03:28:26",
-      "enriched_at": "2026-11-18T06:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "ANA-themed phishing site at uposp.com with redirect and CAPTCHA, reported by a Japanese university blog.",
-      "threat_type": "phishing",
-      "tweet_id": "2122894675577348601",
-      "type": "url",
-      "value": "https://uposp.com/link-jp-FCJkZxdR"
     },
     "ur.aouhewo.cfd": {
       "confidence": 0.8,
@@ -84193,6 +84306,34 @@
       "tweet_id": "2123415350314242342",
       "type": "domain",
       "value": "whatsapp.us.org"
+    },
+    "whisperingjessie.com": {
+      "confidence": 0.85,
+      "date": "2026-12-18 04:52:56",
+      "enriched_at": "2026-12-18T06:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Multiple phishing URLs with the /ftx path observed delivering an RMM (remote monitoring and management) payload.",
+      "threat_type": "phishing",
+      "tweet_id": "2133787576536584260",
+      "type": "domain",
+      "value": "whisperingjessie.com"
+    },
+    "whisperingjessie.com/ftx": {
+      "confidence": 0.85,
+      "date": "2026-12-18 04:52:56",
+      "enriched_at": "2026-12-18T06:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Multiple phishing URLs with the /ftx path observed delivering an RMM (remote monitoring and management) payload.",
+      "threat_type": "phishing",
+      "tweet_id": "2133787576536584260",
+      "type": "url",
+      "value": "https://whisperingjessie.com/ftx"
     },
     "wholesomedirect.com": {
       "confidence": 0.7,
@@ -86607,6 +86748,34 @@
       "type": "domain",
       "value": "yomsor.com"
     },
+    "yonataxi.at": {
+      "confidence": 0.85,
+      "date": "2026-12-18 04:52:56",
+      "enriched_at": "2026-12-18T06:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Multiple phishing URLs with the /ftx path observed delivering an RMM (remote monitoring and management) payload.",
+      "threat_type": "phishing",
+      "tweet_id": "2133787576536584260",
+      "type": "domain",
+      "value": "yonataxi.at"
+    },
+    "yonataxi.at/ftx": {
+      "confidence": 0.85,
+      "date": "2026-12-18 04:52:56",
+      "enriched_at": "2026-12-18T06:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Multiple phishing URLs with the /ftx path observed delivering an RMM (remote monitoring and management) payload.",
+      "threat_type": "phishing",
+      "tweet_id": "2133787576536584260",
+      "type": "url",
+      "value": "https://yonataxi.at/ftx"
+    },
     "yorkyokrk.sfo3.digitaloceanspaces.com": {
       "confidence": 0.9,
       "date": "2026-12-17 12:42:39",
@@ -87756,6 +87925,6 @@
       "value": "\u8acb\u6c42\u66f8\u660e\u7d30\u66f8.pdf.zip"
     }
   },
-  "generated_at": "2026-12-18T00:40:04Z",
+  "generated_at": "2026-12-18T06:40:04Z",
   "window_days": 30
 }
