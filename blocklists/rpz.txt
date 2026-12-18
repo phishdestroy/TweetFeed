@@ -1,7 +1,7 @@
 ; TweetFeed blocklist - Response Policy Zone (BIND/Unbound/PowerDNS Recursor)
 ; Window: 30 days
-; Entries: 2606
-; Updated: 2026-12-18T02:15:31Z
+; Entries: 2607
+; Updated: 2026-12-18T02:45:29Z
 ; Regenerated every 15 min - poll at most every 15 min
 ; Send If-None-Match (ETag) or If-Modified-Since to receive 304 Not Modified
 ; License: CC0
@@ -10,7 +10,7 @@
 ; Community-reported IOCs. Use at your own risk.
 
 $TTL 300
-@ IN SOA localhost. root.localhost. (1797560131 43200 3600 259200 300)
+@ IN SOA localhost. root.localhost. (1797561929 43200 3600 259200 300)
 @ IN NS localhost.
 
 ; == entries ==
@@ -284,6 +284,8 @@ advantech.com CNAME .
 *.advantech.com CNAME .
 aeat.mail-verify-center.com CNAME .
 *.aeat.mail-verify-center.com CNAME .
+aecid.es CNAME .
+*.aecid.es CNAME .
 aeon.dawtwlb.cn CNAME .
 *.aeon.dawtwlb.cn CNAME .
 affordablefindings.info CNAME .
