@@ -54,7 +54,7 @@ If you like the project, please consider:
     </thead>
     <tbody>
     <tr>
-        <th colspan=4>2026-12-18 13:00:33 (UTC)</th>
+        <th colspan=4>2026-12-18 13:15:29 (UTC)</th>
     </tr>
     <tr>
             <th>Today</th>
@@ -187,8 +187,8 @@ Full request/response shapes live in the <a href="https://tweetfeed.live/openapi
 
 | Type | Today | Week | Month | Year |
 | :--- | :---: | :---: | :---: | :---: |
-| **:link: URLs** | 74 | 698 | 4017 | 43845 |
-| **:globe_with_meridians: Domains** | 61 | 507 | 2958 | 37012 |
+| **:link: URLs** | 80 | 704 | 4023 | 43851 |
+| **:globe_with_meridians: Domains** | 66 | 512 | 2963 | 37017 |
 | **:triangular_flag_on_post: IPs** | 10 | 217 | 1153 | 9027 |
 | **:1234: SHA256** | 23 | 245 | 1139 | 4464 |
 | **:1234: MD5** | 15 | 69 | 256 | 2184 |
@@ -235,10 +235,10 @@ These are the busiest 10 of <!-- TAG_COUNT_START -->95<!-- TAG_COUNT_END --> tag
 | **#4** | [patialavii](https://x.com/patialavii) | 21 |
 | **#5** | [tdatwja](https://x.com/tdatwja) | 16 |
 | **#6** | [Malwarehunterr](https://x.com/Malwarehunterr) | 14 |
-| **#7** | [Metemcyber](https://x.com/Metemcyber) | 10 |
-| **#8** | [PhishStats](https://x.com/PhishStats) | 8 |
-| **#9** | [bomccss](https://x.com/bomccss) | 8 |
-| **#10** | [masaomi346](https://x.com/masaomi346) | 7 |
+| **#7** | [SquiblydooBlog](https://x.com/SquiblydooBlog) | 11 |
+| **#8** | [Metemcyber](https://x.com/Metemcyber) | 10 |
+| **#9** | [PhishStats](https://x.com/PhishStats) | 8 |
+| **#10** | [bomccss](https://x.com/bomccss) | 8 |
 <!-- TOP_REPORTERS_END -->
 
 </div>
