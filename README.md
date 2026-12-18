@@ -54,7 +54,7 @@ If you like the project, please consider:
     </thead>
     <tbody>
     <tr>
-        <th colspan=4>2026-12-18 05:00:35 (UTC)</th>
+        <th colspan=4>2026-12-18 05:15:31 (UTC)</th>
     </tr>
     <tr>
             <th>Today</th>
@@ -187,10 +187,10 @@ Full request/response shapes live in the <a href="https://tweetfeed.live/openapi
 
 | Type | Today | Week | Month | Year |
 | :--- | :---: | :---: | :---: | :---: |
-| **:link: URLs** | 13 | 637 | 3956 | 43784 |
-| **:globe_with_meridians: Domains** | 13 | 459 | 2910 | 36964 |
+| **:link: URLs** | 24 | 648 | 3967 | 43795 |
+| **:globe_with_meridians: Domains** | 24 | 470 | 2921 | 36975 |
 | **:triangular_flag_on_post: IPs** | 1 | 208 | 1144 | 9018 |
-| **:1234: SHA256** | 3 | 225 | 1119 | 4444 |
+| **:1234: SHA256** | 4 | 226 | 1120 | 4445 |
 | **:1234: MD5** | 1 | 55 | 242 | 2170 |
 
 </div>
@@ -204,10 +204,10 @@ Full request/response shapes live in the <a href="https://tweetfeed.live/openapi
 <!-- TAG_TABLE_START -->
 | Tag | Today | Week | Month | Year |
 | :--- | :---: | :---: | :---: | :---: |
-| **#phishing** | 22 | 477 | 2397 | 31199 |
+| **#phishing** | 45 | 500 | 2420 | 31222 |
 | **#Kimsuky** | 0 | 12 | 102 | 13460 |
 | **#DPRK** | 0 | 1 | 9 | 11696 |
-| **#malware** | 1 | 211 | 1391 | 5990 |
+| **#malware** | 4 | 214 | 1394 | 5993 |
 | **#C2** | 0 | 48 | 189 | 2203 |
 | **#scam** | 0 | 0 | 42 | 1939 |
 | **#ClickFix** | 0 | 11 | 310 | 1683 |
@@ -229,13 +229,13 @@ These are the busiest 10 of <!-- TAG_COUNT_START -->95<!-- TAG_COUNT_END --> tag
 <!-- TOP_REPORTERS_START -->
 | Number | User | IOCs |
 | :--- | :---: | :---: |
-| **#1** | [skocherhan](https://x.com/skocherhan) | 15 |
-| **#2** | [patialavii](https://x.com/patialavii) | 7 |
-| **#3** | [PhishStats](https://x.com/PhishStats) | 3 |
-| **#4** | [fj_twt](https://x.com/fj_twt) | 3 |
-| **#5** | [masaomi346](https://x.com/masaomi346) | 2 |
-| **#6** | [papa_anniekey](https://x.com/papa_anniekey) | 1 |
-| **#7** | [-](https://x.com/-) | 0 |
+| **#1** | [patialavii](https://x.com/patialavii) | 21 |
+| **#2** | [skocherhan](https://x.com/skocherhan) | 15 |
+| **#3** | [volrant136](https://x.com/volrant136) | 6 |
+| **#4** | [masaomi346](https://x.com/masaomi346) | 5 |
+| **#5** | [PhishStats](https://x.com/PhishStats) | 3 |
+| **#6** | [fj_twt](https://x.com/fj_twt) | 3 |
+| **#7** | [papa_anniekey](https://x.com/papa_anniekey) | 1 |
 | **#8** | [-](https://x.com/-) | 0 |
 | **#9** | [-](https://x.com/-) | 0 |
 | **#10** | [-](https://x.com/-) | 0 |
