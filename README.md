@@ -54,7 +54,7 @@ If you like the project, please consider:
     </thead>
     <tbody>
     <tr>
-        <th colspan=4>2026-12-18 13:15:29 (UTC)</th>
+        <th colspan=4>2026-12-18 13:30:33 (UTC)</th>
     </tr>
     <tr>
             <th>Today</th>
@@ -187,9 +187,9 @@ Full request/response shapes live in the <a href="https://tweetfeed.live/openapi
 
 | Type | Today | Week | Month | Year |
 | :--- | :---: | :---: | :---: | :---: |
-| **:link: URLs** | 80 | 704 | 4023 | 43851 |
+| **:link: URLs** | 83 | 707 | 4026 | 43854 |
 | **:globe_with_meridians: Domains** | 66 | 512 | 2963 | 37017 |
-| **:triangular_flag_on_post: IPs** | 10 | 217 | 1153 | 9027 |
+| **:triangular_flag_on_post: IPs** | 12 | 219 | 1155 | 9029 |
 | **:1234: SHA256** | 23 | 245 | 1139 | 4464 |
 | **:1234: MD5** | 15 | 69 | 256 | 2184 |
 
@@ -229,7 +229,7 @@ These are the busiest 10 of <!-- TAG_COUNT_START -->95<!-- TAG_COUNT_END --> tag
 <!-- TOP_REPORTERS_START -->
 | Number | User | IOCs |
 | :--- | :---: | :---: |
-| **#1** | [skocherhan](https://x.com/skocherhan) | 28 |
+| **#1** | [skocherhan](https://x.com/skocherhan) | 33 |
 | **#2** | [500mk500](https://x.com/500mk500) | 28 |
 | **#3** | [smica83](https://x.com/smica83) | 22 |
 | **#4** | [patialavii](https://x.com/patialavii) | 21 |
