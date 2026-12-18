@@ -1,7 +1,7 @@
 ; TweetFeed blocklist - Response Policy Zone (BIND/Unbound/PowerDNS Recursor)
 ; Window: 30 days
-; Entries: 2607
-; Updated: 2026-12-18T02:45:29Z
+; Entries: 2610
+; Updated: 2026-12-18T04:00:34Z
 ; Regenerated every 15 min - poll at most every 15 min
 ; Send If-None-Match (ETag) or If-Modified-Since to receive 304 Not Modified
 ; License: CC0
@@ -10,7 +10,7 @@
 ; Community-reported IOCs. Use at your own risk.
 
 $TTL 300
-@ IN SOA localhost. root.localhost. (1797561929 43200 3600 259200 300)
+@ IN SOA localhost. root.localhost. (1797566434 43200 3600 259200 300)
 @ IN NS localhost.
 
 ; == entries ==
@@ -836,6 +836,8 @@ bmmxex.top CNAME .
 *.bmmxex.top CNAME .
 bmo.mail-verify-center.com CNAME .
 *.bmo.mail-verify-center.com CNAME .
+bncs.co.mz CNAME .
+*.bncs.co.mz CNAME .
 bnpparibas.mail-verify-center.com CNAME .
 *.bnpparibas.mail-verify-center.com CNAME .
 bns3jidu87c9u.s3.ap-northeast-3.amazonaws.com CNAME .
@@ -3086,6 +3088,8 @@ merascorporation.com CNAME .
 *.merascorporation.com CNAME .
 mercadolibre.mail-verify-center.com CNAME .
 *.mercadolibre.mail-verify-center.com CNAME .
+mercadopago.ccldeleted.com CNAME .
+*.mercadopago.ccldeleted.com CNAME .
 merecorporation.com CNAME .
 *.merecorporation.com CNAME .
 merio.top CNAME .
@@ -3576,6 +3580,8 @@ opones.com CNAME .
 *.opones.com CNAME .
 optonline49.screenconnect.com CNAME .
 *.optonline49.screenconnect.com CNAME .
+optonline50.screenconnect.com CNAME .
+*.optonline50.screenconnect.com CNAME .
 optus.mail-verify-center.com CNAME .
 *.optus.mail-verify-center.com CNAME .
 orbittwilightx-jp.com CNAME .
