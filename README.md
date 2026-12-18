@@ -54,7 +54,7 @@ If you like the project, please consider:
     </thead>
     <tbody>
     <tr>
-        <th colspan=4>2026-12-18 06:00:30 (UTC)</th>
+        <th colspan=4>2026-12-18 06:15:29 (UTC)</th>
     </tr>
     <tr>
             <th>Today</th>
@@ -187,9 +187,9 @@ Full request/response shapes live in the <a href="https://tweetfeed.live/openapi
 
 | Type | Today | Week | Month | Year |
 | :--- | :---: | :---: | :---: | :---: |
-| **:link: URLs** | 25 | 649 | 3968 | 43796 |
-| **:globe_with_meridians: Domains** | 24 | 470 | 2921 | 36975 |
-| **:triangular_flag_on_post: IPs** | 1 | 208 | 1144 | 9018 |
+| **:link: URLs** | 26 | 650 | 3969 | 43797 |
+| **:globe_with_meridians: Domains** | 25 | 471 | 2922 | 36976 |
+| **:triangular_flag_on_post: IPs** | 2 | 209 | 1145 | 9019 |
 | **:1234: SHA256** | 4 | 226 | 1120 | 4445 |
 | **:1234: MD5** | 1 | 55 | 242 | 2170 |
 
@@ -204,7 +204,7 @@ Full request/response shapes live in the <a href="https://tweetfeed.live/openapi
 <!-- TAG_TABLE_START -->
 | Tag | Today | Week | Month | Year |
 | :--- | :---: | :---: | :---: | :---: |
-| **#phishing** | 45 | 500 | 2420 | 31222 |
+| **#phishing** | 48 | 503 | 2423 | 31225 |
 | **#Kimsuky** | 0 | 12 | 102 | 13460 |
 | **#DPRK** | 0 | 1 | 9 | 11696 |
 | **#malware** | 4 | 214 | 1394 | 5993 |
@@ -233,11 +233,11 @@ These are the busiest 10 of <!-- TAG_COUNT_START -->95<!-- TAG_COUNT_END --> tag
 | **#2** | [skocherhan](https://x.com/skocherhan) | 15 |
 | **#3** | [volrant136](https://x.com/volrant136) | 6 |
 | **#4** | [masaomi346](https://x.com/masaomi346) | 5 |
-| **#5** | [PhishStats](https://x.com/PhishStats) | 3 |
+| **#5** | [PhishStats](https://x.com/PhishStats) | 4 |
 | **#6** | [fj_twt](https://x.com/fj_twt) | 3 |
-| **#7** | [papa_anniekey](https://x.com/papa_anniekey) | 1 |
-| **#8** | [fbgwls245](https://x.com/fbgwls245) | 1 |
-| **#9** | [-](https://x.com/-) | 0 |
+| **#7** | [AddressIntel](https://x.com/AddressIntel) | 2 |
+| **#8** | [papa_anniekey](https://x.com/papa_anniekey) | 1 |
+| **#9** | [fbgwls245](https://x.com/fbgwls245) | 1 |
 | **#10** | [-](https://x.com/-) | 0 |
 <!-- TOP_REPORTERS_END -->
 
