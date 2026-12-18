@@ -54,7 +54,7 @@ If you like the project, please consider:
     </thead>
     <tbody>
     <tr>
-        <th colspan=4>2026-12-18 08:45:32 (UTC)</th>
+        <th colspan=4>2026-12-18 09:00:33 (UTC)</th>
     </tr>
     <tr>
             <th>Today</th>
@@ -187,11 +187,11 @@ Full request/response shapes live in the <a href="https://tweetfeed.live/openapi
 
 | Type | Today | Week | Month | Year |
 | :--- | :---: | :---: | :---: | :---: |
-| **:link: URLs** | 37 | 661 | 3980 | 43808 |
+| **:link: URLs** | 38 | 662 | 3981 | 43809 |
 | **:globe_with_meridians: Domains** | 33 | 479 | 2930 | 36984 |
-| **:triangular_flag_on_post: IPs** | 5 | 212 | 1148 | 9022 |
-| **:1234: SHA256** | 5 | 227 | 1121 | 4446 |
-| **:1234: MD5** | 2 | 56 | 243 | 2171 |
+| **:triangular_flag_on_post: IPs** | 6 | 213 | 1149 | 9023 |
+| **:1234: SHA256** | 7 | 229 | 1123 | 4448 |
+| **:1234: MD5** | 14 | 68 | 255 | 2183 |
 
 </div>
 
@@ -231,14 +231,14 @@ These are the busiest 10 of <!-- TAG_COUNT_START -->95<!-- TAG_COUNT_END --> tag
 | :--- | :---: | :---: |
 | **#1** | [skocherhan](https://x.com/skocherhan) | 21 |
 | **#2** | [patialavii](https://x.com/patialavii) | 21 |
-| **#3** | [Metemcyber](https://x.com/Metemcyber) | 10 |
-| **#4** | [PhishStats](https://x.com/PhishStats) | 6 |
-| **#5** | [volrant136](https://x.com/volrant136) | 6 |
-| **#6** | [masaomi346](https://x.com/masaomi346) | 5 |
-| **#7** | [fj_twt](https://x.com/fj_twt) | 3 |
-| **#8** | [suyog41](https://x.com/suyog41) | 3 |
-| **#9** | [bomccss](https://x.com/bomccss) | 3 |
-| **#10** | [AddressIntel](https://x.com/AddressIntel) | 2 |
+| **#3** | [tdatwja](https://x.com/tdatwja) | 16 |
+| **#4** | [Metemcyber](https://x.com/Metemcyber) | 10 |
+| **#5** | [PhishStats](https://x.com/PhishStats) | 6 |
+| **#6** | [volrant136](https://x.com/volrant136) | 6 |
+| **#7** | [masaomi346](https://x.com/masaomi346) | 5 |
+| **#8** | [fj_twt](https://x.com/fj_twt) | 3 |
+| **#9** | [suyog41](https://x.com/suyog41) | 3 |
+| **#10** | [bomccss](https://x.com/bomccss) | 3 |
 <!-- TOP_REPORTERS_END -->
 
 </div>
