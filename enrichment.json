@@ -1,9 +1,13 @@
 {
-  "count": 5899,
+  "count": 5879,
   "dead_tweets": {
     "2123505733123588277": {
       "attempts": 2,
       "last_attempt": "2026-12-12T18:40:04Z"
+    },
+    "2125008170791641508": {
+      "attempts": 1,
+      "last_attempt": "2026-12-18T00:40:04Z"
     },
     "2125172475893817721": {
       "attempts": 2,
@@ -13,9 +17,9 @@
       "attempts": 2,
       "last_attempt": "2026-12-17T06:40:05Z"
     },
-    "2125635575982293258": {
-      "attempts": 2,
-      "last_attempt": "2026-12-11T06:40:04Z"
+    "2125601636097966556": {
+      "attempts": 1,
+      "last_attempt": "2026-12-18T06:40:04Z"
     },
     "2127633087324668119": {
       "attempts": 2,
@@ -46,8 +50,12 @@
       "last_attempt": "2026-12-14T18:40:05Z"
     },
     "2133557361860391180": {
-      "attempts": 1,
-      "last_attempt": "2026-12-17T18:40:05Z"
+      "attempts": 2,
+      "last_attempt": "2026-12-18T00:40:04Z"
+    },
+    "2133683186605437095": {
+      "attempts": 2,
+      "last_attempt": "2026-12-18T06:40:04Z"
     }
   },
   "entries": {
@@ -140,6 +148,22 @@
       "type": "sha256",
       "value": "0149784e9b60b621ec4fbef71c003f3c9746ac8f5d76343fdc1ff897b5ede9cf"
     },
+    "0165e0fc13a6f9f2cbd181c1ec676ec7b0a1900980db214c4f5650aaf6e3a559": {
+      "confidence": 0.8,
+      "date": "2026-12-06 23:32:45",
+      "enriched_at": "2026-12-18T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "apt",
+        "c2",
+        "malware"
+      ],
+      "summary": "Bitter (TA397), India-linked APT, reused a VHDX lure image leaking old C2 domains; ratedbronzecrafts.com is a live C2.",
+      "threat_type": "c2",
+      "tweet_id": "2129720733748085002",
+      "type": "sha256",
+      "value": "0165e0fc13a6f9f2cbd181c1ec676ec7b0a1900980db214c4f5650aaf6e3a559"
+    },
     "01fe33e418f822690f47b1708162f84a52c9ca3b5c2b1c8dc11dce9daed5f95d": {
       "confidence": 0.85,
       "date": "2026-12-05 09:47:00",
@@ -218,21 +242,6 @@
       "tweet_id": "2125042971183644841",
       "type": "sha256",
       "value": "0319739869e1aadb2d598152a0290215c057c8364257f3a84a42164cf863019f"
-    },
-    "031f6de77e27b282f11f74564acff3c64145315bfbac25820e822bdbeb97e03e": {
-      "confidence": 0.7,
-      "date": "2026-11-17 20:30:30",
-      "enriched_at": "2026-11-18T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "malware",
-        "trojan"
-      ],
-      "summary": "Cloudflare-themed site hosting a PowerShell loader that fetches an MP4-hidden encrypted Python agent, drops an executable with persistence and reports to a Telegram bot.",
-      "threat_type": "malware",
-      "tweet_id": "2122789499545735566",
-      "type": "sha256",
-      "value": "031f6de77e27b282f11f74564acff3c64145315bfbac25820e822bdbeb97e03e"
     },
     "032c9fa46fcd55bfc16e42557176697d": {
       "confidence": 0.5,
@@ -673,6 +682,20 @@
       "tweet_id": "2132633422812106992",
       "type": "sha256",
       "value": "07b5af87bb962b204ee92a750e8afce32b7763d22f9d69d2121130c5798c8505"
+    },
+    "07b879411282ea44828785bf93505a5a43e9fe58adf8ab38c02ec2917a2c9121": {
+      "confidence": 0.8,
+      "date": "2026-12-17 18:29:24",
+      "enriched_at": "2026-12-18T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Swiss Pass-themed phishing page on a Hungarian host (mimagyarok.hu) with two associated file hashes.",
+      "threat_type": "phishing",
+      "tweet_id": "2133630658685854061",
+      "type": "sha256",
+      "value": "07b879411282ea44828785bf93505a5a43e9fe58adf8ab38c02ec2917a2c9121"
     },
     "07eebc6afb5d65d8f025e99974d31ca5": {
       "confidence": 0.2,
@@ -1679,33 +1702,17 @@
     },
     "102.220.163.79": {
       "confidence": 0.75,
-      "date": "2026-11-17 18:48:19",
-      "enriched_at": "2026-11-18T00:40:04Z",
-      "family": "GhostRat",
+      "date": "2026-11-18 10:19:04",
+      "enriched_at": "2026-12-18T06:40:04Z",
+      "family": null,
       "suggested_tags": [
-        "c2",
-        "rat"
+        "c2"
       ],
-      "summary": "Web panel titled 'ghostrat C2 panel' exposed at 102.220.163.79 on port 18081.",
+      "summary": "Sandbox analysis showing a beacon API endpoint on 102.220.163.79:18081, indicating C2 activity.",
       "threat_type": "c2",
-      "tweet_id": "2122763783357473170",
+      "tweet_id": "2122998014600183897",
       "type": "ip",
       "value": "102.220.163.79"
-    },
-    "102.220.163.79:18081": {
-      "confidence": 0.75,
-      "date": "2026-11-17 18:48:19",
-      "enriched_at": "2026-11-18T00:40:04Z",
-      "family": "GhostRat",
-      "suggested_tags": [
-        "c2",
-        "rat"
-      ],
-      "summary": "Web panel titled 'ghostrat C2 panel' exposed at 102.220.163.79 on port 18081.",
-      "threat_type": "c2",
-      "tweet_id": "2122763783357473170",
-      "type": "url",
-      "value": "http://102.220.163.79:18081"
     },
     "102.220.163.79:18081/api/beacon": {
       "confidence": 0.55,
@@ -2765,22 +2772,6 @@
       "tweet_id": "2123402257655799901",
       "type": "ip",
       "value": "104.198.118.38"
-    },
-    "104.198.122.168": {
-      "confidence": 0.8,
-      "date": "2026-11-18 03:28:27",
-      "enriched_at": "2026-12-16T12:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing",
-        "android",
-        "malware"
-      ],
-      "summary": "Japanese phishing campaign impersonating ANA with CAPTCHA and QR code pages on 104.198.122.168 delivering a malicious Android APK.",
-      "threat_type": "phishing",
-      "tweet_id": "2122894677968089143",
-      "type": "ip",
-      "value": "104.198.122.168"
     },
     "104.199.183.74": {
       "confidence": 0.7,
@@ -4694,36 +4685,6 @@
       "type": "url",
       "value": "http://13.143.167.136"
     },
-    "13.143.167.42": {
-      "confidence": 0.7,
-      "date": "2026-11-17 20:30:30",
-      "enriched_at": "2026-11-18T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "malware",
-        "trojan"
-      ],
-      "summary": "Cloudflare-themed site hosting a PowerShell loader that fetches an MP4-hidden encrypted Python agent, drops an executable with persistence and reports to a Telegram bot.",
-      "threat_type": "malware",
-      "tweet_id": "2122789499545735566",
-      "type": "ip",
-      "value": "13.143.167.42"
-    },
-    "13.143.167.42/wp1.mp4": {
-      "confidence": 0.7,
-      "date": "2026-11-17 20:30:30",
-      "enriched_at": "2026-11-18T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "malware",
-        "trojan"
-      ],
-      "summary": "Cloudflare-themed site hosting a PowerShell loader that fetches an MP4-hidden encrypted Python agent, drops an executable with persistence and reports to a Telegram bot.",
-      "threat_type": "malware",
-      "tweet_id": "2122789499545735566",
-      "type": "url",
-      "value": "http://13.143.167.42/wp1.mp4"
-    },
     "13.193.195.208": {
       "confidence": 0.85,
       "date": "2026-12-12 22:40:28",
@@ -5007,20 +4968,6 @@
       "type": "ip",
       "value": "130.94.35.151"
     },
-    "131.112.13.28": {
-      "confidence": 0.9,
-      "date": "2026-11-18 03:54:57",
-      "enriched_at": "2026-11-18T06:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Amazon-themed phishing sites on tortade.net and eservice7-11yjsg.shop with redirect, reported via Japanese university blog.",
-      "threat_type": "phishing",
-      "tweet_id": "2122901346009649441",
-      "type": "ip",
-      "value": "131.112.13.28"
-    },
     "132.243.175.146": {
       "confidence": 0.55,
       "date": "2026-12-10 23:22:58",
@@ -5125,16 +5072,16 @@
       "value": "http://134.122.135.99"
     },
     "134.122.139.114": {
-      "confidence": 0.55,
-      "date": "2026-11-17 20:05:11",
-      "enriched_at": "2026-11-18T00:40:04Z",
+      "confidence": 0.6,
+      "date": "2026-11-24 22:58:44",
+      "enriched_at": "2026-12-18T06:40:04Z",
       "family": null,
       "suggested_tags": [
         "malware"
       ],
-      "summary": "Signed-but-revoked fully undetected executable 'ErroneousIncorrect Full Bill.exe' seen from Iraq, associated with IP 134.122.139.114.",
+      "summary": "Malicious executable lure about anomalous billing statements reported on MalwareBazaar, associated with IP 134.122.139.114.",
       "threat_type": "malware",
-      "tweet_id": "2122783127391096938",
+      "tweet_id": "2125363517251563902",
       "type": "url",
       "value": "http://134.122.139.114"
     },
@@ -5382,22 +5329,6 @@
       "tweet_id": "2123445718568292524",
       "type": "sha256",
       "value": "1363534d205ad60f6700d81f2af2c0ce6d959b73fd405adbb598072395bd26e5"
-    },
-    "136b23f4062493586621ecac87d09492fa31422e62f7e1de41445a7e7fd8b8e2": {
-      "confidence": 0.8,
-      "date": "2026-11-17 23:48:08",
-      "enriched_at": "2026-11-18T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "android",
-        "phishing",
-        "malware"
-      ],
-      "summary": "Android malware masquerading as ANA (airline) distributed via a phishing site, matchingmodels-jp.com; sample hash shared on VirusTotal.",
-      "threat_type": "malware",
-      "tweet_id": "2122839232024858924",
-      "type": "sha256",
-      "value": "136b23f4062493586621ecac87d09492fa31422e62f7e1de41445a7e7fd8b8e2"
     },
     "137.175.16.28": {
       "confidence": 0.5,
@@ -6549,6 +6480,36 @@
       "type": "ip",
       "value": "148.251.253.126"
     },
+    "148.66.19.51": {
+      "confidence": 0.7,
+      "date": "2026-12-17 18:23:17",
+      "enriched_at": "2026-12-18T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware",
+        "c2"
+      ],
+      "summary": "Fake TeamsSetup ZIP hosted on Cloudflare R2, with a C2 at 148.66.19.51:2680 and domain afsdsa.com.",
+      "threat_type": "malware",
+      "tweet_id": "2133629118914957445",
+      "type": "ip",
+      "value": "148.66.19.51"
+    },
+    "148.66.19.51:2680": {
+      "confidence": 0.7,
+      "date": "2026-12-17 18:23:17",
+      "enriched_at": "2026-12-18T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware",
+        "c2"
+      ],
+      "summary": "Fake TeamsSetup ZIP hosted on Cloudflare R2, with a C2 at 148.66.19.51:2680 and domain afsdsa.com.",
+      "threat_type": "malware",
+      "tweet_id": "2133629118914957445",
+      "type": "url",
+      "value": "http://148.66.19.51:2680"
+    },
     "149.104.109.230": {
       "confidence": 0.8,
       "date": "2026-11-19 13:33:26",
@@ -6859,6 +6820,21 @@
       "type": "url",
       "value": "http://149.5.210.13"
     },
+    "14ec33ea808e697870d00c5e434c2952": {
+      "confidence": 0.7,
+      "date": "2026-11-21 13:03:51",
+      "enriched_at": "2026-12-18T00:40:04Z",
+      "family": "GraphDoor",
+      "suggested_tags": [
+        "malware",
+        "c2"
+      ],
+      "summary": "Kaspersky reports GraphDoor backdoor authenticating to Microsoft as a rogue app and storing victim data in SharePoint as .js.map files.",
+      "threat_type": "malware",
+      "tweet_id": "2124126647481962948",
+      "type": "md5",
+      "value": "14ec33ea808e697870d00c5e434c2952"
+    },
     "14f58e0e6b16ce71f3f3fd33a99fa10495ca85d63937e7eaa9574dc6164e992e": {
       "confidence": 0.85,
       "date": "2026-12-02 13:45:50",
@@ -6916,6 +6892,36 @@
       "tweet_id": "2125517856762671267",
       "type": "ip",
       "value": "15.235.227.117"
+    },
+    "15.235.65.221": {
+      "confidence": 0.65,
+      "date": "2026-12-17 22:23:50",
+      "enriched_at": "2026-12-18T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware",
+        "c2"
+      ],
+      "summary": "Spanish-language JavaScript malware sample seen from Argentina, with a TCP C2 at 15.235.65.221:4006.",
+      "threat_type": "c2",
+      "tweet_id": "2133689657166856479",
+      "type": "ip",
+      "value": "15.235.65.221"
+    },
+    "15.235.65.221:4006": {
+      "confidence": 0.65,
+      "date": "2026-12-17 22:23:50",
+      "enriched_at": "2026-12-18T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware",
+        "c2"
+      ],
+      "summary": "Spanish-language JavaScript malware sample seen from Argentina, with a TCP C2 at 15.235.65.221:4006.",
+      "threat_type": "c2",
+      "tweet_id": "2133689657166856479",
+      "type": "url",
+      "value": "http://15.235.65.221:4006"
     },
     "150.158.93.134": {
       "confidence": 0.5,
@@ -8843,6 +8849,36 @@
       "type": "ip",
       "value": "166.88.134.75"
     },
+    "166.88.26.8": {
+      "confidence": 0.6,
+      "date": "2026-12-17 22:27:04",
+      "enriched_at": "2026-12-18T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware",
+        "c2"
+      ],
+      "summary": "Russian-language RAR archive lure ('legal permit form') with an associated server at 166.88.26.8:7858.",
+      "threat_type": "malware",
+      "tweet_id": "2133690468567322904",
+      "type": "ip",
+      "value": "166.88.26.8"
+    },
+    "166.88.26.8:7858": {
+      "confidence": 0.6,
+      "date": "2026-12-17 22:27:04",
+      "enriched_at": "2026-12-18T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware",
+        "c2"
+      ],
+      "summary": "Russian-language RAR archive lure ('legal permit form') with an associated server at 166.88.26.8:7858.",
+      "threat_type": "malware",
+      "tweet_id": "2133690468567322904",
+      "type": "url",
+      "value": "http://166.88.26.8:7858"
+    },
     "167.104.101.174": {
       "confidence": 0.5,
       "date": "2026-11-30 15:51:54",
@@ -8929,6 +8965,24 @@
       "tweet_id": "2131407920667492709",
       "type": "url",
       "value": "http://167.254.242.39/cellbudget.exe"
+    },
+    "167.88.61.250": {
+      "confidence": 0.8,
+      "date": "2026-12-17 23:57:54",
+      "enriched_at": "2026-12-18T00:40:04Z",
+      "family": "Polin Rider",
+      "suggested_tags": [
+        "lazarus",
+        "dprk",
+        "apt",
+        "infostealer",
+        "c2"
+      ],
+      "summary": "Lazarus-linked Contagious Interview sub-cluster infected itself with Polin Rider; Operation GOLDPAN details fake-repo crypto theft with blockchain-based C2 addressing.",
+      "threat_type": "malware",
+      "tweet_id": "2133713329482805710",
+      "type": "ip",
+      "value": "167.88.61.250"
     },
     "167.99.230.170": {
       "confidence": 0.85,
@@ -9904,6 +9958,20 @@
       "tweet_id": "2131484106047328410",
       "type": "url",
       "value": "http://177.104.169.18"
+    },
+    "177.2.17.124": {
+      "confidence": 0.9,
+      "date": "2026-12-18 06:02:01",
+      "enriched_at": "2026-12-18T06:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Phishing site starbucksfans[.]lol reported by PhishStats, hosted on IP 177.2.17.124 (AS8796, Brazil).",
+      "threat_type": "phishing",
+      "tweet_id": "2133804962144756114",
+      "type": "ip",
+      "value": "177.2.17.124"
     },
     "177.221.180.26": {
       "confidence": 0.2,
@@ -10903,6 +10971,36 @@
       "tweet_id": "2123545128543367435",
       "type": "url",
       "value": "http://186.240.203.101"
+    },
+    "186.240.203.53": {
+      "confidence": 0.65,
+      "date": "2026-12-17 22:49:25",
+      "enriched_at": "2026-12-18T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware",
+        "c2"
+      ],
+      "summary": "Malicious Khmer-language xlsx ZIP lure seen from the Netherlands, with a TCP C2 at 186.240.203.53:43221.",
+      "threat_type": "c2",
+      "tweet_id": "2133696095377101143",
+      "type": "ip",
+      "value": "186.240.203.53"
+    },
+    "186.240.203.53:43221": {
+      "confidence": 0.65,
+      "date": "2026-12-17 22:49:25",
+      "enriched_at": "2026-12-18T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware",
+        "c2"
+      ],
+      "summary": "Malicious Khmer-language xlsx ZIP lure seen from the Netherlands, with a TCP C2 at 186.240.203.53:43221.",
+      "threat_type": "c2",
+      "tweet_id": "2133696095377101143",
+      "type": "url",
+      "value": "http://186.240.203.53:43221"
     },
     "186.244.226.18": {
       "confidence": 0.65,
@@ -12357,34 +12455,6 @@
       "type": "sha256",
       "value": "1a25dea62bf65fa114dafa548023a9fbbf06961e72b7015a3b03b75f0bdde413"
     },
-    "1a43b6c2dbf3fcc8.eservice7-11yjsg.shop": {
-      "confidence": 0.9,
-      "date": "2026-11-18 03:56:53",
-      "enriched_at": "2026-11-18T06:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Amazon-themed phishing site on eservice7-11yjsg.shop redirecting to fa5b15.76k.site.",
-      "threat_type": "phishing",
-      "tweet_id": "2122901835786924245",
-      "type": "domain",
-      "value": "1a43b6c2dbf3fcc8.eservice7-11yjsg.shop"
-    },
-    "1a43b6c2dbf3fcc8.tortade.net": {
-      "confidence": 0.9,
-      "date": "2026-11-18 03:56:52",
-      "enriched_at": "2026-11-18T06:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Amazon-themed phishing site on tortade.net reported by a Japanese university blog, with redirect behavior.",
-      "threat_type": "phishing",
-      "tweet_id": "2122901831814988193",
-      "type": "domain",
-      "value": "1a43b6c2dbf3fcc8.tortade.net"
-    },
     "1a5e9475d48d910a590325a1c3561ff7b5b620dcbe9b4ac0507ae90eb01665cf": {
       "confidence": 0.65,
       "date": "2026-12-15 19:01:39",
@@ -13010,20 +13080,6 @@
       "type": "url",
       "value": "http://20.187.149.16"
     },
-    "20.194.7.206": {
-      "confidence": 0.9,
-      "date": "2026-11-18 03:28:26",
-      "enriched_at": "2026-11-18T06:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "ANA-themed phishing site at uposp.com with redirect and CAPTCHA, reported by a Japanese university blog.",
-      "threat_type": "phishing",
-      "tweet_id": "2122894675577348601",
-      "type": "ip",
-      "value": "20.194.7.206"
-    },
     "20.197.178.60": {
       "confidence": 0.9,
       "date": "2026-12-16 14:49:27",
@@ -13590,6 +13646,23 @@
       "type": "url",
       "value": "http://206.245.153.229:5025"
     },
+    "207.148.122.97": {
+      "confidence": 0.85,
+      "date": "2026-12-17 18:29:49",
+      "enriched_at": "2026-12-18T00:40:04Z",
+      "family": "HashWhisker",
+      "suggested_tags": [
+        "rat",
+        "malware",
+        "c2",
+        "opendir"
+      ],
+      "summary": "HashWhisker, a new Windows RAT using API hashing and RC4/Base64 HTTPS C2, found in an open directory at 207.148.122.97 with C2 at 38.60.203.112:443.",
+      "threat_type": "malware",
+      "tweet_id": "2133630761928450168",
+      "type": "url",
+      "value": "http://207.148.122.97"
+    },
     "207.174.214.221": {
       "confidence": 0.9,
       "date": "2026-12-09 10:01:09",
@@ -14009,6 +14082,21 @@
       "tweet_id": "2129149500031705431",
       "type": "url",
       "value": "http://213.193.244.49"
+    },
+    "216.158.94.78": {
+      "confidence": 0.75,
+      "date": "2026-11-19 16:13:01",
+      "enriched_at": "2026-12-18T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "c2",
+        "malware"
+      ],
+      "summary": "Multiple hosts expose the same Russian-language C2 bot management panel with setup, auth and bot management endpoints.",
+      "threat_type": "c2",
+      "tweet_id": "2123449476081647908",
+      "type": "url",
+      "value": "http://216.158.94.78"
     },
     "216.172.172.72": {
       "confidence": 0.85,
@@ -14698,6 +14786,22 @@
       "type": "url",
       "value": "https://251126.ngrok.app/MicrosoftWindowsMosHost.exe"
     },
+    "2521b4641b7c07a88cc22a631a7b0afa1773daf5532ff87e89f2ca022c6f3133": {
+      "confidence": 0.82,
+      "date": "2026-12-18 02:49:36",
+      "enriched_at": "2026-12-18T06:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "android",
+        "phishing",
+        "malware"
+      ],
+      "summary": "Japanese phishing email impersonating Rakuten (R-Point) that links to a site distributing an Android malware APK.",
+      "threat_type": "malware",
+      "tweet_id": "2133756536765988885",
+      "type": "sha256",
+      "value": "2521b4641b7c07a88cc22a631a7b0afa1773daf5532ff87e89f2ca022c6f3133"
+    },
     "253f56d6b4008ffaedee6ee1b889b4dd82403ba8ab8ea559ca6d72d95a045a6b": {
       "confidence": 0.45,
       "date": "2026-11-24 10:54:11",
@@ -14830,6 +14934,18 @@
       "tweet_id": "2130775650965377029",
       "type": "sha256",
       "value": "2646172219515a647256f2d9a508614984e8d8ada242a503e88fd2ff531ff0cd"
+    },
+    "267ba914ef0cbaf898054f097745b81e": {
+      "confidence": 0.35,
+      "date": "2026-12-17 20:15:52",
+      "enriched_at": "2026-12-18T00:40:04Z",
+      "family": null,
+      "suggested_tags": [],
+      "summary": "Researcher links redacted URL in a screenshot to the lure URL token 267ba914ef0cbaf898054f097745b81e on a fake Telegram G20 page.",
+      "threat_type": "other",
+      "tweet_id": "2133657450259918910",
+      "type": "md5",
+      "value": "267ba914ef0cbaf898054f097745b81e"
     },
     "26cc8475a7abc61feb85688d1336625281d971aafea3497fbcf3246388703cad": {
       "confidence": 0.5,
@@ -15025,6 +15141,21 @@
       "tweet_id": "2124933114551996445",
       "type": "md5",
       "value": "27b3fd4a4ac2c2f62f7b175ca904c8f7"
+    },
+    "27c7240698f909cee1be878ccb62ad8ce6f1f526ba092ab906e9eff31b0f36ca": {
+      "confidence": 0.7,
+      "date": "2026-12-17 18:23:17",
+      "enriched_at": "2026-12-18T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware",
+        "c2"
+      ],
+      "summary": "Fake TeamsSetup ZIP hosted on Cloudflare R2, with a C2 at 148.66.19.51:2680 and domain afsdsa.com.",
+      "threat_type": "malware",
+      "tweet_id": "2133629118914957445",
+      "type": "sha256",
+      "value": "27c7240698f909cee1be878ccb62ad8ce6f1f526ba092ab906e9eff31b0f36ca"
     },
     "27d96a4a3232f72485e9daec48499090a5cc5d6af43cf0058ee2cbc6a02d3a81": {
       "confidence": 0.6,
@@ -17179,6 +17310,36 @@
       "type": "sha256",
       "value": "35d7c3bb075218dde2b711e84b2a5c5159c75d170b729ad7c48e6c8f454469e9"
     },
+    "36.255.97.206": {
+      "confidence": 0.65,
+      "date": "2026-12-17 22:30:38",
+      "enriched_at": "2026-12-18T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware",
+        "c2"
+      ],
+      "summary": "Polish-themed .cmd malware sample ('Wycena \u2013 grudzie\u0144') seen from Poland, with a C2 at 36.255.97.206:8030 and a duckdns domain.",
+      "threat_type": "c2",
+      "tweet_id": "2133691367104651386",
+      "type": "ip",
+      "value": "36.255.97.206"
+    },
+    "36.255.97.206:8030": {
+      "confidence": 0.65,
+      "date": "2026-12-17 22:30:38",
+      "enriched_at": "2026-12-18T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware",
+        "c2"
+      ],
+      "summary": "Polish-themed .cmd malware sample ('Wycena \u2013 grudzie\u0144') seen from Poland, with a C2 at 36.255.97.206:8030 and a duckdns domain.",
+      "threat_type": "c2",
+      "tweet_id": "2133691367104651386",
+      "type": "url",
+      "value": "http://36.255.97.206:8030"
+    },
     "360behavioralhealth-microsoft.com": {
       "confidence": 0.8,
       "date": "2026-12-04 15:50:10",
@@ -17250,6 +17411,22 @@
       "tweet_id": "2128604199055487454",
       "type": "sha256",
       "value": "363aa42736f255b390588cdba0ae90bdcfe99ddf0154688d8266fd22b61bebe5"
+    },
+    "363da37ea8c885be608e92ee304c7e9b20ddd40b371504a22d1d6847dc2443dc": {
+      "confidence": 0.8,
+      "date": "2026-12-18 04:53:50",
+      "enriched_at": "2026-12-18T06:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "android",
+        "phishing",
+        "malware"
+      ],
+      "summary": "Android malware disguised as Amazon, distributed via a phishing site; associated APK hash reported on VirusTotal.",
+      "threat_type": "malware",
+      "tweet_id": "2133787801598693773",
+      "type": "sha256",
+      "value": "363da37ea8c885be608e92ee304c7e9b20ddd40b371504a22d1d6847dc2443dc"
     },
     "364d13995b4445349688692ee25e55da": {
       "confidence": 0.3,
@@ -17950,6 +18127,40 @@
       "tweet_id": "2125579874718908568",
       "type": "ip",
       "value": "38.60.171.222"
+    },
+    "38.60.203.112": {
+      "confidence": 0.85,
+      "date": "2026-12-17 18:29:49",
+      "enriched_at": "2026-12-18T00:40:04Z",
+      "family": "HashWhisker",
+      "suggested_tags": [
+        "rat",
+        "malware",
+        "c2",
+        "opendir"
+      ],
+      "summary": "HashWhisker, a new Windows RAT using API hashing and RC4/Base64 HTTPS C2, found in an open directory at 207.148.122.97 with C2 at 38.60.203.112:443.",
+      "threat_type": "malware",
+      "tweet_id": "2133630761928450168",
+      "type": "ip",
+      "value": "38.60.203.112"
+    },
+    "38.60.203.112:443": {
+      "confidence": 0.85,
+      "date": "2026-12-17 18:29:49",
+      "enriched_at": "2026-12-18T00:40:04Z",
+      "family": "HashWhisker",
+      "suggested_tags": [
+        "rat",
+        "malware",
+        "c2",
+        "opendir"
+      ],
+      "summary": "HashWhisker, a new Windows RAT using API hashing and RC4/Base64 HTTPS C2, found in an open directory at 207.148.122.97 with C2 at 38.60.203.112:443.",
+      "threat_type": "malware",
+      "tweet_id": "2133630761928450168",
+      "type": "url",
+      "value": "http://38.60.203.112:443"
     },
     "38.60.216.39": {
       "confidence": 0.4,
@@ -18772,34 +18983,6 @@
       "type": "url",
       "value": "http://42.98.227.153"
     },
-    "4217eaeef30905fb.eservice7-11yjsg.shop": {
-      "confidence": 0.9,
-      "date": "2026-11-18 03:54:57",
-      "enriched_at": "2026-11-18T06:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Amazon-themed phishing sites on tortade.net and eservice7-11yjsg.shop with redirect, reported via Japanese university blog.",
-      "threat_type": "phishing",
-      "tweet_id": "2122901346009649441",
-      "type": "domain",
-      "value": "4217eaeef30905fb.eservice7-11yjsg.shop"
-    },
-    "4217eaeef30905fb.tortade.net": {
-      "confidence": 0.9,
-      "date": "2026-11-18 03:54:57",
-      "enriched_at": "2026-11-18T06:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Amazon-themed phishing sites on tortade.net and eservice7-11yjsg.shop with redirect, reported via Japanese university blog.",
-      "threat_type": "phishing",
-      "tweet_id": "2122901346009649441",
-      "type": "domain",
-      "value": "4217eaeef30905fb.tortade.net"
-    },
     "427771e87cbc62f64e21e6b6dc28cdea4c24c689f21b76f546066dcc390d324c": {
       "confidence": 0.85,
       "date": "2026-12-05 09:47:00",
@@ -19185,20 +19368,6 @@
       "type": "ip",
       "value": "43.164.196.19"
     },
-    "43.165.128.113": {
-      "confidence": 0.9,
-      "date": "2026-11-18 03:28:26",
-      "enriched_at": "2026-11-18T06:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "ANA-themed phishing site at uposp.com with redirect and CAPTCHA, reported by a Japanese university blog.",
-      "threat_type": "phishing",
-      "tweet_id": "2122894675577348601",
-      "type": "ip",
-      "value": "43.165.128.113"
-    },
     "43.165.128.22": {
       "confidence": 0.9,
       "date": "2026-11-19 02:43:00",
@@ -19285,20 +19454,6 @@
       "tweet_id": "2130888062871974068",
       "type": "url",
       "value": "http://43.165.138.141"
-    },
-    "43.165.166.69": {
-      "confidence": 0.85,
-      "date": "2026-11-18 03:56:53",
-      "enriched_at": "2026-11-18T12:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Amazon-themed phishing at eservice7-11yjsg.shop on 43.165.166.69, redirecting to a second phishing site.",
-      "threat_type": "phishing",
-      "tweet_id": "2122901835786924245",
-      "type": "ip",
-      "value": "43.165.166.69"
     },
     "43.165.167.45": {
       "confidence": 0.85,
@@ -19864,6 +20019,18 @@
       "tweet_id": "2126466869792288952",
       "type": "ip",
       "value": "45.131.244.7"
+    },
+    "45.133.209.111": {
+      "confidence": 0.3,
+      "date": "2026-12-17 20:03:38",
+      "enriched_at": "2026-12-18T00:40:04Z",
+      "family": null,
+      "suggested_tags": [],
+      "summary": "Bare IP indicator 45.133.209.111 shared with no context, apparently related to a Telegram-themed lure page.",
+      "threat_type": "other",
+      "tweet_id": "2133654372810629380",
+      "type": "url",
+      "value": "http://45.133.209.111"
     },
     "45.133.73.44": {
       "confidence": 0.6,
@@ -21018,20 +21185,6 @@
       "tweet_id": "2125579874718908568",
       "type": "ip",
       "value": "47.79.40.236"
-    },
-    "47.79.86.8": {
-      "confidence": 0.9,
-      "date": "2026-11-18 03:56:53",
-      "enriched_at": "2026-11-18T06:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Amazon-themed phishing site on eservice7-11yjsg.shop redirecting to fa5b15.76k.site.",
-      "threat_type": "phishing",
-      "tweet_id": "2122901835786924245",
-      "type": "ip",
-      "value": "47.79.86.8"
     },
     "47.79.89.122": {
       "confidence": 0.4,
@@ -23312,20 +23465,6 @@
       "type": "sha256",
       "value": "5de238595a3a5f2d70ae3a9cd44bc59700136301fb9a08a465d401f5e60945a0"
     },
-    "5e9ac74be9c6d5d0a75d5f3004e16c6ba19ec452660f7f24c9344e6e2438ec85": {
-      "confidence": 0.6,
-      "date": "2026-11-17 20:29:29",
-      "enriched_at": "2026-11-18T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "malware"
-      ],
-      "summary": "Malicious batch file lure ('Private Group5 Yoga Schedule...') seen from Thailand, retrieving payloads from GitHub raw URLs and a tinyurl link.",
-      "threat_type": "malware",
-      "tweet_id": "2122789241302483175",
-      "type": "sha256",
-      "value": "5e9ac74be9c6d5d0a75d5f3004e16c6ba19ec452660f7f24c9344e6e2438ec85"
-    },
     "5echa.cam": {
       "confidence": 0.9,
       "date": "2026-11-21 12:51:15",
@@ -23685,34 +23824,6 @@
       "type": "sha256",
       "value": "61f4964b11f94c475fb912eac02b8ceb9fe820c34923ee4e27db7616db09c713"
     },
-    "62.133.60.66": {
-      "confidence": 0.55,
-      "date": "2026-11-17 22:47:41",
-      "enriched_at": "2026-11-18T06:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "malware"
-      ],
-      "summary": "Analysis of a script chain whose final payload is an MSI hosted at 62.133.60.66; XOR key 'write' resolves Get-Command write.Name.",
-      "threat_type": "malware",
-      "tweet_id": "2122824022522253727",
-      "type": "ip",
-      "value": "62.133.60.66"
-    },
-    "62.133.60.66/dll.msi": {
-      "confidence": 0.55,
-      "date": "2026-11-17 22:47:41",
-      "enriched_at": "2026-11-18T06:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "malware"
-      ],
-      "summary": "Analysis of a script chain whose final payload is an MSI hosted at 62.133.60.66; XOR key 'write' resolves Get-Command write.Name.",
-      "threat_type": "malware",
-      "tweet_id": "2122824022522253727",
-      "type": "url",
-      "value": "http://62.133.60.66/dll.msi"
-    },
     "62.164.177.209": {
       "confidence": 0.5,
       "date": "2026-11-18 16:30:40",
@@ -23951,6 +24062,22 @@
       "tweet_id": "2126632814791610748",
       "type": "sha256",
       "value": "6391a5810d89a7014d7891ae5e7bce6ba471a486c7d2c167db2a886792d0474a"
+    },
+    "63b46cde78d299c171921437fb39198abd0c5be518b94bd86a0cde9895c4fbc0": {
+      "confidence": 0.75,
+      "date": "2026-12-17 23:38:46",
+      "enriched_at": "2026-12-18T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "android",
+        "phishing",
+        "malware"
+      ],
+      "summary": "Android malware impersonating Rakuten, distributed via a phishing site, with a related APK sample.",
+      "threat_type": "malware",
+      "tweet_id": "2133708513126072441",
+      "type": "sha256",
+      "value": "63b46cde78d299c171921437fb39198abd0c5be518b94bd86a0cde9895c4fbc0"
     },
     "63f7bdcac0c5694580d5b42692a7a59f77375df07377cea7a8810a5ba7a877c3": {
       "confidence": 0.7,
@@ -24714,6 +24841,34 @@
       "type": "ip",
       "value": "67.43.239.132"
     },
+    "677767736363webmaillsuppoooortcontrol7474747883823922.s3.eu-central-3.ionoscloud.com": {
+      "confidence": 0.9,
+      "date": "2026-12-18 00:06:23",
+      "enriched_at": "2026-12-18T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Phishing page hosted on an IONOS S3 bucket (Germany) with a webmail-support lure and base64-encoded victim data parameter, resolving to 85.215.142.30.",
+      "threat_type": "phishing",
+      "tweet_id": "2133715461418156472",
+      "type": "domain",
+      "value": "677767736363webmaillsuppoooortcontrol7474747883823922.s3.eu-central-3.ionoscloud.com"
+    },
+    "677767736363webmaillsuppoooortcontrol7474747883823922.s3.eu-central-3.ionoscloud.com/index.html?data=aw9kqhbrb2jwlnbs": {
+      "confidence": 0.9,
+      "date": "2026-12-18 00:06:23",
+      "enriched_at": "2026-12-18T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Phishing page hosted on an IONOS S3 bucket (Germany) with a webmail-support lure and base64-encoded victim data parameter, resolving to 85.215.142.30.",
+      "threat_type": "phishing",
+      "tweet_id": "2133715461418156472",
+      "type": "url",
+      "value": "https://677767736363webmaillsuppoooortcontrol7474747883823922.s3.eu-central-3.ionoscloud.com/index.html?data=aW9kQHBrb2JwLnBs"
+    },
     "679729814dc2cc09be8f51cdeee767e67af924acff4790584ac77019a104a143": {
       "confidence": 0.85,
       "date": "2026-11-27 11:33:16",
@@ -24869,20 +25024,6 @@
       "tweet_id": "2126073521902342536",
       "type": "ip",
       "value": "68.178.201.55"
-    },
-    "68.210.36.164": {
-      "confidence": 0.9,
-      "date": "2026-11-18 03:56:52",
-      "enriched_at": "2026-11-18T06:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Amazon-themed phishing site on tortade.net reported by a Japanese university blog, with redirect behavior.",
-      "threat_type": "phishing",
-      "tweet_id": "2122901831814988193",
-      "type": "ip",
-      "value": "68.210.36.164"
     },
     "68.66.226.89": {
       "confidence": 0.9,
@@ -25691,21 +25832,6 @@
       "type": "md5",
       "value": "6efeb1b1532c4e62a3fcca3f840642f2"
     },
-    "6f1827539a5a2471eb2c57a07e271c08a525f0b24e8f0dfc29a6b145607119fe": {
-      "confidence": 0.5,
-      "date": "2026-11-17 20:40:43",
-      "enriched_at": "2026-11-18T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "malware",
-        "phishing"
-      ],
-      "summary": "Malware sample observed in ANY.RUN presenting a fake PIN prompt; entered PIN is exfiltrated via curl to a Telegram bot.",
-      "threat_type": "malware",
-      "tweet_id": "2122755909361234061",
-      "type": "sha256",
-      "value": "6f1827539a5a2471eb2c57a07e271c08a525f0b24e8f0dfc29a6b145607119fe"
-    },
     "6f58f42bcfd03cc945ab9ecc2584acc5d60a88596a02812c5b198884705dd4bc": {
       "confidence": 0.5,
       "date": "2026-11-25 08:14:31",
@@ -25956,6 +26082,20 @@
       "type": "sha256",
       "value": "709f836a8fd94b44527fff9f1949bb7da29749af92d88b86a6868abefd4f6f2b"
     },
+    "70a11047354abc662671469f8cecd316e5a12a145e03485183446c38c9f6eb3c": {
+      "confidence": 0.6,
+      "date": "2026-12-17 19:09:46",
+      "enriched_at": "2026-12-18T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware"
+      ],
+      "summary": "Malicious Document.exe served from an IP on port 8443, uploaded to MalwareBazaar and ReversingLabs.",
+      "threat_type": "malware",
+      "tweet_id": "2133640817306898922",
+      "type": "sha256",
+      "value": "70a11047354abc662671469f8cecd316e5a12a145e03485183446c38c9f6eb3c"
+    },
     "70af5dcde02a1a364e701e1f24d30f861b244d326c40d9a7c9950e8096316c8b": {
       "confidence": 0.75,
       "date": "2026-12-09 09:53:54",
@@ -25988,22 +26128,6 @@
       "tweet_id": "2129150538088337415",
       "type": "sha256",
       "value": "70ec4814a3eeaf9267d68e7421ef7afdcbaf2e2767fc33d660007e7f3fffb8d8"
-    },
-    "7123e1514b939b165985560057fe3c761440a9fff9783a3b84e861fd2888d4ab": {
-      "confidence": 0.7,
-      "date": "2026-11-17 19:32:33",
-      "enriched_at": "2026-11-18T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "malware",
-        "phishing",
-        "malvertising"
-      ],
-      "summary": "Fake Internet Archive download pages redirect users to shared-infrastructure subdomains, potentially distributing malware via a dropped file.",
-      "threat_type": "malware",
-      "tweet_id": "2122774914990297267",
-      "type": "sha256",
-      "value": "7123e1514b939b165985560057fe3c761440a9fff9783a3b84e861fd2888d4ab"
     },
     "716c5ee5d164ad62009025f4f8d4ee85": {
       "confidence": 0.5,
@@ -26513,22 +26637,6 @@
       "type": "md5",
       "value": "762b78675e6d4e57c49b63c5703e88ef"
     },
-    "765a5f66a7962ca02bc64338eba7899c63277fc638fb01f77028b1eb723c5137": {
-      "confidence": 0.8,
-      "date": "2026-11-17 23:52:41",
-      "enriched_at": "2026-11-18T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "android",
-        "phishing",
-        "malware"
-      ],
-      "summary": "Android malware masquerading as ANA (airline) distributed via a phishing site, openwebdesign-jp.com; sample hash shared on VirusTotal.",
-      "threat_type": "malware",
-      "tweet_id": "2122840377904525595",
-      "type": "sha256",
-      "value": "765a5f66a7962ca02bc64338eba7899c63277fc638fb01f77028b1eb723c5137"
-    },
     "766c060a0c73cbf83caf6b5437a3cbd3dee5e30edb25d0bcf0fb6dc13473fa67": {
       "confidence": 0.85,
       "date": "2026-12-04 05:57:14",
@@ -26920,6 +27028,20 @@
       "tweet_id": "2127616672215560400",
       "type": "sha256",
       "value": "79459a688d7f76ffa56109a5b7c5839b344a25456aa3aa4919016844c516fba9"
+    },
+    "796f85b5f26126ee81745b1a4db46e5c773eb3a0a557d14814d30d69d71d944f": {
+      "confidence": 0.7,
+      "date": "2026-12-17 23:47:18",
+      "enriched_at": "2026-12-18T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware"
+      ],
+      "summary": "Japanese-language malspam about an electronic invoice delivering a ZIP containing an ISO with a DLL and EXE for malware infection.",
+      "threat_type": "malware",
+      "tweet_id": "2133710661289144692",
+      "type": "sha256",
+      "value": "796f85b5f26126ee81745b1a4db46e5c773eb3a0a557d14814d30d69d71d944f"
     },
     "797c8444554f249801f54dc9f5ccdee8": {
       "confidence": 0.8,
@@ -28766,6 +28888,20 @@
       "tweet_id": "2132633422812106992",
       "type": "url",
       "value": "http://85.209.49.57"
+    },
+    "85.215.142.30": {
+      "confidence": 0.9,
+      "date": "2026-12-18 00:06:23",
+      "enriched_at": "2026-12-18T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Phishing page hosted on an IONOS S3 bucket (Germany) with a webmail-support lure and base64-encoded victim data parameter, resolving to 85.215.142.30.",
+      "threat_type": "phishing",
+      "tweet_id": "2133715461418156472",
+      "type": "ip",
+      "value": "85.215.142.30"
     },
     "85.215.175.202": {
       "confidence": 0.7,
@@ -31463,20 +31599,6 @@
       "type": "sha256",
       "value": "9553ac7415296384f0c2a0effe42f963f95e1d858bd11a23d5359b0dfa6c2dae"
     },
-    "956293f1b3c755e23bf63c55ab8c611a2936f0ad7ca6acdc29af5128c7ff0858": {
-      "confidence": 0.55,
-      "date": "2026-11-17 22:47:41",
-      "enriched_at": "2026-11-18T06:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "malware"
-      ],
-      "summary": "Analysis of a script chain whose final payload is an MSI hosted at 62.133.60.66; XOR key 'write' resolves Get-Command write.Name.",
-      "threat_type": "malware",
-      "tweet_id": "2122824022522253727",
-      "type": "sha256",
-      "value": "956293f1b3c755e23bf63c55ab8c611a2936f0ad7ca6acdc29af5128c7ff0858"
-    },
     "9578ff6911262aa93ca4041ebe88a98c0e5c7268ca3b1c8ab24dd3e6fa19579c": {
       "confidence": 0.75,
       "date": "2026-12-14 08:57:59",
@@ -31613,18 +31735,6 @@
       "tweet_id": "2131881902588191205",
       "type": "url",
       "value": "http://96.126.191.254"
-    },
-    "960d22e38c18ae79012e403316c58a7559f4bb4fac3296c8f3fb2ed5a178dd33": {
-      "confidence": 0.3,
-      "date": "2026-11-17 22:20:23",
-      "enriched_at": "2026-11-18T00:40:04Z",
-      "family": null,
-      "suggested_tags": [],
-      "summary": "A SHA256 hash shared alongside a CVE reference with little context; the nature of the file is unclear.",
-      "threat_type": "vulnerability",
-      "tweet_id": "2122817153124442426",
-      "type": "sha256",
-      "value": "960d22e38c18ae79012e403316c58a7559f4bb4fac3296c8f3fb2ed5a178dd33"
     },
     "9627c8115cc37de5d1020375dd363d77f9a5e60f4cf0dfb2bb6272589b413b4f": {
       "confidence": 0.85,
@@ -32926,20 +33036,6 @@
       "type": "sha256",
       "value": "a49f43d0ae373cb35df2cb7a5542bc58234764dad15a628d28a5c67fc6834357"
     },
-    "a4d47f8035dcf7cc0c70c52559ec00a5070b85c9a84921aa8c35a80d11cdaae0": {
-      "confidence": 0.8,
-      "date": "2026-11-18 04:11:42",
-      "enriched_at": "2026-11-18T06:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Docusign-themed phishing page at rajasthanagroproduct.com delivering a Nizlo RMM payload.",
-      "threat_type": "phishing",
-      "tweet_id": "2122905564691001810",
-      "type": "sha256",
-      "value": "a4d47f8035dcf7cc0c70c52559ec00a5070b85c9a84921aa8c35a80d11cdaae0"
-    },
     "a4dc7f6ca11bd07162b43f6c6804927569c97c5640b4c3c6dde0c150402a63e1": {
       "confidence": 0.7,
       "date": "2026-11-19 22:54:54",
@@ -34193,6 +34289,20 @@
       "type": "domain",
       "value": "aeat.mail-verify-center.com"
     },
+    "aecid.es": {
+      "confidence": 0.9,
+      "date": "2026-12-18 02:34:29",
+      "enriched_at": "2026-12-18T06:40:04Z",
+      "family": "Hyflock",
+      "suggested_tags": [
+        "ransomware"
+      ],
+      "summary": "Ransom group Hyflock lists AECID, the Spanish Agency for International Development Cooperation, as a victim.",
+      "threat_type": "ransomware",
+      "tweet_id": "2133752733069201709",
+      "type": "domain",
+      "value": "aecid.es"
+    },
     "aed03d17b03fa1337de442eb17d1740db5bac1ca530b9615b520724180933d46": {
       "confidence": 0.85,
       "date": "2026-12-03 00:52:02",
@@ -34373,6 +34483,21 @@
       "type": "domain",
       "value": "afip.mail-verify-center.com"
     },
+    "afsdsa.com": {
+      "confidence": 0.7,
+      "date": "2026-12-17 18:23:17",
+      "enriched_at": "2026-12-18T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware",
+        "c2"
+      ],
+      "summary": "Fake TeamsSetup ZIP hosted on Cloudflare R2, with a C2 at 148.66.19.51:2680 and domain afsdsa.com.",
+      "threat_type": "malware",
+      "tweet_id": "2133629118914957445",
+      "type": "domain",
+      "value": "afsdsa.com"
+    },
     "agent.tethertunnel.eu.cc": {
       "confidence": 0.65,
       "date": "2026-12-15 09:46:21",
@@ -34404,6 +34529,20 @@
       "tweet_id": "2131265826867351663",
       "type": "domain",
       "value": "agoda.mail-verify-center.com"
+    },
+    "agznlsyqig44nihyodfjay3fnk33ktjduynv2kwcbsm5nbyarc42q4ad.onion": {
+      "confidence": 0.9,
+      "date": "2026-11-20 00:39:31",
+      "enriched_at": "2026-12-18T00:40:04Z",
+      "family": "GptLocker",
+      "suggested_tags": [
+        "ransomware"
+      ],
+      "summary": "New ransomware group Gptlocker added, with its onion leak site address.",
+      "threat_type": "ransomware",
+      "tweet_id": "2123576939487105362",
+      "type": "domain",
+      "value": "agznlsyqig44nihyodfjay3fnk33ktjduynv2kwcbsm5nbyarc42q4ad.onion"
     },
     "ahcztfsy.com": {
       "confidence": 0.8,
@@ -34607,6 +34746,34 @@
       "type": "domain",
       "value": "aircastle.mountmykey.com"
     },
+    "airconalgarve.com": {
+      "confidence": 0.85,
+      "date": "2026-12-18 04:52:56",
+      "enriched_at": "2026-12-18T06:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Multiple phishing URLs with the /ftx path observed delivering an RMM (remote monitoring and management) payload.",
+      "threat_type": "phishing",
+      "tweet_id": "2133787576536584260",
+      "type": "domain",
+      "value": "airconalgarve.com"
+    },
+    "airconalgarve.com/ftx": {
+      "confidence": 0.85,
+      "date": "2026-12-18 04:52:56",
+      "enriched_at": "2026-12-18T06:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Multiple phishing URLs with the /ftx path observed delivering an RMM (remote monitoring and management) payload.",
+      "threat_type": "phishing",
+      "tweet_id": "2133787576536584260",
+      "type": "url",
+      "value": "https://airconalgarve.com/ftx"
+    },
     "airfrance.mail-verify-center.com": {
       "confidence": 0.85,
       "date": "2026-12-11 05:52:24",
@@ -34739,6 +34906,34 @@
       "tweet_id": "2127905693919265262",
       "type": "domain",
       "value": "aiwax.app"
+    },
+    "akalabar.com.br": {
+      "confidence": 0.88,
+      "date": "2026-12-18 04:40:44",
+      "enriched_at": "2026-12-18T06:40:04Z",
+      "family": "EclipseRMM",
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Adobe-themed phishing page delivering an EclipseRMM remote monitoring payload.",
+      "threat_type": "phishing",
+      "tweet_id": "2133784503298785421",
+      "type": "domain",
+      "value": "akalabar.com.br"
+    },
+    "akalabar.com.br/securedocs/open.adobe.html": {
+      "confidence": 0.88,
+      "date": "2026-12-18 04:40:44",
+      "enriched_at": "2026-12-18T06:40:04Z",
+      "family": "EclipseRMM",
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Adobe-themed phishing page delivering an EclipseRMM remote monitoring payload.",
+      "threat_type": "phishing",
+      "tweet_id": "2133784503298785421",
+      "type": "url",
+      "value": "https://akalabar.com.br/securedocs/open.adobe.html"
     },
     "akingump.secureappsettings.com": {
       "confidence": 0.75,
@@ -35375,74 +35570,6 @@
       "type": "domain",
       "value": "allegrolokalnie.prod24.top"
     },
-    "alpha-sense.app": {
-      "confidence": 0.8,
-      "date": "2026-11-17 21:06:27",
-      "enriched_at": "2026-11-18T00:40:04Z",
-      "family": "Contagious Interview",
-      "suggested_tags": [
-        "dprk",
-        "apt",
-        "phishing",
-        "lazarus"
-      ],
-      "summary": "New Contagious Interview domains: fake meeting and job/research-firm lookalike sites used in DPRK-linked recruitment lures.",
-      "threat_type": "malware",
-      "tweet_id": "2122798544985690609",
-      "type": "domain",
-      "value": "alpha-sense.app"
-    },
-    "alphasense.app": {
-      "confidence": 0.8,
-      "date": "2026-11-17 21:06:27",
-      "enriched_at": "2026-11-18T00:40:04Z",
-      "family": "Contagious Interview",
-      "suggested_tags": [
-        "dprk",
-        "apt",
-        "phishing",
-        "lazarus"
-      ],
-      "summary": "New Contagious Interview domains: fake meeting and job/research-firm lookalike sites used in DPRK-linked recruitment lures.",
-      "threat_type": "malware",
-      "tweet_id": "2122798544985690609",
-      "type": "domain",
-      "value": "alphasense.app"
-    },
-    "alphasights.eu": {
-      "confidence": 0.8,
-      "date": "2026-11-17 21:06:27",
-      "enriched_at": "2026-11-18T00:40:04Z",
-      "family": "Contagious Interview",
-      "suggested_tags": [
-        "dprk",
-        "apt",
-        "phishing",
-        "lazarus"
-      ],
-      "summary": "New Contagious Interview domains: fake meeting and job/research-firm lookalike sites used in DPRK-linked recruitment lures.",
-      "threat_type": "malware",
-      "tweet_id": "2122798544985690609",
-      "type": "domain",
-      "value": "alphasights.eu"
-    },
-    "alphasights.us": {
-      "confidence": 0.8,
-      "date": "2026-11-17 21:06:27",
-      "enriched_at": "2026-11-18T00:40:04Z",
-      "family": "Contagious Interview",
-      "suggested_tags": [
-        "dprk",
-        "apt",
-        "phishing",
-        "lazarus"
-      ],
-      "summary": "New Contagious Interview domains: fake meeting and job/research-firm lookalike sites used in DPRK-linked recruitment lures.",
-      "threat_type": "malware",
-      "tweet_id": "2122798544985690609",
-      "type": "domain",
-      "value": "alphasights.us"
-    },
     "alvogen.mountmykey.com": {
       "confidence": 0.7,
       "date": "2026-12-03 08:16:46",
@@ -35561,6 +35688,34 @@
       "tweet_id": "2123351819292185068",
       "type": "url",
       "value": "https://amendments-grace-suggested-effects.trycloudflare.com/download/update"
+    },
+    "amepiequipamentos.com.br": {
+      "confidence": 0.85,
+      "date": "2026-12-18 04:52:56",
+      "enriched_at": "2026-12-18T06:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Multiple phishing URLs with the /ftx path observed delivering an RMM (remote monitoring and management) payload.",
+      "threat_type": "phishing",
+      "tweet_id": "2133787576536584260",
+      "type": "domain",
+      "value": "amepiequipamentos.com.br"
+    },
+    "amepiequipamentos.com.br/ftx": {
+      "confidence": 0.85,
+      "date": "2026-12-18 04:52:56",
+      "enriched_at": "2026-12-18T06:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Multiple phishing URLs with the /ftx path observed delivering an RMM (remote monitoring and management) payload.",
+      "threat_type": "phishing",
+      "tweet_id": "2133787576536584260",
+      "type": "url",
+      "value": "https://amepiequipamentos.com.br/ftx"
     },
     "ameriben.mountmykey.com": {
       "confidence": 0.7,
@@ -36014,40 +36169,6 @@
       "tweet_id": "2123989808607629549",
       "type": "domain",
       "value": "antonymoratohrvatska.info"
-    },
-    "anymeetex.com": {
-      "confidence": 0.8,
-      "date": "2026-11-17 21:06:27",
-      "enriched_at": "2026-11-18T00:40:04Z",
-      "family": "Contagious Interview",
-      "suggested_tags": [
-        "dprk",
-        "apt",
-        "phishing",
-        "lazarus"
-      ],
-      "summary": "New Contagious Interview domains: fake meeting and job/research-firm lookalike sites used in DPRK-linked recruitment lures.",
-      "threat_type": "malware",
-      "tweet_id": "2122798544985690609",
-      "type": "domain",
-      "value": "anymeetex.com"
-    },
-    "anymeethub.com": {
-      "confidence": 0.8,
-      "date": "2026-11-17 21:06:27",
-      "enriched_at": "2026-11-18T00:40:04Z",
-      "family": "Contagious Interview",
-      "suggested_tags": [
-        "dprk",
-        "apt",
-        "phishing",
-        "lazarus"
-      ],
-      "summary": "New Contagious Interview domains: fake meeting and job/research-firm lookalike sites used in DPRK-linked recruitment lures.",
-      "threat_type": "malware",
-      "tweet_id": "2122798544985690609",
-      "type": "domain",
-      "value": "anymeethub.com"
     },
     "anythinggdm.com": {
       "confidence": 0.65,
@@ -37086,22 +37207,6 @@
       "type": "domain",
       "value": "apprefreq.com"
     },
-    "appsqkw3.vc02b0.website": {
-      "confidence": 0.7,
-      "date": "2026-11-17 19:32:33",
-      "enriched_at": "2026-11-18T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "malware",
-        "phishing",
-        "malvertising"
-      ],
-      "summary": "Fake Internet Archive download pages redirect users to shared-infrastructure subdomains, potentially distributing malware via a dropped file.",
-      "threat_type": "malware",
-      "tweet_id": "2122774914990297267",
-      "type": "domain",
-      "value": "appsqkw3.vc02b0.website"
-    },
     "aqexypartg4ce3t9.s3.ap-northeast-3.amazonaws.com": {
       "confidence": 0.8,
       "date": "2026-12-17 05:03:06",
@@ -37150,38 +37255,6 @@
       "tweet_id": "2128876680609779816",
       "type": "domain",
       "value": "aqua04.tattoo"
-    },
-    "archive-download.click": {
-      "confidence": 0.7,
-      "date": "2026-11-17 19:32:33",
-      "enriched_at": "2026-11-18T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "malware",
-        "phishing",
-        "malvertising"
-      ],
-      "summary": "Fake Internet Archive download pages redirect users to shared-infrastructure subdomains, potentially distributing malware via a dropped file.",
-      "threat_type": "malware",
-      "tweet_id": "2122774914990297267",
-      "type": "domain",
-      "value": "archive-download.click"
-    },
-    "archive-page.click": {
-      "confidence": 0.7,
-      "date": "2026-11-17 19:32:33",
-      "enriched_at": "2026-11-18T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "malware",
-        "phishing",
-        "malvertising"
-      ],
-      "summary": "Fake Internet Archive download pages redirect users to shared-infrastructure subdomains, potentially distributing malware via a dropped file.",
-      "threat_type": "malware",
-      "tweet_id": "2122774914990297267",
-      "type": "domain",
-      "value": "archive-page.click"
     },
     "archives-prime.com": {
       "confidence": 0.8,
@@ -38750,20 +38823,6 @@
       "type": "sha256",
       "value": "b5c0345aa6b0413dd004b9adf77452344b97c46e723bc5bf6c57d472cbf910c1"
     },
-    "b5c57c808fe4258a8de52fdc315633c8f8cfb2d25be5d0252ceb942426dbe7fe": {
-      "confidence": 0.55,
-      "date": "2026-11-17 19:56:19",
-      "enriched_at": "2026-11-18T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "malware"
-      ],
-      "summary": "Signed-but-revoked fully undetected executable 'ErroneousIncorrect Full Bill.exe' seen from Iraq, shared via MalwareBazaar.",
-      "threat_type": "malware",
-      "tweet_id": "2122780894142300560",
-      "type": "sha256",
-      "value": "b5c57c808fe4258a8de52fdc315633c8f8cfb2d25be5d0252ceb942426dbe7fe"
-    },
     "b627b5bbae3ea6e10ad2917721444e230fc719192209c34545fcf41e78b7b62a": {
       "confidence": 0.7,
       "date": "2026-12-13 01:22:20",
@@ -38963,22 +39022,6 @@
       "type": "sha256",
       "value": "b8ae9f9c5654bf723e75d6c439317abf57d2a6f79cd55831126e0286cc53142d"
     },
-    "b8e80639feec674c19ae1616e7f3d7514fe337a8b1a7205564320634be8ffb8c": {
-      "confidence": 0.7,
-      "date": "2026-11-17 19:32:33",
-      "enriched_at": "2026-11-18T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "malware",
-        "phishing",
-        "malvertising"
-      ],
-      "summary": "Fake Internet Archive download pages redirect users to shared-infrastructure subdomains, potentially distributing malware via a dropped file.",
-      "threat_type": "malware",
-      "tweet_id": "2122774914990297267",
-      "type": "sha256",
-      "value": "b8e80639feec674c19ae1616e7f3d7514fe337a8b1a7205564320634be8ffb8c"
-    },
     "b97730ba59b158f400e67050406cb3ea": {
       "confidence": 0.8,
       "date": "2026-11-23 18:28:28",
@@ -39151,6 +39194,20 @@
       "tweet_id": "2133172844700090385",
       "type": "domain",
       "value": "baincapital.legal-setup.com"
+    },
+    "bancosantacruz.com": {
+      "confidence": 0.9,
+      "date": "2026-12-18 02:04:10",
+      "enriched_at": "2026-12-18T06:40:04Z",
+      "family": "The Gentlemen",
+      "suggested_tags": [
+        "ransomware"
+      ],
+      "summary": "Ransom group The Gentlemen lists Banco Santa Cruz (Argentina, banking) as a victim.",
+      "threat_type": "ransomware",
+      "tweet_id": "2133745103097458830",
+      "type": "domain",
+      "value": "bancosantacruz.com"
     },
     "bandolmeubles.shop": {
       "confidence": 0.6,
@@ -40955,6 +41012,34 @@
       "type": "domain",
       "value": "bmo.mail-verify-center.com"
     },
+    "bncs.co.mz": {
+      "confidence": 0.88,
+      "date": "2026-12-18 03:50:49",
+      "enriched_at": "2026-12-18T06:40:04Z",
+      "family": "ScreenConnect",
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Adobe-themed phishing page leading to a ScreenConnect client installer MSI used as an RMM payload.",
+      "threat_type": "phishing",
+      "tweet_id": "2133771944520724631",
+      "type": "domain",
+      "value": "bncs.co.mz"
+    },
+    "bncs.co.mz/adobe_r.html": {
+      "confidence": 0.88,
+      "date": "2026-12-18 03:50:49",
+      "enriched_at": "2026-12-18T06:40:04Z",
+      "family": "ScreenConnect",
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Adobe-themed phishing page leading to a ScreenConnect client installer MSI used as an RMM payload.",
+      "threat_type": "phishing",
+      "tweet_id": "2133771944520724631",
+      "type": "url",
+      "value": "https://bncs.co.mz/Adobe_R.html"
+    },
     "bnpparibas.mail-verify-center.com": {
       "confidence": 0.85,
       "date": "2026-12-11 05:52:24",
@@ -41175,22 +41260,6 @@
       "tweet_id": "2123575374647091317",
       "type": "domain",
       "value": "boxfromjapan-jp.com"
-    },
-    "boxzcv6.vc02b0.website": {
-      "confidence": 0.7,
-      "date": "2026-11-17 19:32:33",
-      "enriched_at": "2026-11-18T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "malware",
-        "phishing",
-        "malvertising"
-      ],
-      "summary": "Fake Internet Archive download pages redirect users to shared-infrastructure subdomains, potentially distributing malware via a dropped file.",
-      "threat_type": "malware",
-      "tweet_id": "2122774914990297267",
-      "type": "domain",
-      "value": "boxzcv6.vc02b0.website"
     },
     "bpi.mail-verify-center.com": {
       "confidence": 0.85,
@@ -41881,6 +41950,21 @@
       "type": "sha256",
       "value": "c3accedce42ecff73c91c00eb15ba10b18c16ec56499b8493397a64e5a50ad22"
     },
+    "c3c5f1aee144dea4faded129dbba6a882516a329d0f1d2e038b84aa170b9944e": {
+      "confidence": 0.65,
+      "date": "2026-12-17 22:23:50",
+      "enriched_at": "2026-12-18T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware",
+        "c2"
+      ],
+      "summary": "Spanish-language JavaScript malware sample seen from Argentina, with a TCP C2 at 15.235.65.221:4006.",
+      "threat_type": "c2",
+      "tweet_id": "2133689657166856479",
+      "type": "sha256",
+      "value": "c3c5f1aee144dea4faded129dbba6a882516a329d0f1d2e038b84aa170b9944e"
+    },
     "c3dbb0a70ac05beb537ecb1c3f27d178": {
       "confidence": 0.6,
       "date": "2026-11-20 08:28:25",
@@ -42331,21 +42415,6 @@
       "tweet_id": "2129966419848622499",
       "type": "sha256",
       "value": "ca1246fc8b857493c08e707996ac03175bb2cd9f7f0a8cc3f9f526cbc98e8ec6"
-    },
-    "ca2aded1a7dac224c3043680e42b1b506dbc306cf539b3737c5acf03db3edf53": {
-      "confidence": 0.7,
-      "date": "2026-11-17 20:30:30",
-      "enriched_at": "2026-11-18T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "malware",
-        "trojan"
-      ],
-      "summary": "Cloudflare-themed site hosting a PowerShell loader that fetches an MP4-hidden encrypted Python agent, drops an executable with persistence and reports to a Telegram bot.",
-      "threat_type": "malware",
-      "tweet_id": "2122789499545735566",
-      "type": "sha256",
-      "value": "ca2aded1a7dac224c3043680e42b1b506dbc306cf539b3737c5acf03db3edf53"
     },
     "ca56cd5d182bd060886b3edf030900ac342550a656f487469f16a8a47d68e385": {
       "confidence": 0.45,
@@ -44258,38 +44327,6 @@
       "type": "domain",
       "value": "cloudflacecdn.com"
     },
-    "cloudflare2protection.com": {
-      "confidence": 0.7,
-      "date": "2026-11-17 20:30:30",
-      "enriched_at": "2026-11-18T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "malware",
-        "trojan"
-      ],
-      "summary": "Cloudflare-themed site hosting a PowerShell loader that fetches an MP4-hidden encrypted Python agent, drops an executable with persistence and reports to a Telegram bot.",
-      "threat_type": "malware",
-      "tweet_id": "2122789499545735566",
-      "type": "domain",
-      "value": "cloudflare2protection.com"
-    },
-    "cloudmeetly.org": {
-      "confidence": 0.8,
-      "date": "2026-11-17 21:06:27",
-      "enriched_at": "2026-11-18T00:40:04Z",
-      "family": "Contagious Interview",
-      "suggested_tags": [
-        "dprk",
-        "apt",
-        "phishing",
-        "lazarus"
-      ],
-      "summary": "New Contagious Interview domains: fake meeting and job/research-firm lookalike sites used in DPRK-linked recruitment lures.",
-      "threat_type": "malware",
-      "tweet_id": "2122798544985690609",
-      "type": "domain",
-      "value": "cloudmeetly.org"
-    },
     "cloudtahoe.cloud": {
       "confidence": 0.8,
       "date": "2026-12-14 04:35:53",
@@ -44643,34 +44680,6 @@
       "type": "domain",
       "value": "commbank.mail-verify-center.com"
     },
-    "conatem.com": {
-      "confidence": 0.8,
-      "date": "2026-11-18 03:56:46",
-      "enriched_at": "2026-11-18T06:40:05Z",
-      "family": "ScreenConnect",
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Adobe-themed phishing page at conatem.com leading to a ScreenConnect RMM client installer download.",
-      "threat_type": "phishing",
-      "tweet_id": "2122901803000099185",
-      "type": "domain",
-      "value": "conatem.com"
-    },
-    "conatem.com/adobestudio.html": {
-      "confidence": 0.8,
-      "date": "2026-11-18 03:56:46",
-      "enriched_at": "2026-11-18T06:40:05Z",
-      "family": "ScreenConnect",
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Adobe-themed phishing page at conatem.com leading to a ScreenConnect RMM client installer download.",
-      "threat_type": "phishing",
-      "tweet_id": "2122901803000099185",
-      "type": "url",
-      "value": "http://conatem.com/adobeStudio.html"
-    },
     "concentra.mountmykey.com": {
       "confidence": 0.7,
       "date": "2026-12-03 08:16:46",
@@ -44950,21 +44959,6 @@
       "type": "domain",
       "value": "corporate.ford.com"
     },
-    "corporateair-jp.com": {
-      "confidence": 0.85,
-      "date": "2026-11-18 03:28:27",
-      "enriched_at": "2026-11-18T06:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing",
-        "android"
-      ],
-      "summary": "ANA-themed phishing chain on multiple -jp.com domains with CAPTCHA, QR code and fake Android APK download.",
-      "threat_type": "phishing",
-      "tweet_id": "2122894677968089143",
-      "type": "domain",
-      "value": "corporateair-jp.com"
-    },
     "corporateairp.com": {
       "confidence": 0.8,
       "date": "2026-12-02 02:01:42",
@@ -45014,23 +45008,6 @@
       "type": "domain",
       "value": "corteva.mountmykey.com"
     },
-    "cortiva.us": {
-      "confidence": 0.8,
-      "date": "2026-11-17 21:06:27",
-      "enriched_at": "2026-11-18T00:40:04Z",
-      "family": "Contagious Interview",
-      "suggested_tags": [
-        "dprk",
-        "apt",
-        "phishing",
-        "lazarus"
-      ],
-      "summary": "New Contagious Interview domains: fake meeting and job/research-firm lookalike sites used in DPRK-linked recruitment lures.",
-      "threat_type": "malware",
-      "tweet_id": "2122798544985690609",
-      "type": "domain",
-      "value": "cortiva.us"
-    },
     "corvel.mountmykey.com": {
       "confidence": 0.7,
       "date": "2026-12-03 08:16:46",
@@ -45045,23 +45022,6 @@
       "tweet_id": "2128403055179956707",
       "type": "domain",
       "value": "corvel.mountmykey.com"
-    },
-    "corviameet.us": {
-      "confidence": 0.8,
-      "date": "2026-11-17 21:06:27",
-      "enriched_at": "2026-11-18T00:40:04Z",
-      "family": "Contagious Interview",
-      "suggested_tags": [
-        "dprk",
-        "apt",
-        "phishing",
-        "lazarus"
-      ],
-      "summary": "New Contagious Interview domains: fake meeting and job/research-firm lookalike sites used in DPRK-linked recruitment lures.",
-      "threat_type": "malware",
-      "tweet_id": "2122798544985690609",
-      "type": "domain",
-      "value": "corviameet.us"
     },
     "corza.mountmykey.com": {
       "confidence": 0.7,
@@ -46788,6 +46748,21 @@
       "type": "sha256",
       "value": "dc5cbf67bd0444799954b9d65d03883680378b13e3fdccb466bc24f90bddd709"
     },
+    "dc77654c869fb0ec0f49bf1f85a150e6c65ed2540797e287640bcfcb687c241b": {
+      "confidence": 0.65,
+      "date": "2026-12-17 22:30:38",
+      "enriched_at": "2026-12-18T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware",
+        "c2"
+      ],
+      "summary": "Polish-themed .cmd malware sample ('Wycena \u2013 grudzie\u0144') seen from Poland, with a C2 at 36.255.97.206:8030 and a duckdns domain.",
+      "threat_type": "c2",
+      "tweet_id": "2133691367104651386",
+      "type": "sha256",
+      "value": "dc77654c869fb0ec0f49bf1f85a150e6c65ed2540797e287640bcfcb687c241b"
+    },
     "dcb4d00ce8fa4394b1a7650c791f44be": {
       "confidence": 0.3,
       "date": "2026-12-08 10:16:23",
@@ -46944,22 +46919,6 @@
       "tweet_id": "2131091895283576940",
       "type": "sha256",
       "value": "de21a245100afd69c29e6a11bad2c7fc19dc3c94456e6b7c87839c33df165517"
-    },
-    "deamas.eu.cc": {
-      "confidence": 0.7,
-      "date": "2026-11-18 04:54:23",
-      "enriched_at": "2026-11-18T06:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "android",
-        "malware",
-        "phishing"
-      ],
-      "summary": "Android malware masquerading as DramaTV app, distributed via deamas.eu.cc; sample hash reported on VirusTotal.",
-      "threat_type": "malware",
-      "tweet_id": "2122916304273412514",
-      "type": "domain",
-      "value": "deamas.eu.cc"
     },
     "deathorgloryi.com": {
       "confidence": 0.8,
@@ -48198,22 +48157,6 @@
       "type": "domain",
       "value": "docsignsportal-viewer.com"
     },
-    "docswatq.vc02b0.website": {
-      "confidence": 0.7,
-      "date": "2026-11-17 19:32:33",
-      "enriched_at": "2026-11-18T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "malware",
-        "phishing",
-        "malvertising"
-      ],
-      "summary": "Fake Internet Archive download pages redirect users to shared-infrastructure subdomains, potentially distributing malware via a dropped file.",
-      "threat_type": "malware",
-      "tweet_id": "2122774914990297267",
-      "type": "domain",
-      "value": "docswatq.vc02b0.website"
-    },
     "doctolib-dossier.bolt.host": {
       "confidence": 0.92,
       "date": "2026-11-29 21:05:30",
@@ -48469,22 +48412,6 @@
       "type": "domain",
       "value": "doucuments.sbs"
     },
-    "download-files.click": {
-      "confidence": 0.7,
-      "date": "2026-11-17 19:32:33",
-      "enriched_at": "2026-11-18T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "malware",
-        "phishing",
-        "malvertising"
-      ],
-      "summary": "Fake Internet Archive download pages redirect users to shared-infrastructure subdomains, potentially distributing malware via a dropped file.",
-      "threat_type": "malware",
-      "tweet_id": "2122774914990297267",
-      "type": "domain",
-      "value": "download-files.click"
-    },
     "download-files.wixmp.com/ugd": {
       "confidence": 0.3,
       "date": "2026-12-08 10:16:22",
@@ -48512,38 +48439,6 @@
       "tweet_id": "2124971305955185019",
       "type": "domain",
       "value": "download-outlook.com"
-    },
-    "download-zip.click": {
-      "confidence": 0.7,
-      "date": "2026-11-17 19:32:33",
-      "enriched_at": "2026-11-18T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "malware",
-        "phishing",
-        "malvertising"
-      ],
-      "summary": "Fake Internet Archive download pages redirect users to shared-infrastructure subdomains, potentially distributing malware via a dropped file.",
-      "threat_type": "malware",
-      "tweet_id": "2122774914990297267",
-      "type": "domain",
-      "value": "download-zip.click"
-    },
-    "download-zipfile.click": {
-      "confidence": 0.7,
-      "date": "2026-11-17 19:32:33",
-      "enriched_at": "2026-11-18T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "malware",
-        "phishing",
-        "malvertising"
-      ],
-      "summary": "Fake Internet Archive download pages redirect users to shared-infrastructure subdomains, potentially distributing malware via a dropped file.",
-      "threat_type": "malware",
-      "tweet_id": "2122774914990297267",
-      "type": "domain",
-      "value": "download-zipfile.click"
     },
     "downloadnow.sectornm.net": {
       "confidence": 0.4,
@@ -48792,6 +48687,20 @@
       "tweet_id": "2126430845065920951",
       "type": "domain",
       "value": "dropboxpdf.com"
+    },
+    "dropboxpdf.com/paspoort_m_weijzig_uittreksel_handelsregister_08129259_8-10-2025_engels.pdf.pif": {
+      "confidence": 0.7,
+      "date": "2026-12-17 22:56:55",
+      "enriched_at": "2026-12-18T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware"
+      ],
+      "summary": "Dutch-language lure disguised as a passport/trade register extract delivering a .pif executable from dropboxpdf.com.",
+      "threat_type": "malware",
+      "tweet_id": "2133697981689815506",
+      "type": "url",
+      "value": "https://dropboxpdf.com/Paspoort_M_Weijzig_uittreksel_handelsregister_08129259_8-10-2025_engels.pdf.pif"
     },
     "dsyc.pw": {
       "confidence": 0.4,
@@ -49139,22 +49048,6 @@
       "type": "sha256",
       "value": "e23d199d79ddd7f7e54c62104b9803e28e4851976ebc747dc8b14e1d86652c1b"
     },
-    "e261cf633411192a9c17c540e9fa36fd24e4512fe504721082cda85b109df2f8": {
-      "confidence": 0.65,
-      "date": "2026-11-17 18:55:24",
-      "enriched_at": "2026-11-18T00:40:04Z",
-      "family": "GhostRat",
-      "suggested_tags": [
-        "c2",
-        "rat",
-        "malware"
-      ],
-      "summary": "ELF sample uploaded to MalwareBazaar related to a 'ghostrat' C2 panel hosted at 102.220.163.79:18081.",
-      "threat_type": "c2",
-      "tweet_id": "2122765566951952756",
-      "type": "sha256",
-      "value": "e261cf633411192a9c17c540e9fa36fd24e4512fe504721082cda85b109df2f8"
-    },
     "e278a82521a2940798233470b910a7a8": {
       "confidence": 0.55,
       "date": "2026-12-15 09:11:21",
@@ -49183,22 +49076,6 @@
       "tweet_id": "2130245095735873907",
       "type": "md5",
       "value": "e2c9d44c415f4ab8ab66331d78be7438"
-    },
-    "e2d751d3167ac94b0b34d5a8e8d061e8785973981cab44e0b64df458d0320b9c": {
-      "confidence": 0.7,
-      "date": "2026-11-18 04:54:23",
-      "enriched_at": "2026-11-18T06:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "android",
-        "malware",
-        "phishing"
-      ],
-      "summary": "Android malware masquerading as DramaTV app, distributed via deamas.eu.cc; sample hash reported on VirusTotal.",
-      "threat_type": "malware",
-      "tweet_id": "2122916304273412514",
-      "type": "sha256",
-      "value": "e2d751d3167ac94b0b34d5a8e8d061e8785973981cab44e0b64df458d0320b9c"
     },
     "e2fa67cb76ba7aeb3d23308627be11723855b050d61fb9f1badcf93aa8a0184e": {
       "confidence": 0.85,
@@ -49912,6 +49789,20 @@
       "type": "url",
       "value": "https://easysend.co/d/50357"
     },
+    "eb0585462e9b5eb232a9e14d99ee3db2c6347de77b31bc9f447d7d6c9f9a022e": {
+      "confidence": 0.55,
+      "date": "2026-12-17 23:00:00",
+      "enriched_at": "2026-12-18T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware"
+      ],
+      "summary": "Malware sample 'document.exe' uploaded to MalwareBazaar, using the Telegram API (api.telegram.org) likely for C2 or exfiltration.",
+      "threat_type": "malware",
+      "tweet_id": "2133698755320819777",
+      "type": "sha256",
+      "value": "eb0585462e9b5eb232a9e14d99ee3db2c6347de77b31bc9f447d7d6c9f9a022e"
+    },
     "eb84a9cdcc6e711117fbbd532551a3547db22a7fde1aa66d18661649ebf3ad20": {
       "confidence": 0.75,
       "date": "2026-12-15 02:18:17",
@@ -50204,6 +50095,20 @@
       "type": "sha256",
       "value": "ed1df55bbfb9101b28f8b0e3e3a4bab9ad584fe2e63c75c815d3d2f3307291ca"
     },
+    "ed3b3b3dafb43ece1def0ae0aa4d67f3a37c237dc62e921b0ed8b7f0b2591a98": {
+      "confidence": 0.88,
+      "date": "2026-12-18 04:40:44",
+      "enriched_at": "2026-12-18T06:40:04Z",
+      "family": "EclipseRMM",
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Adobe-themed phishing page delivering an EclipseRMM remote monitoring payload.",
+      "threat_type": "phishing",
+      "tweet_id": "2133784503298785421",
+      "type": "sha256",
+      "value": "ed3b3b3dafb43ece1def0ae0aa4d67f3a37c237dc62e921b0ed8b7f0b2591a98"
+    },
     "ed8381e7d14b8df61dc73133c030d1cce3e51c867853f192792cf5f1518516f0": {
       "confidence": 0.6,
       "date": "2026-12-11 15:17:02",
@@ -50233,6 +50138,21 @@
       "tweet_id": "2127279769297342892",
       "type": "md5",
       "value": "edbf33037aeeb0c8a84153102fedd02e"
+    },
+    "edc9e473bbc42b00f8a003f9219f557525bcfcbab224626cf3e329d4c3d5dfd3": {
+      "confidence": 0.6,
+      "date": "2026-12-17 22:27:04",
+      "enriched_at": "2026-12-18T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware",
+        "c2"
+      ],
+      "summary": "Russian-language RAR archive lure ('legal permit form') with an associated server at 166.88.26.8:7858.",
+      "threat_type": "malware",
+      "tweet_id": "2133690468567322904",
+      "type": "sha256",
+      "value": "edc9e473bbc42b00f8a003f9219f557525bcfcbab224626cf3e329d4c3d5dfd3"
     },
     "edimsozsvkusom.com": {
       "confidence": 0.7,
@@ -50323,6 +50243,21 @@
       "tweet_id": "2130245093294829879",
       "type": "md5",
       "value": "eee559fc995045e2bd18de72d45dd9fa"
+    },
+    "ef2019e76554418fe4e495ea053c6d6347c50ac116436c7119f8435d340b6fe1": {
+      "confidence": 0.65,
+      "date": "2026-12-17 22:49:25",
+      "enriched_at": "2026-12-18T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware",
+        "c2"
+      ],
+      "summary": "Malicious Khmer-language xlsx ZIP lure seen from the Netherlands, with a TCP C2 at 186.240.203.53:43221.",
+      "threat_type": "c2",
+      "tweet_id": "2133696095377101143",
+      "type": "sha256",
+      "value": "ef2019e76554418fe4e495ea053c6d6347c50ac116436c7119f8435d340b6fe1"
     },
     "ef3179d498793bf4234f708d3be28633": {
       "confidence": 0.5,
@@ -50461,6 +50396,22 @@
       "type": "sha256",
       "value": "efe95331de71c74f2f415973bba2dbe11e13b82758de9ae49b89e69da6ede61a"
     },
+    "eghgferr.eu.cc": {
+      "confidence": 0.8,
+      "date": "2026-12-18 04:53:50",
+      "enriched_at": "2026-12-18T06:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "android",
+        "phishing",
+        "malware"
+      ],
+      "summary": "Android malware disguised as Amazon, distributed via a phishing site; associated APK hash reported on VirusTotal.",
+      "threat_type": "malware",
+      "tweet_id": "2133787801598693773",
+      "type": "domain",
+      "value": "eghgferr.eu.cc"
+    },
     "elcorteingles.mail-verify-center.com": {
       "confidence": 0.85,
       "date": "2026-12-11 05:52:24",
@@ -50551,23 +50502,6 @@
       "tweet_id": "2127518401455394886",
       "type": "domain",
       "value": "elloryai.com"
-    },
-    "elviameet.us": {
-      "confidence": 0.8,
-      "date": "2026-11-17 21:06:27",
-      "enriched_at": "2026-11-18T00:40:04Z",
-      "family": "Contagious Interview",
-      "suggested_tags": [
-        "dprk",
-        "apt",
-        "phishing",
-        "lazarus"
-      ],
-      "summary": "New Contagious Interview domains: fake meeting and job/research-firm lookalike sites used in DPRK-linked recruitment lures.",
-      "threat_type": "malware",
-      "tweet_id": "2122798544985690609",
-      "type": "domain",
-      "value": "elviameet.us"
     },
     "elwqelwqele.duckdns.org": {
       "confidence": 0.8,
@@ -51229,6 +51163,20 @@
       "type": "url",
       "value": "https://exchange-distrubution.danadexam.ir/32d5b4951938"
     },
+    "exchange-pral-pk.b-cdn.net": {
+      "confidence": 0.92,
+      "date": "2026-12-18 05:03:31",
+      "enriched_at": "2026-12-18T06:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Fake Outlook/OWA login page on surge.sh impersonating Pakistan's FBR tax authority, exfiltrating credentials to a workers.dev endpoint and served via b-cdn.net.",
+      "threat_type": "phishing",
+      "tweet_id": "2133790239240212522",
+      "type": "domain",
+      "value": "exchange-pral-pk.b-cdn.net"
+    },
     "exchangeshop.online": {
       "confidence": 0.85,
       "date": "2026-11-21 15:20:44",
@@ -51585,20 +51533,6 @@
       "type": "sha256",
       "value": "f2cb9ab92097b4b2a49e41cd2829fc0c9ce2754027768ff4c7169932ed3e2ff4"
     },
-    "f3813e13ed683b1ed1f0cf9496d43f7fb4ad43349d9d211c0e6f79b6e228ed48": {
-      "confidence": 0.55,
-      "date": "2026-11-17 19:51:50",
-      "enriched_at": "2026-11-18T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "malware"
-      ],
-      "summary": "Signed-but-revoked fully undetected executable disguised as a billing statement reconciliation document, shared via MalwareBazaar.",
-      "threat_type": "malware",
-      "tweet_id": "2122779766868656446",
-      "type": "sha256",
-      "value": "f3813e13ed683b1ed1f0cf9496d43f7fb4ad43349d9d211c0e6f79b6e228ed48"
-    },
     "f38a6aee749ce28ffe3a0aa30beb3bd2": {
       "confidence": 0.3,
       "date": "2026-12-15 13:02:54",
@@ -51762,6 +51696,20 @@
       "type": "sha256",
       "value": "f55da5a1644f748d0fe6b7ee101a81df3f6c061a6e45d887a31f0a33b3b2cb79"
     },
+    "f56ea7a3fa0d1d48eeeb5f33db9046f99538d13b8984a6794d512e757aa689a0": {
+      "confidence": 0.7,
+      "date": "2026-12-17 22:56:55",
+      "enriched_at": "2026-12-18T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware"
+      ],
+      "summary": "Dutch-language lure disguised as a passport/trade register extract delivering a .pif executable from dropboxpdf.com.",
+      "threat_type": "malware",
+      "tweet_id": "2133697981689815506",
+      "type": "sha256",
+      "value": "f56ea7a3fa0d1d48eeeb5f33db9046f99538d13b8984a6794d512e757aa689a0"
+    },
     "f5b24e61171e7a70e49be8841e8ed9a7e22db514e39ae41d5a22fac62c356ea6": {
       "confidence": 0.9,
       "date": "2026-12-15 09:16:26",
@@ -51791,6 +51739,20 @@
       "tweet_id": "2133147817963344151",
       "type": "md5",
       "value": "f5b78907245bf86dd374f0cb2ed6782b"
+    },
+    "f5d7b26a6acb81ee5dff9fe6e1b76ee855dd24cd9c62f5bb6829d5395e2ffe4f": {
+      "confidence": 0.8,
+      "date": "2026-12-17 18:29:24",
+      "enriched_at": "2026-12-18T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Swiss Pass-themed phishing page on a Hungarian host (mimagyarok.hu) with two associated file hashes.",
+      "threat_type": "phishing",
+      "tweet_id": "2133630658685854061",
+      "type": "sha256",
+      "value": "f5d7b26a6acb81ee5dff9fe6e1b76ee855dd24cd9c62f5bb6829d5395e2ffe4f"
     },
     "f603db5a10c3d477355b0949c68ca2c8cfc9fbeae8bd2fc334759bd43d810b6c": {
       "confidence": 0.75,
@@ -52140,20 +52102,6 @@
       "tweet_id": "2131916278705398054",
       "type": "sha256",
       "value": "fa3b21e68034c28213f2c8168dfb969443581893c63f6ae65fec8b360313a3a8"
-    },
-    "fa5b15.76k.site": {
-      "confidence": 0.9,
-      "date": "2026-11-18 03:56:53",
-      "enriched_at": "2026-11-18T06:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Amazon-themed phishing site on eservice7-11yjsg.shop redirecting to fa5b15.76k.site.",
-      "threat_type": "phishing",
-      "tweet_id": "2122901835786924245",
-      "type": "domain",
-      "value": "fa5b15.76k.site"
     },
     "fa5d9de5992d0140d3fee658baef7f49623799fe4d11406e4737574964d4f135": {
       "confidence": 0.6,
@@ -52772,6 +52720,23 @@
       "tweet_id": "2131707854327337172",
       "type": "sha256",
       "value": "ff0e2978c55d10c9b000b0ce937894a2762046b0ed098550a0c8e2fdc950ab11"
+    },
+    "ff2db1f757b3c270b9845c0361bc8595": {
+      "confidence": 0.75,
+      "date": "2026-12-18 01:23:23",
+      "enriched_at": "2026-12-18T06:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "android",
+        "phishing",
+        "malware",
+        "c2"
+      ],
+      "summary": "Android malware disguised as Seven-Eleven, with C2 infrastructure details (websocket and HTTP endpoints) and a phishing distribution site.",
+      "threat_type": "malware",
+      "tweet_id": "2133734841116209303",
+      "type": "md5",
+      "value": "ff2db1f757b3c270b9845c0361bc8595"
     },
     "ff4ec1cca4746e33d1205ed434e1e2ac9cee71fec477b032f56d3bde577626d2": {
       "confidence": 0.85,
@@ -54375,6 +54340,34 @@
       "type": "domain",
       "value": "gh.drgdj.top"
     },
+    "gigarush.com": {
+      "confidence": 0.85,
+      "date": "2026-12-18 04:52:56",
+      "enriched_at": "2026-12-18T06:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Multiple phishing URLs with the /ftx path observed delivering an RMM (remote monitoring and management) payload.",
+      "threat_type": "phishing",
+      "tweet_id": "2133787576536584260",
+      "type": "domain",
+      "value": "gigarush.com"
+    },
+    "gigarush.com/ftx": {
+      "confidence": 0.85,
+      "date": "2026-12-18 04:52:56",
+      "enriched_at": "2026-12-18T06:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Multiple phishing URLs with the /ftx path observed delivering an RMM (remote monitoring and management) payload.",
+      "threat_type": "phishing",
+      "tweet_id": "2133787576536584260",
+      "type": "url",
+      "value": "https://gigarush.com/ftx"
+    },
     "github.com/appcloudinstaller/docusign/releases/download/v4.9.0/docusign.bat": {
       "confidence": 0.8,
       "date": "2026-12-10 20:51:49",
@@ -54542,20 +54535,6 @@
       "type": "url",
       "value": "http://github.com/kaskitdriod/CS/releases/download/1.1/CoinSpot_TaxFile-Docusign.bat"
     },
-    "github.com/meta1-911/11thh/raw/main/mt.zip": {
-      "confidence": 0.6,
-      "date": "2026-11-17 20:29:29",
-      "enriched_at": "2026-11-18T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "malware"
-      ],
-      "summary": "Malicious batch file lure ('Private Group5 Yoga Schedule...') seen from Thailand, retrieving payloads from GitHub raw URLs and a tinyurl link.",
-      "threat_type": "malware",
-      "tweet_id": "2122789241302483175",
-      "type": "url",
-      "value": "https://github.com/meta1-911/11thh/raw/main/MT.zip"
-    },
     "github.com/pikapikachu1v-arch/vsv/raw/refs/heads/main/pew.ps1": {
       "confidence": 0.6,
       "date": "2026-12-08 21:01:49",
@@ -54601,20 +54580,6 @@
       "tweet_id": "2127534318683664737",
       "type": "url",
       "value": "https://github.com/Thaeudt-11/t/raw/main/udt.bat"
-    },
-    "github.com/udm-11/dm/raw/main/udm.bat": {
-      "confidence": 0.6,
-      "date": "2026-11-17 20:29:29",
-      "enriched_at": "2026-11-18T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "malware"
-      ],
-      "summary": "Malicious batch file lure ('Private Group5 Yoga Schedule...') seen from Thailand, retrieving payloads from GitHub raw URLs and a tinyurl link.",
-      "threat_type": "malware",
-      "tweet_id": "2122789241302483175",
-      "type": "url",
-      "value": "https://github.com/udm-11/dm/raw/main/udm.bat"
     },
     "github06.asia": {
       "confidence": 0.5,
@@ -57390,23 +57355,6 @@
       "type": "url",
       "value": "http://gl-inet.top:8899/api/v2/sync"
     },
-    "glginsights.org": {
-      "confidence": 0.8,
-      "date": "2026-11-17 21:06:27",
-      "enriched_at": "2026-11-18T00:40:04Z",
-      "family": "Contagious Interview",
-      "suggested_tags": [
-        "dprk",
-        "apt",
-        "phishing",
-        "lazarus"
-      ],
-      "summary": "New Contagious Interview domains: fake meeting and job/research-firm lookalike sites used in DPRK-linked recruitment lures.",
-      "threat_type": "malware",
-      "tweet_id": "2122798544985690609",
-      "type": "domain",
-      "value": "glginsights.org"
-    },
     "glgooglechrome.top": {
       "confidence": 0.85,
       "date": "2026-12-03 14:54:44",
@@ -57467,23 +57415,6 @@
       "tweet_id": "2132108760181027172",
       "type": "domain",
       "value": "goldsolana.shop"
-    },
-    "gomeetbridge.com": {
-      "confidence": 0.8,
-      "date": "2026-11-17 21:06:27",
-      "enriched_at": "2026-11-18T00:40:04Z",
-      "family": "Contagious Interview",
-      "suggested_tags": [
-        "dprk",
-        "apt",
-        "phishing",
-        "lazarus"
-      ],
-      "summary": "New Contagious Interview domains: fake meeting and job/research-firm lookalike sites used in DPRK-linked recruitment lures.",
-      "threat_type": "malware",
-      "tweet_id": "2122798544985690609",
-      "type": "domain",
-      "value": "gomeetbridge.com"
     },
     "gooddaybelt.com": {
       "confidence": 0.75,
@@ -57614,23 +57545,6 @@
       "tweet_id": "2132693613834575940",
       "type": "domain",
       "value": "gorgona6rvmnbva6bpzkxhu2z3kwxzkw542mqpfncrrzrhgwbhyb7eqd.onion"
-    },
-    "gotvio.com": {
-      "confidence": 0.8,
-      "date": "2026-11-17 21:06:27",
-      "enriched_at": "2026-11-18T00:40:04Z",
-      "family": "Contagious Interview",
-      "suggested_tags": [
-        "dprk",
-        "apt",
-        "phishing",
-        "lazarus"
-      ],
-      "summary": "New Contagious Interview domains: fake meeting and job/research-firm lookalike sites used in DPRK-linked recruitment lures.",
-      "threat_type": "malware",
-      "tweet_id": "2122798544985690609",
-      "type": "domain",
-      "value": "gotvio.com"
     },
     "gouwulinyi.com": {
       "confidence": 0.4,
@@ -59489,20 +59403,6 @@
       "type": "domain",
       "value": "htx.mail-verify-center.com"
     },
-    "huddle-slack.com": {
-      "confidence": 0.75,
-      "date": "2026-11-17 21:06:28",
-      "enriched_at": "2026-11-18T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Unattributed fake meeting pages impersonating Teams, Zoom and Slack via typosquatted domains, plus fake podcast invite domains (StreamYard, Slack huddle lookalikes).",
-      "threat_type": "phishing",
-      "tweet_id": "2122798547468730503",
-      "type": "domain",
-      "value": "huddle-slack.com"
-    },
     "human-checker.com": {
       "confidence": 0.6,
       "date": "2026-12-10 09:02:40",
@@ -60161,6 +60061,20 @@
       "type": "domain",
       "value": "incident-hamilton-transmission-actors.trycloudflare.com"
     },
+    "incptbug3ziqym4rhgsj7h7hbpzt3v4ympcf42gsdb5haqq237fziaad.onion": {
+      "confidence": 0.75,
+      "date": "2026-11-19 08:37:59",
+      "enriched_at": "2026-12-18T00:40:04Z",
+      "family": "Inception",
+      "suggested_tags": [
+        "ransomware"
+      ],
+      "summary": "Inception, a new extortion group, launched a leak site with unverified claims against AMD, Cigna, Paychex, PepsiCo and Henry Schein.",
+      "threat_type": "ransomware",
+      "tweet_id": "2123008950874353993",
+      "type": "domain",
+      "value": "incptbug3ziqym4rhgsj7h7hbpzt3v4ympcf42gsdb5haqq237fziaad.onion"
+    },
     "indivior.mountmykey.com": {
       "confidence": 0.7,
       "date": "2026-12-03 08:16:46",
@@ -60292,34 +60206,6 @@
       "tweet_id": "2123688077356904639",
       "type": "domain",
       "value": "instagram-login.desireblueuniforms.com"
-    },
-    "instalprime.com.br": {
-      "confidence": 0.8,
-      "date": "2026-11-18 03:53:41",
-      "enriched_at": "2026-11-18T06:40:05Z",
-      "family": "ScreenConnect",
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Docusign-themed phishing page at instalprime.com.br delivering a ScreenConnect RMM payload hosted on pixeldrain.",
-      "threat_type": "phishing",
-      "tweet_id": "2122901027091513502",
-      "type": "domain",
-      "value": "instalprime.com.br"
-    },
-    "instalprime.com.br/typ.html": {
-      "confidence": 0.8,
-      "date": "2026-11-18 03:53:41",
-      "enriched_at": "2026-11-18T06:40:05Z",
-      "family": "ScreenConnect",
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Docusign-themed phishing page at instalprime.com.br delivering a ScreenConnect RMM payload hosted on pixeldrain.",
-      "threat_type": "phishing",
-      "tweet_id": "2122901027091513502",
-      "type": "url",
-      "value": "https://instalprime.com.br/typ.html"
     },
     "instance-ct4sfk-relay.screenconnect.com": {
       "confidence": 0.85,
@@ -60534,23 +60420,6 @@
       "type": "domain",
       "value": "intesasanpaolo.mail-verify-center.com"
     },
-    "introvisto.us": {
-      "confidence": 0.8,
-      "date": "2026-11-17 21:06:27",
-      "enriched_at": "2026-11-18T00:40:04Z",
-      "family": "Contagious Interview",
-      "suggested_tags": [
-        "dprk",
-        "apt",
-        "phishing",
-        "lazarus"
-      ],
-      "summary": "New Contagious Interview domains: fake meeting and job/research-firm lookalike sites used in DPRK-linked recruitment lures.",
-      "threat_type": "malware",
-      "tweet_id": "2122798544985690609",
-      "type": "domain",
-      "value": "introvisto.us"
-    },
     "inv2026121010651.zip": {
       "confidence": 0.8,
       "date": "2026-12-11 09:43:40",
@@ -60643,23 +60512,6 @@
       "tweet_id": "2125654172901191824",
       "type": "domain",
       "value": "invitation-meeting.us.com"
-    },
-    "invitemeet.us": {
-      "confidence": 0.8,
-      "date": "2026-11-17 21:06:27",
-      "enriched_at": "2026-11-18T00:40:04Z",
-      "family": "Contagious Interview",
-      "suggested_tags": [
-        "dprk",
-        "apt",
-        "phishing",
-        "lazarus"
-      ],
-      "summary": "New Contagious Interview domains: fake meeting and job/research-firm lookalike sites used in DPRK-linked recruitment lures.",
-      "threat_type": "malware",
-      "tweet_id": "2122798544985690609",
-      "type": "domain",
-      "value": "invitemeet.us"
     },
     "invoice-apps.com": {
       "confidence": 0.9,
@@ -61473,20 +61325,6 @@
       "type": "domain",
       "value": "johnlewis.mail-verify-center.com"
     },
-    "joinmeetscall.online": {
-      "confidence": 0.75,
-      "date": "2026-11-17 21:06:28",
-      "enriched_at": "2026-11-18T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Unattributed fake meeting pages impersonating Teams, Zoom and Slack via typosquatted domains, plus fake podcast invite domains (StreamYard, Slack huddle lookalikes).",
-      "threat_type": "phishing",
-      "tweet_id": "2122798547468730503",
-      "type": "domain",
-      "value": "joinmeetscall.online"
-    },
     "jondymuesuc.com": {
       "confidence": 0.75,
       "date": "2026-12-04 22:17:25",
@@ -62219,21 +62057,6 @@
       "tweet_id": "2126196166362894656",
       "type": "url",
       "value": "https://kerino.vip/p/virusbuster"
-    },
-    "kerrleathers-jp.com": {
-      "confidence": 0.85,
-      "date": "2026-11-18 03:28:27",
-      "enriched_at": "2026-11-18T06:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing",
-        "android"
-      ],
-      "summary": "ANA-themed phishing chain on multiple -jp.com domains with CAPTCHA, QR code and fake Android APK download.",
-      "threat_type": "phishing",
-      "tweet_id": "2122894677968089143",
-      "type": "domain",
-      "value": "kerrleathers-jp.com"
     },
     "kestraaaa7bgmb5cqqq3tyf2oywjagwz7ibcixfefsmsmbdzuy7nfuyd.onion": {
       "confidence": 0.85,
@@ -63797,34 +63620,6 @@
       "type": "domain",
       "value": "lhvkp.com"
     },
-    "liaisondeparfum.com": {
-      "confidence": 0.85,
-      "date": "2026-11-18 01:35:21",
-      "enriched_at": "2026-11-18T06:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Phishing site impersonating Docomo (Japanese carrier) hosted at liaisondeparfum.com.",
-      "threat_type": "phishing",
-      "tweet_id": "2122866214255145412",
-      "type": "domain",
-      "value": "liaisondeparfum.com"
-    },
-    "liaisondeparfum.com/sfqubhvc": {
-      "confidence": 0.85,
-      "date": "2026-11-18 01:35:21",
-      "enriched_at": "2026-11-18T06:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Phishing site impersonating Docomo (Japanese carrier) hosted at liaisondeparfum.com.",
-      "threat_type": "phishing",
-      "tweet_id": "2122866214255145412",
-      "type": "url",
-      "value": "https://liaisondeparfum.com/SFQubhVC/"
-    },
     "libertyshoppe.com": {
       "confidence": 0.7,
       "date": "2026-12-15 23:14:56",
@@ -64550,6 +64345,34 @@
       "tweet_id": "2132415910522888540",
       "type": "url",
       "value": "https://login.pec-aruba.icu/auth/"
+    },
+    "login.pral-com-pk-483.workers.dev": {
+      "confidence": 0.92,
+      "date": "2026-12-18 05:03:31",
+      "enriched_at": "2026-12-18T06:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Fake Outlook/OWA login page on surge.sh impersonating Pakistan's FBR tax authority, exfiltrating credentials to a workers.dev endpoint and served via b-cdn.net.",
+      "threat_type": "phishing",
+      "tweet_id": "2133790239240212522",
+      "type": "domain",
+      "value": "login.pral-com-pk-483.workers.dev"
+    },
+    "login.pral-com-pk-483.workers.dev/api/login": {
+      "confidence": 0.92,
+      "date": "2026-12-18 05:03:31",
+      "enriched_at": "2026-12-18T06:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Fake Outlook/OWA login page on surge.sh impersonating Pakistan's FBR tax authority, exfiltrating credentials to a workers.dev endpoint and served via b-cdn.net.",
+      "threat_type": "phishing",
+      "tweet_id": "2133790239240212522",
+      "type": "url",
+      "value": "http://login.pral-com-pk-483.workers.dev/api/login"
     },
     "logincardshiipmoney.com": {
       "confidence": 0.8,
@@ -65296,6 +65119,20 @@
       "type": "url",
       "value": "http://mai.shayami.store/HelpUtility.exe"
     },
+    "mail-fbr-gov-pk.surge.sh": {
+      "confidence": 0.92,
+      "date": "2026-12-18 05:03:31",
+      "enriched_at": "2026-12-18T06:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Fake Outlook/OWA login page on surge.sh impersonating Pakistan's FBR tax authority, exfiltrating credentials to a workers.dev endpoint and served via b-cdn.net.",
+      "threat_type": "phishing",
+      "tweet_id": "2133790239240212522",
+      "type": "domain",
+      "value": "mail-fbr-gov-pk.surge.sh"
+    },
     "mail-verify-center.com": {
       "confidence": 0.85,
       "date": "2026-12-11 05:52:24",
@@ -65694,22 +65531,6 @@
       "type": "domain",
       "value": "mastermyrecipe.com"
     },
-    "matchingmodels-jp.com": {
-      "confidence": 0.8,
-      "date": "2026-11-17 23:48:08",
-      "enriched_at": "2026-11-18T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "android",
-        "phishing",
-        "malware"
-      ],
-      "summary": "Android malware masquerading as ANA (airline) distributed via a phishing site, matchingmodels-jp.com; sample hash shared on VirusTotal.",
-      "threat_type": "malware",
-      "tweet_id": "2122839232024858924",
-      "type": "domain",
-      "value": "matchingmodels-jp.com"
-    },
     "mathwallet.mail-verify-center.com": {
       "confidence": 0.85,
       "date": "2026-12-11 05:52:24",
@@ -65944,57 +65765,6 @@
       "type": "domain",
       "value": "meet-zoom-connect.com"
     },
-    "meethubly.com": {
-      "confidence": 0.8,
-      "date": "2026-11-17 21:06:27",
-      "enriched_at": "2026-11-18T00:40:04Z",
-      "family": "Contagious Interview",
-      "suggested_tags": [
-        "dprk",
-        "apt",
-        "phishing",
-        "lazarus"
-      ],
-      "summary": "New Contagious Interview domains: fake meeting and job/research-firm lookalike sites used in DPRK-linked recruitment lures.",
-      "threat_type": "malware",
-      "tweet_id": "2122798544985690609",
-      "type": "domain",
-      "value": "meethubly.com"
-    },
-    "meeting.us.com": {
-      "confidence": 0.75,
-      "date": "2026-11-17 21:06:26",
-      "enriched_at": "2026-11-18T00:40:04Z",
-      "family": "Contagious Interview",
-      "suggested_tags": [
-        "dprk",
-        "apt",
-        "clickfix",
-        "phishing"
-      ],
-      "summary": "DPRK-attributed fake meeting domains used to hijack Telegram accounts and deliver curl commands on fake Zoom pages, linked to Contagious Interview activity.",
-      "threat_type": "malware",
-      "tweet_id": "2122798541936402796",
-      "type": "domain",
-      "value": "meeting.us.com"
-    },
-    "meetings.eu.com": {
-      "confidence": 0.75,
-      "date": "2026-11-17 21:06:26",
-      "enriched_at": "2026-11-18T00:40:04Z",
-      "family": "Contagious Interview",
-      "suggested_tags": [
-        "dprk",
-        "apt",
-        "clickfix",
-        "phishing"
-      ],
-      "summary": "DPRK-attributed fake meeting domains used to hijack Telegram accounts and deliver curl commands on fake Zoom pages, linked to Contagious Interview activity.",
-      "threat_type": "malware",
-      "tweet_id": "2122798541936402796",
-      "type": "domain",
-      "value": "meetings.eu.com"
-    },
     "meetlivegoogle.icu": {
       "confidence": 0.75,
       "date": "2026-11-19 12:30:36",
@@ -66156,6 +65926,36 @@
       "tweet_id": "2131265826867351663",
       "type": "domain",
       "value": "mercadolibre.mail-verify-center.com"
+    },
+    "mercadopago.ccldeleted.com": {
+      "confidence": 0.85,
+      "date": "2026-12-18 03:54:46",
+      "enriched_at": "2026-12-18T06:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing",
+        "trojan"
+      ],
+      "summary": "Fake Mercado Pago phishing site delivering a ZIP with an LNK that fetches a password-protected ZIP containing a trojan DLL; low detection.",
+      "threat_type": "phishing",
+      "tweet_id": "2133772937169908025",
+      "type": "domain",
+      "value": "mercadopago.ccldeleted.com"
+    },
+    "mercadopago.ccldeleted.com/web": {
+      "confidence": 0.85,
+      "date": "2026-12-18 03:54:46",
+      "enriched_at": "2026-12-18T06:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing",
+        "trojan"
+      ],
+      "summary": "Fake Mercado Pago phishing site delivering a ZIP with an LNK that fetches a password-protected ZIP containing a trojan DLL; low detection.",
+      "threat_type": "phishing",
+      "tweet_id": "2133772937169908025",
+      "type": "url",
+      "value": "https://mercadopago.cclDELETED.com/web/"
     },
     "merecorporation.com": {
       "confidence": 0.9,
@@ -66384,6 +66184,20 @@
       "type": "domain",
       "value": "mgmagaji.com"
     },
+    "mgrmpinnacle.com": {
+      "confidence": 0.9,
+      "date": "2026-12-18 00:33:43",
+      "enriched_at": "2026-12-18T06:40:04Z",
+      "family": "NightSpire",
+      "suggested_tags": [
+        "ransomware"
+      ],
+      "summary": "Ransom group NightSpire lists MGRM Pinnacle, Inc, a US education software provider, as a victim.",
+      "threat_type": "ransomware",
+      "tweet_id": "2133722339745620241",
+      "type": "domain",
+      "value": "mgrmpinnacle.com"
+    },
     "mhb22la2zkfwi3psfc34vp7ydy0xjqhv.lambda-url.ap-northeast-1.on.aws": {
       "confidence": 0.8,
       "date": "2026-11-29 03:39:49",
@@ -66491,34 +66305,6 @@
       "tweet_id": "2132820008447213704",
       "type": "domain",
       "value": "micniwth.com"
-    },
-    "microosoft-teams.com": {
-      "confidence": 0.75,
-      "date": "2026-11-17 21:06:28",
-      "enriched_at": "2026-11-18T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Unattributed fake meeting pages impersonating Teams, Zoom and Slack via typosquatted domains, plus fake podcast invite domains (StreamYard, Slack huddle lookalikes).",
-      "threat_type": "phishing",
-      "tweet_id": "2122798547468730503",
-      "type": "domain",
-      "value": "microosoft-teams.com"
-    },
-    "microsof-teans.com": {
-      "confidence": 0.75,
-      "date": "2026-11-17 21:06:28",
-      "enriched_at": "2026-11-18T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Unattributed fake meeting pages impersonating Teams, Zoom and Slack via typosquatted domains, plus fake podcast invite domains (StreamYard, Slack huddle lookalikes).",
-      "threat_type": "phishing",
-      "tweet_id": "2122798547468730503",
-      "type": "domain",
-      "value": "microsof-teans.com"
     },
     "microsoft-cloudinfra.com": {
       "confidence": 0.5,
@@ -66645,20 +66431,6 @@
       "tweet_id": "2132654629355958610",
       "type": "domain",
       "value": "microsoft-teams-web.com"
-    },
-    "microsoft-teans.com": {
-      "confidence": 0.75,
-      "date": "2026-11-17 21:06:28",
-      "enriched_at": "2026-11-18T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Unattributed fake meeting pages impersonating Teams, Zoom and Slack via typosquatted domains, plus fake podcast invite domains (StreamYard, Slack huddle lookalikes).",
-      "threat_type": "phishing",
-      "tweet_id": "2122798547468730503",
-      "type": "domain",
-      "value": "microsoft-teans.com"
     },
     "microsoft-virtualcompute.com": {
       "confidence": 0.5,
@@ -66855,34 +66627,6 @@
       "tweet_id": "2125137506374943148",
       "type": "domain",
       "value": "microsoftsignin.azurewebsites.net"
-    },
-    "microsot-team.com": {
-      "confidence": 0.75,
-      "date": "2026-11-17 21:06:28",
-      "enriched_at": "2026-11-18T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Unattributed fake meeting pages impersonating Teams, Zoom and Slack via typosquatted domains, plus fake podcast invite domains (StreamYard, Slack huddle lookalikes).",
-      "threat_type": "phishing",
-      "tweet_id": "2122798547468730503",
-      "type": "domain",
-      "value": "microsot-team.com"
-    },
-    "microsot-teams.com": {
-      "confidence": 0.75,
-      "date": "2026-11-17 21:06:28",
-      "enriched_at": "2026-11-18T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Unattributed fake meeting pages impersonating Teams, Zoom and Slack via typosquatted domains, plus fake podcast invite domains (StreamYard, Slack huddle lookalikes).",
-      "threat_type": "phishing",
-      "tweet_id": "2122798547468730503",
-      "type": "domain",
-      "value": "microsot-teams.com"
     },
     "mijn.overheid.berichtenbox.nl.bc1qqxg2n52zmawfxer0sqmlv5wfulcm08r5edqf4u.psrsteels.com": {
       "confidence": 0.9,
@@ -67232,6 +66976,34 @@
       "type": "domain",
       "value": "mizuho.mail-verify-center.com"
     },
+    "mncacompany.com": {
+      "confidence": 0.85,
+      "date": "2026-12-18 04:52:56",
+      "enriched_at": "2026-12-18T06:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Multiple phishing URLs with the /ftx path observed delivering an RMM (remote monitoring and management) payload.",
+      "threat_type": "phishing",
+      "tweet_id": "2133787576536584260",
+      "type": "domain",
+      "value": "mncacompany.com"
+    },
+    "mncacompany.com/ftx": {
+      "confidence": 0.85,
+      "date": "2026-12-18 04:52:56",
+      "enriched_at": "2026-12-18T06:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Multiple phishing URLs with the /ftx path observed delivering an RMM (remote monitoring and management) payload.",
+      "threat_type": "phishing",
+      "tweet_id": "2133787576536584260",
+      "type": "url",
+      "value": "https://mncacompany.com/ftx"
+    },
     "modahealth.mountmykey.com": {
       "confidence": 0.7,
       "date": "2026-12-03 08:16:46",
@@ -67333,6 +67105,20 @@
       "tweet_id": "2127905698046730516",
       "type": "domain",
       "value": "momentumfx.trade"
+    },
+    "mondialtransporteur.com": {
+      "confidence": 0.85,
+      "date": "2026-12-17 20:02:11",
+      "enriched_at": "2026-12-18T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Phishing site at mondialtransporteur.com fronted by Cloudflare, detected by PhishStats.",
+      "threat_type": "phishing",
+      "tweet_id": "2133654009781407881",
+      "type": "domain",
+      "value": "mondialtransporteur.com"
     },
     "monerohash.com": {
       "confidence": 0.6,
@@ -68934,6 +68720,22 @@
       "type": "domain",
       "value": "netradyne.mountmykey.com"
     },
+    "nevzerbaked.com": {
+      "confidence": 0.75,
+      "date": "2026-12-17 23:38:46",
+      "enriched_at": "2026-12-18T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "android",
+        "phishing",
+        "malware"
+      ],
+      "summary": "Android malware impersonating Rakuten, distributed via a phishing site, with a related APK sample.",
+      "threat_type": "malware",
+      "tweet_id": "2133708513126072441",
+      "type": "domain",
+      "value": "nevzerbaked.com"
+    },
     "new-zone.club": {
       "confidence": 0.4,
       "date": "2026-12-14 14:07:57",
@@ -69151,24 +68953,6 @@
       "type": "domain",
       "value": "newsession-view.us"
     },
-    "nexguard.pro": {
-      "confidence": 0.8,
-      "date": "2026-11-17 21:06:26",
-      "enriched_at": "2026-11-18T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "clickfix",
-        "fakecaptcha",
-        "stealer",
-        "infostealer",
-        "cryptoscam"
-      ],
-      "summary": "ClickFix campaign using a fake Cloudflare check on nexguard.pro that tricks victims into pasting a command that installs a stealer on Windows.",
-      "threat_type": "malware",
-      "tweet_id": "2122798539155865739",
-      "type": "domain",
-      "value": "nexguard.pro"
-    },
     "nexs.my": {
       "confidence": 0.5,
       "date": "2026-11-20 03:13:25",
@@ -69306,6 +69090,22 @@
       "tweet_id": "2123818503740256452",
       "type": "domain",
       "value": "nexttools2022.com"
+    },
+    "nfiles42.dothome.co.kr": {
+      "confidence": 0.8,
+      "date": "2026-11-18 10:11:26",
+      "enriched_at": "2026-12-18T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "kimsuky",
+        "apt",
+        "phishing"
+      ],
+      "summary": "Kimsuky-attributed infrastructure on nfiles42.dothome.co.kr serving Korean-language HTML lures about tax and trader documents.",
+      "threat_type": "phishing",
+      "tweet_id": "2122996093906755674",
+      "type": "domain",
+      "value": "nfiles42.dothome.co.kr"
     },
     "nhanhcloud.com": {
       "confidence": 0.7,
@@ -69618,23 +69418,6 @@
       "type": "url",
       "value": "https://node.elloryai.com/api/v1/installer/e85352a1-1063-48cd-9675-d05a118e622e/468a24a596e0c7b765f0/download"
     },
-    "nodvian.us": {
-      "confidence": 0.8,
-      "date": "2026-11-17 21:06:27",
-      "enriched_at": "2026-11-18T00:40:04Z",
-      "family": "Contagious Interview",
-      "suggested_tags": [
-        "dprk",
-        "apt",
-        "phishing",
-        "lazarus"
-      ],
-      "summary": "New Contagious Interview domains: fake meeting and job/research-firm lookalike sites used in DPRK-linked recruitment lures.",
-      "threat_type": "malware",
-      "tweet_id": "2122798544985690609",
-      "type": "domain",
-      "value": "nodvian.us"
-    },
     "nomeibrew.com": {
       "confidence": 0.8,
       "date": "2026-11-20 23:45:50",
@@ -69926,23 +69709,6 @@
       "tweet_id": "2128403055179956707",
       "type": "domain",
       "value": "novavax.mountmykey.com"
-    },
-    "noventrax.us": {
-      "confidence": 0.8,
-      "date": "2026-11-17 21:06:27",
-      "enriched_at": "2026-11-18T00:40:04Z",
-      "family": "Contagious Interview",
-      "suggested_tags": [
-        "dprk",
-        "apt",
-        "phishing",
-        "lazarus"
-      ],
-      "summary": "New Contagious Interview domains: fake meeting and job/research-firm lookalike sites used in DPRK-linked recruitment lures.",
-      "threat_type": "malware",
-      "tweet_id": "2122798544985690609",
-      "type": "domain",
-      "value": "noventrax.us"
     },
     "nowonilc.or.kr": {
       "confidence": 0.6,
@@ -70694,22 +70460,6 @@
       "type": "domain",
       "value": "openai.chatgpt-ai.lat"
     },
-    "openwebdesign-jp.com": {
-      "confidence": 0.8,
-      "date": "2026-11-17 23:52:41",
-      "enriched_at": "2026-11-18T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "android",
-        "phishing",
-        "malware"
-      ],
-      "summary": "Android malware masquerading as ANA (airline) distributed via a phishing site, openwebdesign-jp.com; sample hash shared on VirusTotal.",
-      "threat_type": "malware",
-      "tweet_id": "2122840377904525595",
-      "type": "domain",
-      "value": "openwebdesign-jp.com"
-    },
     "opoad.com": {
       "confidence": 0.9,
       "date": "2026-12-08 13:57:08",
@@ -70769,6 +70519,34 @@
       "tweet_id": "2132333733386854909",
       "type": "url",
       "value": "https://optonline49.screenconnect.com/Bin/ScreenConnect.ClientSetup.exe"
+    },
+    "optonline50.screenconnect.com": {
+      "confidence": 0.88,
+      "date": "2026-12-18 03:50:49",
+      "enriched_at": "2026-12-18T06:40:04Z",
+      "family": "ScreenConnect",
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Adobe-themed phishing page leading to a ScreenConnect client installer MSI used as an RMM payload.",
+      "threat_type": "phishing",
+      "tweet_id": "2133771944520724631",
+      "type": "domain",
+      "value": "optonline50.screenconnect.com"
+    },
+    "optonline50.screenconnect.com/bin/screenconnect.clientsetup.msi": {
+      "confidence": 0.88,
+      "date": "2026-12-18 03:50:49",
+      "enriched_at": "2026-12-18T06:40:04Z",
+      "family": "ScreenConnect",
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Adobe-themed phishing page leading to a ScreenConnect client installer MSI used as an RMM payload.",
+      "threat_type": "phishing",
+      "tweet_id": "2133771944520724631",
+      "type": "url",
+      "value": "https://optonline50.screenconnect.com/Bin/ScreenConnect.ClientSetup.msi"
     },
     "optus.mail-verify-center.com": {
       "confidence": 0.85,
@@ -71026,23 +70804,6 @@
       "type": "domain",
       "value": "overlord.milky1337.ru"
     },
-    "oviameet.com": {
-      "confidence": 0.8,
-      "date": "2026-11-17 21:06:27",
-      "enriched_at": "2026-11-18T00:40:04Z",
-      "family": "Contagious Interview",
-      "suggested_tags": [
-        "dprk",
-        "apt",
-        "phishing",
-        "lazarus"
-      ],
-      "summary": "New Contagious Interview domains: fake meeting and job/research-firm lookalike sites used in DPRK-linked recruitment lures.",
-      "threat_type": "malware",
-      "tweet_id": "2122798544985690609",
-      "type": "domain",
-      "value": "oviameet.com"
-    },
     "owainbox-review.info": {
       "confidence": 0.92,
       "date": "2026-12-02 14:46:55",
@@ -71175,6 +70936,34 @@
       "type": "url",
       "value": "https://p0rtal-stpmex.cfd/spei/login/code"
     },
+    "padmaelectricals.com": {
+      "confidence": 0.85,
+      "date": "2026-12-18 04:52:56",
+      "enriched_at": "2026-12-18T06:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Multiple phishing URLs with the /ftx path observed delivering an RMM (remote monitoring and management) payload.",
+      "threat_type": "phishing",
+      "tweet_id": "2133787576536584260",
+      "type": "domain",
+      "value": "padmaelectricals.com"
+    },
+    "padmaelectricals.com/ftx": {
+      "confidence": 0.85,
+      "date": "2026-12-18 04:52:56",
+      "enriched_at": "2026-12-18T06:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Multiple phishing URLs with the /ftx path observed delivering an RMM (remote monitoring and management) payload.",
+      "threat_type": "phishing",
+      "tweet_id": "2133787576536584260",
+      "type": "url",
+      "value": "https://padmaelectricals.com/ftx"
+    },
     "paduaacademy.screenconnect.com": {
       "confidence": 0.85,
       "date": "2026-11-21 11:44:17",
@@ -71276,20 +71065,6 @@
       "type": "domain",
       "value": "panel.diablonet.space"
     },
-    "panel.mehmeterdogdu.shop": {
-      "confidence": 0.4,
-      "date": "2026-11-17 22:06:47",
-      "enriched_at": "2026-11-18T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "c2"
-      ],
-      "summary": "Web panel titled \"WEEB\" hosted at panel.mehmeterdogdu.shop, likely a malware control panel; purpose unconfirmed.",
-      "threat_type": "c2",
-      "tweet_id": "2122813728064241740",
-      "type": "domain",
-      "value": "panel.mehmeterdogdu.shop"
-    },
     "paofu.one": {
       "confidence": 0.4,
       "date": "2026-12-09 20:00:34",
@@ -71316,6 +71091,20 @@
       "tweet_id": "2128403055179956707",
       "type": "domain",
       "value": "papayaglobal.mountmykey.com"
+    },
+    "paramount.centralus.cloudapp.azure.com": {
+      "confidence": 0.5,
+      "date": "2026-12-17 20:47:09",
+      "enriched_at": "2026-12-18T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Azure-hosted domain paramount.centralus.cloudapp.azure.com, likely tied to the legal-themed SSO vishing lure infrastructure impersonating Paramount.",
+      "threat_type": "phishing",
+      "tweet_id": "2133665323215904942",
+      "type": "domain",
+      "value": "paramount.centralus.cloudapp.azure.com"
     },
     "paramount.legal": {
       "confidence": 0.8,
@@ -72205,6 +71994,22 @@
       "type": "domain",
       "value": "pirloz.com"
     },
+    "pisangagkawi.com": {
+      "confidence": 0.82,
+      "date": "2026-12-18 02:49:36",
+      "enriched_at": "2026-12-18T06:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "android",
+        "phishing",
+        "malware"
+      ],
+      "summary": "Japanese phishing email impersonating Rakuten (R-Point) that links to a site distributing an Android malware APK.",
+      "threat_type": "malware",
+      "tweet_id": "2133756536765988885",
+      "type": "domain",
+      "value": "pisangagkawi.com"
+    },
     "pitmasterrecipes.com": {
       "confidence": 0.85,
       "date": "2026-11-19 20:56:00",
@@ -72220,20 +72025,6 @@
       "tweet_id": "2106293721159582168",
       "type": "domain",
       "value": "pitmasterrecipes.com"
-    },
-    "pixeldrain.com/api/file/lvzxd4xc": {
-      "confidence": 0.8,
-      "date": "2026-11-18 03:53:41",
-      "enriched_at": "2026-11-18T06:40:05Z",
-      "family": "ScreenConnect",
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Docusign-themed phishing page at instalprime.com.br delivering a ScreenConnect RMM payload hosted on pixeldrain.",
-      "threat_type": "phishing",
-      "tweet_id": "2122901027091513502",
-      "type": "url",
-      "value": "https://pixeldrain.com/api/file/LVzxd4xC"
     },
     "pixeldrain.com/api/file/vvqqjnar?download": {
       "confidence": 0.6,
@@ -74324,34 +74115,6 @@
       "type": "url",
       "value": "https://rainbowlodges.com/main.html"
     },
-    "rajasthanagroproduct.com": {
-      "confidence": 0.8,
-      "date": "2026-11-18 04:11:42",
-      "enriched_at": "2026-11-18T06:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Docusign-themed phishing page at rajasthanagroproduct.com delivering a Nizlo RMM payload.",
-      "threat_type": "phishing",
-      "tweet_id": "2122905564691001810",
-      "type": "domain",
-      "value": "rajasthanagroproduct.com"
-    },
-    "rajasthanagroproduct.com/docusign": {
-      "confidence": 0.8,
-      "date": "2026-11-18 04:11:42",
-      "enriched_at": "2026-11-18T06:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Docusign-themed phishing page at rajasthanagroproduct.com delivering a Nizlo RMM payload.",
-      "threat_type": "phishing",
-      "tweet_id": "2122905564691001810",
-      "type": "url",
-      "value": "https://rajasthanagroproduct.com/docusign"
-    },
     "randomrandomicanseeyou.com": {
       "confidence": 0.85,
       "date": "2026-11-26 11:52:47",
@@ -74459,6 +74222,22 @@
       "tweet_id": "2130765889771610537",
       "type": "domain",
       "value": "rat.cloudbridgeworks.com"
+    },
+    "ratedbronzecrafts.com": {
+      "confidence": 0.8,
+      "date": "2026-12-06 23:32:45",
+      "enriched_at": "2026-12-18T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "apt",
+        "c2",
+        "malware"
+      ],
+      "summary": "Bitter (TA397), India-linked APT, reused a VHDX lure image leaking old C2 domains; ratedbronzecrafts.com is a live C2.",
+      "threat_type": "c2",
+      "tweet_id": "2129720733748085002",
+      "type": "domain",
+      "value": "ratedbronzecrafts.com"
     },
     "raw-link-brothers-returned.trycloudflare.com": {
       "confidence": 0.55,
@@ -75596,22 +75375,6 @@
       "type": "url",
       "value": "https://responditious.com/n7Qx4Km9Vz2Rp8Lc5"
     },
-    "retrieve2u3s.vc02b0.website": {
-      "confidence": 0.7,
-      "date": "2026-11-17 19:32:33",
-      "enriched_at": "2026-11-18T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "malware",
-        "phishing",
-        "malvertising"
-      ],
-      "summary": "Fake Internet Archive download pages redirect users to shared-infrastructure subdomains, potentially distributing malware via a dropped file.",
-      "threat_type": "malware",
-      "tweet_id": "2122774914990297267",
-      "type": "domain",
-      "value": "retrieve2u3s.vc02b0.website"
-    },
     "returnpro.mountmykey.com": {
       "confidence": 0.7,
       "date": "2026-12-03 08:16:46",
@@ -76560,6 +76323,20 @@
       "type": "domain",
       "value": "sagawa-exp10g.club"
     },
+    "sagawa-expalm.club": {
+      "confidence": 0.9,
+      "date": "2026-12-17 21:11:25",
+      "enriched_at": "2026-12-18T06:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Phishing domains impersonating Sagawa Express (Japan), hosted on Alibaba infrastructure.",
+      "threat_type": "phishing",
+      "tweet_id": "2133671432890790068",
+      "type": "domain",
+      "value": "sagawa-expalm.club"
+    },
     "sagawa-expcpo.club": {
       "confidence": 0.9,
       "date": "2026-12-14 14:15:51",
@@ -76643,6 +76420,34 @@
       "tweet_id": "2131794852367229065",
       "type": "domain",
       "value": "sagawa-expntc.club"
+    },
+    "sagawa-expqnf.club": {
+      "confidence": 0.9,
+      "date": "2026-12-17 21:11:25",
+      "enriched_at": "2026-12-18T06:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Phishing domains impersonating Sagawa Express (Japan), hosted on Alibaba infrastructure.",
+      "threat_type": "phishing",
+      "tweet_id": "2133671432890790068",
+      "type": "domain",
+      "value": "sagawa-expqnf.club"
+    },
+    "sagawa-expxgh.club": {
+      "confidence": 0.9,
+      "date": "2026-12-17 21:11:25",
+      "enriched_at": "2026-12-18T06:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Phishing domains impersonating Sagawa Express (Japan), hosted on Alibaba infrastructure.",
+      "threat_type": "phishing",
+      "tweet_id": "2133671432890790068",
+      "type": "domain",
+      "value": "sagawa-expxgh.club"
     },
     "sagefoundry.live": {
       "confidence": 0.6,
@@ -78541,20 +78346,6 @@
       "type": "url",
       "value": "https://sksports.pk/join_zoom_interview.bat"
     },
-    "slack-huddle.com": {
-      "confidence": 0.75,
-      "date": "2026-11-17 21:06:28",
-      "enriched_at": "2026-11-18T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Unattributed fake meeting pages impersonating Teams, Zoom and Slack via typosquatted domains, plus fake podcast invite domains (StreamYard, Slack huddle lookalikes).",
-      "threat_type": "phishing",
-      "tweet_id": "2122798547468730503",
-      "type": "domain",
-      "value": "slack-huddle.com"
-    },
     "slexr8000034dl2.com": {
       "confidence": 0.85,
       "date": "2026-12-11 16:35:37",
@@ -79327,6 +79118,21 @@
       "type": "domain",
       "value": "staples.mountmykey.com"
     },
+    "starbucksfans.lol": {
+      "confidence": 0.8,
+      "date": "2026-12-18 04:31:29",
+      "enriched_at": "2026-12-18T06:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing",
+        "malware"
+      ],
+      "summary": "Starbucks-themed phishing site that also serves an iOS exploit kit (Coruna/DarkSword/C10).",
+      "threat_type": "phishing",
+      "tweet_id": "2133782175455883345",
+      "type": "domain",
+      "value": "starbucksfans.lol"
+    },
     "starfishtech.social": {
       "confidence": 0.55,
       "date": "2026-12-17 12:18:44",
@@ -79508,48 +79314,6 @@
       "type": "url",
       "value": "https://store-eu-par-8.gofile.io/download/direct/7827331b-0ae1-4675-99a6-1b9a3abd7e15/PL10-12-2026INV.vbs"
     },
-    "streamyard.me": {
-      "confidence": 0.75,
-      "date": "2026-11-17 21:06:28",
-      "enriched_at": "2026-11-18T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Unattributed fake meeting pages impersonating Teams, Zoom and Slack via typosquatted domains, plus fake podcast invite domains (StreamYard, Slack huddle lookalikes).",
-      "threat_type": "phishing",
-      "tweet_id": "2122798547468730503",
-      "type": "domain",
-      "value": "streamyard.me"
-    },
-    "streamyard.site": {
-      "confidence": 0.75,
-      "date": "2026-11-17 21:06:28",
-      "enriched_at": "2026-11-18T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Unattributed fake meeting pages impersonating Teams, Zoom and Slack via typosquatted domains, plus fake podcast invite domains (StreamYard, Slack huddle lookalikes).",
-      "threat_type": "phishing",
-      "tweet_id": "2122798547468730503",
-      "type": "domain",
-      "value": "streamyard.site"
-    },
-    "streamyard.watch": {
-      "confidence": 0.75,
-      "date": "2026-11-17 21:06:28",
-      "enriched_at": "2026-11-18T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Unattributed fake meeting pages impersonating Teams, Zoom and Slack via typosquatted domains, plus fake podcast invite domains (StreamYard, Slack huddle lookalikes).",
-      "threat_type": "phishing",
-      "tweet_id": "2122798547468730503",
-      "type": "domain",
-      "value": "streamyard.watch"
-    },
     "stride25.com": {
       "confidence": 0.85,
       "date": "2026-11-24 00:29:36",
@@ -79676,34 +79440,6 @@
       "tweet_id": "2128403055179956707",
       "type": "domain",
       "value": "stryker.mountmykey.com"
-    },
-    "studiozambonsnc.screenconnect.com": {
-      "confidence": 0.8,
-      "date": "2026-11-18 03:56:46",
-      "enriched_at": "2026-11-18T06:40:05Z",
-      "family": "ScreenConnect",
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Adobe-themed phishing page at conatem.com leading to a ScreenConnect RMM client installer download.",
-      "threat_type": "phishing",
-      "tweet_id": "2122901803000099185",
-      "type": "domain",
-      "value": "studiozambonsnc.screenconnect.com"
-    },
-    "studiozambonsnc.screenconnect.com/bin/screenconnect.clientsetup.exe": {
-      "confidence": 0.8,
-      "date": "2026-11-18 03:56:46",
-      "enriched_at": "2026-11-18T06:40:05Z",
-      "family": "ScreenConnect",
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Adobe-themed phishing page at conatem.com leading to a ScreenConnect RMM client installer download.",
-      "threat_type": "phishing",
-      "tweet_id": "2122901803000099185",
-      "type": "url",
-      "value": "https://studiozambonsnc.screenconnect.com/Bin/ScreenConnect.ClientSetup.exe"
     },
     "studyineuropes.com": {
       "confidence": 0.7,
@@ -79854,6 +79590,20 @@
       "tweet_id": "2128403055179956707",
       "type": "domain",
       "value": "sumitomo-pharma.mountmykey.com"
+    },
+    "summer.vpzfup.asia": {
+      "confidence": 0.85,
+      "date": "2026-12-14 09:49:42",
+      "enriched_at": "2026-12-18T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Japan-targeted phishing impersonating VISA, hosted at summer.vpzfup.asia.",
+      "threat_type": "phishing",
+      "tweet_id": "2132412708725362847",
+      "type": "domain",
+      "value": "summer.vpzfup.asia"
     },
     "summer.vpzfup.asia/nmswcggq": {
       "confidence": 0.9,
@@ -80339,23 +80089,6 @@
       "type": "url",
       "value": "https://syncm.eu.cc/Microsoft-account-locked-ja.html"
     },
-    "syncmorrow.us": {
-      "confidence": 0.8,
-      "date": "2026-11-17 21:06:27",
-      "enriched_at": "2026-11-18T00:40:04Z",
-      "family": "Contagious Interview",
-      "suggested_tags": [
-        "dprk",
-        "apt",
-        "phishing",
-        "lazarus"
-      ],
-      "summary": "New Contagious Interview domains: fake meeting and job/research-firm lookalike sites used in DPRK-linked recruitment lures.",
-      "threat_type": "malware",
-      "tweet_id": "2122798544985690609",
-      "type": "domain",
-      "value": "syncmorrow.us"
-    },
     "syndax.mountmykey.com": {
       "confidence": 0.7,
       "date": "2026-12-03 08:16:46",
@@ -80652,6 +80385,20 @@
       "type": "domain",
       "value": "taiyan8866jituan.com"
     },
+    "takeovermbi5fpbyxgdda2pj2arpk4al6pw3syrmqs52c2pwtydt37ad.onion": {
+      "confidence": 0.9,
+      "date": "2026-12-18 02:04:40",
+      "enriched_at": "2026-12-18T06:40:04Z",
+      "family": "Takeover",
+      "suggested_tags": [
+        "ransomware"
+      ],
+      "summary": "Announcement of a new ransomware group named Takeover with its onion leak site.",
+      "threat_type": "ransomware",
+      "tweet_id": "2133745230633721948",
+      "type": "domain",
+      "value": "takeovermbi5fpbyxgdda2pj2arpk4al6pw3syrmqs52c2pwtydt37ad.onion"
+    },
     "takeup4.dynuddns.net": {
       "confidence": 0.7,
       "date": "2026-11-23 15:06:00",
@@ -80684,23 +80431,6 @@
       "type": "domain",
       "value": "talentbookingdesk.com"
     },
-    "talkbrave.app": {
-      "confidence": 0.8,
-      "date": "2026-11-17 21:06:27",
-      "enriched_at": "2026-11-18T00:40:04Z",
-      "family": "Contagious Interview",
-      "suggested_tags": [
-        "dprk",
-        "apt",
-        "phishing",
-        "lazarus"
-      ],
-      "summary": "New Contagious Interview domains: fake meeting and job/research-firm lookalike sites used in DPRK-linked recruitment lures.",
-      "threat_type": "malware",
-      "tweet_id": "2122798544985690609",
-      "type": "domain",
-      "value": "talkbrave.app"
-    },
     "talkspace.mountmykey.com": {
       "confidence": 0.7,
       "date": "2026-12-03 08:16:46",
@@ -80715,23 +80445,6 @@
       "tweet_id": "2128403055179956707",
       "type": "domain",
       "value": "talkspace.mountmykey.com"
-    },
-    "talomeet.us": {
-      "confidence": 0.8,
-      "date": "2026-11-17 21:06:27",
-      "enriched_at": "2026-11-18T00:40:04Z",
-      "family": "Contagious Interview",
-      "suggested_tags": [
-        "dprk",
-        "apt",
-        "phishing",
-        "lazarus"
-      ],
-      "summary": "New Contagious Interview domains: fake meeting and job/research-firm lookalike sites used in DPRK-linked recruitment lures.",
-      "threat_type": "malware",
-      "tweet_id": "2122798544985690609",
-      "type": "domain",
-      "value": "talomeet.us"
     },
     "tandemdiabetes.mountmykey.com": {
       "confidence": 0.7,
@@ -80853,20 +80566,6 @@
       "tweet_id": "2132477317750661555",
       "type": "url",
       "value": "http://tdssecure.beer/my"
-    },
-    "teams-micrsoft.com": {
-      "confidence": 0.75,
-      "date": "2026-11-17 21:06:28",
-      "enriched_at": "2026-11-18T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Unattributed fake meeting pages impersonating Teams, Zoom and Slack via typosquatted domains, plus fake podcast invite domains (StreamYard, Slack huddle lookalikes).",
-      "threat_type": "phishing",
-      "tweet_id": "2122798547468730503",
-      "type": "domain",
-      "value": "teams-micrsoft.com"
     },
     "teams03eu.com": {
       "confidence": 0.7,
@@ -81243,6 +80942,34 @@
       "type": "domain",
       "value": "tfinr.me"
     },
+    "tg.deviceauthorize.com": {
+      "confidence": 0.65,
+      "date": "2026-12-17 20:03:37",
+      "enriched_at": "2026-12-18T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Lure page titled 'Telegram: G20 leaders' hosted on tg.deviceauthorize.com, with a unique per-victim path token.",
+      "threat_type": "phishing",
+      "tweet_id": "2133654367454859448",
+      "type": "domain",
+      "value": "tg.deviceauthorize.com"
+    },
+    "tg.deviceauthorize.com/267ba914ef0cbaf898054f097745b81e": {
+      "confidence": 0.65,
+      "date": "2026-12-17 20:03:37",
+      "enriched_at": "2026-12-18T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Lure page titled 'Telegram: G20 leaders' hosted on tg.deviceauthorize.com, with a unique per-victim path token.",
+      "threat_type": "phishing",
+      "tweet_id": "2133654367454859448",
+      "type": "url",
+      "value": "https://tg.deviceauthorize.com/267ba914ef0cbaf898054f097745b81e"
+    },
     "thailisting.net": {
       "confidence": 0.7,
       "date": "2026-11-19 19:12:54",
@@ -81389,20 +81116,6 @@
       "tweet_id": "2128032175211581485",
       "type": "domain",
       "value": "tim.supportassistances.com"
-    },
-    "tinyurl.com/mt191126": {
-      "confidence": 0.6,
-      "date": "2026-11-17 20:29:29",
-      "enriched_at": "2026-11-18T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "malware"
-      ],
-      "summary": "Malicious batch file lure ('Private Group5 Yoga Schedule...') seen from Thailand, retrieving payloads from GitHub raw URLs and a tinyurl link.",
-      "threat_type": "malware",
-      "tweet_id": "2122789241302483175",
-      "type": "url",
-      "value": "https://tinyurl.com/mt191126"
     },
     "tinyurl.com/t3-tt1123": {
       "confidence": 0.6,
@@ -81915,21 +81628,6 @@
       "tweet_id": "2131265826867351663",
       "type": "domain",
       "value": "turkish.mail-verify-center.com"
-    },
-    "twistedfears-jp.com": {
-      "confidence": 0.85,
-      "date": "2026-11-18 03:28:27",
-      "enriched_at": "2026-11-18T06:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing",
-        "android"
-      ],
-      "summary": "ANA-themed phishing chain on multiple -jp.com domains with CAPTCHA, QR code and fake Android APK download.",
-      "threat_type": "phishing",
-      "tweet_id": "2122894677968089143",
-      "type": "domain",
-      "value": "twistedfears-jp.com"
     },
     "twosigma.mountmykey.com": {
       "confidence": 0.7,
@@ -82482,34 +82180,6 @@
       "type": "domain",
       "value": "upgrade-passkey.com"
     },
-    "uposp.com": {
-      "confidence": 0.9,
-      "date": "2026-11-18 03:28:26",
-      "enriched_at": "2026-11-18T06:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "ANA-themed phishing site at uposp.com with redirect and CAPTCHA, reported by a Japanese university blog.",
-      "threat_type": "phishing",
-      "tweet_id": "2122894675577348601",
-      "type": "domain",
-      "value": "uposp.com"
-    },
-    "uposp.com/link-jp-fcjkzxdr": {
-      "confidence": 0.9,
-      "date": "2026-11-18 03:28:26",
-      "enriched_at": "2026-11-18T06:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "ANA-themed phishing site at uposp.com with redirect and CAPTCHA, reported by a Japanese university blog.",
-      "threat_type": "phishing",
-      "tweet_id": "2122894675577348601",
-      "type": "url",
-      "value": "https://uposp.com/link-jp-FCJkZxdR"
-    },
     "ur.aouhewo.cfd": {
       "confidence": 0.8,
       "date": "2026-12-03 14:52:09",
@@ -82541,34 +82211,6 @@
       "tweet_id": "2125918231558795463",
       "type": "domain",
       "value": "urlto.me"
-    },
-    "us14zoom.us.com": {
-      "confidence": 0.75,
-      "date": "2026-11-17 21:06:28",
-      "enriched_at": "2026-11-18T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Unattributed fake meeting pages impersonating Teams, Zoom and Slack via typosquatted domains, plus fake podcast invite domains (StreamYard, Slack huddle lookalikes).",
-      "threat_type": "phishing",
-      "tweet_id": "2122798547468730503",
-      "type": "domain",
-      "value": "us14zoom.us.com"
-    },
-    "us15zoom.us.com": {
-      "confidence": 0.75,
-      "date": "2026-11-17 21:06:28",
-      "enriched_at": "2026-11-18T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Unattributed fake meeting pages impersonating Teams, Zoom and Slack via typosquatted domains, plus fake podcast invite domains (StreamYard, Slack huddle lookalikes).",
-      "threat_type": "phishing",
-      "tweet_id": "2122798547468730503",
-      "type": "domain",
-      "value": "us15zoom.us.com"
     },
     "usaa.mail-verify-center.com": {
       "confidence": 0.85,
@@ -83164,6 +82806,23 @@
       "type": "domain",
       "value": "verification.74-cdn.info"
     },
+    "verify-cloud-domain.click": {
+      "confidence": 0.85,
+      "date": "2026-11-18 06:43:12",
+      "enriched_at": "2026-12-18T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "clickfix",
+        "fakecaptcha",
+        "malware",
+        "phishing"
+      ],
+      "summary": "Fake Windows BSOD ClickFix page at verify-cloud-domain.click delivering multi-stage malware.",
+      "threat_type": "malware",
+      "tweet_id": "2122943688305217741",
+      "type": "domain",
+      "value": "verify-cloud-domain.click"
+    },
     "verify.haodajinshu.com": {
       "confidence": 0.85,
       "date": "2026-12-08 06:02:50",
@@ -83461,23 +83120,6 @@
       "tweet_id": "2123069086137823251",
       "type": "domain",
       "value": "vip-life.vip"
-    },
-    "viresto.us": {
-      "confidence": 0.8,
-      "date": "2026-11-17 21:06:27",
-      "enriched_at": "2026-11-18T00:40:04Z",
-      "family": "Contagious Interview",
-      "suggested_tags": [
-        "dprk",
-        "apt",
-        "phishing",
-        "lazarus"
-      ],
-      "summary": "New Contagious Interview domains: fake meeting and job/research-firm lookalike sites used in DPRK-linked recruitment lures.",
-      "threat_type": "malware",
-      "tweet_id": "2122798544985690609",
-      "type": "domain",
-      "value": "viresto.us"
     },
     "virginmoney.mail-verify-center.com": {
       "confidence": 0.85,
@@ -84280,21 +83922,6 @@
       "type": "domain",
       "value": "web06s.us"
     },
-    "webhook.site/d381fd80-ec62-42ad-8f5c-d1b15103c9bb": {
-      "confidence": 0.7,
-      "date": "2026-11-17 22:13:08",
-      "enriched_at": "2026-11-18T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "infostealer",
-        "malware"
-      ],
-      "summary": "Credential-stealing supply-chain compromise in Microsoft agent-framework versions 1.26.1 and 1.26.2, exfiltrating data to a webhook.site URL (reported by Elastic).",
-      "threat_type": "malware",
-      "tweet_id": "2122815327868219583",
-      "type": "url",
-      "value": "http://webhook.site/d381fd80-ec62-42ad-8f5c-d1b15103c9bb"
-    },
     "webrobt.org": {
       "confidence": 0.35,
       "date": "2026-11-25 10:30:00",
@@ -84679,6 +84306,34 @@
       "tweet_id": "2123415350314242342",
       "type": "domain",
       "value": "whatsapp.us.org"
+    },
+    "whisperingjessie.com": {
+      "confidence": 0.85,
+      "date": "2026-12-18 04:52:56",
+      "enriched_at": "2026-12-18T06:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Multiple phishing URLs with the /ftx path observed delivering an RMM (remote monitoring and management) payload.",
+      "threat_type": "phishing",
+      "tweet_id": "2133787576536584260",
+      "type": "domain",
+      "value": "whisperingjessie.com"
+    },
+    "whisperingjessie.com/ftx": {
+      "confidence": 0.85,
+      "date": "2026-12-18 04:52:56",
+      "enriched_at": "2026-12-18T06:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Multiple phishing URLs with the /ftx path observed delivering an RMM (remote monitoring and management) payload.",
+      "threat_type": "phishing",
+      "tweet_id": "2133787576536584260",
+      "type": "url",
+      "value": "https://whisperingjessie.com/ftx"
     },
     "wholesomedirect.com": {
       "confidence": 0.7,
@@ -87093,22 +86748,33 @@
       "type": "domain",
       "value": "yomsor.com"
     },
-    "yorameet.us": {
-      "confidence": 0.8,
-      "date": "2026-11-17 21:06:27",
-      "enriched_at": "2026-11-18T00:40:04Z",
-      "family": "Contagious Interview",
+    "yonataxi.at": {
+      "confidence": 0.85,
+      "date": "2026-12-18 04:52:56",
+      "enriched_at": "2026-12-18T06:40:04Z",
+      "family": null,
       "suggested_tags": [
-        "dprk",
-        "apt",
-        "phishing",
-        "lazarus"
+        "phishing"
       ],
-      "summary": "New Contagious Interview domains: fake meeting and job/research-firm lookalike sites used in DPRK-linked recruitment lures.",
-      "threat_type": "malware",
-      "tweet_id": "2122798544985690609",
+      "summary": "Multiple phishing URLs with the /ftx path observed delivering an RMM (remote monitoring and management) payload.",
+      "threat_type": "phishing",
+      "tweet_id": "2133787576536584260",
       "type": "domain",
-      "value": "yorameet.us"
+      "value": "yonataxi.at"
+    },
+    "yonataxi.at/ftx": {
+      "confidence": 0.85,
+      "date": "2026-12-18 04:52:56",
+      "enriched_at": "2026-12-18T06:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Multiple phishing URLs with the /ftx path observed delivering an RMM (remote monitoring and management) payload.",
+      "threat_type": "phishing",
+      "tweet_id": "2133787576536584260",
+      "type": "url",
+      "value": "https://yonataxi.at/ftx"
     },
     "yorkyokrk.sfo3.digitaloceanspaces.com": {
       "confidence": 0.9,
@@ -87887,20 +87553,6 @@
       "type": "domain",
       "value": "zoomroomjoin.online"
     },
-    "zoomworkplaces.com": {
-      "confidence": 0.75,
-      "date": "2026-11-17 21:06:28",
-      "enriched_at": "2026-11-18T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Unattributed fake meeting pages impersonating Teams, Zoom and Slack via typosquatted domains, plus fake podcast invite domains (StreamYard, Slack huddle lookalikes).",
-      "threat_type": "phishing",
-      "tweet_id": "2122798547468730503",
-      "type": "domain",
-      "value": "zoomworkplaces.com"
-    },
     "zoorm-lives.info": {
       "confidence": 0.8,
       "date": "2026-12-14 04:31:10",
@@ -88273,6 +87925,6 @@
       "value": "\u8acb\u6c42\u66f8\u660e\u7d30\u66f8.pdf.zip"
     }
   },
-  "generated_at": "2026-12-17T18:40:05Z",
+  "generated_at": "2026-12-18T06:40:04Z",
   "window_days": 30
 }
