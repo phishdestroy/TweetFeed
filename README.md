@@ -54,7 +54,7 @@ If you like the project, please consider:
     </thead>
     <tbody>
     <tr>
-        <th colspan=4>2026-12-18 07:30:31 (UTC)</th>
+        <th colspan=4>2026-12-18 07:45:30 (UTC)</th>
     </tr>
     <tr>
             <th>Today</th>
@@ -187,10 +187,10 @@ Full request/response shapes live in the <a href="https://tweetfeed.live/openapi
 
 | Type | Today | Week | Month | Year |
 | :--- | :---: | :---: | :---: | :---: |
-| **:link: URLs** | 32 | 656 | 3975 | 43803 |
-| **:globe_with_meridians: Domains** | 29 | 475 | 2926 | 36980 |
+| **:link: URLs** | 33 | 657 | 3976 | 43804 |
+| **:globe_with_meridians: Domains** | 30 | 476 | 2927 | 36981 |
 | **:triangular_flag_on_post: IPs** | 4 | 211 | 1147 | 9021 |
-| **:1234: SHA256** | 4 | 226 | 1120 | 4445 |
+| **:1234: SHA256** | 5 | 227 | 1121 | 4446 |
 | **:1234: MD5** | 2 | 56 | 243 | 2171 |
 
 </div>
@@ -237,8 +237,8 @@ These are the busiest 10 of <!-- TAG_COUNT_START -->95<!-- TAG_COUNT_END --> tag
 | **#6** | [PhishStats](https://x.com/PhishStats) | 4 |
 | **#7** | [fj_twt](https://x.com/fj_twt) | 3 |
 | **#8** | [suyog41](https://x.com/suyog41) | 3 |
-| **#9** | [AddressIntel](https://x.com/AddressIntel) | 2 |
-| **#10** | [papa_anniekey](https://x.com/papa_anniekey) | 1 |
+| **#9** | [bomccss](https://x.com/bomccss) | 3 |
+| **#10** | [AddressIntel](https://x.com/AddressIntel) | 2 |
 <!-- TOP_REPORTERS_END -->
 
 </div>
