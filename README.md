@@ -54,7 +54,7 @@ If you like the project, please consider:
     </thead>
     <tbody>
     <tr>
-        <th colspan=4>2026-12-18 11:00:37 (UTC)</th>
+        <th colspan=4>2026-12-18 11:15:33 (UTC)</th>
     </tr>
     <tr>
             <th>Today</th>
@@ -187,10 +187,10 @@ Full request/response shapes live in the <a href="https://tweetfeed.live/openapi
 
 | Type | Today | Week | Month | Year |
 | :--- | :---: | :---: | :---: | :---: |
-| **:link: URLs** | 58 | 682 | 4001 | 43829 |
-| **:globe_with_meridians: Domains** | 47 | 493 | 2944 | 36998 |
-| **:triangular_flag_on_post: IPs** | 8 | 215 | 1151 | 9025 |
-| **:1234: SHA256** | 19 | 241 | 1135 | 4460 |
+| **:link: URLs** | 61 | 685 | 4004 | 43832 |
+| **:globe_with_meridians: Domains** | 48 | 494 | 2945 | 36999 |
+| **:triangular_flag_on_post: IPs** | 10 | 217 | 1153 | 9027 |
+| **:1234: SHA256** | 21 | 243 | 1137 | 4462 |
 | **:1234: MD5** | 15 | 69 | 256 | 2184 |
 
 </div>
@@ -207,10 +207,10 @@ Full request/response shapes live in the <a href="https://tweetfeed.live/openapi
 | **#phishing** | 62 | 517 | 2437 | 31239 |
 | **#Kimsuky** | 0 | 12 | 102 | 13460 |
 | **#DPRK** | 0 | 1 | 9 | 11696 |
-| **#malware** | 18 | 228 | 1408 | 6007 |
+| **#malware** | 20 | 230 | 1410 | 6009 |
 | **#C2** | 1 | 49 | 190 | 2204 |
 | **#scam** | 0 | 0 | 42 | 1939 |
-| **#ClickFix** | 0 | 11 | 310 | 1683 |
+| **#ClickFix** | 2 | 13 | 312 | 1685 |
 | **#APT** | 0 | 42 | 136 | 1540 |
 | **#opendir** | 0 | 8 | 16 | 679 |
 | **#ransomware** | 0 | 24 | 45 | 676 |
@@ -231,14 +231,14 @@ These are the busiest 10 of <!-- TAG_COUNT_START -->95<!-- TAG_COUNT_END --> tag
 | :--- | :---: | :---: |
 | **#1** | [skocherhan](https://x.com/skocherhan) | 23 |
 | **#2** | [patialavii](https://x.com/patialavii) | 21 |
-| **#3** | [tdatwja](https://x.com/tdatwja) | 16 |
-| **#4** | [smica83](https://x.com/smica83) | 15 |
+| **#3** | [smica83](https://x.com/smica83) | 21 |
+| **#4** | [tdatwja](https://x.com/tdatwja) | 16 |
 | **#5** | [Malwarehunterr](https://x.com/Malwarehunterr) | 14 |
 | **#6** | [Metemcyber](https://x.com/Metemcyber) | 10 |
 | **#7** | [PhishStats](https://x.com/PhishStats) | 8 |
 | **#8** | [bomccss](https://x.com/bomccss) | 8 |
 | **#9** | [500mk500](https://x.com/500mk500) | 8 |
-| **#10** | [volrant136](https://x.com/volrant136) | 6 |
+| **#10** | [masaomi346](https://x.com/masaomi346) | 7 |
 <!-- TOP_REPORTERS_END -->
 
 </div>

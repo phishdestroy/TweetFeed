@@ -1,7 +1,7 @@
 ; TweetFeed blocklist - Response Policy Zone (BIND/Unbound/PowerDNS Recursor)
 ; Window: 30 days
-; Entries: 2646
-; Updated: 2026-12-18T11:00:36Z
+; Entries: 2647
+; Updated: 2026-12-18T11:15:32Z
 ; Regenerated every 15 min - poll at most every 15 min
 ; Send If-None-Match (ETag) or If-Modified-Since to receive 304 Not Modified
 ; License: CC0
@@ -10,7 +10,7 @@
 ; Community-reported IOCs. Use at your own risk.
 
 $TTL 300
-@ IN SOA localhost. root.localhost. (1797591636 43200 3600 259200 300)
+@ IN SOA localhost. root.localhost. (1797592532 43200 3600 259200 300)
 @ IN NS localhost.
 
 ; == entries ==
@@ -5060,6 +5060,8 @@ whatsapp-online.me CNAME .
 *.whatsapp-online.me CNAME .
 whatsapp.us.org CNAME .
 *.whatsapp.us.org CNAME .
+whatsjsme.com CNAME .
+*.whatsjsme.com CNAME .
 whisperingjessie.com CNAME .
 *.whisperingjessie.com CNAME .
 wholesomedirect.com CNAME .
