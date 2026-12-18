@@ -54,7 +54,7 @@ If you like the project, please consider:
     </thead>
     <tbody>
     <tr>
-        <th colspan=4>2026-12-18 00:30:32 (UTC)</th>
+        <th colspan=4>2026-12-18 00:45:31 (UTC)</th>
     </tr>
     <tr>
             <th>Today</th>
@@ -187,8 +187,8 @@ Full request/response shapes live in the <a href="https://tweetfeed.live/openapi
 
 | Type | Today | Week | Month | Year |
 | :--- | :---: | :---: | :---: | :---: |
-| **:link: URLs** | 1 | 625 | 3944 | 43772 |
-| **:globe_with_meridians: Domains** | 1 | 447 | 2898 | 36952 |
+| **:link: URLs** | 2 | 626 | 3945 | 43773 |
+| **:globe_with_meridians: Domains** | 2 | 448 | 2899 | 36953 |
 | **:triangular_flag_on_post: IPs** | 1 | 208 | 1144 | 9018 |
 | **:1234: SHA256** | 0 | 222 | 1116 | 4441 |
 | **:1234: MD5** | 0 | 54 | 241 | 2169 |
@@ -230,7 +230,7 @@ These are the busiest 10 of <!-- TAG_COUNT_START -->95<!-- TAG_COUNT_END --> tag
 | Number | User | IOCs |
 | :--- | :---: | :---: |
 | **#1** | [PhishStats](https://x.com/PhishStats) | 3 |
-| **#2** | [-](https://x.com/-) | 0 |
+| **#2** | [skocherhan](https://x.com/skocherhan) | 2 |
 | **#3** | [-](https://x.com/-) | 0 |
 | **#4** | [-](https://x.com/-) | 0 |
 | **#5** | [-](https://x.com/-) | 0 |

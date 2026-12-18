@@ -1,7 +1,7 @@
 ; TweetFeed blocklist - Response Policy Zone (BIND/Unbound/PowerDNS Recursor)
 ; Window: 30 days
-; Entries: 2603
-; Updated: 2026-12-18T00:15:31Z
+; Entries: 2604
+; Updated: 2026-12-18T00:45:31Z
 ; Regenerated every 15 min - poll at most every 15 min
 ; Send If-None-Match (ETag) or If-Modified-Since to receive 304 Not Modified
 ; License: CC0
@@ -10,7 +10,7 @@
 ; Community-reported IOCs. Use at your own risk.
 
 $TTL 300
-@ IN SOA localhost. root.localhost. (1797552931 43200 3600 259200 300)
+@ IN SOA localhost. root.localhost. (1797554731 43200 3600 259200 300)
 @ IN NS localhost.
 
 ; == entries ==
@@ -3108,6 +3108,8 @@ mgic.mountmykey.com CNAME .
 *.mgic.mountmykey.com CNAME .
 mgmagaji.com CNAME .
 *.mgmagaji.com CNAME .
+mgrmpinnacle.com CNAME .
+*.mgrmpinnacle.com CNAME .
 mhb22la2zkfwi3psfc34vp7ydy0xjqhv.lambda-url.ap-northeast-1.on.aws CNAME .
 *.mhb22la2zkfwi3psfc34vp7ydy0xjqhv.lambda-url.ap-northeast-1.on.aws CNAME .
 mhlwgo.org CNAME .
