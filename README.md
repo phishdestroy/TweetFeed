@@ -54,7 +54,7 @@ If you like the project, please consider:
     </thead>
     <tbody>
     <tr>
-        <th colspan=4>2026-12-18 16:00:35 (UTC)</th>
+        <th colspan=4>2026-12-18 16:15:37 (UTC)</th>
     </tr>
     <tr>
             <th>Today</th>
@@ -187,9 +187,9 @@ Full request/response shapes live in the <a href="https://tweetfeed.live/openapi
 
 | Type | Today | Week | Month | Year |
 | :--- | :---: | :---: | :---: | :---: |
-| **:link: URLs** | 93 | 717 | 4036 | 43864 |
-| **:globe_with_meridians: Domains** | 72 | 518 | 2969 | 37023 |
-| **:triangular_flag_on_post: IPs** | 26 | 233 | 1169 | 9043 |
+| **:link: URLs** | 94 | 718 | 4037 | 43865 |
+| **:globe_with_meridians: Domains** | 73 | 519 | 2970 | 37024 |
+| **:triangular_flag_on_post: IPs** | 28 | 235 | 1171 | 9045 |
 | **:1234: SHA256** | 33 | 255 | 1149 | 4474 |
 | **:1234: MD5** | 16 | 70 | 257 | 2185 |
 
@@ -204,7 +204,7 @@ Full request/response shapes live in the <a href="https://tweetfeed.live/openapi
 <!-- TAG_TABLE_START -->
 | Tag | Today | Week | Month | Year |
 | :--- | :---: | :---: | :---: | :---: |
-| **#phishing** | 72 | 527 | 2447 | 31249 |
+| **#phishing** | 75 | 530 | 2450 | 31252 |
 | **#Kimsuky** | 0 | 12 | 102 | 13460 |
 | **#DPRK** | 0 | 1 | 9 | 11696 |
 | **#malware** | 26 | 236 | 1416 | 6015 |
@@ -229,16 +229,16 @@ These are the busiest 10 of <!-- TAG_COUNT_START -->95<!-- TAG_COUNT_END --> tag
 <!-- TOP_REPORTERS_START -->
 | Number | User | IOCs |
 | :--- | :---: | :---: |
-| **#1** | [skocherhan](https://x.com/skocherhan) | 40 |
+| **#1** | [skocherhan](https://x.com/skocherhan) | 41 |
 | **#2** | [smica83](https://x.com/smica83) | 29 |
 | **#3** | [500mk500](https://x.com/500mk500) | 28 |
 | **#4** | [patialavii](https://x.com/patialavii) | 21 |
 | **#5** | [tdatwja](https://x.com/tdatwja) | 16 |
 | **#6** | [Malwarehunterr](https://x.com/Malwarehunterr) | 14 |
-| **#7** | [SquiblydooBlog](https://x.com/SquiblydooBlog) | 11 |
-| **#8** | [masaomi346](https://x.com/masaomi346) | 10 |
-| **#9** | [Metemcyber](https://x.com/Metemcyber) | 10 |
-| **#10** | [PhishStats](https://x.com/PhishStats) | 8 |
+| **#7** | [PhishStats](https://x.com/PhishStats) | 11 |
+| **#8** | [SquiblydooBlog](https://x.com/SquiblydooBlog) | 11 |
+| **#9** | [masaomi346](https://x.com/masaomi346) | 10 |
+| **#10** | [Metemcyber](https://x.com/Metemcyber) | 10 |
 <!-- TOP_REPORTERS_END -->
 
 </div>
