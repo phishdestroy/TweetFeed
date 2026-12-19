@@ -1,7 +1,7 @@
 ; TweetFeed blocklist - Response Policy Zone (BIND/Unbound/PowerDNS Recursor)
 ; Window: 30 days
-; Entries: 2627
-; Updated: 2026-12-19T17:15:43Z
+; Entries: 2629
+; Updated: 2026-12-19T18:00:32Z
 ; Regenerated every 15 min - poll at most every 15 min
 ; Send If-None-Match (ETag) or If-Modified-Since to receive 304 Not Modified
 ; License: CC0
@@ -10,7 +10,7 @@
 ; Community-reported IOCs. Use at your own risk.
 
 $TTL 300
-@ IN SOA localhost. root.localhost. (1797700543 43200 3600 259200 300)
+@ IN SOA localhost. root.localhost. (1797703232 43200 3600 259200 300)
 @ IN NS localhost.
 
 ; == entries ==
@@ -76,6 +76,8 @@ $TTL 300
 *.222kiwhjr3vwgmbibxqqn5emuy0hfltf.lambda-url.ap-northeast-3.on.aws CNAME .
 22ok.cn CNAME .
 *.22ok.cn CNAME .
+24357.6skw.com CNAME .
+*.24357.6skw.com CNAME .
 247productions.nl CNAME .
 *.247productions.nl CNAME .
 251126.ngrok.app CNAME .
@@ -3380,6 +3382,8 @@ navyfederal.mail-verify-center.com CNAME .
 *.navyfederal.mail-verify-center.com CNAME .
 nbatalents.com CNAME .
 *.nbatalents.com CNAME .
+nbnb.fadada.me CNAME .
+*.nbnb.fadada.me CNAME .
 nbox48.dothome.co.kr CNAME .
 *.nbox48.dothome.co.kr CNAME .
 ncci.mountmykey.com CNAME .
