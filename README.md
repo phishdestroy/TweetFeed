@@ -54,7 +54,7 @@ If you like the project, please consider:
     </thead>
     <tbody>
     <tr>
-        <th colspan=4>2026-12-19 15:45:31 (UTC)</th>
+        <th colspan=4>2026-12-19 16:00:33 (UTC)</th>
     </tr>
     <tr>
             <th>Today</th>
@@ -187,10 +187,10 @@ Full request/response shapes live in the <a href="https://tweetfeed.live/openapi
 
 | Type | Today | Week | Month | Year |
 | :--- | :---: | :---: | :---: | :---: |
-| **:link: URLs** | 53 | 704 | 4014 | 43776 |
-| **:globe_with_meridians: Domains** | 49 | 533 | 2971 | 37000 |
-| **:triangular_flag_on_post: IPs** | 4 | 205 | 1145 | 9021 |
-| **:1234: SHA256** | 41 | 270 | 1174 | 4523 |
+| **:link: URLs** | 67 | 718 | 4028 | 43790 |
+| **:globe_with_meridians: Domains** | 52 | 536 | 2974 | 37003 |
+| **:triangular_flag_on_post: IPs** | 6 | 207 | 1147 | 9023 |
+| **:1234: SHA256** | 44 | 273 | 1177 | 4526 |
 | **:1234: MD5** | 1 | 70 | 255 | 2176 |
 
 </div>
@@ -204,13 +204,13 @@ Full request/response shapes live in the <a href="https://tweetfeed.live/openapi
 <!-- TAG_TABLE_START -->
 | Tag | Today | Week | Month | Year |
 | :--- | :---: | :---: | :---: | :---: |
-| **#phishing** | 15 | 489 | 2377 | 31067 |
+| **#phishing** | 37 | 511 | 2399 | 31089 |
 | **#Kimsuky** | 0 | 12 | 97 | 13460 |
 | **#DPRK** | 0 | 1 | 9 | 11696 |
 | **#malware** | 98 | 282 | 1487 | 6116 |
-| **#C2** | 0 | 24 | 185 | 2204 |
+| **#C2** | 22 | 46 | 207 | 2226 |
 | **#scam** | 0 | 0 | 40 | 1939 |
-| **#ClickFix** | 102 | 115 | 414 | 1787 |
+| **#ClickFix** | 124 | 137 | 436 | 1809 |
 | **#APT** | 10 | 52 | 140 | 1550 |
 | **#opendir** | 0 | 6 | 16 | 679 |
 | **#ransomware** | 0 | 10 | 45 | 674 |
@@ -229,7 +229,7 @@ These are the busiest 10 of <!-- TAG_COUNT_START -->95<!-- TAG_COUNT_END --> tag
 <!-- TOP_REPORTERS_START -->
 | Number | User | IOCs |
 | :--- | :---: | :---: |
-| **#1** | [Malwarehunterr](https://x.com/Malwarehunterr) | 92 |
+| **#1** | [Malwarehunterr](https://x.com/Malwarehunterr) | 114 |
 | **#2** | [skocherhan](https://x.com/skocherhan) | 10 |
 | **#3** | [TKemmerling](https://x.com/TKemmerling) | 6 |
 | **#4** | [masaomi346](https://x.com/masaomi346) | 6 |
