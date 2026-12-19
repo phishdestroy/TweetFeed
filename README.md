@@ -54,7 +54,7 @@ If you like the project, please consider:
     </thead>
     <tbody>
     <tr>
-        <th colspan=4>2026-12-19 20:45:30 (UTC)</th>
+        <th colspan=4>2026-12-19 21:00:33 (UTC)</th>
     </tr>
     <tr>
             <th>Today</th>
@@ -187,10 +187,10 @@ Full request/response shapes live in the <a href="https://tweetfeed.live/openapi
 
 | Type | Today | Week | Month | Year |
 | :--- | :---: | :---: | :---: | :---: |
-| **:link: URLs** | 78 | 682 | 3989 | 43751 |
-| **:globe_with_meridians: Domains** | 60 | 500 | 2934 | 36963 |
-| **:triangular_flag_on_post: IPs** | 9 | 195 | 1135 | 9011 |
-| **:1234: SHA256** | 45 | 274 | 1178 | 4527 |
+| **:link: URLs** | 85 | 689 | 3996 | 43758 |
+| **:globe_with_meridians: Domains** | 63 | 503 | 2937 | 36966 |
+| **:triangular_flag_on_post: IPs** | 13 | 199 | 1139 | 9015 |
+| **:1234: SHA256** | 49 | 278 | 1182 | 4531 |
 | **:1234: MD5** | 1 | 70 | 255 | 2176 |
 
 </div>
@@ -230,7 +230,7 @@ These are the busiest 10 of <!-- TAG_COUNT_START -->95<!-- TAG_COUNT_END --> tag
 | Number | User | IOCs |
 | :--- | :---: | :---: |
 | **#1** | [Malwarehunterr](https://x.com/Malwarehunterr) | 114 |
-| **#2** | [skocherhan](https://x.com/skocherhan) | 20 |
+| **#2** | [skocherhan](https://x.com/skocherhan) | 38 |
 | **#3** | [JAMESWT_WT](https://x.com/JAMESWT_WT) | 14 |
 | **#4** | [PhishStats](https://x.com/PhishStats) | 6 |
 | **#5** | [TKemmerling](https://x.com/TKemmerling) | 6 |
