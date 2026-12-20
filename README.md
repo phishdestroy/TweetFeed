@@ -54,7 +54,7 @@ If you like the project, please consider:
     </thead>
     <tbody>
     <tr>
-        <th colspan=4>2026-12-20 01:30:33 (UTC)</th>
+        <th colspan=4>2026-12-20 01:45:30 (UTC)</th>
     </tr>
     <tr>
             <th>Today</th>
@@ -187,10 +187,10 @@ Full request/response shapes live in the <a href="https://tweetfeed.live/openapi
 
 | Type | Today | Week | Month | Year |
 | :--- | :---: | :---: | :---: | :---: |
-| **:link: URLs** | 2 | 636 | 3812 | 43630 |
-| **:globe_with_meridians: Domains** | 2 | 471 | 2805 | 36858 |
+| **:link: URLs** | 3 | 637 | 3813 | 43631 |
+| **:globe_with_meridians: Domains** | 3 | 472 | 2806 | 36859 |
 | **:triangular_flag_on_post: IPs** | 0 | 178 | 1088 | 9007 |
-| **:1234: SHA256** | 0 | 252 | 1135 | 4527 |
+| **:1234: SHA256** | 1 | 253 | 1136 | 4528 |
 | **:1234: MD5** | 0 | 69 | 250 | 2174 |
 
 </div>
@@ -204,10 +204,10 @@ Full request/response shapes live in the <a href="https://tweetfeed.live/openapi
 <!-- TAG_TABLE_START -->
 | Tag | Today | Week | Month | Year |
 | :--- | :---: | :---: | :---: | :---: |
-| **#phishing** | 4 | 475 | 2241 | 31099 |
+| **#phishing** | 7 | 478 | 2244 | 31102 |
 | **#Kimsuky** | 0 | 8 | 81 | 13456 |
 | **#DPRK** | 0 | 1 | 9 | 11696 |
-| **#malware** | 0 | 263 | 1446 | 6118 |
+| **#malware** | 3 | 266 | 1449 | 6121 |
 | **#C2** | 0 | 41 | 199 | 2226 |
 | **#scam** | 0 | 0 | 30 | 1931 |
 | **#ClickFix** | 0 | 140 | 339 | 1819 |
@@ -229,9 +229,9 @@ These are the busiest 10 of <!-- TAG_COUNT_START -->95<!-- TAG_COUNT_END --> tag
 <!-- TOP_REPORTERS_START -->
 | Number | User | IOCs |
 | :--- | :---: | :---: |
-| **#1** | [PhishStats](https://x.com/PhishStats) | 2 |
-| **#2** | [TKemmerling](https://x.com/TKemmerling) | 2 |
-| **#3** | [-](https://x.com/-) | 0 |
+| **#1** | [masaomi346](https://x.com/masaomi346) | 3 |
+| **#2** | [PhishStats](https://x.com/PhishStats) | 2 |
+| **#3** | [TKemmerling](https://x.com/TKemmerling) | 2 |
 | **#4** | [-](https://x.com/-) | 0 |
 | **#5** | [-](https://x.com/-) | 0 |
 | **#6** | [-](https://x.com/-) | 0 |
