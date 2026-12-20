@@ -54,7 +54,7 @@ If you like the project, please consider:
     </thead>
     <tbody>
     <tr>
-        <th colspan=4>2026-12-20 19:30:29 (UTC)</th>
+        <th colspan=4>2026-12-20 19:45:32 (UTC)</th>
     </tr>
     <tr>
             <th>Today</th>
@@ -189,8 +189,8 @@ Full request/response shapes live in the <a href="https://tweetfeed.live/openapi
 | :--- | :---: | :---: | :---: | :---: |
 | **:link: URLs** | 96 | 730 | 3906 | 43724 |
 | **:globe_with_meridians: Domains** | 76 | 545 | 2879 | 36932 |
-| **:triangular_flag_on_post: IPs** | 85 | 263 | 1173 | 9092 |
-| **:1234: SHA256** | 14 | 266 | 1149 | 4541 |
+| **:triangular_flag_on_post: IPs** | 90 | 268 | 1178 | 9097 |
+| **:1234: SHA256** | 33 | 285 | 1168 | 4560 |
 | **:1234: MD5** | 4 | 73 | 254 | 2178 |
 
 </div>
@@ -230,9 +230,9 @@ These are the busiest 10 of <!-- TAG_COUNT_START -->95<!-- TAG_COUNT_END --> tag
 | Number | User | IOCs |
 | :--- | :---: | :---: |
 | **#1** | [skocherhan](https://x.com/skocherhan) | 59 |
-| **#2** | [Malwarehunterr](https://x.com/Malwarehunterr) | 44 |
-| **#3** | [kubotaa3](https://x.com/kubotaa3) | 23 |
-| **#4** | [LandscapeThreat](https://x.com/LandscapeThreat) | 22 |
+| **#2** | [LandscapeThreat](https://x.com/LandscapeThreat) | 46 |
+| **#3** | [Malwarehunterr](https://x.com/Malwarehunterr) | 44 |
+| **#4** | [kubotaa3](https://x.com/kubotaa3) | 23 |
 | **#5** | [patialavii](https://x.com/patialavii) | 16 |
 | **#6** | [smica83](https://x.com/smica83) | 15 |
 | **#7** | [dimitribest](https://x.com/dimitribest) | 12 |
