@@ -1,7 +1,7 @@
 ; TweetFeed blocklist - Response Policy Zone (BIND/Unbound/PowerDNS Recursor)
 ; Window: 30 days
-; Entries: 2587
-; Updated: 2026-12-20T16:00:30Z
+; Entries: 2588
+; Updated: 2026-12-20T16:15:28Z
 ; Regenerated every 15 min - poll at most every 15 min
 ; Send If-None-Match (ETag) or If-Modified-Since to receive 304 Not Modified
 ; License: CC0
@@ -10,7 +10,7 @@
 ; Community-reported IOCs. Use at your own risk.
 
 $TTL 300
-@ IN SOA localhost. root.localhost. (1797782430 43200 3600 259200 300)
+@ IN SOA localhost. root.localhost. (1797783328 43200 3600 259200 300)
 @ IN NS localhost.
 
 ; == entries ==
@@ -1690,6 +1690,8 @@ forum.exploit.in CNAME .
 *.forum.exploit.in CNAME .
 frabjous-truffle-3505f4.netlify.app CNAME .
 *.frabjous-truffle-3505f4.netlify.app CNAME .
+france-registre.com CNAME .
+*.france-registre.com CNAME .
 freeapzpshacks.com CNAME .
 *.freeapzpshacks.com CNAME .
 freenome.mountmykey.com CNAME .
