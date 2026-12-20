@@ -54,7 +54,7 @@ If you like the project, please consider:
     </thead>
     <tbody>
     <tr>
-        <th colspan=4>2026-12-20 20:00:32 (UTC)</th>
+        <th colspan=4>2026-12-20 20:15:29 (UTC)</th>
     </tr>
     <tr>
             <th>Today</th>
@@ -187,7 +187,7 @@ Full request/response shapes live in the <a href="https://tweetfeed.live/openapi
 
 | Type | Today | Week | Month | Year |
 | :--- | :---: | :---: | :---: | :---: |
-| **:link: URLs** | 96 | 730 | 3906 | 43724 |
+| **:link: URLs** | 97 | 731 | 3907 | 43725 |
 | **:globe_with_meridians: Domains** | 76 | 545 | 2879 | 36932 |
 | **:triangular_flag_on_post: IPs** | 90 | 268 | 1178 | 9097 |
 | **:1234: SHA256** | 33 | 285 | 1168 | 4560 |
@@ -204,7 +204,7 @@ Full request/response shapes live in the <a href="https://tweetfeed.live/openapi
 <!-- TAG_TABLE_START -->
 | Tag | Today | Week | Month | Year |
 | :--- | :---: | :---: | :---: | :---: |
-| **#phishing** | 107 | 578 | 2344 | 31202 |
+| **#phishing** | 108 | 579 | 2345 | 31203 |
 | **#Kimsuky** | 0 | 8 | 81 | 13456 |
 | **#DPRK** | 0 | 1 | 9 | 11696 |
 | **#malware** | 6 | 269 | 1452 | 6124 |
@@ -235,8 +235,8 @@ These are the busiest 10 of <!-- TAG_COUNT_START -->95<!-- TAG_COUNT_END --> tag
 | **#4** | [kubotaa3](https://x.com/kubotaa3) | 23 |
 | **#5** | [patialavii](https://x.com/patialavii) | 16 |
 | **#6** | [smica83](https://x.com/smica83) | 15 |
-| **#7** | [dimitribest](https://x.com/dimitribest) | 12 |
-| **#8** | [PhishStats](https://x.com/PhishStats) | 11 |
+| **#7** | [PhishStats](https://x.com/PhishStats) | 12 |
+| **#8** | [dimitribest](https://x.com/dimitribest) | 12 |
 | **#9** | [Fact_Finder03](https://x.com/Fact_Finder03) | 11 |
 | **#10** | [ViriBack](https://x.com/ViriBack) | 11 |
 <!-- TOP_REPORTERS_END -->
