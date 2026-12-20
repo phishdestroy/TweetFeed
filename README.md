@@ -54,7 +54,7 @@ If you like the project, please consider:
     </thead>
     <tbody>
     <tr>
-        <th colspan=4>2026-12-20 08:45:32 (UTC)</th>
+        <th colspan=4>2026-12-20 09:00:32 (UTC)</th>
     </tr>
     <tr>
             <th>Today</th>
@@ -187,9 +187,9 @@ Full request/response shapes live in the <a href="https://tweetfeed.live/openapi
 
 | Type | Today | Week | Month | Year |
 | :--- | :---: | :---: | :---: | :---: |
-| **:link: URLs** | 32 | 666 | 3842 | 43660 |
-| **:globe_with_meridians: Domains** | 27 | 496 | 2830 | 36883 |
-| **:triangular_flag_on_post: IPs** | 59 | 237 | 1147 | 9066 |
+| **:link: URLs** | 37 | 671 | 3847 | 43665 |
+| **:globe_with_meridians: Domains** | 29 | 498 | 2832 | 36885 |
+| **:triangular_flag_on_post: IPs** | 60 | 238 | 1148 | 9067 |
 | **:1234: SHA256** | 7 | 259 | 1142 | 4534 |
 | **:1234: MD5** | 0 | 69 | 250 | 2174 |
 
@@ -204,7 +204,7 @@ Full request/response shapes live in the <a href="https://tweetfeed.live/openapi
 <!-- TAG_TABLE_START -->
 | Tag | Today | Week | Month | Year |
 | :--- | :---: | :---: | :---: | :---: |
-| **#phishing** | 44 | 515 | 2281 | 31139 |
+| **#phishing** | 52 | 523 | 2289 | 31147 |
 | **#Kimsuky** | 0 | 8 | 81 | 13456 |
 | **#DPRK** | 0 | 1 | 9 | 11696 |
 | **#malware** | 6 | 269 | 1452 | 6124 |
@@ -234,11 +234,11 @@ These are the busiest 10 of <!-- TAG_COUNT_START -->95<!-- TAG_COUNT_END --> tag
 | **#3** | [dimitribest](https://x.com/dimitribest) | 12 |
 | **#4** | [smica83](https://x.com/smica83) | 9 |
 | **#5** | [PhishStats](https://x.com/PhishStats) | 8 |
-| **#6** | [masaomi346](https://x.com/masaomi346) | 6 |
-| **#7** | [kubotaa3](https://x.com/kubotaa3) | 5 |
-| **#8** | [TKemmerling](https://x.com/TKemmerling) | 4 |
-| **#9** | [sicehice](https://x.com/sicehice) | 3 |
-| **#10** | [phishunt_io](https://x.com/phishunt_io) | 3 |
+| **#6** | [Malwarehunterr](https://x.com/Malwarehunterr) | 8 |
+| **#7** | [masaomi346](https://x.com/masaomi346) | 6 |
+| **#8** | [kubotaa3](https://x.com/kubotaa3) | 5 |
+| **#9** | [TKemmerling](https://x.com/TKemmerling) | 4 |
+| **#10** | [sicehice](https://x.com/sicehice) | 3 |
 <!-- TOP_REPORTERS_END -->
 
 </div>
