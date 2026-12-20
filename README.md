@@ -54,7 +54,7 @@ If you like the project, please consider:
     </thead>
     <tbody>
     <tr>
-        <th colspan=4>2026-12-20 12:00:35 (UTC)</th>
+        <th colspan=4>2026-12-20 12:15:29 (UTC)</th>
     </tr>
     <tr>
             <th>Today</th>
@@ -187,9 +187,9 @@ Full request/response shapes live in the <a href="https://tweetfeed.live/openapi
 
 | Type | Today | Week | Month | Year |
 | :--- | :---: | :---: | :---: | :---: |
-| **:link: URLs** | 53 | 687 | 3863 | 43681 |
-| **:globe_with_meridians: Domains** | 42 | 511 | 2845 | 36898 |
-| **:triangular_flag_on_post: IPs** | 66 | 244 | 1154 | 9073 |
+| **:link: URLs** | 56 | 690 | 3866 | 43684 |
+| **:globe_with_meridians: Domains** | 45 | 514 | 2848 | 36901 |
+| **:triangular_flag_on_post: IPs** | 72 | 250 | 1160 | 9079 |
 | **:1234: SHA256** | 7 | 259 | 1142 | 4534 |
 | **:1234: MD5** | 0 | 69 | 250 | 2174 |
 
@@ -204,11 +204,11 @@ Full request/response shapes live in the <a href="https://tweetfeed.live/openapi
 <!-- TAG_TABLE_START -->
 | Tag | Today | Week | Month | Year |
 | :--- | :---: | :---: | :---: | :---: |
-| **#phishing** | 77 | 548 | 2314 | 31172 |
+| **#phishing** | 78 | 549 | 2315 | 31173 |
 | **#Kimsuky** | 0 | 8 | 81 | 13456 |
 | **#DPRK** | 0 | 1 | 9 | 11696 |
 | **#malware** | 6 | 269 | 1452 | 6124 |
-| **#C2** | 6 | 47 | 205 | 2232 |
+| **#C2** | 11 | 52 | 210 | 2237 |
 | **#scam** | 0 | 0 | 30 | 1931 |
 | **#ClickFix** | 0 | 140 | 339 | 1819 |
 | **#APT** | 0 | 41 | 116 | 1548 |
@@ -233,12 +233,12 @@ These are the busiest 10 of <!-- TAG_COUNT_START -->95<!-- TAG_COUNT_END --> tag
 | **#2** | [Malwarehunterr](https://x.com/Malwarehunterr) | 33 |
 | **#3** | [patialavii](https://x.com/patialavii) | 16 |
 | **#4** | [dimitribest](https://x.com/dimitribest) | 12 |
-| **#5** | [smica83](https://x.com/smica83) | 9 |
-| **#6** | [PhishStats](https://x.com/PhishStats) | 8 |
-| **#7** | [masaomi346](https://x.com/masaomi346) | 6 |
-| **#8** | [Fact_Finder03](https://x.com/Fact_Finder03) | 6 |
-| **#9** | [kubotaa3](https://x.com/kubotaa3) | 5 |
-| **#10** | [TKemmerling](https://x.com/TKemmerling) | 4 |
+| **#5** | [Fact_Finder03](https://x.com/Fact_Finder03) | 11 |
+| **#6** | [PhishStats](https://x.com/PhishStats) | 9 |
+| **#7** | [smica83](https://x.com/smica83) | 9 |
+| **#8** | [masaomi346](https://x.com/masaomi346) | 6 |
+| **#9** | [AaronCTI](https://x.com/AaronCTI) | 6 |
+| **#10** | [kubotaa3](https://x.com/kubotaa3) | 5 |
 <!-- TOP_REPORTERS_END -->
 
 </div>
