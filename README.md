@@ -54,7 +54,7 @@ If you like the project, please consider:
     </thead>
     <tbody>
     <tr>
-        <th colspan=4>2026-12-20 05:45:31 (UTC)</th>
+        <th colspan=4>2026-12-20 06:00:31 (UTC)</th>
     </tr>
     <tr>
             <th>Today</th>
@@ -187,9 +187,9 @@ Full request/response shapes live in the <a href="https://tweetfeed.live/openapi
 
 | Type | Today | Week | Month | Year |
 | :--- | :---: | :---: | :---: | :---: |
-| **:link: URLs** | 25 | 659 | 3835 | 43653 |
-| **:globe_with_meridians: Domains** | 21 | 490 | 2824 | 36877 |
-| **:triangular_flag_on_post: IPs** | 56 | 234 | 1144 | 9063 |
+| **:link: URLs** | 27 | 661 | 3837 | 43655 |
+| **:globe_with_meridians: Domains** | 22 | 491 | 2825 | 36878 |
+| **:triangular_flag_on_post: IPs** | 58 | 236 | 1146 | 9065 |
 | **:1234: SHA256** | 4 | 256 | 1139 | 4531 |
 | **:1234: MD5** | 0 | 69 | 250 | 2174 |
 
@@ -204,7 +204,7 @@ Full request/response shapes live in the <a href="https://tweetfeed.live/openapi
 <!-- TAG_TABLE_START -->
 | Tag | Today | Week | Month | Year |
 | :--- | :---: | :---: | :---: | :---: |
-| **#phishing** | 39 | 510 | 2276 | 31134 |
+| **#phishing** | 41 | 512 | 2278 | 31136 |
 | **#Kimsuky** | 0 | 8 | 81 | 13456 |
 | **#DPRK** | 0 | 1 | 9 | 11696 |
 | **#malware** | 6 | 269 | 1452 | 6124 |
@@ -229,14 +229,14 @@ These are the busiest 10 of <!-- TAG_COUNT_START -->95<!-- TAG_COUNT_END --> tag
 <!-- TOP_REPORTERS_START -->
 | Number | User | IOCs |
 | :--- | :---: | :---: |
-| **#1** | [skocherhan](https://x.com/skocherhan) | 55 |
+| **#1** | [skocherhan](https://x.com/skocherhan) | 57 |
 | **#2** | [patialavii](https://x.com/patialavii) | 16 |
 | **#3** | [dimitribest](https://x.com/dimitribest) | 12 |
 | **#4** | [PhishStats](https://x.com/PhishStats) | 8 |
 | **#5** | [masaomi346](https://x.com/masaomi346) | 6 |
 | **#6** | [kubotaa3](https://x.com/kubotaa3) | 5 |
 | **#7** | [TKemmerling](https://x.com/TKemmerling) | 4 |
-| **#8** | [-](https://x.com/-) | 0 |
+| **#8** | [sicehice](https://x.com/sicehice) | 3 |
 | **#9** | [-](https://x.com/-) | 0 |
 | **#10** | [-](https://x.com/-) | 0 |
 <!-- TOP_REPORTERS_END -->
