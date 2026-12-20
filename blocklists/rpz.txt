@@ -1,7 +1,7 @@
 ; TweetFeed blocklist - Response Policy Zone (BIND/Unbound/PowerDNS Recursor)
 ; Window: 30 days
-; Entries: 2578
-; Updated: 2026-12-20T15:00:36Z
+; Entries: 2579
+; Updated: 2026-12-20T15:15:33Z
 ; Regenerated every 15 min - poll at most every 15 min
 ; Send If-None-Match (ETag) or If-Modified-Since to receive 304 Not Modified
 ; License: CC0
@@ -10,7 +10,7 @@
 ; Community-reported IOCs. Use at your own risk.
 
 $TTL 300
-@ IN SOA localhost. root.localhost. (1797778836 43200 3600 259200 300)
+@ IN SOA localhost. root.localhost. (1797779733 43200 3600 259200 300)
 @ IN NS localhost.
 
 ; == entries ==
@@ -4038,6 +4038,8 @@ rnicrosoft--365.com CNAME .
 *.rnicrosoft--365.com CNAME .
 rnicrosoftonline-auth.com CNAME .
 *.rnicrosoftonline-auth.com CNAME .
+robbyxs.duckdns.org CNAME .
+*.robbyxs.duckdns.org CNAME .
 roblocl.pro CNAME .
 *.roblocl.pro CNAME .
 roblots.xyz CNAME .
