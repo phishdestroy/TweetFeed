@@ -1,9 +1,9 @@
 {
-  "count": 5803,
+  "count": 5722,
   "dead_tweets": {
     "2124925176165056710": {
-      "attempts": 1,
-      "last_attempt": "2026-12-19T18:40:04Z"
+      "attempts": 2,
+      "last_attempt": "2026-12-20T00:40:04Z"
     },
     "2125172475893817721": {
       "attempts": 2,
@@ -28,14 +28,6 @@
     "2127675604287860751": {
       "attempts": 2,
       "last_attempt": "2026-12-17T06:40:05Z"
-    },
-    "2129022707195052401": {
-      "attempts": 2,
-      "last_attempt": "2026-12-13T00:40:04Z"
-    },
-    "2131732605070393659": {
-      "attempts": 2,
-      "last_attempt": "2026-12-13T00:40:04Z"
     },
     "2131887122239865309": {
       "attempts": 2,
@@ -1782,6 +1774,20 @@
       "type": "url",
       "value": "http://102.220.91.54"
     },
+    "103.102.228.242": {
+      "confidence": 0.6,
+      "date": "2026-12-19 21:40:25",
+      "enriched_at": "2026-12-20T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware"
+      ],
+      "summary": "Hidden PowerShell command downloads and executes a remote script p.ps1 from an IP on port 8090; sample hash shared.",
+      "threat_type": "malware",
+      "tweet_id": "2134403505565876494",
+      "type": "ip",
+      "value": "103.102.228.242"
+    },
     "103.110.87.52": {
       "confidence": 0.7,
       "date": "2026-11-23 18:50:58",
@@ -1979,21 +1985,6 @@
       "tweet_id": "2132615178495672349",
       "type": "url",
       "value": "http://103.12.149.241:2201"
-    },
-    "103.12.149.69": {
-      "confidence": 0.5,
-      "date": "2026-11-19 21:01:46",
-      "enriched_at": "2026-11-20T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "malware",
-        "opendir"
-      ],
-      "summary": "Related malware sample with undetected domain lai.window.pet resolving to 103.12.149.69; linked to an open directory on lai.windows22.help.",
-      "threat_type": "malware",
-      "tweet_id": "2123522140305539275",
-      "type": "url",
-      "value": "http://103.12.149.69"
     },
     "103.124.107.147": {
       "confidence": 0.6,
@@ -2255,90 +2246,6 @@
       "tweet_id": "2132594029032272327",
       "type": "url",
       "value": "http://103.245.231.7"
-    },
-    "103.27.157.16": {
-      "confidence": 0.55,
-      "date": "2026-11-19 20:26:47",
-      "enriched_at": "2026-11-20T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "malware"
-      ],
-      "summary": "Malicious Excel macro document seen from Russia that fetches executables, a DLL and a cmd script from a nip.io host and IP.",
-      "threat_type": "malware",
-      "tweet_id": "2123513339313553755",
-      "type": "ip",
-      "value": "103.27.157.16"
-    },
-    "103.27.157.16.nip.io": {
-      "confidence": 0.55,
-      "date": "2026-11-19 20:26:47",
-      "enriched_at": "2026-11-20T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "malware"
-      ],
-      "summary": "Malicious Excel macro document seen from Russia that fetches executables, a DLL and a cmd script from a nip.io host and IP.",
-      "threat_type": "malware",
-      "tweet_id": "2123513339313553755",
-      "type": "domain",
-      "value": "103.27.157.16.nip.io"
-    },
-    "103.27.157.16.nip.io/hbd2.exe": {
-      "confidence": 0.55,
-      "date": "2026-11-19 20:26:47",
-      "enriched_at": "2026-11-20T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "malware"
-      ],
-      "summary": "Malicious Excel macro document seen from Russia that fetches executables, a DLL and a cmd script from a nip.io host and IP.",
-      "threat_type": "malware",
-      "tweet_id": "2123513339313553755",
-      "type": "url",
-      "value": "http://103.27.157.16.nip.io/hbd2.exe"
-    },
-    "103.27.157.16.nip.io/hbd_na.exe": {
-      "confidence": 0.55,
-      "date": "2026-11-19 20:26:47",
-      "enriched_at": "2026-11-20T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "malware"
-      ],
-      "summary": "Malicious Excel macro document seen from Russia that fetches executables, a DLL and a cmd script from a nip.io host and IP.",
-      "threat_type": "malware",
-      "tweet_id": "2123513339313553755",
-      "type": "url",
-      "value": "http://103.27.157.16.nip.io/hbd_na.exe"
-    },
-    "103.27.157.16.nip.io/k179493691613918.dll": {
-      "confidence": 0.55,
-      "date": "2026-11-19 20:26:47",
-      "enriched_at": "2026-11-20T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "malware"
-      ],
-      "summary": "Malicious Excel macro document seen from Russia that fetches executables, a DLL and a cmd script from a nip.io host and IP.",
-      "threat_type": "malware",
-      "tweet_id": "2123513339313553755",
-      "type": "url",
-      "value": "http://103.27.157.16.nip.io/k179493691613918.dll"
-    },
-    "103.27.157.16/r.cmd": {
-      "confidence": 0.55,
-      "date": "2026-11-19 20:26:47",
-      "enriched_at": "2026-11-20T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "malware"
-      ],
-      "summary": "Malicious Excel macro document seen from Russia that fetches executables, a DLL and a cmd script from a nip.io host and IP.",
-      "threat_type": "malware",
-      "tweet_id": "2123513339313553755",
-      "type": "url",
-      "value": "http://103.27.157.16/r.cmd"
     },
     "103.27.80.145": {
       "confidence": 0.4,
@@ -3679,6 +3586,22 @@
       "tweet_id": "2125230365778514223",
       "type": "url",
       "value": "http://109.248.163.36"
+    },
+    "109.248.24.84": {
+      "confidence": 0.85,
+      "date": "2026-11-20 12:58:00",
+      "enriched_at": "2026-12-20T00:40:04Z",
+      "family": "EggStreme",
+      "suggested_tags": [
+        "apt",
+        "malware",
+        "c2"
+      ],
+      "summary": "EggStreme multi-stage fileless malware framework targeting Philippine government; C2 domain and IPs identified in Bitdefender report.",
+      "threat_type": "c2",
+      "tweet_id": "2123762784932642823",
+      "type": "ip",
+      "value": "109.248.24.84"
     },
     "109.71.241.226": {
       "confidence": 0.65,
@@ -6443,6 +6366,22 @@
       "tweet_id": "2133629118914957445",
       "type": "url",
       "value": "http://148.66.19.51:2680"
+    },
+    "149.104.109.230": {
+      "confidence": 0.85,
+      "date": "2026-11-20 12:58:00",
+      "enriched_at": "2026-12-20T00:40:04Z",
+      "family": "EggStreme",
+      "suggested_tags": [
+        "apt",
+        "malware",
+        "c2"
+      ],
+      "summary": "EggStreme multi-stage fileless malware framework targeting Philippine government; C2 domain and IPs identified in Bitdefender report.",
+      "threat_type": "c2",
+      "tweet_id": "2123762784932642823",
+      "type": "ip",
+      "value": "149.104.109.230"
     },
     "149.104.111.71": {
       "confidence": 0.8,
@@ -9554,6 +9493,36 @@
       "type": "url",
       "value": "http://176.116.0.172"
     },
+    "176.116.18.6": {
+      "confidence": 0.8,
+      "date": "2026-12-19 20:53:29",
+      "enriched_at": "2026-12-20T00:40:04Z",
+      "family": "fleetd",
+      "suggested_tags": [
+        "malware",
+        "c2"
+      ],
+      "summary": "Undocumented Go P2P botnet (fleetd) with DDoS engine, signed updates and multi-persistence, targeting FreeSWITCH and n8n hosts; seed domains and IPs on port 7777.",
+      "threat_type": "c2",
+      "tweet_id": "2134391693365633109",
+      "type": "ip",
+      "value": "176.116.18.6"
+    },
+    "176.116.18.6:7777": {
+      "confidence": 0.8,
+      "date": "2026-12-19 20:53:29",
+      "enriched_at": "2026-12-20T00:40:04Z",
+      "family": "fleetd",
+      "suggested_tags": [
+        "malware",
+        "c2"
+      ],
+      "summary": "Undocumented Go P2P botnet (fleetd) with DDoS engine, signed updates and multi-persistence, targeting FreeSWITCH and n8n hosts; seed domains and IPs on port 7777.",
+      "threat_type": "c2",
+      "tweet_id": "2134391693365633109",
+      "type": "url",
+      "value": "http://176.116.18.6:7777"
+    },
     "176.118.167.142": {
       "confidence": 0.4,
       "date": "2026-11-22 16:11:35",
@@ -10680,21 +10649,6 @@
       "type": "url",
       "value": "http://186.240.202.67:443"
     },
-    "186.240.203.101": {
-      "confidence": 0.5,
-      "date": "2026-11-19 22:33:06",
-      "enriched_at": "2026-11-20T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "c2",
-        "malware"
-      ],
-      "summary": "Fake 'LetsVPN.exe' sample seen from Hong Kong with undetected C2 domain and IP.",
-      "threat_type": "c2",
-      "tweet_id": "2123545128543367435",
-      "type": "url",
-      "value": "http://186.240.203.101"
-    },
     "186.240.203.53": {
       "confidence": 0.65,
       "date": "2026-12-17 22:49:25",
@@ -11470,6 +11424,20 @@
       "type": "url",
       "value": "http://193.32.204.47:8700/login"
     },
+    "193.34.145.201": {
+      "confidence": 0.9,
+      "date": "2026-11-26 08:00:50",
+      "enriched_at": "2026-12-20T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Bank of America phishing page on a compromised German domain hosted on a Contabo IP.",
+      "threat_type": "phishing",
+      "tweet_id": "2125862330663661698",
+      "type": "ip",
+      "value": "193.34.145.201"
+    },
     "194.147.35.34": {
       "confidence": 0.2,
       "date": "2026-12-11 13:42:30",
@@ -12041,6 +12009,20 @@
       "tweet_id": "2124147806990451002",
       "type": "url",
       "value": "http://199.19.95.68"
+    },
+    "199.192.27.207": {
+      "confidence": 0.85,
+      "date": "2026-12-19 20:13:31",
+      "enriched_at": "2026-12-20T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Phishing page on hawaiiprize.com hosted at a Namecheap IP, reported by PhishStats.",
+      "threat_type": "phishing",
+      "tweet_id": "2134381634384240931",
+      "type": "ip",
+      "value": "199.192.27.207"
     },
     "1a02ea79f3e8f881fa9a4064cd1c8a16": {
       "confidence": 0.8,
@@ -13798,6 +13780,38 @@
       "type": "url",
       "value": "http://217.60.102.123"
     },
+    "217.60.78.130": {
+      "confidence": 0.7,
+      "date": "2026-12-19 22:49:54",
+      "enriched_at": "2026-12-20T00:40:04Z",
+      "family": "HappyC",
+      "suggested_tags": [
+        "malware",
+        "clickfix",
+        "c2"
+      ],
+      "summary": "HappyC botnet malware panel at an IP address, delivered via ClickFix-style lure; sandbox analysis on ANY.RUN.",
+      "threat_type": "malware",
+      "tweet_id": "2134420991564501080",
+      "type": "ip",
+      "value": "217.60.78.130"
+    },
+    "217.60.78.130/panel.php": {
+      "confidence": 0.7,
+      "date": "2026-12-19 22:49:54",
+      "enriched_at": "2026-12-20T00:40:04Z",
+      "family": "HappyC",
+      "suggested_tags": [
+        "malware",
+        "clickfix",
+        "c2"
+      ],
+      "summary": "HappyC botnet malware panel at an IP address, delivered via ClickFix-style lure; sandbox analysis on ANY.RUN.",
+      "threat_type": "malware",
+      "tweet_id": "2134420991564501080",
+      "type": "url",
+      "value": "http://217.60.78.130/panel.php"
+    },
     "217.76.55.116": {
       "confidence": 0.7,
       "date": "2026-12-19 12:00:20",
@@ -14494,20 +14508,6 @@
       "type": "sha256",
       "value": "25825994db1be5e2459d26a60fb499f47be71a1c07c09944a9cbceaedf32e48d"
     },
-    "25b951f4f66fd32038de42dd4dc7d7dd05177c82a791eecc3cd2e31633877397": {
-      "confidence": 0.35,
-      "date": "2026-11-19 20:13:10",
-      "enriched_at": "2026-11-20T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "malware"
-      ],
-      "summary": "Undetected malicious JavaScript sample shared from MalwareBazaar.",
-      "threat_type": "malware",
-      "tweet_id": "2123509912806576412",
-      "type": "sha256",
-      "value": "25b951f4f66fd32038de42dd4dc7d7dd05177c82a791eecc3cd2e31633877397"
-    },
     "25e9295783e94690bd79db00bdcbeb90d7cc29cba048cda27b576b1a54149d1c": {
       "confidence": 0.6,
       "date": "2026-11-26 21:03:14",
@@ -14665,40 +14665,6 @@
       "tweet_id": "2130246121842995384",
       "type": "url",
       "value": "http://27.124.6.55"
-    },
-    "27.254.164.209": {
-      "confidence": 0.7,
-      "date": "2026-11-19 19:12:54",
-      "enriched_at": "2026-11-20T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "apt",
-        "rat",
-        "malware",
-        "c2"
-      ],
-      "summary": "Unit42 report on novel HTTP/3-powered RATs targeting Southeast Asian governments, with associated domains and IPs.",
-      "threat_type": "malware",
-      "tweet_id": "2123494746173636748",
-      "type": "url",
-      "value": "http://27.254.164.209"
-    },
-    "27.254.164.212": {
-      "confidence": 0.7,
-      "date": "2026-11-19 19:12:54",
-      "enriched_at": "2026-11-20T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "apt",
-        "rat",
-        "malware",
-        "c2"
-      ],
-      "summary": "Unit42 report on novel HTTP/3-powered RATs targeting Southeast Asian governments, with associated domains and IPs.",
-      "threat_type": "malware",
-      "tweet_id": "2123494746173636748",
-      "type": "url",
-      "value": "http://27.254.164.212"
     },
     "27.50.54.171": {
       "confidence": 0.6,
@@ -15129,36 +15095,6 @@
       "type": "sha256",
       "value": "2b7b145985ecffb2c57b965d5fb3efc2fa5f96f2246bdd6226921cf132812117"
     },
-    "2b93b8fd411e482da2c573eb681f08fd7215cdac31e3d49c022808ce43034a4b": {
-      "confidence": 0.45,
-      "date": "2026-11-19 20:03:36",
-      "enriched_at": "2026-11-20T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "malware"
-      ],
-      "summary": "Undetected malicious JAR file seen from Brazil contacting a trycloudflare.com domain.",
-      "threat_type": "malware",
-      "tweet_id": "2123507505716195719",
-      "type": "sha256",
-      "value": "2b93b8fd411e482da2c573eb681f08fd7215cdac31e3d49c022808ce43034a4b"
-    },
-    "2ba5b10796c189f429e441321e754b92bfa66fa371f6c20091ef401bfddab208": {
-      "confidence": 0.65,
-      "date": "2026-11-19 19:53:08",
-      "enriched_at": "2026-11-20T00:40:04Z",
-      "family": "Nexus",
-      "suggested_tags": [
-        "android",
-        "malware",
-        "trojan"
-      ],
-      "summary": "Android banking malware linked to a Nexus panel, with manifest package disguised and a different embedded package; XOR-encrypted onnx_model.bin payload.",
-      "threat_type": "malware",
-      "tweet_id": "2123504870347129240",
-      "type": "sha256",
-      "value": "2ba5b10796c189f429e441321e754b92bfa66fa371f6c20091ef401bfddab208"
-    },
     "2bda617611634342c7e53002d95dca9ad6ac78b880105a3c5eb53e07eadedb49": {
       "confidence": 0.85,
       "date": "2026-12-05 09:47:00",
@@ -15176,20 +15112,6 @@
       "type": "sha256",
       "value": "2bda617611634342c7e53002d95dca9ad6ac78b880105a3c5eb53e07eadedb49"
     },
-    "2bdd74a995a3c5545eca1d8da28697f356b987b0af582ce6a38fa70c2016b021": {
-      "confidence": 0.55,
-      "date": "2026-11-19 21:47:59",
-      "enriched_at": "2026-11-20T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "malware"
-      ],
-      "summary": "Malicious 'Wire_Transfer_Confirmation.js' downloads a bundle.zip from a Cloudflare R2 storage URL, delivering a next-stage payload.",
-      "threat_type": "malware",
-      "tweet_id": "2123533771332821130",
-      "type": "sha256",
-      "value": "2bdd74a995a3c5545eca1d8da28697f356b987b0af582ce6a38fa70c2016b021"
-    },
     "2bf7e1d28588350ebe1eecf4fc3ccbec31bc6b1de37feb4af3a6af29926d3602": {
       "confidence": 0.4,
       "date": "2026-12-09 12:05:02",
@@ -15204,20 +15126,6 @@
       "tweet_id": "2130634824771617029",
       "type": "sha256",
       "value": "2bf7e1d28588350ebe1eecf4fc3ccbec31bc6b1de37feb4af3a6af29926d3602"
-    },
-    "2c1e082f759d3140edf39afef832526681a7cebf802d00a64ea17c2ad92e3335": {
-      "confidence": 0.55,
-      "date": "2026-11-19 21:47:59",
-      "enriched_at": "2026-11-20T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "malware"
-      ],
-      "summary": "Malicious 'Wire_Transfer_Confirmation.js' downloads a bundle.zip from a Cloudflare R2 storage URL, delivering a next-stage payload.",
-      "threat_type": "malware",
-      "tweet_id": "2123533771332821130",
-      "type": "sha256",
-      "value": "2c1e082f759d3140edf39afef832526681a7cebf802d00a64ea17c2ad92e3335"
     },
     "2c1f70062b799d7ff682d896724cc5f71dbe8ed1a5e83162862df0ce5cabdff5": {
       "confidence": 0.6,
@@ -15773,24 +15681,6 @@
       "tweet_id": "2127538446843679044",
       "type": "url",
       "value": "http://31.25.239.6:6065/share/system.zip"
-    },
-    "31.31.30.79": {
-      "confidence": 0.9,
-      "date": "2026-11-19 22:45:20",
-      "enriched_at": "2026-11-20T00:40:04Z",
-      "family": "AetherC2",
-      "suggested_tags": [
-        "android",
-        "rat",
-        "c2",
-        "malware",
-        "trojan"
-      ],
-      "summary": "AetherC2 Android banking RAT campaign targeting Israelis via fake Yad2 delivery lure and fake TikTok Premium APK; C2 over MQTT/mTLS, overlays, keylogging, SMS/OTP theft.",
-      "threat_type": "malware",
-      "tweet_id": "2123548207653208174",
-      "type": "ip",
-      "value": "31.31.30.79"
     },
     "31.56.120.29": {
       "confidence": 0.4,
@@ -17249,20 +17139,6 @@
       "type": "sha256",
       "value": "37e8a9ed8b4828be4ccd395e222be21feff7391599462c7d27413e74afe44e76"
     },
-    "37e8eadad5e1f71fbc7b5de79be8df56ff93417374d567ba13cf05c007657bc5": {
-      "confidence": 0.4,
-      "date": "2026-11-19 20:10:02",
-      "enriched_at": "2026-11-20T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "malware"
-      ],
-      "summary": "Malicious JavaScript with a Spanish/Portuguese order-list lure, detected by only one engine.",
-      "threat_type": "malware",
-      "tweet_id": "2123509124545556580",
-      "type": "sha256",
-      "value": "37e8eadad5e1f71fbc7b5de79be8df56ff93417374d567ba13cf05c007657bc5"
-    },
     "38.107.226.234": {
       "confidence": 0.85,
       "date": "2026-12-09 20:42:37",
@@ -18626,6 +18502,23 @@
       "type": "sha256",
       "value": "40dd141c262e3b700a1b2f5b06899c07f694ac3a65e089bacf7f1972fb3a04f0"
     },
+    "41.216.188.11": {
+      "confidence": 0.7,
+      "date": "2026-11-23 07:08:04",
+      "enriched_at": "2026-12-20T00:40:04Z",
+      "family": "Overlord RAT",
+      "suggested_tags": [
+        "dprk",
+        "rat",
+        "stealer",
+        "apt"
+      ],
+      "summary": "Server linked to UAT-12643, a suspected North Korea-aligned cluster using Overlord RAT, a Python stealer and a clipboard hijacker against crypto and gaming users.",
+      "threat_type": "malware",
+      "tweet_id": "2124761884318368069",
+      "type": "ip",
+      "value": "41.216.188.11"
+    },
     "413555f9075953bd4e8a4adef5719847f656f1d001d8625bee7a33b7d859e2ea": {
       "confidence": 0.6,
       "date": "2026-11-24 19:43:42",
@@ -19561,6 +19454,22 @@
       "type": "url",
       "value": "http://45.11.59.150:8080/Documents/"
     },
+    "45.115.225.73": {
+      "confidence": 0.85,
+      "date": "2026-11-20 12:58:00",
+      "enriched_at": "2026-12-20T00:40:04Z",
+      "family": "EggStreme",
+      "suggested_tags": [
+        "apt",
+        "malware",
+        "c2"
+      ],
+      "summary": "EggStreme multi-stage fileless malware framework targeting Philippine government; C2 domain and IPs identified in Bitdefender report.",
+      "threat_type": "c2",
+      "tweet_id": "2123762784932642823",
+      "type": "ip",
+      "value": "45.115.225.73"
+    },
     "45.115.27.40": {
       "confidence": 0.85,
       "date": "2026-12-02 02:01:37",
@@ -20483,34 +20392,6 @@
       "tweet_id": "2129150538088337415",
       "type": "sha256",
       "value": "45a15b888a33ade3824c7b064739ee98f457765f06f894127a55f2a0aa46e7d2"
-    },
-    "45ac42900299a815ee30206d536249d3.r2.cloudflarestorage.com": {
-      "confidence": 0.55,
-      "date": "2026-11-19 21:47:59",
-      "enriched_at": "2026-11-20T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "malware"
-      ],
-      "summary": "Malicious 'Wire_Transfer_Confirmation.js' downloads a bundle.zip from a Cloudflare R2 storage URL, delivering a next-stage payload.",
-      "threat_type": "malware",
-      "tweet_id": "2123533771332821130",
-      "type": "domain",
-      "value": "45ac42900299a815ee30206d536249d3.r2.cloudflarestorage.com"
-    },
-    "45ac42900299a815ee30206d536249d3.r2.cloudflarestorage.com/payload-storage/d/f8edd278-37b9-4ac3-ba87-e3cfb0578802/bundle.zip?x-amz-algorithm=aws4-hmac-sha256&x-amz-credential=5b35310fd2216a4ab7ab75aeb1fd756c%2f20261118%2fauto%2fs3%2faws4_request&x-amz-date=20261118t122547z&x-amz-expires=604800&x-amz-signedheaders=host&x-amz-signature=d5284ab2a512585eb0bfc3a690c1c2fa3a99bfa6c57d29676ec91475d48d678b": {
-      "confidence": 0.55,
-      "date": "2026-11-19 21:47:59",
-      "enriched_at": "2026-11-20T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "malware"
-      ],
-      "summary": "Malicious 'Wire_Transfer_Confirmation.js' downloads a bundle.zip from a Cloudflare R2 storage URL, delivering a next-stage payload.",
-      "threat_type": "malware",
-      "tweet_id": "2123533771332821130",
-      "type": "url",
-      "value": "https://45ac42900299a815ee30206d536249d3.r2.cloudflarestorage.com/payload-storage/d/f8edd278-37b9-4ac3-ba87-e3cfb0578802/bundle.zip?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=5b35310fd2216a4ab7ab75aeb1fd756c%2F20261118%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261118T122547Z&X-Amz-Expires=604800&X-Amz-SignedHeaders=host&X-Amz-Signature=d5284ab2a512585eb0bfc3a690c1c2fa3a99bfa6c57d29676ec91475d48d678b"
     },
     "45b3aa39bc33528650d9181cd946b2df": {
       "confidence": 0.7,
@@ -22088,6 +21969,21 @@
       "tweet_id": "2131629015769231664",
       "type": "sha256",
       "value": "5291c6505d50e3d5797084929f250adddcc36f926bbe1bcf56af46c3bdae513c"
+    },
+    "52aaca210f04fe41fdf373a16aac8fb21faadaef1547f0b352e100409c36cf0a": {
+      "confidence": 0.8,
+      "date": "2026-12-19 20:53:29",
+      "enriched_at": "2026-12-20T00:40:04Z",
+      "family": "fleetd",
+      "suggested_tags": [
+        "malware",
+        "c2"
+      ],
+      "summary": "Undocumented Go P2P botnet (fleetd) with DDoS engine, signed updates and multi-persistence, targeting FreeSWITCH and n8n hosts; seed domains and IPs on port 7777.",
+      "threat_type": "c2",
+      "tweet_id": "2134391693365633109",
+      "type": "sha256",
+      "value": "52aaca210f04fe41fdf373a16aac8fb21faadaef1547f0b352e100409c36cf0a"
     },
     "52popsoft.com": {
       "confidence": 0.7,
@@ -23929,6 +23825,36 @@
       "type": "url",
       "value": "http://64.89.161.83/yrjrs/so.bba"
     },
+    "64.89.163.223": {
+      "confidence": 0.8,
+      "date": "2026-12-19 20:53:29",
+      "enriched_at": "2026-12-20T00:40:04Z",
+      "family": "fleetd",
+      "suggested_tags": [
+        "malware",
+        "c2"
+      ],
+      "summary": "Undocumented Go P2P botnet (fleetd) with DDoS engine, signed updates and multi-persistence, targeting FreeSWITCH and n8n hosts; seed domains and IPs on port 7777.",
+      "threat_type": "c2",
+      "tweet_id": "2134391693365633109",
+      "type": "ip",
+      "value": "64.89.163.223"
+    },
+    "64.89.163.223:443": {
+      "confidence": 0.8,
+      "date": "2026-12-19 20:53:29",
+      "enriched_at": "2026-12-20T00:40:04Z",
+      "family": "fleetd",
+      "suggested_tags": [
+        "malware",
+        "c2"
+      ],
+      "summary": "Undocumented Go P2P botnet (fleetd) with DDoS engine, signed updates and multi-persistence, targeting FreeSWITCH and n8n hosts; seed domains and IPs on port 7777.",
+      "threat_type": "c2",
+      "tweet_id": "2134391693365633109",
+      "type": "url",
+      "value": "http://64.89.163.223:443"
+    },
     "64.94.84.173": {
       "confidence": 0.8,
       "date": "2026-11-21 19:37:02",
@@ -24078,20 +24004,6 @@
       "tweet_id": "2130422165174460757",
       "type": "sha256",
       "value": "6502bf0b73202c633b82513e13fa9654f8c5ac14a3b20aced73aaa437175b653"
-    },
-    "654940c76bf6aa7ce5cb0e27dd1bb9306617872e87cf3141f50f96cb91e5b448": {
-      "confidence": 0.35,
-      "date": "2026-11-19 22:25:13",
-      "enriched_at": "2026-11-20T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "malware"
-      ],
-      "summary": "Malicious 'setup.msi' sample shared from MalwareBazaar with no further context.",
-      "threat_type": "malware",
-      "tweet_id": "2123543144759185729",
-      "type": "sha256",
-      "value": "654940c76bf6aa7ce5cb0e27dd1bb9306617872e87cf3141f50f96cb91e5b448"
     },
     "655d0dba5fdefb9ec8ffb9e4bee15d9ff9289b2907280f38b0777d8dd944c031": {
       "confidence": 0.65,
@@ -24387,21 +24299,6 @@
       "tweet_id": "2129572778433200155",
       "type": "sha256",
       "value": "66b0c5435580061ce9668f89013e58d532053b79be401f15db22c2952c04142c"
-    },
-    "66d98cc14dd661d070b3e0c305be3608232d5bfadba986808f2f5fb4cbc178c7": {
-      "confidence": 0.5,
-      "date": "2026-11-19 22:33:06",
-      "enriched_at": "2026-11-20T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "c2",
-        "malware"
-      ],
-      "summary": "Fake 'LetsVPN.exe' sample seen from Hong Kong with undetected C2 domain and IP.",
-      "threat_type": "c2",
-      "tweet_id": "2123545128543367435",
-      "type": "sha256",
-      "value": "66d98cc14dd661d070b3e0c305be3608232d5bfadba986808f2f5fb4cbc178c7"
     },
     "66de7db4265cce20e4dff17c4be4c9aa735f3855f1c29f5462b4bbe6c7269a6f": {
       "confidence": 0.55,
@@ -25753,6 +25650,21 @@
       "tweet_id": "2133640817306898922",
       "type": "sha256",
       "value": "70a11047354abc662671469f8cecd316e5a12a145e03485183446c38c9f6eb3c"
+    },
+    "70a4c6365bfa0b97e1353494c3c6e242577ccc55d6f9863dec65580af257c501": {
+      "confidence": 0.8,
+      "date": "2026-12-19 20:53:29",
+      "enriched_at": "2026-12-20T00:40:04Z",
+      "family": "fleetd",
+      "suggested_tags": [
+        "malware",
+        "c2"
+      ],
+      "summary": "Undocumented Go P2P botnet (fleetd) with DDoS engine, signed updates and multi-persistence, targeting FreeSWITCH and n8n hosts; seed domains and IPs on port 7777.",
+      "threat_type": "c2",
+      "tweet_id": "2134391693365633109",
+      "type": "sha256",
+      "value": "70a4c6365bfa0b97e1353494c3c6e242577ccc55d6f9863dec65580af257c501"
     },
     "70af5dcde02a1a364e701e1f24d30f861b244d326c40d9a7c9950e8096316c8b": {
       "confidence": 0.75,
@@ -27428,6 +27340,20 @@
       "type": "url",
       "value": "http://8.217.39.181"
     },
+    "8.220.214.128": {
+      "confidence": 0.6,
+      "date": "2026-12-19 20:22:47",
+      "enriched_at": "2026-12-20T00:40:04Z",
+      "family": "CyberStrikeAI",
+      "suggested_tags": [
+        "c2"
+      ],
+      "summary": "Hunt.io reports CyberStrikeAI offensive framework servers; one IP hosts a CyberStrikeAI panel on 8080 and an ARTEX console on 8899.",
+      "threat_type": "c2",
+      "tweet_id": "2134383965993648586",
+      "type": "url",
+      "value": "http://8.220.214.128"
+    },
     "8.222.148.117": {
       "confidence": 0.4,
       "date": "2026-11-25 13:18:28",
@@ -27934,20 +27860,6 @@
       "type": "sha256",
       "value": "8291957fd1f0bc36673305625aada07745fdc7a4bdba516238efed6c09069052"
     },
-    "82d3718c9afd821aa8202f85ad694f0c008c6dffdb8d5e4bd34c1c2344cee366": {
-      "confidence": 0.45,
-      "date": "2026-11-19 21:39:25",
-      "enriched_at": "2026-11-20T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "malware"
-      ],
-      "summary": "Undetected malicious JavaScript file posing as a TurboTax document.",
-      "threat_type": "malware",
-      "tweet_id": "2123531618216271958",
-      "type": "sha256",
-      "value": "82d3718c9afd821aa8202f85ad694f0c008c6dffdb8d5e4bd34c1c2344cee366"
-    },
     "83.136.209.22": {
       "confidence": 0.8,
       "date": "2026-12-06 19:59:41",
@@ -28380,24 +28292,6 @@
       "tweet_id": "2131658080358424885",
       "type": "url",
       "value": "http://85.155.14.17"
-    },
-    "85.155.14.42": {
-      "confidence": 0.9,
-      "date": "2026-11-19 22:45:20",
-      "enriched_at": "2026-11-20T00:40:04Z",
-      "family": "AetherC2",
-      "suggested_tags": [
-        "android",
-        "rat",
-        "c2",
-        "malware",
-        "trojan"
-      ],
-      "summary": "AetherC2 Android banking RAT campaign targeting Israelis via fake Yad2 delivery lure and fake TikTok Premium APK; C2 over MQTT/mTLS, overlays, keylogging, SMS/OTP theft.",
-      "threat_type": "malware",
-      "tweet_id": "2123548207653208174",
-      "type": "ip",
-      "value": "85.155.14.42"
     },
     "85.155.149.11": {
       "confidence": 0.6,
@@ -31585,21 +31479,6 @@
       "type": "md5",
       "value": "99102135c0c91ab1f1f735023fcdf26b"
     },
-    "9911a3452701797899b1ea65a6f1c85ad34f7f672abc3f0e43f87dae9e74ce82": {
-      "confidence": 0.7,
-      "date": "2026-11-19 22:54:54",
-      "enriched_at": "2026-11-20T00:40:04Z",
-      "family": "Wraith RAT",
-      "suggested_tags": [
-        "rat",
-        "malware"
-      ],
-      "summary": "Signed installers (MARQUEE AUDIO VISUAL LIMITED, Rha Soft Limited) with domain olkm.org linked to a Python-based Wraith RAT delivered as a fake signed photo installer.",
-      "threat_type": "malware",
-      "tweet_id": "2123550612373549060",
-      "type": "sha256",
-      "value": "9911a3452701797899b1ea65a6f1c85ad34f7f672abc3f0e43f87dae9e74ce82"
-    },
     "99936db9aac78d092a8f67c2de5eaa7a511378a14bab027489bd41c83ea392ae": {
       "confidence": 0.6,
       "date": "2026-12-11 12:30:50",
@@ -32687,21 +32566,6 @@
       "type": "sha256",
       "value": "a49f43d0ae373cb35df2cb7a5542bc58234764dad15a628d28a5c67fc6834357"
     },
-    "a4dc7f6ca11bd07162b43f6c6804927569c97c5640b4c3c6dde0c150402a63e1": {
-      "confidence": 0.7,
-      "date": "2026-11-19 22:54:54",
-      "enriched_at": "2026-11-20T00:40:04Z",
-      "family": "Wraith RAT",
-      "suggested_tags": [
-        "rat",
-        "malware"
-      ],
-      "summary": "Signed installers (MARQUEE AUDIO VISUAL LIMITED, Rha Soft Limited) with domain olkm.org linked to a Python-based Wraith RAT delivered as a fake signed photo installer.",
-      "threat_type": "malware",
-      "tweet_id": "2123550612373549060",
-      "type": "sha256",
-      "value": "a4dc7f6ca11bd07162b43f6c6804927569c97c5640b4c3c6dde0c150402a63e1"
-    },
     "a4df8a0484e04fe660563b69c93c7f14": {
       "confidence": 0.8,
       "date": "2026-12-16 09:03:22",
@@ -32834,20 +32698,6 @@
       "tweet_id": "2133436424082850287",
       "type": "md5",
       "value": "a6daef4e405c885be6cc171bd5273786"
-    },
-    "a7c847e23006789614742b27ff320ff263d0936ef2a38395dd8fda3adcedf570": {
-      "confidence": 0.55,
-      "date": "2026-11-19 20:26:47",
-      "enriched_at": "2026-11-20T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "malware"
-      ],
-      "summary": "Malicious Excel macro document seen from Russia that fetches executables, a DLL and a cmd script from a nip.io host and IP.",
-      "threat_type": "malware",
-      "tweet_id": "2123513339313553755",
-      "type": "sha256",
-      "value": "a7c847e23006789614742b27ff320ff263d0936ef2a38395dd8fda3adcedf570"
     },
     "a7f02027858161472bd03189db883120022236a4b4fc357f031985c245df8f53": {
       "confidence": 0.1,
@@ -33869,23 +33719,6 @@
       "type": "domain",
       "value": "adorefashionaccessories.com"
     },
-    "ads-edge.com": {
-      "confidence": 0.7,
-      "date": "2026-11-19 19:12:54",
-      "enriched_at": "2026-11-20T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "apt",
-        "rat",
-        "malware",
-        "c2"
-      ],
-      "summary": "Unit42 report on novel HTTP/3-powered RATs targeting Southeast Asian governments, with associated domains and IPs.",
-      "threat_type": "malware",
-      "tweet_id": "2123494746173636748",
-      "type": "domain",
-      "value": "ads-edge.com"
-    },
     "adsaosjai.cfd": {
       "confidence": 0.8,
       "date": "2026-12-03 14:52:09",
@@ -34118,20 +33951,6 @@
       "type": "sha256",
       "value": "afc237ecc462cb0e2a4baa986843d738ed30fc2ada00d5bc665070a268d44364"
     },
-    "afd1ba88447d99dcb17e72d357116546666dfc2cfa108adb3f3932bf5bd1a452": {
-      "confidence": 0.4,
-      "date": "2026-11-19 21:55:24",
-      "enriched_at": "2026-11-20T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "malware"
-      ],
-      "summary": "Malicious ZIP named 'Piroska_Nagy_Mohacsi_Opening_Remarks.zip' with a Hungary-themed lure, seen from Austria.",
-      "threat_type": "malware",
-      "tweet_id": "2123535640109158822",
-      "type": "sha256",
-      "value": "afd1ba88447d99dcb17e72d357116546666dfc2cfa108adb3f3932bf5bd1a452"
-    },
     "affordablefindings.info": {
       "confidence": 0.85,
       "date": "2026-12-17 00:40:43",
@@ -34224,20 +34043,6 @@
       "tweet_id": "2131265826867351663",
       "type": "domain",
       "value": "agoda.mail-verify-center.com"
-    },
-    "agznlsyqig44nihyodfjay3fnk33ktjduynv2kwcbsm5nbyarc42q4ad.onion": {
-      "confidence": 0.9,
-      "date": "2026-11-20 00:39:31",
-      "enriched_at": "2026-12-18T00:40:04Z",
-      "family": "GptLocker",
-      "suggested_tags": [
-        "ransomware"
-      ],
-      "summary": "New ransomware group Gptlocker added, with its onion leak site address.",
-      "threat_type": "ransomware",
-      "tweet_id": "2123576939487105362",
-      "type": "domain",
-      "value": "agznlsyqig44nihyodfjay3fnk33ktjduynv2kwcbsm5nbyarc42q4ad.onion"
     },
     "ahcztfsy.com": {
       "confidence": 0.8,
@@ -34914,6 +34719,20 @@
       "tweet_id": "2133110125741412572",
       "type": "domain",
       "value": "allegro.kfkfkfk.sbs"
+    },
+    "allegro.lunanews.xyz": {
+      "confidence": 0.85,
+      "date": "2026-12-20 00:02:43",
+      "enriched_at": "2026-12-20T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Phishing site impersonating Allegro hosted on lunanews.xyz behind Cloudflare, reported by PhishStats.",
+      "threat_type": "phishing",
+      "tweet_id": "2134439317577617414",
+      "type": "domain",
+      "value": "allegro.lunanews.xyz"
     },
     "allegro.ofert89423.sbs": {
       "confidence": 0.85,
@@ -36559,42 +36378,6 @@
       "type": "domain",
       "value": "app-okx.net.cn"
     },
-    "app.onlytikpremium.pro": {
-      "confidence": 0.9,
-      "date": "2026-11-19 22:45:20",
-      "enriched_at": "2026-11-20T00:40:04Z",
-      "family": "AetherC2",
-      "suggested_tags": [
-        "android",
-        "rat",
-        "c2",
-        "malware",
-        "trojan"
-      ],
-      "summary": "AetherC2 Android banking RAT campaign targeting Israelis via fake Yad2 delivery lure and fake TikTok Premium APK; C2 over MQTT/mTLS, overlays, keylogging, SMS/OTP theft.",
-      "threat_type": "malware",
-      "tweet_id": "2123548207653208174",
-      "type": "domain",
-      "value": "app.onlytikpremium.pro"
-    },
-    "app.onlytikpremium.pro/install.php": {
-      "confidence": 0.9,
-      "date": "2026-11-19 22:45:20",
-      "enriched_at": "2026-11-20T00:40:04Z",
-      "family": "AetherC2",
-      "suggested_tags": [
-        "android",
-        "rat",
-        "c2",
-        "malware",
-        "trojan"
-      ],
-      "summary": "AetherC2 Android banking RAT campaign targeting Israelis via fake Yad2 delivery lure and fake TikTok Premium APK; C2 over MQTT/mTLS, overlays, keylogging, SMS/OTP theft.",
-      "threat_type": "malware",
-      "tweet_id": "2123548207653208174",
-      "type": "url",
-      "value": "http://app.onlytikpremium.pro/install.php"
-    },
     "app.paydayloansharlingentx.com": {
       "confidence": 0.85,
       "date": "2026-12-03 15:12:40",
@@ -37552,6 +37335,23 @@
       "tweet_id": "2131265826867351663",
       "type": "domain",
       "value": "auspost.mail-verify-center.com"
+    },
+    "authmail8781.net": {
+      "confidence": 0.85,
+      "date": "2026-12-19 20:21:58",
+      "enriched_at": "2026-12-20T00:40:04Z",
+      "family": "SUOMIRAT",
+      "suggested_tags": [
+        "clickfix",
+        "c2",
+        "malware",
+        "rat"
+      ],
+      "summary": "SUOMIRAT Rust backdoor delivered via ClickFix lures through KongTuke TDS, with encrypted HTTPS C2 and SMB propagation.",
+      "threat_type": "c2",
+      "tweet_id": "2134383764063285591",
+      "type": "domain",
+      "value": "authmail8781.net"
     },
     "autoc.net": {
       "confidence": 0.8,
@@ -39051,22 +38851,6 @@
       "type": "domain",
       "value": "bbiqianbaoapp.com.cn"
     },
-    "bbqpar.com": {
-      "confidence": 0.85,
-      "date": "2026-11-19 20:56:00",
-      "enriched_at": "2026-11-20T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "clickfix",
-        "fakecaptcha",
-        "phishing"
-      ],
-      "summary": "Fake Google Merchant Center pages with fake Cloudflare verification (ClickFix) prompting Win+R, Ctrl+V, Enter; 24 domains identified.",
-      "threat_type": "phishing",
-      "tweet_id": "2123520689915445369",
-      "type": "domain",
-      "value": "bbqpar.com"
-    },
     "bbva.mail-verify-center.com": {
       "confidence": 0.85,
       "date": "2026-12-11 05:52:24",
@@ -40355,6 +40139,20 @@
       "type": "domain",
       "value": "bki-soft.com"
     },
+    "blackon.rest": {
+      "confidence": 0.65,
+      "date": "2026-12-19 19:23:27",
+      "enriched_at": "2026-12-20T00:40:04Z",
+      "family": "DarkSword",
+      "suggested_tags": [
+        "malware"
+      ],
+      "summary": "Domains listed as IoCs for the iOS DarkSword exploit kit.",
+      "threat_type": "vulnerability",
+      "tweet_id": "2134369037723615616",
+      "type": "domain",
+      "value": "blackon.rest"
+    },
     "blackstone.legal-setup.com": {
       "confidence": 0.75,
       "date": "2026-12-16 12:10:13",
@@ -40847,22 +40645,6 @@
       "tweet_id": "2127554586701627460",
       "type": "domain",
       "value": "borasurucukursu.com"
-    },
-    "boxfromjapan-jp.com": {
-      "confidence": 0.8,
-      "date": "2026-11-20 00:33:18",
-      "enriched_at": "2026-11-20T06:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "android",
-        "malware",
-        "phishing"
-      ],
-      "summary": "Android malware distributed via a phishing site impersonating Mitsui Sumitomo Card (boxfromjapan-jp.com).",
-      "threat_type": "malware",
-      "tweet_id": "2123575374647091317",
-      "type": "domain",
-      "value": "boxfromjapan-jp.com"
     },
     "bpi.mail-verify-center.com": {
       "confidence": 0.85,
@@ -42204,6 +41986,20 @@
       "type": "url",
       "value": "https://campaignbuildery.com/P1.html"
     },
+    "camper.com": {
+      "confidence": 0.7,
+      "date": "2026-12-19 21:17:48",
+      "enriched_at": "2026-12-20T00:40:04Z",
+      "family": "DarkSword",
+      "suggested_tags": [
+        "malware"
+      ],
+      "summary": "Legitimate websites reported as injected with the iOS DarkSword exploit kit, serving exploit content to visitors.",
+      "threat_type": "vulnerability",
+      "tweet_id": "2134397813295309074",
+      "type": "domain",
+      "value": "camper.com"
+    },
     "canadapost.mail-verify-center.com": {
       "confidence": 0.85,
       "date": "2026-12-11 05:52:24",
@@ -42415,6 +42211,48 @@
       "tweet_id": "2133172844700090385",
       "type": "domain",
       "value": "carltonfields.secureappsettings.com"
+    },
+    "cart-registration-payment-1492725479.asarico21.com": {
+      "confidence": 0.85,
+      "date": "2026-12-19 23:20:51",
+      "enriched_at": "2026-12-20T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Japanese-language phishing sites on asarico21.com subdomains posing as cart/payment registration pages with a lolipop-style lure.",
+      "threat_type": "phishing",
+      "tweet_id": "2134428781272342560",
+      "type": "domain",
+      "value": "cart-registration-payment-1492725479.asarico21.com"
+    },
+    "cart-registration-payment-6267786202.asarico21.com": {
+      "confidence": 0.85,
+      "date": "2026-12-19 23:20:51",
+      "enriched_at": "2026-12-20T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Japanese-language phishing sites on asarico21.com subdomains posing as cart/payment registration pages with a lolipop-style lure.",
+      "threat_type": "phishing",
+      "tweet_id": "2134428781272342560",
+      "type": "domain",
+      "value": "cart-registration-payment-6267786202.asarico21.com"
+    },
+    "cart-registration-payment-6793916890.asarico21.com": {
+      "confidence": 0.85,
+      "date": "2026-12-19 23:20:51",
+      "enriched_at": "2026-12-20T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Japanese-language phishing sites on asarico21.com subdomains posing as cart/payment registration pages with a lolipop-style lure.",
+      "threat_type": "phishing",
+      "tweet_id": "2134428781272342560",
+      "type": "domain",
+      "value": "cart-registration-payment-6793916890.asarico21.com"
     },
     "casdqadca.ccwu.cc": {
       "confidence": 0.85,
@@ -42810,6 +42648,23 @@
       "tweet_id": "2132391030318322108",
       "type": "domain",
       "value": "cdn.luuserjup.live"
+    },
+    "cdnbox7258.com": {
+      "confidence": 0.85,
+      "date": "2026-12-19 20:21:58",
+      "enriched_at": "2026-12-20T00:40:04Z",
+      "family": "SUOMIRAT",
+      "suggested_tags": [
+        "clickfix",
+        "c2",
+        "malware",
+        "rat"
+      ],
+      "summary": "SUOMIRAT Rust backdoor delivered via ClickFix lures through KongTuke TDS, with encrypted HTTPS C2 and SMB propagation.",
+      "threat_type": "c2",
+      "tweet_id": "2134383764063285591",
+      "type": "domain",
+      "value": "cdnbox7258.com"
     },
     "cdphp.mountmykey.com": {
       "confidence": 0.7,
@@ -43224,22 +43079,6 @@
       "tweet_id": "2128878205595701313",
       "type": "domain",
       "value": "checkoutopenaibase.com"
-    },
-    "chefstablehub.com": {
-      "confidence": 0.85,
-      "date": "2026-11-19 20:56:00",
-      "enriched_at": "2026-11-25T18:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "clickfix",
-        "fakecaptcha",
-        "malware"
-      ],
-      "summary": "Fake Google Merchant Center pages with ClickFix fake Cloudflare verification across recipe-themed domains; template misconfigured, exposing a {{WINR}} placeholder.",
-      "threat_type": "malware",
-      "tweet_id": "2106293721159582168",
-      "type": "domain",
-      "value": "chefstablehub.com"
     },
     "chidianfan.si": {
       "confidence": 0.9,
@@ -43965,23 +43804,6 @@
       "type": "domain",
       "value": "cloudconnect.ink"
     },
-    "cloudflacecdn.com": {
-      "confidence": 0.7,
-      "date": "2026-11-19 19:12:54",
-      "enriched_at": "2026-11-20T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "apt",
-        "rat",
-        "malware",
-        "c2"
-      ],
-      "summary": "Unit42 report on novel HTTP/3-powered RATs targeting Southeast Asian governments, with associated domains and IPs.",
-      "threat_type": "malware",
-      "tweet_id": "2123494746173636748",
-      "type": "domain",
-      "value": "cloudflacecdn.com"
-    },
     "cloudtahoe.cloud": {
       "confidence": 0.8,
       "date": "2026-12-14 04:35:53",
@@ -44574,20 +44396,6 @@
       "tweet_id": "2126043593122918779",
       "type": "url",
       "value": "http://copperlark.cyou/download/hvnc-hq.exe?s=2560e8219851aadbdd52c3d2bd307aca&aid=c08a4920&v=dn3ho4kheq40"
-    },
-    "copqdofcqjngdtugmxpannsh277t4pyngqkrcja636tnyhqbhucxnmid.onion": {
-      "confidence": 0.8,
-      "date": "2026-11-19 22:48:23",
-      "enriched_at": "2026-11-20T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "ransomware"
-      ],
-      "summary": "New ransomware leak site listed for a group named 'Handsome boy hacking club', with an onion address.",
-      "threat_type": "ransomware",
-      "tweet_id": "2123548974401327534",
-      "type": "domain",
-      "value": "copqdofcqjngdtugmxpannsh277t4pyngqkrcja636tnyhqbhucxnmid.onion"
     },
     "corporateairp.com": {
       "confidence": 0.8,
@@ -45958,22 +45766,6 @@
       "type": "sha256",
       "value": "da13d723870f46006f3347aa163bed5216f4e2b308a5cf090f4b8b87b3ce76da"
     },
-    "da69864dbf7531885a7f5adfc823a57764d0302c8b38a8f1b1fae4c40f24c5a8": {
-      "confidence": 0.8,
-      "date": "2026-11-20 00:33:18",
-      "enriched_at": "2026-11-20T06:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "android",
-        "malware",
-        "phishing"
-      ],
-      "summary": "Android malware distributed via a phishing site impersonating Mitsui Sumitomo Card (boxfromjapan-jp.com).",
-      "threat_type": "malware",
-      "tweet_id": "2123575374647091317",
-      "type": "sha256",
-      "value": "da69864dbf7531885a7f5adfc823a57764d0302c8b38a8f1b1fae4c40f24c5a8"
-    },
     "daa181f75ed6e0181b90c0660283eeb01a4b18a8aaf3fe98ffbdea484b37fa31": {
       "confidence": 0.55,
       "date": "2026-11-26 20:01:07",
@@ -46082,22 +45874,6 @@
       "tweet_id": "2131147786225889482",
       "type": "url",
       "value": "http://daili.n3ws.net/api/ws/"
-    },
-    "dailychefrecipe.com": {
-      "confidence": 0.85,
-      "date": "2026-11-19 20:56:00",
-      "enriched_at": "2026-11-25T18:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "clickfix",
-        "fakecaptcha",
-        "malware"
-      ],
-      "summary": "Fake Google Merchant Center pages with ClickFix fake Cloudflare verification across recipe-themed domains; template misconfigured, exposing a {{WINR}} placeholder.",
-      "threat_type": "malware",
-      "tweet_id": "2106293721159582168",
-      "type": "domain",
-      "value": "dailychefrecipe.com"
     },
     "dainam.bot.cd": {
       "confidence": 0.65,
@@ -47051,6 +46827,21 @@
       "tweet_id": "2123818503740256452",
       "type": "domain",
       "value": "developdatum.com"
+    },
+    "df7c7e58e37ace19da0c1cff27ce73d1a5f199db089e37d7fb5ba8320def4603": {
+      "confidence": 0.8,
+      "date": "2026-12-19 20:53:29",
+      "enriched_at": "2026-12-20T00:40:04Z",
+      "family": "fleetd",
+      "suggested_tags": [
+        "malware",
+        "c2"
+      ],
+      "summary": "Undocumented Go P2P botnet (fleetd) with DDoS engine, signed updates and multi-persistence, targeting FreeSWITCH and n8n hosts; seed domains and IPs on port 7777.",
+      "threat_type": "c2",
+      "tweet_id": "2134391693365633109",
+      "type": "sha256",
+      "value": "df7c7e58e37ace19da0c1cff27ce73d1a5f199db089e37d7fb5ba8320def4603"
     },
     "dfa.tg56789.com": {
       "confidence": 0.8,
@@ -49891,6 +49682,20 @@
       "type": "sha256",
       "value": "edc9e473bbc42b00f8a003f9219f557525bcfcbab224626cf3e329d4c3d5dfd3"
     },
+    "edd0dab420dc1ab2066fff9d45c837f8817fff6d488e5efc22d16b69b39071ce": {
+      "confidence": 0.6,
+      "date": "2026-12-19 21:40:25",
+      "enriched_at": "2026-12-20T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware"
+      ],
+      "summary": "Hidden PowerShell command downloads and executes a remote script p.ps1 from an IP on port 8090; sample hash shared.",
+      "threat_type": "malware",
+      "tweet_id": "2134403505565876494",
+      "type": "sha256",
+      "value": "edd0dab420dc1ab2066fff9d45c837f8817fff6d488e5efc22d16b69b39071ce"
+    },
     "edimsozsvkusom.com": {
       "confidence": 0.7,
       "date": "2026-12-11 06:47:54",
@@ -50313,20 +50118,6 @@
       "tweet_id": "2128403055179956707",
       "type": "domain",
       "value": "emvenio.mountmykey.com"
-    },
-    "en0.de": {
-      "confidence": 0.35,
-      "date": "2026-11-19 22:04:29",
-      "enriched_at": "2026-11-20T06:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "malware"
-      ],
-      "summary": "Analyst suggests investigating and blocking en0.de, contacted by many malware files and hosting many items; no direct link to listed domains.",
-      "threat_type": "other",
-      "tweet_id": "2123537925795115323",
-      "type": "domain",
-      "value": "en0.de"
     },
     "engagerockets.com": {
       "confidence": 0.7,
@@ -51117,24 +50908,6 @@
       "type": "md5",
       "value": "f19b7d233bbca312d480404cf180c09b"
     },
-    "f1bb496bf4c54c487b0760d4c2f40324868018e71024b70f84efc585fa5dc7a6": {
-      "confidence": 0.9,
-      "date": "2026-11-19 22:45:20",
-      "enriched_at": "2026-11-20T00:40:04Z",
-      "family": "AetherC2",
-      "suggested_tags": [
-        "android",
-        "rat",
-        "c2",
-        "malware",
-        "trojan"
-      ],
-      "summary": "AetherC2 Android banking RAT campaign targeting Israelis via fake Yad2 delivery lure and fake TikTok Premium APK; C2 over MQTT/mTLS, overlays, keylogging, SMS/OTP theft.",
-      "threat_type": "malware",
-      "tweet_id": "2123548207653208174",
-      "type": "sha256",
-      "value": "f1bb496bf4c54c487b0760d4c2f40324868018e71024b70f84efc585fa5dc7a6"
-    },
     "f1e8c2e4680a0baa49f4d6c1e4af5571dfc95d737aa147b5dc806897a67f1442": {
       "confidence": 0.3,
       "date": "2026-11-26 19:56:56",
@@ -51177,21 +50950,6 @@
       "tweet_id": "2128816223227895906",
       "type": "md5",
       "value": "f1fe671bcefd4630e5ed8b87c9283534"
-    },
-    "f2175ba4aea51ca81fe13e9ac06be166f01dea32b9ba64689748bfb06035533b": {
-      "confidence": 0.5,
-      "date": "2026-11-19 21:01:46",
-      "enriched_at": "2026-11-20T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "malware",
-        "opendir"
-      ],
-      "summary": "Related malware sample with undetected domain lai.window.pet resolving to 103.12.149.69; linked to an open directory on lai.windows22.help.",
-      "threat_type": "malware",
-      "tweet_id": "2123522140305539275",
-      "type": "sha256",
-      "value": "f2175ba4aea51ca81fe13e9ac06be166f01dea32b9ba64689748bfb06035533b"
     },
     "f23ac48ce7720a11cedcf95d22cf713c": {
       "confidence": 0.2,
@@ -51905,6 +51663,21 @@
       "tweet_id": "2127856649876435277",
       "type": "sha256",
       "value": "fa5d9de5992d0140d3fee658baef7f49623799fe4d11406e4737574964d4f135"
+    },
+    "facc5d37f7c4184e3e55af7a2aea4000ebffcbfeacfb19b00dab4db324a09fe8": {
+      "confidence": 0.8,
+      "date": "2026-12-19 20:53:29",
+      "enriched_at": "2026-12-20T00:40:04Z",
+      "family": "fleetd",
+      "suggested_tags": [
+        "malware",
+        "c2"
+      ],
+      "summary": "Undocumented Go P2P botnet (fleetd) with DDoS engine, signed updates and multi-persistence, targeting FreeSWITCH and n8n hosts; seed domains and IPs on port 7777.",
+      "threat_type": "c2",
+      "tweet_id": "2134391693365633109",
+      "type": "sha256",
+      "value": "facc5d37f7c4184e3e55af7a2aea4000ebffcbfeacfb19b00dab4db324a09fe8"
     },
     "factset.mountmykey.com": {
       "confidence": 0.7,
@@ -53292,22 +53065,6 @@
       "tweet_id": "2131521672121606309",
       "type": "url",
       "value": "https://freshgardenhours.live/2.zip"
-    },
-    "freshmenuideas.com": {
-      "confidence": 0.85,
-      "date": "2026-11-19 20:56:00",
-      "enriched_at": "2026-11-25T18:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "clickfix",
-        "fakecaptcha",
-        "malware"
-      ],
-      "summary": "Fake Google Merchant Center pages with ClickFix fake Cloudflare verification across recipe-themed domains; template misconfigured, exposing a {{WINR}} placeholder.",
-      "threat_type": "malware",
-      "tweet_id": "2106293721159582168",
-      "type": "domain",
-      "value": "freshmenuideas.com"
     },
     "frty.diablon.xyz": {
       "confidence": 0.4,
@@ -57516,118 +57273,6 @@
       "type": "domain",
       "value": "greenhill.mountmykey.com"
     },
-    "grillchefsecrets.com": {
-      "confidence": 0.85,
-      "date": "2026-11-19 20:56:00",
-      "enriched_at": "2026-11-25T18:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "clickfix",
-        "fakecaptcha",
-        "malware"
-      ],
-      "summary": "Fake Google Merchant Center pages with ClickFix fake Cloudflare verification across recipe-themed domains; template misconfigured, exposing a {{WINR}} placeholder.",
-      "threat_type": "malware",
-      "tweet_id": "2106293721159582168",
-      "type": "domain",
-      "value": "grillchefsecrets.com"
-    },
-    "grillgastronomy.com": {
-      "confidence": 0.85,
-      "date": "2026-11-19 20:56:00",
-      "enriched_at": "2026-11-25T18:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "clickfix",
-        "fakecaptcha",
-        "malware"
-      ],
-      "summary": "Fake Google Merchant Center pages with ClickFix fake Cloudflare verification across recipe-themed domains; template misconfigured, exposing a {{WINR}} placeholder.",
-      "threat_type": "malware",
-      "tweet_id": "2106293721159582168",
-      "type": "domain",
-      "value": "grillgastronomy.com"
-    },
-    "grillmastersrecipes.com": {
-      "confidence": 0.85,
-      "date": "2026-11-19 20:56:00",
-      "enriched_at": "2026-11-25T18:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "clickfix",
-        "fakecaptcha",
-        "malware"
-      ],
-      "summary": "Fake Google Merchant Center pages with ClickFix fake Cloudflare verification across recipe-themed domains; template misconfigured, exposing a {{WINR}} placeholder.",
-      "threat_type": "malware",
-      "tweet_id": "2106293721159582168",
-      "type": "domain",
-      "value": "grillmastersrecipes.com"
-    },
-    "grillmeetup.com": {
-      "confidence": 0.85,
-      "date": "2026-11-19 20:56:00",
-      "enriched_at": "2026-11-20T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "clickfix",
-        "fakecaptcha",
-        "phishing"
-      ],
-      "summary": "Fake Google Merchant Center pages with fake Cloudflare verification (ClickFix) prompting Win+R, Ctrl+V, Enter; 24 domains identified.",
-      "threat_type": "phishing",
-      "tweet_id": "2123520689915445369",
-      "type": "domain",
-      "value": "grillmeetup.com"
-    },
-    "grillnode.com": {
-      "confidence": 0.85,
-      "date": "2026-11-19 20:56:00",
-      "enriched_at": "2026-11-20T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "clickfix",
-        "fakecaptcha",
-        "phishing"
-      ],
-      "summary": "Fake Google Merchant Center pages with fake Cloudflare verification (ClickFix) prompting Win+R, Ctrl+V, Enter; 24 domains identified.",
-      "threat_type": "phishing",
-      "tweet_id": "2123520689915445369",
-      "type": "domain",
-      "value": "grillnode.com"
-    },
-    "grillprocraft.com": {
-      "confidence": 0.85,
-      "date": "2026-11-19 20:56:00",
-      "enriched_at": "2026-11-25T18:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "clickfix",
-        "fakecaptcha",
-        "malware"
-      ],
-      "summary": "Fake Google Merchant Center pages with ClickFix fake Cloudflare verification across recipe-themed domains; template misconfigured, exposing a {{WINR}} placeholder.",
-      "threat_type": "malware",
-      "tweet_id": "2106293721159582168",
-      "type": "domain",
-      "value": "grillprocraft.com"
-    },
-    "grillrecipespro.com": {
-      "confidence": 0.85,
-      "date": "2026-11-19 20:56:00",
-      "enriched_at": "2026-11-25T18:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "clickfix",
-        "fakecaptcha",
-        "malware"
-      ],
-      "summary": "Fake Google Merchant Center pages with ClickFix fake Cloudflare verification across recipe-themed domains; template misconfigured, exposing a {{WINR}} placeholder.",
-      "threat_type": "malware",
-      "tweet_id": "2106293721159582168",
-      "type": "domain",
-      "value": "grillrecipespro.com"
-    },
     "grove-satin.com": {
       "confidence": 0.8,
       "date": "2026-11-20 23:45:50",
@@ -58244,6 +57889,34 @@
       "tweet_id": "2128291099286630762",
       "type": "domain",
       "value": "hawaiiislando.com"
+    },
+    "hawaiiprize.com": {
+      "confidence": 0.85,
+      "date": "2026-12-19 20:13:31",
+      "enriched_at": "2026-12-20T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Phishing page on hawaiiprize.com hosted at a Namecheap IP, reported by PhishStats.",
+      "threat_type": "phishing",
+      "tweet_id": "2134381634384240931",
+      "type": "domain",
+      "value": "hawaiiprize.com"
+    },
+    "hawaiiprize.com/akpbel": {
+      "confidence": 0.85,
+      "date": "2026-12-19 20:13:31",
+      "enriched_at": "2026-12-20T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Phishing page on hawaiiprize.com hosted at a Namecheap IP, reported by PhishStats.",
+      "threat_type": "phishing",
+      "tweet_id": "2134381634384240931",
+      "type": "url",
+      "value": "https://hawaiiprize.com/akpbel/"
     },
     "hbxgqy.com": {
       "confidence": 0.85,
@@ -58915,22 +58588,6 @@
       "tweet_id": "2123925817713418430",
       "type": "domain",
       "value": "homebrexwin.com"
-    },
-    "homehearthcooks.com": {
-      "confidence": 0.85,
-      "date": "2026-11-19 20:56:00",
-      "enriched_at": "2026-11-25T18:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "clickfix",
-        "fakecaptcha",
-        "malware"
-      ],
-      "summary": "Fake Google Merchant Center pages with ClickFix fake Cloudflare verification across recipe-themed domains; template misconfigured, exposing a {{WINR}} placeholder.",
-      "threat_type": "malware",
-      "tweet_id": "2106293721159582168",
-      "type": "domain",
-      "value": "homehearthcooks.com"
     },
     "hor.kaitorinihon.jp": {
       "confidence": 0.95,
@@ -59637,6 +59294,20 @@
       "type": "url",
       "value": "https://igniscape.cfd/LJNI/#/index"
     },
+    "igszb.icu": {
+      "confidence": 0.65,
+      "date": "2026-12-19 19:23:27",
+      "enriched_at": "2026-12-20T00:40:04Z",
+      "family": "DarkSword",
+      "suggested_tags": [
+        "malware"
+      ],
+      "summary": "Domains listed as IoCs for the iOS DarkSword exploit kit.",
+      "threat_type": "vulnerability",
+      "tweet_id": "2134369037723615616",
+      "type": "domain",
+      "value": "igszb.icu"
+    },
     "ih3byxdnpxjarft.onlinewebshop.net": {
       "confidence": 0.6,
       "date": "2026-12-08 21:58:03",
@@ -60317,23 +59988,6 @@
       "type": "url",
       "value": "https://investclub.otiohuli.com.br/wp-admin/css/colors/blue/65/wait/as/captcha.php"
     },
-    "investigationj6.com": {
-      "confidence": 0.7,
-      "date": "2026-11-19 19:12:54",
-      "enriched_at": "2026-11-20T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "apt",
-        "rat",
-        "malware",
-        "c2"
-      ],
-      "summary": "Unit42 report on novel HTTP/3-powered RATs targeting Southeast Asian governments, with associated domains and IPs.",
-      "threat_type": "malware",
-      "tweet_id": "2123494746173636748",
-      "type": "domain",
-      "value": "investigationj6.com"
-    },
     "invitation-meeting.us.com": {
       "confidence": 0.85,
       "date": "2026-11-25 18:13:42",
@@ -60570,22 +60224,6 @@
       "tweet_id": "2131129785472704991",
       "type": "url",
       "value": "http://is.gd/0YuHWH"
-    },
-    "islandoriginsmag.com": {
-      "confidence": 0.85,
-      "date": "2026-11-19 20:56:00",
-      "enriched_at": "2026-11-20T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "clickfix",
-        "fakecaptcha",
-        "phishing"
-      ],
-      "summary": "Fake Google Merchant Center pages with fake Cloudflare verification (ClickFix) prompting Win+R, Ctrl+V, Enter; 24 domains identified.",
-      "threat_type": "phishing",
-      "tweet_id": "2123520689915445369",
-      "type": "domain",
-      "value": "islandoriginsmag.com"
     },
     "issues.fshipment.com": {
       "confidence": 0.45,
@@ -61186,22 +60824,6 @@
       "tweet_id": "2128859986289729902",
       "type": "domain",
       "value": "jonwrtjdynw.com"
-    },
-    "josfek.com": {
-      "confidence": 0.85,
-      "date": "2026-11-19 20:56:00",
-      "enriched_at": "2026-11-20T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "clickfix",
-        "fakecaptcha",
-        "phishing"
-      ],
-      "summary": "Fake Google Merchant Center pages with fake Cloudflare verification (ClickFix) prompting Win+R, Ctrl+V, Enter; 24 domains identified.",
-      "threat_type": "phishing",
-      "tweet_id": "2123520689915445369",
-      "type": "domain",
-      "value": "josfek.com"
     },
     "jp.mocwyl.com": {
       "confidence": 0.7,
@@ -62121,22 +61743,6 @@
       "type": "domain",
       "value": "kitaslogistics.com"
     },
-    "kitchensecretbook.com": {
-      "confidence": 0.85,
-      "date": "2026-11-19 20:56:00",
-      "enriched_at": "2026-11-25T18:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "clickfix",
-        "fakecaptcha",
-        "malware"
-      ],
-      "summary": "Fake Google Merchant Center pages with ClickFix fake Cloudflare verification across recipe-themed domains; template misconfigured, exposing a {{WINR}} placeholder.",
-      "threat_type": "malware",
-      "tweet_id": "2106293721159582168",
-      "type": "domain",
-      "value": "kitchensecretbook.com"
-    },
     "kkagag.net": {
       "confidence": 0.5,
       "date": "2026-12-01 20:02:33",
@@ -62590,35 +62196,6 @@
       "tweet_id": "2128403055179956707",
       "type": "domain",
       "value": "labconnect.mountmykey.com"
-    },
-    "lai.window.pet": {
-      "confidence": 0.5,
-      "date": "2026-11-19 21:01:46",
-      "enriched_at": "2026-11-20T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "malware",
-        "opendir"
-      ],
-      "summary": "Related malware sample with undetected domain lai.window.pet resolving to 103.12.149.69; linked to an open directory on lai.windows22.help.",
-      "threat_type": "malware",
-      "tweet_id": "2123522140305539275",
-      "type": "domain",
-      "value": "lai.window.pet"
-    },
-    "lai.windows22.help": {
-      "confidence": 0.6,
-      "date": "2026-11-19 20:57:27",
-      "enriched_at": "2026-11-20T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "opendir"
-      ],
-      "summary": "Open directory found at lai.windows22.help.",
-      "threat_type": "other",
-      "tweet_id": "2123521055440441809",
-      "type": "domain",
-      "value": "lai.windows22.help"
     },
     "lai.windowss.help": {
       "confidence": 0.6,
@@ -63305,22 +62882,6 @@
       "type": "domain",
       "value": "legalspeckle.digital"
     },
-    "letinq.com": {
-      "confidence": 0.85,
-      "date": "2026-11-19 20:56:00",
-      "enriched_at": "2026-11-20T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "clickfix",
-        "fakecaptcha",
-        "phishing"
-      ],
-      "summary": "Fake Google Merchant Center pages with fake Cloudflare verification (ClickFix) prompting Win+R, Ctrl+V, Enter; 24 domains identified.",
-      "threat_type": "phishing",
-      "tweet_id": "2123520689915445369",
-      "type": "domain",
-      "value": "letinq.com"
-    },
     "lhttps-www--roblox.com": {
       "confidence": 0.9,
       "date": "2026-12-07 13:02:36",
@@ -63658,22 +63219,6 @@
       "type": "url",
       "value": "https://listen-adware-dive-shipping.trycloudflare.com/login"
     },
-    "litedy.com": {
-      "confidence": 0.85,
-      "date": "2026-11-19 20:56:00",
-      "enriched_at": "2026-11-20T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "clickfix",
-        "fakecaptcha",
-        "phishing"
-      ],
-      "summary": "Fake Google Merchant Center pages with fake Cloudflare verification (ClickFix) prompting Win+R, Ctrl+V, Enter; 24 domains identified.",
-      "threat_type": "phishing",
-      "tweet_id": "2123520689915445369",
-      "type": "domain",
-      "value": "litedy.com"
-    },
     "litlesun.com": {
       "confidence": 0.9,
       "date": "2026-12-08 13:57:08",
@@ -63871,6 +63416,20 @@
       "tweet_id": "2131449333929451955",
       "type": "domain",
       "value": "lnternacionalhome.online"
+    },
+    "lnvpdjkv2bflmmotu3doqxhzks2m2svuiirdiizjfe7p3e5isfg4xqid.onion": {
+      "confidence": 0.85,
+      "date": "2026-11-20 00:47:12",
+      "enriched_at": "2026-12-20T00:40:04Z",
+      "family": "Silentvault",
+      "suggested_tags": [
+        "ransomware"
+      ],
+      "summary": "New ransomware group Silentvault added with a Tor onion leak site.",
+      "threat_type": "ransomware",
+      "tweet_id": "2123578874755784827",
+      "type": "domain",
+      "value": "lnvpdjkv2bflmmotu3doqxhzks2m2svuiirdiizjfe7p3e5isfg4xqid.onion"
     },
     "loanfairfield.com": {
       "confidence": 0.8,
@@ -65124,54 +64683,6 @@
       "type": "domain",
       "value": "marten.mountmykey.com"
     },
-    "mastergrillhub.com": {
-      "confidence": 0.85,
-      "date": "2026-11-19 20:56:00",
-      "enriched_at": "2026-11-25T18:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "clickfix",
-        "fakecaptcha",
-        "malware"
-      ],
-      "summary": "Fake Google Merchant Center pages with ClickFix fake Cloudflare verification across recipe-themed domains; template misconfigured, exposing a {{WINR}} placeholder.",
-      "threat_type": "malware",
-      "tweet_id": "2106293721159582168",
-      "type": "domain",
-      "value": "mastergrillhub.com"
-    },
-    "mastergrillrecipes.com": {
-      "confidence": 0.85,
-      "date": "2026-11-19 20:56:00",
-      "enriched_at": "2026-11-25T18:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "clickfix",
-        "fakecaptcha",
-        "malware"
-      ],
-      "summary": "Fake Google Merchant Center pages with ClickFix fake Cloudflare verification across recipe-themed domains; template misconfigured, exposing a {{WINR}} placeholder.",
-      "threat_type": "malware",
-      "tweet_id": "2106293721159582168",
-      "type": "domain",
-      "value": "mastergrillrecipes.com"
-    },
-    "mastermyrecipe.com": {
-      "confidence": 0.85,
-      "date": "2026-11-19 20:56:00",
-      "enriched_at": "2026-11-25T18:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "clickfix",
-        "fakecaptcha",
-        "malware"
-      ],
-      "summary": "Fake Google Merchant Center pages with ClickFix fake Cloudflare verification across recipe-themed domains; template misconfigured, exposing a {{WINR}} placeholder.",
-      "threat_type": "malware",
-      "tweet_id": "2106293721159582168",
-      "type": "domain",
-      "value": "mastermyrecipe.com"
-    },
     "mathwallet.mail-verify-center.com": {
       "confidence": 0.85,
       "date": "2026-12-11 05:52:24",
@@ -65203,23 +64714,6 @@
       "tweet_id": "2132524367703580752",
       "type": "domain",
       "value": "matrixpathbase.com"
-    },
-    "maui-cocktailbar.com": {
-      "confidence": 0.7,
-      "date": "2026-11-19 19:12:54",
-      "enriched_at": "2026-11-20T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "apt",
-        "rat",
-        "malware",
-        "c2"
-      ],
-      "summary": "Unit42 report on novel HTTP/3-powered RATs targeting Southeast Asian governments, with associated domains and IPs.",
-      "threat_type": "malware",
-      "tweet_id": "2123494746173636748",
-      "type": "domain",
-      "value": "maui-cocktailbar.com"
     },
     "maximize-advertisers-lamp-along.trycloudflare.com": {
       "confidence": 0.5,
@@ -65493,6 +64987,22 @@
       "tweet_id": "2128403055179956707",
       "type": "domain",
       "value": "mendix.mountmykey.com"
+    },
+    "mepintei.com": {
+      "confidence": 0.85,
+      "date": "2026-11-20 12:58:00",
+      "enriched_at": "2026-12-20T00:40:04Z",
+      "family": "EggStreme",
+      "suggested_tags": [
+        "apt",
+        "malware",
+        "c2"
+      ],
+      "summary": "EggStreme multi-stage fileless malware framework targeting Philippine government; C2 domain and IPs identified in Bitdefender report.",
+      "threat_type": "c2",
+      "tweet_id": "2123762784932642823",
+      "type": "domain",
+      "value": "mepintei.com"
     },
     "meraksoul.com": {
       "confidence": 0.85,
@@ -68267,22 +67777,6 @@
       "type": "url",
       "value": "https://neodumpsters.sfo3.digitaloceanspaces.com/ScreenConnect.ClientSetup.msi"
     },
-    "nespoy.com": {
-      "confidence": 0.85,
-      "date": "2026-11-19 20:56:00",
-      "enriched_at": "2026-11-20T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "clickfix",
-        "fakecaptcha",
-        "phishing"
-      ],
-      "summary": "Fake Google Merchant Center pages with fake Cloudflare verification (ClickFix) prompting Win+R, Ctrl+V, Enter; 24 domains identified.",
-      "threat_type": "phishing",
-      "tweet_id": "2123520689915445369",
-      "type": "domain",
-      "value": "nespoy.com"
-    },
     "net06.us": {
       "confidence": 0.8,
       "date": "2026-12-01 23:20:28",
@@ -69819,21 +69313,6 @@
       "type": "domain",
       "value": "olandokiw.com"
     },
-    "olkm.org": {
-      "confidence": 0.7,
-      "date": "2026-11-19 22:54:54",
-      "enriched_at": "2026-11-20T00:40:04Z",
-      "family": "Wraith RAT",
-      "suggested_tags": [
-        "rat",
-        "malware"
-      ],
-      "summary": "Signed installers (MARQUEE AUDIO VISUAL LIMITED, Rha Soft Limited) with domain olkm.org linked to a Python-based Wraith RAT delivered as a fake signed photo installer.",
-      "threat_type": "malware",
-      "tweet_id": "2123550612373549060",
-      "type": "domain",
-      "value": "olkm.org"
-    },
     "ollama-ko.com": {
       "confidence": 0.8,
       "date": "2026-11-25 08:31:09",
@@ -70078,22 +69557,6 @@
       "type": "domain",
       "value": "opoad.com"
     },
-    "opones.com": {
-      "confidence": 0.85,
-      "date": "2026-11-19 20:56:00",
-      "enriched_at": "2026-11-20T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "clickfix",
-        "fakecaptcha",
-        "phishing"
-      ],
-      "summary": "Fake Google Merchant Center pages with fake Cloudflare verification (ClickFix) prompting Win+R, Ctrl+V, Enter; 24 domains identified.",
-      "threat_type": "phishing",
-      "tweet_id": "2123520689915445369",
-      "type": "domain",
-      "value": "opones.com"
-    },
     "optonline49.screenconnect.com": {
       "confidence": 0.8,
       "date": "2026-12-14 04:35:53",
@@ -70333,22 +69796,6 @@
       "tweet_id": "2133543394463146310",
       "type": "domain",
       "value": "outlook-cloud-microsoft.sfo3.digitaloceanspaces.com"
-    },
-    "ovenwisdom.com": {
-      "confidence": 0.85,
-      "date": "2026-11-19 20:56:00",
-      "enriched_at": "2026-11-25T18:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "clickfix",
-        "fakecaptcha",
-        "malware"
-      ],
-      "summary": "Fake Google Merchant Center pages with ClickFix fake Cloudflare verification across recipe-themed domains; template misconfigured, exposing a {{WINR}} placeholder.",
-      "threat_type": "malware",
-      "tweet_id": "2106293721159582168",
-      "type": "domain",
-      "value": "ovenwisdom.com"
     },
     "overlord.milky1337.ru": {
       "confidence": 0.75,
@@ -71148,38 +70595,6 @@
       "type": "domain",
       "value": "peppreconstruction.com"
     },
-    "perfectgrillguide.com": {
-      "confidence": 0.85,
-      "date": "2026-11-19 20:56:00",
-      "enriched_at": "2026-11-25T18:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "clickfix",
-        "fakecaptcha",
-        "malware"
-      ],
-      "summary": "Fake Google Merchant Center pages with ClickFix fake Cloudflare verification across recipe-themed domains; template misconfigured, exposing a {{WINR}} placeholder.",
-      "threat_type": "malware",
-      "tweet_id": "2106293721159582168",
-      "type": "domain",
-      "value": "perfectgrillguide.com"
-    },
-    "perfectpitmaster.com": {
-      "confidence": 0.85,
-      "date": "2026-11-19 20:56:00",
-      "enriched_at": "2026-11-25T18:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "clickfix",
-        "fakecaptcha",
-        "malware"
-      ],
-      "summary": "Fake Google Merchant Center pages with ClickFix fake Cloudflare verification across recipe-themed domains; template misconfigured, exposing a {{WINR}} placeholder.",
-      "threat_type": "malware",
-      "tweet_id": "2106293721159582168",
-      "type": "domain",
-      "value": "perfectpitmaster.com"
-    },
     "personaquests.com": {
       "confidence": 0.8,
       "date": "2026-12-05 11:24:08",
@@ -71490,22 +70905,6 @@
       "type": "domain",
       "value": "pisangagkawi.com"
     },
-    "pitmasterrecipes.com": {
-      "confidence": 0.85,
-      "date": "2026-11-19 20:56:00",
-      "enriched_at": "2026-11-25T18:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "clickfix",
-        "fakecaptcha",
-        "malware"
-      ],
-      "summary": "Fake Google Merchant Center pages with ClickFix fake Cloudflare verification across recipe-themed domains; template misconfigured, exposing a {{WINR}} placeholder.",
-      "threat_type": "malware",
-      "tweet_id": "2106293721159582168",
-      "type": "domain",
-      "value": "pitmasterrecipes.com"
-    },
     "pixeldrain.com/api/file/vvqqjnar?download": {
       "confidence": 0.6,
       "date": "2026-12-08 14:29:48",
@@ -71670,23 +71069,6 @@
       "tweet_id": "2128573355749957945",
       "type": "domain",
       "value": "pokerdom773.fun"
-    },
-    "police.gr.com": {
-      "confidence": 0.7,
-      "date": "2026-11-19 19:12:54",
-      "enriched_at": "2026-11-20T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "apt",
-        "rat",
-        "malware",
-        "c2"
-      ],
-      "summary": "Unit42 report on novel HTTP/3-powered RATs targeting Southeast Asian governments, with associated domains and IPs.",
-      "threat_type": "malware",
-      "tweet_id": "2123494746173636748",
-      "type": "domain",
-      "value": "police.gr.com"
     },
     "politicsurvey.com": {
       "confidence": 0.7,
@@ -71935,21 +71317,6 @@
       "tweet_id": "2131265826867351663",
       "type": "domain",
       "value": "postfinance.mail-verify-center.com"
-    },
-    "postu.cloud": {
-      "confidence": 0.8,
-      "date": "2026-11-19 21:44:45",
-      "enriched_at": "2026-11-20T06:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "infostealer",
-        "malware"
-      ],
-      "summary": "Infostealer distributed through a fake GTA VI cloud gaming site at postu.cloud.",
-      "threat_type": "malware",
-      "tweet_id": "2123532958552203564",
-      "type": "domain",
-      "value": "postu.cloud"
     },
     "potalaccessq.sectornm.net": {
       "confidence": 0.85,
@@ -72351,22 +71718,6 @@
       "type": "domain",
       "value": "prims-facturations.com"
     },
-    "pritue.com": {
-      "confidence": 0.85,
-      "date": "2026-11-19 20:56:00",
-      "enriched_at": "2026-11-20T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "clickfix",
-        "fakecaptcha",
-        "phishing"
-      ],
-      "summary": "Fake Google Merchant Center pages with fake Cloudflare verification (ClickFix) prompting Win+R, Ctrl+V, Enter; 24 domains identified.",
-      "threat_type": "phishing",
-      "tweet_id": "2123520689915445369",
-      "type": "domain",
-      "value": "pritue.com"
-    },
     "privacy4.dynu.org": {
       "confidence": 0.8,
       "date": "2026-11-22 15:05:00",
@@ -72432,22 +71783,6 @@
       "tweet_id": "2130922844003676281",
       "type": "url",
       "value": "https://programovanit.com/main.html"
-    },
-    "progrillguide.com": {
-      "confidence": 0.85,
-      "date": "2026-11-19 20:56:00",
-      "enriched_at": "2026-11-25T18:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "clickfix",
-        "fakecaptcha",
-        "malware"
-      ],
-      "summary": "Fake Google Merchant Center pages with ClickFix fake Cloudflare verification across recipe-themed domains; template misconfigured, exposing a {{WINR}} placeholder.",
-      "threat_type": "malware",
-      "tweet_id": "2106293721159582168",
-      "type": "domain",
-      "value": "progrillguide.com"
     },
     "promoedescontos.com": {
       "confidence": 0.85,
@@ -72589,18 +71924,6 @@
       "tweet_id": "2015143464388678002",
       "type": "domain",
       "value": "protect47.org"
-    },
-    "protectedviewer.linkpc.net": {
-      "confidence": 0.25,
-      "date": "2026-11-19 19:47:09",
-      "enriched_at": "2026-11-20T00:40:04Z",
-      "family": null,
-      "suggested_tags": [],
-      "summary": "Suspicious domain protectedviewer.linkpc.net shared without further context.",
-      "threat_type": "other",
-      "tweet_id": "2123503363681628261",
-      "type": "url",
-      "value": "http://protectedviewer.linkpc.net"
     },
     "protiviti.mountmykey.com": {
       "confidence": 0.7,
@@ -73252,22 +72575,6 @@
       "type": "url",
       "value": "https://qhzhusu.com/code/qzyobt/activate"
     },
-    "qlests.com": {
-      "confidence": 0.85,
-      "date": "2026-11-19 20:56:00",
-      "enriched_at": "2026-11-20T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "clickfix",
-        "fakecaptcha",
-        "phishing"
-      ],
-      "summary": "Fake Google Merchant Center pages with fake Cloudflare verification (ClickFix) prompting Win+R, Ctrl+V, Enter; 24 domains identified.",
-      "threat_type": "phishing",
-      "tweet_id": "2123520689915445369",
-      "type": "domain",
-      "value": "qlests.com"
-    },
     "qomirel.shop": {
       "confidence": 0.9,
       "date": "2026-12-15 10:03:49",
@@ -73404,22 +72711,6 @@
       "type": "domain",
       "value": "quickaccess.sectornm.net"
     },
-    "quickkitchendishes.com": {
-      "confidence": 0.85,
-      "date": "2026-11-19 20:56:00",
-      "enriched_at": "2026-11-25T18:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "clickfix",
-        "fakecaptcha",
-        "malware"
-      ],
-      "summary": "Fake Google Merchant Center pages with ClickFix fake Cloudflare verification across recipe-themed domains; template misconfigured, exposing a {{WINR}} placeholder.",
-      "threat_type": "malware",
-      "tweet_id": "2106293721159582168",
-      "type": "domain",
-      "value": "quickkitchendishes.com"
-    },
     "quidelortho.mountmykey.com": {
       "confidence": 0.7,
       "date": "2026-12-03 08:16:46",
@@ -73527,6 +72818,20 @@
       "tweet_id": "2131265826867351663",
       "type": "domain",
       "value": "rabobank.mail-verify-center.com"
+    },
+    "racetopprint.com": {
+      "confidence": 0.7,
+      "date": "2026-12-19 21:17:48",
+      "enriched_at": "2026-12-20T00:40:04Z",
+      "family": "DarkSword",
+      "suggested_tags": [
+        "malware"
+      ],
+      "summary": "Legitimate websites reported as injected with the iOS DarkSword exploit kit, serving exploit content to visitors.",
+      "threat_type": "vulnerability",
+      "tweet_id": "2134397813295309074",
+      "type": "domain",
+      "value": "racetopprint.com"
     },
     "raiffeisen.mail-verify-center.com": {
       "confidence": 0.85,
@@ -74376,22 +73681,6 @@
       "type": "domain",
       "value": "receitafederal.mail-verify-center.com"
     },
-    "recipebistro.com": {
-      "confidence": 0.85,
-      "date": "2026-11-19 20:56:00",
-      "enriched_at": "2026-11-25T18:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "clickfix",
-        "fakecaptcha",
-        "malware"
-      ],
-      "summary": "Fake Google Merchant Center pages with ClickFix fake Cloudflare verification across recipe-themed domains; template misconfigured, exposing a {{WINR}} placeholder.",
-      "threat_type": "malware",
-      "tweet_id": "2106293721159582168",
-      "type": "domain",
-      "value": "recipebistro.com"
-    },
     "recruitersglobal.net": {
       "confidence": 0.8,
       "date": "2026-11-20 07:48:35",
@@ -74627,22 +73916,6 @@
       "tweet_id": "2130421675204177963",
       "type": "domain",
       "value": "rekgoias.freehosting.dev"
-    },
-    "remoqu.com": {
-      "confidence": 0.85,
-      "date": "2026-11-19 20:56:00",
-      "enriched_at": "2026-11-20T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "clickfix",
-        "fakecaptcha",
-        "phishing"
-      ],
-      "summary": "Fake Google Merchant Center pages with fake Cloudflare verification (ClickFix) prompting Win+R, Ctrl+V, Enter; 24 domains identified.",
-      "threat_type": "phishing",
-      "tweet_id": "2123520689915445369",
-      "type": "domain",
-      "value": "remoqu.com"
     },
     "renditorwenki.net": {
       "confidence": 0.85,
@@ -74898,22 +74171,6 @@
       "tweet_id": "2131484761080180935",
       "type": "url",
       "value": "https://rheinmetall-automotive.screenconnect.com/Bin/ScreenConnect.ClientSetup.msi?e=Access&y=Guest"
-    },
-    "riensy.com": {
-      "confidence": 0.85,
-      "date": "2026-11-19 20:56:00",
-      "enriched_at": "2026-11-20T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "clickfix",
-        "fakecaptcha",
-        "phishing"
-      ],
-      "summary": "Fake Google Merchant Center pages with fake Cloudflare verification (ClickFix) prompting Win+R, Ctrl+V, Enter; 24 domains identified.",
-      "threat_type": "phishing",
-      "tweet_id": "2123520689915445369",
-      "type": "domain",
-      "value": "riensy.com"
     },
     "rivonela.shop": {
       "confidence": 0.8,
@@ -75200,22 +74457,6 @@
       "tweet_id": "2129150538088337415",
       "type": "domain",
       "value": "rodeep.io"
-    },
-    "rojiko.com": {
-      "confidence": 0.85,
-      "date": "2026-11-19 20:56:00",
-      "enriched_at": "2026-11-20T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "clickfix",
-        "fakecaptcha",
-        "phishing"
-      ],
-      "summary": "Fake Google Merchant Center pages with fake Cloudflare verification (ClickFix) prompting Win+R, Ctrl+V, Enter; 24 domains identified.",
-      "threat_type": "phishing",
-      "tweet_id": "2123520689915445369",
-      "type": "domain",
-      "value": "rojiko.com"
     },
     "romulti.app": {
       "confidence": 0.85,
@@ -75670,23 +74911,6 @@
       "tweet_id": "2131094443910471783",
       "type": "domain",
       "value": "sabis.net"
-    },
-    "sacofficegov.com": {
-      "confidence": 0.7,
-      "date": "2026-11-19 19:12:54",
-      "enriched_at": "2026-11-20T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "apt",
-        "rat",
-        "malware",
-        "c2"
-      ],
-      "summary": "Unit42 report on novel HTTP/3-powered RATs targeting Southeast Asian governments, with associated domains and IPs.",
-      "threat_type": "malware",
-      "tweet_id": "2123494746173636748",
-      "type": "domain",
-      "value": "sacofficegov.com"
     },
     "saddestcry.lat": {
       "confidence": 0.85,
@@ -76347,22 +75571,6 @@
       "type": "domain",
       "value": "searchtag.top"
     },
-    "searedrecipes.com": {
-      "confidence": 0.85,
-      "date": "2026-11-19 20:56:00",
-      "enriched_at": "2026-11-25T18:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "clickfix",
-        "fakecaptcha",
-        "malware"
-      ],
-      "summary": "Fake Google Merchant Center pages with ClickFix fake Cloudflare verification across recipe-themed domains; template misconfigured, exposing a {{WINR}} placeholder.",
-      "threat_type": "malware",
-      "tweet_id": "2106293721159582168",
-      "type": "domain",
-      "value": "searedrecipes.com"
-    },
     "sears.mail-verify-center.com": {
       "confidence": 0.85,
       "date": "2026-12-11 05:52:24",
@@ -76569,6 +75777,96 @@
       "tweet_id": "2125870808669299156",
       "type": "domain",
       "value": "sedwick-docu-file-f627762362.file-shared-document-folder.workers.dev"
+    },
+    "seed1.xyzandthehomebois.com": {
+      "confidence": 0.8,
+      "date": "2026-12-19 20:53:29",
+      "enriched_at": "2026-12-20T00:40:04Z",
+      "family": "fleetd",
+      "suggested_tags": [
+        "malware",
+        "c2"
+      ],
+      "summary": "Undocumented Go P2P botnet (fleetd) with DDoS engine, signed updates and multi-persistence, targeting FreeSWITCH and n8n hosts; seed domains and IPs on port 7777.",
+      "threat_type": "c2",
+      "tweet_id": "2134391693365633109",
+      "type": "domain",
+      "value": "seed1.xyzandthehomebois.com"
+    },
+    "seed1.xyzandthehomebois.com:7777": {
+      "confidence": 0.8,
+      "date": "2026-12-19 20:53:29",
+      "enriched_at": "2026-12-20T00:40:04Z",
+      "family": "fleetd",
+      "suggested_tags": [
+        "malware",
+        "c2"
+      ],
+      "summary": "Undocumented Go P2P botnet (fleetd) with DDoS engine, signed updates and multi-persistence, targeting FreeSWITCH and n8n hosts; seed domains and IPs on port 7777.",
+      "threat_type": "c2",
+      "tweet_id": "2134391693365633109",
+      "type": "url",
+      "value": "http://seed1.xyzandthehomebois.com:7777"
+    },
+    "seed2.xyzandthehomebois.com": {
+      "confidence": 0.8,
+      "date": "2026-12-19 20:53:29",
+      "enriched_at": "2026-12-20T00:40:04Z",
+      "family": "fleetd",
+      "suggested_tags": [
+        "malware",
+        "c2"
+      ],
+      "summary": "Undocumented Go P2P botnet (fleetd) with DDoS engine, signed updates and multi-persistence, targeting FreeSWITCH and n8n hosts; seed domains and IPs on port 7777.",
+      "threat_type": "c2",
+      "tweet_id": "2134391693365633109",
+      "type": "domain",
+      "value": "seed2.xyzandthehomebois.com"
+    },
+    "seed2.xyzandthehomebois.com:7777": {
+      "confidence": 0.8,
+      "date": "2026-12-19 20:53:29",
+      "enriched_at": "2026-12-20T00:40:04Z",
+      "family": "fleetd",
+      "suggested_tags": [
+        "malware",
+        "c2"
+      ],
+      "summary": "Undocumented Go P2P botnet (fleetd) with DDoS engine, signed updates and multi-persistence, targeting FreeSWITCH and n8n hosts; seed domains and IPs on port 7777.",
+      "threat_type": "c2",
+      "tweet_id": "2134391693365633109",
+      "type": "url",
+      "value": "http://seed2.xyzandthehomebois.com:7777"
+    },
+    "seed3.xyzandthehomebois.com": {
+      "confidence": 0.8,
+      "date": "2026-12-19 20:53:29",
+      "enriched_at": "2026-12-20T00:40:04Z",
+      "family": "fleetd",
+      "suggested_tags": [
+        "malware",
+        "c2"
+      ],
+      "summary": "Undocumented Go P2P botnet (fleetd) with DDoS engine, signed updates and multi-persistence, targeting FreeSWITCH and n8n hosts; seed domains and IPs on port 7777.",
+      "threat_type": "c2",
+      "tweet_id": "2134391693365633109",
+      "type": "domain",
+      "value": "seed3.xyzandthehomebois.com"
+    },
+    "seed3.xyzandthehomebois.com:7777": {
+      "confidence": 0.8,
+      "date": "2026-12-19 20:53:29",
+      "enriched_at": "2026-12-20T00:40:04Z",
+      "family": "fleetd",
+      "suggested_tags": [
+        "malware",
+        "c2"
+      ],
+      "summary": "Undocumented Go P2P botnet (fleetd) with DDoS engine, signed updates and multi-persistence, targeting FreeSWITCH and n8n hosts; seed domains and IPs on port 7777.",
+      "threat_type": "c2",
+      "tweet_id": "2134391693365633109",
+      "type": "url",
+      "value": "http://seed3.xyzandthehomebois.com:7777"
     },
     "seismic.mountmykey.com": {
       "confidence": 0.7,
@@ -77463,22 +76761,6 @@
       "type": "domain",
       "value": "silverbullet.icu"
     },
-    "simplegastronomy.com": {
-      "confidence": 0.85,
-      "date": "2026-11-19 20:56:00",
-      "enriched_at": "2026-11-25T18:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "clickfix",
-        "fakecaptcha",
-        "malware"
-      ],
-      "summary": "Fake Google Merchant Center pages with ClickFix fake Cloudflare verification across recipe-themed domains; template misconfigured, exposing a {{WINR}} placeholder.",
-      "threat_type": "malware",
-      "tweet_id": "2106293721159582168",
-      "type": "domain",
-      "value": "simplegastronomy.com"
-    },
     "sinalizabr.com": {
       "confidence": 0.85,
       "date": "2026-11-22 19:20:24",
@@ -78140,22 +77422,6 @@
       "type": "domain",
       "value": "soterahealth.mountmykey.com"
     },
-    "sourgrill.com": {
-      "confidence": 0.85,
-      "date": "2026-11-19 20:56:00",
-      "enriched_at": "2026-11-20T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "clickfix",
-        "fakecaptcha",
-        "phishing"
-      ],
-      "summary": "Fake Google Merchant Center pages with fake Cloudflare verification (ClickFix) prompting Win+R, Ctrl+V, Enter; 24 domains identified.",
-      "threat_type": "phishing",
-      "tweet_id": "2123520689915445369",
-      "type": "domain",
-      "value": "sourgrill.com"
-    },
     "southwest.mail-verify-center.com": {
       "confidence": 0.85,
       "date": "2026-12-11 05:52:24",
@@ -78473,22 +77739,6 @@
       "tweet_id": "2128444642525855838",
       "type": "domain",
       "value": "station.northbridgeads.com"
-    },
-    "steaksoiree.com": {
-      "confidence": 0.85,
-      "date": "2026-11-19 20:56:00",
-      "enriched_at": "2026-11-20T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "clickfix",
-        "fakecaptcha",
-        "phishing"
-      ],
-      "summary": "Fake Google Merchant Center pages with fake Cloudflare verification (ClickFix) prompting Win+R, Ctrl+V, Enter; 24 domains identified.",
-      "threat_type": "phishing",
-      "tweet_id": "2123520689915445369",
-      "type": "domain",
-      "value": "steaksoiree.com"
     },
     "stgeorge.mail-verify-center.com": {
       "confidence": 0.85,
@@ -79258,22 +78508,6 @@
       "type": "domain",
       "value": "supports.mobassistance.com"
     },
-    "svokei.com": {
-      "confidence": 0.85,
-      "date": "2026-11-19 20:56:00",
-      "enriched_at": "2026-11-20T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "clickfix",
-        "fakecaptcha",
-        "phishing"
-      ],
-      "summary": "Fake Google Merchant Center pages with fake Cloudflare verification (ClickFix) prompting Win+R, Ctrl+V, Enter; 24 domains identified.",
-      "threat_type": "phishing",
-      "tweet_id": "2123520689915445369",
-      "type": "domain",
-      "value": "svokei.com"
-    },
     "swatantradisha.com": {
       "confidence": 0.9,
       "date": "2026-12-16 13:01:12",
@@ -79397,6 +78631,23 @@
       "tweet_id": "2128403055179956707",
       "type": "domain",
       "value": "syncfusion.mountmykey.com"
+    },
+    "syncjob4080.com": {
+      "confidence": 0.85,
+      "date": "2026-12-19 20:21:58",
+      "enriched_at": "2026-12-20T00:40:04Z",
+      "family": "SUOMIRAT",
+      "suggested_tags": [
+        "clickfix",
+        "c2",
+        "malware",
+        "rat"
+      ],
+      "summary": "SUOMIRAT Rust backdoor delivered via ClickFix lures through KongTuke TDS, with encrypted HTTPS C2 and SMB propagation.",
+      "threat_type": "c2",
+      "tweet_id": "2134383764063285591",
+      "type": "domain",
+      "value": "syncjob4080.com"
     },
     "syncm.eu.cc": {
       "confidence": 0.8,
@@ -80317,23 +79568,6 @@
       "type": "url",
       "value": "https://tg.deviceauthorize.com/267ba914ef0cbaf898054f097745b81e"
     },
-    "thailisting.net": {
-      "confidence": 0.7,
-      "date": "2026-11-19 19:12:54",
-      "enriched_at": "2026-11-20T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "apt",
-        "rat",
-        "malware",
-        "c2"
-      ],
-      "summary": "Unit42 report on novel HTTP/3-powered RATs targeting Southeast Asian governments, with associated domains and IPs.",
-      "threat_type": "malware",
-      "tweet_id": "2123494746173636748",
-      "type": "domain",
-      "value": "thailisting.net"
-    },
     "thecalmdogguide.com": {
       "confidence": 0.95,
       "date": "2026-11-26 02:11:53",
@@ -80368,22 +79602,6 @@
       "type": "url",
       "value": "http://thecalmdogguide.com/t2rs/"
     },
-    "thegrillbible.com": {
-      "confidence": 0.85,
-      "date": "2026-11-19 20:56:00",
-      "enriched_at": "2026-11-25T18:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "clickfix",
-        "fakecaptcha",
-        "malware"
-      ],
-      "summary": "Fake Google Merchant Center pages with ClickFix fake Cloudflare verification across recipe-themed domains; template misconfigured, exposing a {{WINR}} placeholder.",
-      "threat_type": "malware",
-      "tweet_id": "2106293721159582168",
-      "type": "domain",
-      "value": "thegrillbible.com"
-    },
     "thegta6vault.net": {
       "confidence": 0.6,
       "date": "2026-11-23 17:10:44",
@@ -80398,22 +79616,6 @@
       "tweet_id": "2124913552695624173",
       "type": "domain",
       "value": "thegta6vault.net"
-    },
-    "thulie.com": {
-      "confidence": 0.85,
-      "date": "2026-11-19 20:56:00",
-      "enriched_at": "2026-11-20T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "clickfix",
-        "fakecaptcha",
-        "phishing"
-      ],
-      "summary": "Fake Google Merchant Center pages with fake Cloudflare verification (ClickFix) prompting Win+R, Ctrl+V, Enter; 24 domains identified.",
-      "threat_type": "phishing",
-      "tweet_id": "2123520689915445369",
-      "type": "domain",
-      "value": "thulie.com"
     },
     "thymeslipway.live": {
       "confidence": 0.8,
@@ -80726,20 +79928,6 @@
       "type": "domain",
       "value": "treasurer-dietary-designed-conversation.trycloudflare.com"
     },
-    "treasury-database-innovation-ferry.trycloudflare.com": {
-      "confidence": 0.45,
-      "date": "2026-11-19 20:03:36",
-      "enriched_at": "2026-11-20T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "malware"
-      ],
-      "summary": "Undetected malicious JAR file seen from Brazil contacting a trycloudflare.com domain.",
-      "threat_type": "malware",
-      "tweet_id": "2123507505716195719",
-      "type": "domain",
-      "value": "treasury-database-innovation-ferry.trycloudflare.com"
-    },
     "trezor.mail-verify-center.com": {
       "confidence": 0.85,
       "date": "2026-12-11 05:52:24",
@@ -80773,22 +79961,6 @@
       "tweet_id": "2131265826867351663",
       "type": "domain",
       "value": "tripadvisor.mail-verify-center.com"
-    },
-    "trirme.com": {
-      "confidence": 0.85,
-      "date": "2026-11-19 20:56:00",
-      "enriched_at": "2026-11-20T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "clickfix",
-        "fakecaptcha",
-        "phishing"
-      ],
-      "summary": "Fake Google Merchant Center pages with fake Cloudflare verification (ClickFix) prompting Win+R, Ctrl+V, Enter; 24 domains identified.",
-      "threat_type": "phishing",
-      "tweet_id": "2123520689915445369",
-      "type": "domain",
-      "value": "trirme.com"
     },
     "trivago.mail-verify-center.com": {
       "confidence": 0.85,
@@ -81289,22 +80461,6 @@
       "tweet_id": "2132566305576550426",
       "type": "url",
       "value": "https://ultimas-noticias.ambitionx.icu/forum/threads/t8bq0r5y/posts/p2wn7ef4/ATT222.pdf"
-    },
-    "ultimategrillhub.com": {
-      "confidence": 0.85,
-      "date": "2026-11-19 20:56:00",
-      "enriched_at": "2026-11-25T18:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "clickfix",
-        "fakecaptcha",
-        "malware"
-      ],
-      "summary": "Fake Google Merchant Center pages with ClickFix fake Cloudflare verification across recipe-themed domains; template misconfigured, exposing a {{WINR}} placeholder.",
-      "threat_type": "malware",
-      "tweet_id": "2106293721159582168",
-      "type": "domain",
-      "value": "ultimategrillhub.com"
     },
     "ultra-proxied.ultra-cl-test.robcospa.com": {
       "confidence": 0.8,
@@ -82409,6 +81565,20 @@
       "type": "domain",
       "value": "viewsdocus.sbs"
     },
+    "vijaysales.com": {
+      "confidence": 0.7,
+      "date": "2026-12-19 21:17:48",
+      "enriched_at": "2026-12-20T00:40:04Z",
+      "family": "DarkSword",
+      "suggested_tags": [
+        "malware"
+      ],
+      "summary": "Legitimate websites reported as injected with the iOS DarkSword exploit kit, serving exploit content to visitors.",
+      "threat_type": "vulnerability",
+      "tweet_id": "2134397813295309074",
+      "type": "domain",
+      "value": "vijaysales.com"
+    },
     "vine-96.com": {
       "confidence": 0.8,
       "date": "2026-11-20 23:45:50",
@@ -83313,6 +82483,23 @@
       "type": "url",
       "value": "https://website.laraservicestt.com/shop"
     },
+    "webupdate6281.net": {
+      "confidence": 0.85,
+      "date": "2026-12-19 20:21:58",
+      "enriched_at": "2026-12-20T00:40:04Z",
+      "family": "SUOMIRAT",
+      "suggested_tags": [
+        "clickfix",
+        "c2",
+        "malware",
+        "rat"
+      ],
+      "summary": "SUOMIRAT Rust backdoor delivered via ClickFix lures through KongTuke TDS, with encrypted HTTPS C2 and SMB propagation.",
+      "threat_type": "c2",
+      "tweet_id": "2134383764063285591",
+      "type": "domain",
+      "value": "webupdate6281.net"
+    },
     "wecail.com": {
       "confidence": 0.7,
       "date": "2026-12-17 00:58:10",
@@ -83450,22 +82637,6 @@
       "tweet_id": "2130942770579996950",
       "type": "url",
       "value": "https://weiyongguang.com/special/RlxSAG"
-    },
-    "wekosy.com": {
-      "confidence": 0.85,
-      "date": "2026-11-19 20:56:00",
-      "enriched_at": "2026-11-20T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "clickfix",
-        "fakecaptcha",
-        "phishing"
-      ],
-      "summary": "Fake Google Merchant Center pages with fake Cloudflare verification (ClickFix) prompting Win+R, Ctrl+V, Enter; 24 domains identified.",
-      "threat_type": "phishing",
-      "tweet_id": "2123520689915445369",
-      "type": "domain",
-      "value": "wekosy.com"
     },
     "westpac.mail-verify-center.com": {
       "confidence": 0.85,
@@ -83710,23 +82881,6 @@
       "tweet_id": "2132757337022607774",
       "type": "domain",
       "value": "withpasskey.com"
-    },
-    "wkuyda.com": {
-      "confidence": 0.7,
-      "date": "2026-11-19 19:12:54",
-      "enriched_at": "2026-11-20T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "apt",
-        "rat",
-        "malware",
-        "c2"
-      ],
-      "summary": "Unit42 report on novel HTTP/3-powered RATs targeting Southeast Asian governments, with associated domains and IPs.",
-      "threat_type": "malware",
-      "tweet_id": "2123494746173636748",
-      "type": "domain",
-      "value": "wkuyda.com"
     },
     "wnins.mountmykey.com": {
       "confidence": 0.7,
@@ -84223,22 +83377,6 @@
       "type": "url",
       "value": "https://www.certificadonetempresa.online/produtos-servicos.php?token=6410334926afe1759577b94.31813977"
     },
-    "www.chefstablehub.com": {
-      "confidence": 0.85,
-      "date": "2026-11-19 20:56:00",
-      "enriched_at": "2026-11-25T18:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "clickfix",
-        "fakecaptcha",
-        "malware"
-      ],
-      "summary": "Fake Google Merchant Center pages with ClickFix fake Cloudflare verification across recipe-themed domains; template misconfigured, exposing a {{WINR}} placeholder.",
-      "threat_type": "malware",
-      "tweet_id": "2106293721159582168",
-      "type": "url",
-      "value": "https://www.chefstablehub.com"
-    },
     "www.cineva.online": {
       "confidence": 0.9,
       "date": "2026-11-27 21:22:17",
@@ -84273,23 +83411,6 @@
       "tweet_id": "2134230151843971081",
       "type": "url",
       "value": "http://www.citifiedsports.com"
-    },
-    "www.cloudflacecdn.com": {
-      "confidence": 0.7,
-      "date": "2026-11-19 19:12:54",
-      "enriched_at": "2026-11-20T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "apt",
-        "rat",
-        "malware",
-        "c2"
-      ],
-      "summary": "Unit42 report on novel HTTP/3-powered RATs targeting Southeast Asian governments, with associated domains and IPs.",
-      "threat_type": "malware",
-      "tweet_id": "2123494746173636748",
-      "type": "url",
-      "value": "http://www.cloudflacecdn.com"
     },
     "www.coinbaselock.com": {
       "confidence": 0.9,
@@ -84574,22 +83695,6 @@
       "type": "url",
       "value": "https://www.gglchrome.com.cn/ChromeSetup-bz64.32.zip"
     },
-    "www.grillchefsecrets.com": {
-      "confidence": 0.85,
-      "date": "2026-11-19 20:56:00",
-      "enriched_at": "2026-11-25T18:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "clickfix",
-        "fakecaptcha",
-        "malware"
-      ],
-      "summary": "Fake Google Merchant Center pages with ClickFix fake Cloudflare verification across recipe-themed domains; template misconfigured, exposing a {{WINR}} placeholder.",
-      "threat_type": "malware",
-      "tweet_id": "2106293721159582168",
-      "type": "url",
-      "value": "https://www.grillchefsecrets.com"
-    },
     "www.idpassgoogle.com": {
       "confidence": 0.9,
       "date": "2026-12-04 17:46:02",
@@ -84603,23 +83708,6 @@
       "tweet_id": "2128908700844961853",
       "type": "url",
       "value": "http://www.idpassgoogle.com"
-    },
-    "www.investigationj6.com": {
-      "confidence": 0.7,
-      "date": "2026-11-19 19:12:54",
-      "enriched_at": "2026-11-20T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "apt",
-        "rat",
-        "malware",
-        "c2"
-      ],
-      "summary": "Unit42 report on novel HTTP/3-powered RATs targeting Southeast Asian governments, with associated domains and IPs.",
-      "threat_type": "malware",
-      "tweet_id": "2123494746173636748",
-      "type": "url",
-      "value": "http://www.investigationj6.com"
     },
     "www.jiyyax.com/yamato/up/resaerch/deliverys/redelivery": {
       "confidence": 0.9,
@@ -84667,38 +83755,6 @@
       "type": "url",
       "value": "https://www.jonwrtjdynw.com/zh-hans/join?channelId=ACE533038"
     },
-    "www.josfek.com": {
-      "confidence": 0.85,
-      "date": "2026-11-19 20:56:00",
-      "enriched_at": "2026-11-20T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "clickfix",
-        "fakecaptcha",
-        "phishing"
-      ],
-      "summary": "Fake Google Merchant Center pages with fake Cloudflare verification (ClickFix) prompting Win+R, Ctrl+V, Enter; 24 domains identified.",
-      "threat_type": "phishing",
-      "tweet_id": "2123520689915445369",
-      "type": "url",
-      "value": "http://www.josfek.com"
-    },
-    "www.kitchensecretbook.com": {
-      "confidence": 0.85,
-      "date": "2026-11-19 20:56:00",
-      "enriched_at": "2026-11-25T18:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "clickfix",
-        "fakecaptcha",
-        "malware"
-      ],
-      "summary": "Fake Google Merchant Center pages with ClickFix fake Cloudflare verification across recipe-themed domains; template misconfigured, exposing a {{WINR}} placeholder.",
-      "threat_type": "malware",
-      "tweet_id": "2106293721159582168",
-      "type": "url",
-      "value": "https://www.kitchensecretbook.com"
-    },
     "www.lu-userapi.live": {
       "confidence": 0.65,
       "date": "2026-12-14 08:23:34",
@@ -84729,39 +83785,6 @@
       "tweet_id": "2124938776938000463",
       "type": "url",
       "value": "https://www.madgicx-ai.online"
-    },
-    "www.mastergrillrecipes.com": {
-      "confidence": 0.85,
-      "date": "2026-11-19 20:56:00",
-      "enriched_at": "2026-11-25T18:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "clickfix",
-        "fakecaptcha",
-        "malware"
-      ],
-      "summary": "Fake Google Merchant Center pages with ClickFix fake Cloudflare verification across recipe-themed domains; template misconfigured, exposing a {{WINR}} placeholder.",
-      "threat_type": "malware",
-      "tweet_id": "2106293721159582168",
-      "type": "url",
-      "value": "https://www.mastergrillrecipes.com"
-    },
-    "www.maui-cocktailbar.com": {
-      "confidence": 0.7,
-      "date": "2026-11-19 19:12:54",
-      "enriched_at": "2026-11-20T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "apt",
-        "rat",
-        "malware",
-        "c2"
-      ],
-      "summary": "Unit42 report on novel HTTP/3-powered RATs targeting Southeast Asian governments, with associated domains and IPs.",
-      "threat_type": "malware",
-      "tweet_id": "2123494746173636748",
-      "type": "url",
-      "value": "http://www.maui-cocktailbar.com"
     },
     "www.meraksoul.com/docv/adobe_installer.html": {
       "confidence": 0.85,
@@ -84858,39 +83881,6 @@
       "type": "url",
       "value": "http://www.newsession-view.us"
     },
-    "www.ovenwisdom.com": {
-      "confidence": 0.85,
-      "date": "2026-11-19 20:56:00",
-      "enriched_at": "2026-11-25T18:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "clickfix",
-        "fakecaptcha",
-        "malware"
-      ],
-      "summary": "Fake Google Merchant Center pages with ClickFix fake Cloudflare verification across recipe-themed domains; template misconfigured, exposing a {{WINR}} placeholder.",
-      "threat_type": "malware",
-      "tweet_id": "2106293721159582168",
-      "type": "url",
-      "value": "https://www.ovenwisdom.com"
-    },
-    "www.police.gr.com": {
-      "confidence": 0.7,
-      "date": "2026-11-19 19:12:54",
-      "enriched_at": "2026-11-20T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "apt",
-        "rat",
-        "malware",
-        "c2"
-      ],
-      "summary": "Unit42 report on novel HTTP/3-powered RATs targeting Southeast Asian governments, with associated domains and IPs.",
-      "threat_type": "malware",
-      "tweet_id": "2123494746173636748",
-      "type": "url",
-      "value": "http://www.police.gr.com"
-    },
     "www.qrptnfjltch.com/upgradeapp/android_84140458.apk": {
       "confidence": 0.75,
       "date": "2026-12-04 17:00:00",
@@ -84963,23 +83953,6 @@
       "type": "url",
       "value": "https://www.s-pushtan.digital"
     },
-    "www.sacofficegov.com": {
-      "confidence": 0.7,
-      "date": "2026-11-19 19:12:54",
-      "enriched_at": "2026-11-20T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "apt",
-        "rat",
-        "malware",
-        "c2"
-      ],
-      "summary": "Unit42 report on novel HTTP/3-powered RATs targeting Southeast Asian governments, with associated domains and IPs.",
-      "threat_type": "malware",
-      "tweet_id": "2123494746173636748",
-      "type": "url",
-      "value": "http://www.sacofficegov.com"
-    },
     "www.scaacsnet.com/rb": {
       "confidence": 0.75,
       "date": "2026-12-16 05:45:29",
@@ -85009,22 +83982,6 @@
       "tweet_id": "2133076023109624006",
       "type": "url",
       "value": "https://www.scaacsnet.com/RB/\u7a0e\u52d9\u7570\u5e38\u901a\u77e5\u66f81.zip"
-    },
-    "www.searedrecipes.com": {
-      "confidence": 0.85,
-      "date": "2026-11-19 20:56:00",
-      "enriched_at": "2026-11-25T18:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "clickfix",
-        "fakecaptcha",
-        "malware"
-      ],
-      "summary": "Fake Google Merchant Center pages with ClickFix fake Cloudflare verification across recipe-themed domains; template misconfigured, exposing a {{WINR}} placeholder.",
-      "threat_type": "malware",
-      "tweet_id": "2106293721159582168",
-      "type": "url",
-      "value": "https://www.searedrecipes.com"
     },
     "www.smallyu.us.ci": {
       "confidence": 0.75,
@@ -85056,23 +84013,6 @@
       "type": "url",
       "value": "https://www.sso.valoreempreendimentos.com.br/cgi-/laid/blob.html"
     },
-    "www.thailisting.net": {
-      "confidence": 0.7,
-      "date": "2026-11-19 19:12:54",
-      "enriched_at": "2026-11-20T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "apt",
-        "rat",
-        "malware",
-        "c2"
-      ],
-      "summary": "Unit42 report on novel HTTP/3-powered RATs targeting Southeast Asian governments, with associated domains and IPs.",
-      "threat_type": "malware",
-      "tweet_id": "2123494746173636748",
-      "type": "url",
-      "value": "http://www.thailisting.net"
-    },
     "www.twomanracewear.com": {
       "confidence": 0.9,
       "date": "2026-12-19 10:11:34",
@@ -85090,22 +84030,6 @@
       "tweet_id": "2134230151843971081",
       "type": "url",
       "value": "http://www.twomanracewear.com"
-    },
-    "www.ultimategrillhub.com": {
-      "confidence": 0.85,
-      "date": "2026-11-19 20:56:00",
-      "enriched_at": "2026-11-25T18:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "clickfix",
-        "fakecaptcha",
-        "malware"
-      ],
-      "summary": "Fake Google Merchant Center pages with ClickFix fake Cloudflare verification across recipe-themed domains; template misconfigured, exposing a {{WINR}} placeholder.",
-      "threat_type": "malware",
-      "tweet_id": "2106293721159582168",
-      "type": "url",
-      "value": "https://www.ultimategrillhub.com"
     },
     "www.videosrentalevent.com:4722": {
       "confidence": 0.6,
@@ -85136,23 +84060,6 @@
       "type": "url",
       "value": "https://www.whydoesnteverybodyliketechno.com"
     },
-    "www.wkuyda.com": {
-      "confidence": 0.7,
-      "date": "2026-11-19 19:12:54",
-      "enriched_at": "2026-11-20T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "apt",
-        "rat",
-        "malware",
-        "c2"
-      ],
-      "summary": "Unit42 report on novel HTTP/3-powered RATs targeting Southeast Asian governments, with associated domains and IPs.",
-      "threat_type": "malware",
-      "tweet_id": "2123494746173636748",
-      "type": "url",
-      "value": "http://www.wkuyda.com"
-    },
     "www.xiaodongwuleyuan.xyz": {
       "confidence": 0.5,
       "date": "2026-12-11 05:30:35",
@@ -85182,23 +84089,6 @@
       "tweet_id": "2131260331804758078",
       "type": "url",
       "value": "http://www.xycmd.com"
-    },
-    "www.yangon.it.com": {
-      "confidence": 0.7,
-      "date": "2026-11-19 19:12:54",
-      "enriched_at": "2026-11-20T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "apt",
-        "rat",
-        "malware",
-        "c2"
-      ],
-      "summary": "Unit42 report on novel HTTP/3-powered RATs targeting Southeast Asian governments, with associated domains and IPs.",
-      "threat_type": "malware",
-      "tweet_id": "2123494746173636748",
-      "type": "url",
-      "value": "http://www.yangon.it.com"
     },
     "www.ynyqvw.com": {
       "confidence": 0.7,
@@ -85795,57 +84685,6 @@
       "type": "url",
       "value": "https://y91edu.com/main.html"
     },
-    "yad2-app-download.pro": {
-      "confidence": 0.9,
-      "date": "2026-11-19 22:45:20",
-      "enriched_at": "2026-11-20T00:40:04Z",
-      "family": "AetherC2",
-      "suggested_tags": [
-        "android",
-        "rat",
-        "c2",
-        "malware",
-        "trojan"
-      ],
-      "summary": "AetherC2 Android banking RAT campaign targeting Israelis via fake Yad2 delivery lure and fake TikTok Premium APK; C2 over MQTT/mTLS, overlays, keylogging, SMS/OTP theft.",
-      "threat_type": "malware",
-      "tweet_id": "2123548207653208174",
-      "type": "domain",
-      "value": "yad2-app-download.pro"
-    },
-    "yangon.it.com": {
-      "confidence": 0.7,
-      "date": "2026-11-19 19:12:54",
-      "enriched_at": "2026-11-20T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "apt",
-        "rat",
-        "malware",
-        "c2"
-      ],
-      "summary": "Unit42 report on novel HTTP/3-powered RATs targeting Southeast Asian governments, with associated domains and IPs.",
-      "threat_type": "malware",
-      "tweet_id": "2123494746173636748",
-      "type": "domain",
-      "value": "yangon.it.com"
-    },
-    "ybiroe.com": {
-      "confidence": 0.85,
-      "date": "2026-11-19 20:56:00",
-      "enriched_at": "2026-11-20T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "clickfix",
-        "fakecaptcha",
-        "phishing"
-      ],
-      "summary": "Fake Google Merchant Center pages with fake Cloudflare verification (ClickFix) prompting Win+R, Ctrl+V, Enter; 24 domains identified.",
-      "threat_type": "phishing",
-      "tweet_id": "2123520689915445369",
-      "type": "domain",
-      "value": "ybiroe.com"
-    },
     "ybm4gfeuzt3n5megdnqa3wcr5i0blkyz.lambda-url.ap-northeast-3.on.aws": {
       "confidence": 0.8,
       "date": "2026-12-10 08:35:27",
@@ -85959,22 +84798,6 @@
       "type": "domain",
       "value": "ynyqvw.com"
     },
-    "yomsor.com": {
-      "confidence": 0.85,
-      "date": "2026-11-19 20:56:00",
-      "enriched_at": "2026-11-20T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "clickfix",
-        "fakecaptcha",
-        "phishing"
-      ],
-      "summary": "Fake Google Merchant Center pages with fake Cloudflare verification (ClickFix) prompting Win+R, Ctrl+V, Enter; 24 domains identified.",
-      "threat_type": "phishing",
-      "tweet_id": "2123520689915445369",
-      "type": "domain",
-      "value": "yomsor.com"
-    },
     "yonataxi.at": {
       "confidence": 0.85,
       "date": "2026-12-18 04:52:56",
@@ -86016,22 +84839,6 @@
       "tweet_id": "2133543394463146310",
       "type": "domain",
       "value": "yorkyokrk.sfo3.digitaloceanspaces.com"
-    },
-    "yospen.com": {
-      "confidence": 0.85,
-      "date": "2026-11-19 20:56:00",
-      "enriched_at": "2026-11-20T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "clickfix",
-        "fakecaptcha",
-        "phishing"
-      ],
-      "summary": "Fake Google Merchant Center pages with fake Cloudflare verification (ClickFix) prompting Win+R, Ctrl+V, Enter; 24 domains identified.",
-      "threat_type": "phishing",
-      "tweet_id": "2123520689915445369",
-      "type": "domain",
-      "value": "yospen.com"
     },
     "yourawakenin.com": {
       "confidence": 0.85,
@@ -86139,38 +84946,6 @@
       "tweet_id": "2131681010719101052",
       "type": "domain",
       "value": "yuhbvfd.eu.cc"
-    },
-    "yummyhomebase.com": {
-      "confidence": 0.85,
-      "date": "2026-11-19 20:56:00",
-      "enriched_at": "2026-11-25T18:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "clickfix",
-        "fakecaptcha",
-        "malware"
-      ],
-      "summary": "Fake Google Merchant Center pages with ClickFix fake Cloudflare verification across recipe-themed domains; template misconfigured, exposing a {{WINR}} placeholder.",
-      "threat_type": "malware",
-      "tweet_id": "2106293721159582168",
-      "type": "domain",
-      "value": "yummyhomebase.com"
-    },
-    "yumrecipebox.com": {
-      "confidence": 0.85,
-      "date": "2026-11-19 20:56:00",
-      "enriched_at": "2026-11-25T18:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "clickfix",
-        "fakecaptcha",
-        "malware"
-      ],
-      "summary": "Fake Google Merchant Center pages with ClickFix fake Cloudflare verification across recipe-themed domains; template misconfigured, exposing a {{WINR}} placeholder.",
-      "threat_type": "malware",
-      "tweet_id": "2106293721159582168",
-      "type": "domain",
-      "value": "yumrecipebox.com"
     },
     "yuvsk.com": {
       "confidence": 0.65,
@@ -86461,85 +85236,6 @@
       "type": "domain",
       "value": "zbenot5ojhoeaktgcjxfdulvveukaxseban6tvk5v33pras6y6nnhlad.onion"
     },
-    "zbnebc.com": {
-      "confidence": 0.7,
-      "date": "2026-11-19 19:22:59",
-      "enriched_at": "2026-11-20T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "cryptoscam",
-        "phishing",
-        "scam"
-      ],
-      "summary": "Fake CoinDesk clone site with account sign-in processed locally in JavaScript; credential exfiltration not confirmed.",
-      "threat_type": "cryptoscam",
-      "tweet_id": "2123497282301522098",
-      "type": "domain",
-      "value": "zbnebc.com"
-    },
-    "zbnebc.com/app.js?v=9": {
-      "confidence": 0.7,
-      "date": "2026-11-19 19:22:59",
-      "enriched_at": "2026-11-20T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "cryptoscam",
-        "phishing",
-        "scam"
-      ],
-      "summary": "Fake CoinDesk clone site with account sign-in processed locally in JavaScript; credential exfiltration not confirmed.",
-      "threat_type": "cryptoscam",
-      "tweet_id": "2123497282301522098",
-      "type": "url",
-      "value": "https://zbnebc.com/app.js?v=9"
-    },
-    "zbnebc.com/route-data.js?v=4": {
-      "confidence": 0.7,
-      "date": "2026-11-19 19:22:59",
-      "enriched_at": "2026-11-20T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "cryptoscam",
-        "phishing",
-        "scam"
-      ],
-      "summary": "Fake CoinDesk clone site with account sign-in processed locally in JavaScript; credential exfiltration not confirmed.",
-      "threat_type": "cryptoscam",
-      "tweet_id": "2123497282301522098",
-      "type": "url",
-      "value": "https://zbnebc.com/route-data.js?v=4"
-    },
-    "zbnebc.com/route-page.js?v=4": {
-      "confidence": 0.7,
-      "date": "2026-11-19 19:22:59",
-      "enriched_at": "2026-11-20T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "cryptoscam",
-        "phishing",
-        "scam"
-      ],
-      "summary": "Fake CoinDesk clone site with account sign-in processed locally in JavaScript; credential exfiltration not confirmed.",
-      "threat_type": "cryptoscam",
-      "tweet_id": "2123497282301522098",
-      "type": "url",
-      "value": "https://zbnebc.com/route-page.js?v=4"
-    },
-    "zbxgana.com": {
-      "confidence": 0.5,
-      "date": "2026-11-19 22:33:06",
-      "enriched_at": "2026-11-20T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "c2",
-        "malware"
-      ],
-      "summary": "Fake 'LetsVPN.exe' sample seen from Hong Kong with undetected C2 domain and IP.",
-      "threat_type": "c2",
-      "tweet_id": "2123545128543367435",
-      "type": "domain",
-      "value": "zbxgana.com"
-    },
     "zdazs.com": {
       "confidence": 0.9,
       "date": "2026-12-08 13:57:08",
@@ -86750,22 +85446,6 @@
       "tweet_id": "2129149500031705431",
       "type": "domain",
       "value": "zmodrelay.com"
-    },
-    "zobtep.com": {
-      "confidence": 0.85,
-      "date": "2026-11-19 20:56:00",
-      "enriched_at": "2026-11-20T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "clickfix",
-        "fakecaptcha",
-        "phishing"
-      ],
-      "summary": "Fake Google Merchant Center pages with fake Cloudflare verification (ClickFix) prompting Win+R, Ctrl+V, Enter; 24 domains identified.",
-      "threat_type": "phishing",
-      "tweet_id": "2123520689915445369",
-      "type": "domain",
-      "value": "zobtep.com"
     },
     "zoom03z.us": {
       "confidence": 0.8,
@@ -87246,6 +85926,6 @@
       "value": "\u8acb\u6c42\u66f8\u660e\u7d30\u66f8.pdf.zip"
     }
   },
-  "generated_at": "2026-12-19T18:40:04Z",
+  "generated_at": "2026-12-20T00:40:04Z",
   "window_days": 30
 }
