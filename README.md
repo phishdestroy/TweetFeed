@@ -54,7 +54,7 @@ If you like the project, please consider:
     </thead>
     <tbody>
     <tr>
-        <th colspan=4>2026-12-20 15:30:35 (UTC)</th>
+        <th colspan=4>2026-12-20 15:45:35 (UTC)</th>
     </tr>
     <tr>
             <th>Today</th>
@@ -187,8 +187,8 @@ Full request/response shapes live in the <a href="https://tweetfeed.live/openapi
 
 | Type | Today | Week | Month | Year |
 | :--- | :---: | :---: | :---: | :---: |
-| **:link: URLs** | 74 | 708 | 3884 | 43702 |
-| **:globe_with_meridians: Domains** | 54 | 523 | 2857 | 36910 |
+| **:link: URLs** | 76 | 710 | 3886 | 43704 |
+| **:globe_with_meridians: Domains** | 56 | 525 | 2859 | 36912 |
 | **:triangular_flag_on_post: IPs** | 84 | 262 | 1172 | 9091 |
 | **:1234: SHA256** | 14 | 266 | 1149 | 4541 |
 | **:1234: MD5** | 4 | 73 | 254 | 2178 |
@@ -204,7 +204,7 @@ Full request/response shapes live in the <a href="https://tweetfeed.live/openapi
 <!-- TAG_TABLE_START -->
 | Tag | Today | Week | Month | Year |
 | :--- | :---: | :---: | :---: | :---: |
-| **#phishing** | 84 | 555 | 2321 | 31179 |
+| **#phishing** | 88 | 559 | 2325 | 31183 |
 | **#Kimsuky** | 0 | 8 | 81 | 13456 |
 | **#DPRK** | 0 | 1 | 9 | 11696 |
 | **#malware** | 6 | 269 | 1452 | 6124 |
@@ -234,11 +234,11 @@ These are the busiest 10 of <!-- TAG_COUNT_START -->95<!-- TAG_COUNT_END --> tag
 | **#3** | [patialavii](https://x.com/patialavii) | 16 |
 | **#4** | [smica83](https://x.com/smica83) | 15 |
 | **#5** | [dimitribest](https://x.com/dimitribest) | 12 |
-| **#6** | [Fact_Finder03](https://x.com/Fact_Finder03) | 11 |
-| **#7** | [ViriBack](https://x.com/ViriBack) | 11 |
-| **#8** | [sicehice](https://x.com/sicehice) | 10 |
-| **#9** | [PhishStats](https://x.com/PhishStats) | 9 |
-| **#10** | [inf0stache](https://x.com/inf0stache) | 9 |
+| **#6** | [kubotaa3](https://x.com/kubotaa3) | 12 |
+| **#7** | [Fact_Finder03](https://x.com/Fact_Finder03) | 11 |
+| **#8** | [ViriBack](https://x.com/ViriBack) | 11 |
+| **#9** | [sicehice](https://x.com/sicehice) | 10 |
+| **#10** | [PhishStats](https://x.com/PhishStats) | 9 |
 <!-- TOP_REPORTERS_END -->
 
 </div>
