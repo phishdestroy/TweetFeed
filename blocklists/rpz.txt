@@ -1,7 +1,7 @@
 ; TweetFeed blocklist - Response Policy Zone (BIND/Unbound/PowerDNS Recursor)
 ; Window: 30 days
-; Entries: 2553
-; Updated: 2026-12-20T06:45:30Z
+; Entries: 2556
+; Updated: 2026-12-20T07:30:31Z
 ; Regenerated every 15 min - poll at most every 15 min
 ; Send If-None-Match (ETag) or If-Modified-Since to receive 304 Not Modified
 ; License: CC0
@@ -10,7 +10,7 @@
 ; Community-reported IOCs. Use at your own risk.
 
 $TTL 300
-@ IN SOA localhost. root.localhost. (1797749130 43200 3600 259200 300)
+@ IN SOA localhost. root.localhost. (1797751831 43200 3600 259200 300)
 @ IN NS localhost.
 
 ; == entries ==
@@ -1256,6 +1256,8 @@ dbcsb.com.my CNAME .
 *.dbcsb.com.my CNAME .
 dcvbnm.asia CNAME .
 *.dcvbnm.asia CNAME .
+dd.localhost.run CNAME .
+*.dd.localhost.run CNAME .
 ddfkljuvnnoifrsdfhtiop.top CNAME .
 *.ddfkljuvnnoifrsdfhtiop.top CNAME .
 de-lcloud.co CNAME .
@@ -1626,6 +1628,8 @@ file-zilla.com CNAME .
 *.file-zilla.com CNAME .
 filedump.dk CNAME .
 *.filedump.dk CNAME .
+files.gobusiness.sbs CNAME .
+*.files.gobusiness.sbs CNAME .
 filetoshare.xyz CNAME .
 *.filetoshare.xyz CNAME .
 filter-check.sonic-c2-front.workers.dev CNAME .
@@ -3530,6 +3534,8 @@ outiooooredirect365.authoutoollooooooookreddirreccct.sbs CNAME .
 *.outiooooredirect365.authoutoollooooooookreddirreccct.sbs CNAME .
 outlook-cloud-microsoft.sfo3.digitaloceanspaces.com CNAME .
 *.outlook-cloud-microsoft.sfo3.digitaloceanspaces.com CNAME .
+overlord.gobusiness.sbs CNAME .
+*.overlord.gobusiness.sbs CNAME .
 overlord.milky1337.ru CNAME .
 *.overlord.milky1337.ru CNAME .
 owainbox-review.info CNAME .
