@@ -54,7 +54,7 @@ If you like the project, please consider:
     </thead>
     <tbody>
     <tr>
-        <th colspan=4>2026-12-20 14:45:40 (UTC)</th>
+        <th colspan=4>2026-12-20 15:00:37 (UTC)</th>
     </tr>
     <tr>
             <th>Today</th>
@@ -187,10 +187,10 @@ Full request/response shapes live in the <a href="https://tweetfeed.live/openapi
 
 | Type | Today | Week | Month | Year |
 | :--- | :---: | :---: | :---: | :---: |
-| **:link: URLs** | 59 | 693 | 3869 | 43687 |
-| **:globe_with_meridians: Domains** | 46 | 515 | 2849 | 36902 |
-| **:triangular_flag_on_post: IPs** | 75 | 253 | 1163 | 9082 |
-| **:1234: SHA256** | 11 | 263 | 1146 | 4538 |
+| **:link: URLs** | 70 | 704 | 3880 | 43698 |
+| **:globe_with_meridians: Domains** | 52 | 521 | 2855 | 36908 |
+| **:triangular_flag_on_post: IPs** | 79 | 257 | 1167 | 9086 |
+| **:1234: SHA256** | 14 | 266 | 1149 | 4541 |
 | **:1234: MD5** | 1 | 70 | 251 | 2175 |
 
 </div>
@@ -232,13 +232,13 @@ These are the busiest 10 of <!-- TAG_COUNT_START -->95<!-- TAG_COUNT_END --> tag
 | **#1** | [skocherhan](https://x.com/skocherhan) | 59 |
 | **#2** | [Malwarehunterr](https://x.com/Malwarehunterr) | 40 |
 | **#3** | [patialavii](https://x.com/patialavii) | 16 |
-| **#4** | [dimitribest](https://x.com/dimitribest) | 12 |
-| **#5** | [Fact_Finder03](https://x.com/Fact_Finder03) | 11 |
-| **#6** | [PhishStats](https://x.com/PhishStats) | 9 |
-| **#7** | [smica83](https://x.com/smica83) | 9 |
-| **#8** | [masaomi346](https://x.com/masaomi346) | 6 |
-| **#9** | [phishunt_io](https://x.com/phishunt_io) | 6 |
-| **#10** | [AaronCTI](https://x.com/AaronCTI) | 6 |
+| **#4** | [smica83](https://x.com/smica83) | 15 |
+| **#5** | [dimitribest](https://x.com/dimitribest) | 12 |
+| **#6** | [Fact_Finder03](https://x.com/Fact_Finder03) | 11 |
+| **#7** | [PhishStats](https://x.com/PhishStats) | 9 |
+| **#8** | [inf0stache](https://x.com/inf0stache) | 9 |
+| **#9** | [ViriBack](https://x.com/ViriBack) | 7 |
+| **#10** | [masaomi346](https://x.com/masaomi346) | 6 |
 <!-- TOP_REPORTERS_END -->
 
 </div>
