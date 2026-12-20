@@ -54,7 +54,7 @@ If you like the project, please consider:
     </thead>
     <tbody>
     <tr>
-        <th colspan=4>2026-12-20 11:45:28 (UTC)</th>
+        <th colspan=4>2026-12-20 12:00:35 (UTC)</th>
     </tr>
     <tr>
             <th>Today</th>
@@ -189,7 +189,7 @@ Full request/response shapes live in the <a href="https://tweetfeed.live/openapi
 | :--- | :---: | :---: | :---: | :---: |
 | **:link: URLs** | 53 | 687 | 3863 | 43681 |
 | **:globe_with_meridians: Domains** | 42 | 511 | 2845 | 36898 |
-| **:triangular_flag_on_post: IPs** | 60 | 238 | 1148 | 9067 |
+| **:triangular_flag_on_post: IPs** | 66 | 244 | 1154 | 9073 |
 | **:1234: SHA256** | 7 | 259 | 1142 | 4534 |
 | **:1234: MD5** | 0 | 69 | 250 | 2174 |
 
@@ -208,7 +208,7 @@ Full request/response shapes live in the <a href="https://tweetfeed.live/openapi
 | **#Kimsuky** | 0 | 8 | 81 | 13456 |
 | **#DPRK** | 0 | 1 | 9 | 11696 |
 | **#malware** | 6 | 269 | 1452 | 6124 |
-| **#C2** | 0 | 41 | 199 | 2226 |
+| **#C2** | 6 | 47 | 205 | 2232 |
 | **#scam** | 0 | 0 | 30 | 1931 |
 | **#ClickFix** | 0 | 140 | 339 | 1819 |
 | **#APT** | 0 | 41 | 116 | 1548 |
@@ -236,9 +236,9 @@ These are the busiest 10 of <!-- TAG_COUNT_START -->95<!-- TAG_COUNT_END --> tag
 | **#5** | [smica83](https://x.com/smica83) | 9 |
 | **#6** | [PhishStats](https://x.com/PhishStats) | 8 |
 | **#7** | [masaomi346](https://x.com/masaomi346) | 6 |
-| **#8** | [kubotaa3](https://x.com/kubotaa3) | 5 |
-| **#9** | [TKemmerling](https://x.com/TKemmerling) | 4 |
-| **#10** | [Scott_Helme](https://x.com/Scott_Helme) | 4 |
+| **#8** | [Fact_Finder03](https://x.com/Fact_Finder03) | 6 |
+| **#9** | [kubotaa3](https://x.com/kubotaa3) | 5 |
+| **#10** | [TKemmerling](https://x.com/TKemmerling) | 4 |
 <!-- TOP_REPORTERS_END -->
 
 </div>
