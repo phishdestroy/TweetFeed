@@ -54,7 +54,7 @@ If you like the project, please consider:
     </thead>
     <tbody>
     <tr>
-        <th colspan=4>2026-12-20 19:00:30 (UTC)</th>
+        <th colspan=4>2026-12-20 19:15:29 (UTC)</th>
     </tr>
     <tr>
             <th>Today</th>
@@ -187,8 +187,8 @@ Full request/response shapes live in the <a href="https://tweetfeed.live/openapi
 
 | Type | Today | Week | Month | Year |
 | :--- | :---: | :---: | :---: | :---: |
-| **:link: URLs** | 85 | 719 | 3895 | 43713 |
-| **:globe_with_meridians: Domains** | 65 | 534 | 2868 | 36921 |
+| **:link: URLs** | 96 | 730 | 3906 | 43724 |
+| **:globe_with_meridians: Domains** | 76 | 545 | 2879 | 36932 |
 | **:triangular_flag_on_post: IPs** | 85 | 263 | 1173 | 9092 |
 | **:1234: SHA256** | 14 | 266 | 1149 | 4541 |
 | **:1234: MD5** | 4 | 73 | 254 | 2178 |
@@ -232,13 +232,13 @@ These are the busiest 10 of <!-- TAG_COUNT_START -->95<!-- TAG_COUNT_END --> tag
 | **#1** | [skocherhan](https://x.com/skocherhan) | 59 |
 | **#2** | [Malwarehunterr](https://x.com/Malwarehunterr) | 44 |
 | **#3** | [kubotaa3](https://x.com/kubotaa3) | 23 |
-| **#4** | [patialavii](https://x.com/patialavii) | 16 |
-| **#5** | [smica83](https://x.com/smica83) | 15 |
-| **#6** | [dimitribest](https://x.com/dimitribest) | 12 |
-| **#7** | [PhishStats](https://x.com/PhishStats) | 11 |
-| **#8** | [Fact_Finder03](https://x.com/Fact_Finder03) | 11 |
-| **#9** | [ViriBack](https://x.com/ViriBack) | 11 |
-| **#10** | [sicehice](https://x.com/sicehice) | 10 |
+| **#4** | [LandscapeThreat](https://x.com/LandscapeThreat) | 22 |
+| **#5** | [patialavii](https://x.com/patialavii) | 16 |
+| **#6** | [smica83](https://x.com/smica83) | 15 |
+| **#7** | [dimitribest](https://x.com/dimitribest) | 12 |
+| **#8** | [PhishStats](https://x.com/PhishStats) | 11 |
+| **#9** | [Fact_Finder03](https://x.com/Fact_Finder03) | 11 |
+| **#10** | [ViriBack](https://x.com/ViriBack) | 11 |
 <!-- TOP_REPORTERS_END -->
 
 </div>
