@@ -54,7 +54,7 @@ If you like the project, please consider:
     </thead>
     <tbody>
     <tr>
-        <th colspan=4>2026-12-21 08:45:31 (UTC)</th>
+        <th colspan=4>2026-12-21 09:00:33 (UTC)</th>
     </tr>
     <tr>
             <th>Today</th>
@@ -187,11 +187,11 @@ Full request/response shapes live in the <a href="https://tweetfeed.live/openapi
 
 | Type | Today | Week | Month | Year |
 | :--- | :---: | :---: | :---: | :---: |
-| **:link: URLs** | 68 | 704 | 3871 | 43688 |
-| **:globe_with_meridians: Domains** | 53 | 519 | 2853 | 36881 |
-| **:triangular_flag_on_post: IPs** | 12 | 250 | 1165 | 9107 |
+| **:link: URLs** | 71 | 707 | 3874 | 43691 |
+| **:globe_with_meridians: Domains** | 55 | 521 | 2855 | 36883 |
+| **:triangular_flag_on_post: IPs** | 13 | 251 | 1166 | 9108 |
 | **:1234: SHA256** | 5 | 262 | 1131 | 4568 |
-| **:1234: MD5** | 3 | 70 | 237 | 2179 |
+| **:1234: MD5** | 4 | 71 | 238 | 2180 |
 
 </div>
 
@@ -212,7 +212,7 @@ Full request/response shapes live in the <a href="https://tweetfeed.live/openapi
 | **#scam** | 0 | 0 | 30 | 1907 |
 | **#ClickFix** | 17 | 162 | 361 | 1841 |
 | **#APT** | 0 | 41 | 92 | 1544 |
-| **#opendir** | 0 | 1 | 16 | 677 |
+| **#opendir** | 7 | 8 | 23 | 684 |
 | **#ransomware** | 0 | 3 | 43 | 674 |
 <!-- TAG_TABLE_END -->
 
@@ -231,14 +231,14 @@ These are the busiest 10 of <!-- TAG_COUNT_START -->95<!-- TAG_COUNT_END --> tag
 | :--- | :---: | :---: |
 | **#1** | [Malwarehunterr](https://x.com/Malwarehunterr) | 102 |
 | **#2** | [ElementalX2](https://x.com/ElementalX2) | 8 |
-| **#3** | [masaomi346](https://x.com/masaomi346) | 6 |
-| **#4** | [bomccss](https://x.com/bomccss) | 5 |
-| **#5** | [Darkfibr3](https://x.com/Darkfibr3) | 4 |
-| **#6** | [skocherhan](https://x.com/skocherhan) | 3 |
-| **#7** | [suyog41](https://x.com/suyog41) | 3 |
-| **#8** | [phishunt_io](https://x.com/phishunt_io) | 3 |
-| **#9** | [ReBensk](https://x.com/ReBensk) | 2 |
-| **#10** | [sakaijjang](https://x.com/sakaijjang) | 2 |
+| **#3** | [JAMESWT_WT](https://x.com/JAMESWT_WT) | 7 |
+| **#4** | [masaomi346](https://x.com/masaomi346) | 6 |
+| **#5** | [bomccss](https://x.com/bomccss) | 5 |
+| **#6** | [Darkfibr3](https://x.com/Darkfibr3) | 4 |
+| **#7** | [skocherhan](https://x.com/skocherhan) | 3 |
+| **#8** | [suyog41](https://x.com/suyog41) | 3 |
+| **#9** | [phishunt_io](https://x.com/phishunt_io) | 3 |
+| **#10** | [ReBensk](https://x.com/ReBensk) | 2 |
 <!-- TOP_REPORTERS_END -->
 
 </div>
