@@ -1,7 +1,7 @@
 ; TweetFeed blocklist - Response Policy Zone (BIND/Unbound/PowerDNS Recursor)
 ; Window: 30 days
-; Entries: 2638
-; Updated: 2026-12-21T12:15:32Z
+; Entries: 2639
+; Updated: 2026-12-21T12:30:34Z
 ; Regenerated every 15 min - poll at most every 15 min
 ; Send If-None-Match (ETag) or If-Modified-Since to receive 304 Not Modified
 ; License: CC0
@@ -10,7 +10,7 @@
 ; Community-reported IOCs. Use at your own risk.
 
 $TTL 300
-@ IN SOA localhost. root.localhost. (1797855332 43200 3600 259200 300)
+@ IN SOA localhost. root.localhost. (1797856234 43200 3600 259200 300)
 @ IN NS localhost.
 
 ; == entries ==
@@ -2864,6 +2864,8 @@ latestversion.live CNAME .
 *.latestversion.live CNAME .
 latestversion.online CNAME .
 *.latestversion.online CNAME .
+lavazza.ch CNAME .
+*.lavazza.ch CNAME .
 layua.click CNAME .
 *.layua.click CNAME .
 lazada.mail-verify-center.com CNAME .

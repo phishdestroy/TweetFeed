@@ -54,7 +54,7 @@ If you like the project, please consider:
     </thead>
     <tbody>
     <tr>
-        <th colspan=4>2026-12-21 12:15:33 (UTC)</th>
+        <th colspan=4>2026-12-21 12:30:35 (UTC)</th>
     </tr>
     <tr>
             <th>Today</th>
@@ -187,8 +187,8 @@ Full request/response shapes live in the <a href="https://tweetfeed.live/openapi
 
 | Type | Today | Week | Month | Year |
 | :--- | :---: | :---: | :---: | :---: |
-| **:link: URLs** | 207 | 843 | 4010 | 43827 |
-| **:globe_with_meridians: Domains** | 107 | 573 | 2907 | 36935 |
+| **:link: URLs** | 211 | 847 | 4014 | 43831 |
+| **:globe_with_meridians: Domains** | 111 | 577 | 2911 | 36939 |
 | **:triangular_flag_on_post: IPs** | 101 | 339 | 1254 | 9196 |
 | **:1234: SHA256** | 10 | 267 | 1136 | 4573 |
 | **:1234: MD5** | 4 | 71 | 238 | 2180 |
@@ -211,7 +211,7 @@ Full request/response shapes live in the <a href="https://tweetfeed.live/openapi
 | **#C2** | 1 | 39 | 205 | 2240 |
 | **#scam** | 0 | 0 | 30 | 1907 |
 | **#ClickFix** | 17 | 162 | 361 | 1841 |
-| **#APT** | 3 | 44 | 95 | 1547 |
+| **#APT** | 7 | 48 | 99 | 1551 |
 | **#opendir** | 7 | 8 | 23 | 684 |
 | **#ransomware** | 0 | 3 | 43 | 674 |
 <!-- TAG_TABLE_END -->
@@ -236,9 +236,9 @@ These are the busiest 10 of <!-- TAG_COUNT_START -->95<!-- TAG_COUNT_END --> tag
 | **#5** | [masaomi346](https://x.com/masaomi346) | 10 |
 | **#6** | [JAMESWT_WT](https://x.com/JAMESWT_WT) | 9 |
 | **#7** | [ElementalX2](https://x.com/ElementalX2) | 8 |
-| **#8** | [AaronCTI](https://x.com/AaronCTI) | 6 |
-| **#9** | [skocherhan](https://x.com/skocherhan) | 5 |
-| **#10** | [bomccss](https://x.com/bomccss) | 5 |
+| **#8** | [byrne_emmy12099](https://x.com/byrne_emmy12099) | 7 |
+| **#9** | [AaronCTI](https://x.com/AaronCTI) | 6 |
+| **#10** | [skocherhan](https://x.com/skocherhan) | 5 |
 <!-- TOP_REPORTERS_END -->
 
 </div>
