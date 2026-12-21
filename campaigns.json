@@ -1,9 +1,8 @@
 {
-  "campaign_count": 57,
+  "campaign_count": 54,
   "campaigns": [
     {
       "activity": {
-        "2026-11-20": 2,
         "2026-11-24": 4,
         "2026-11-26": 8,
         "2026-12-01": 2,
@@ -33,12 +32,12 @@
       },
       "confidence": "medium",
       "context": "ValleyRAT samples delivered as zip files, with C2 endpoints on high TCP ports. Enrichment describes Japanese tax and invoice malspam. The grouping rests on the family tag.",
-      "enriched_count": 102,
+      "enriched_count": 100,
       "families": {
         "Overlord": 5,
-        "ValleyRAT": 29
+        "ValleyRAT": 27
       },
-      "first_seen": "2026-11-20",
+      "first_seen": "2026-11-24",
       "history": {
         "by_pattern": [],
         "domains_365d": 7,
@@ -68,17 +67,12 @@
         {
           "country": "HK",
           "ip_count": 1,
-          "org": "AS132203 Tencent Building, Kejizhongyi Avenue"
-        },
-        {
-          "country": "HK",
-          "ip_count": 1,
           "org": "AS54801 Zillion Network Inc."
         }
       ],
-      "ioc_count": 102,
+      "ioc_count": 100,
       "ioc_count_1d": 0,
-      "ioc_count_30d": 102,
+      "ioc_count_30d": 100,
       "ioc_count_7d": 37,
       "iocs": [
         {
@@ -286,10 +280,6 @@
             "threat_type": "malware"
           },
           "date": "2026-12-18 08:50:59",
-          "net": {
-            "country": "HK",
-            "org": "AS132203 Tencent Building, Kejizhongyi Avenue"
-          },
           "tags": [
             "#ValleyRAT"
           ],
@@ -329,6 +319,19 @@
           "ai": {
             "threat_type": "malware"
           },
+          "date": "2026-12-15 09:11:21",
+          "tags": [
+            "#ValleyRAT"
+          ],
+          "tweet": "https://x.com/tdatwja/status/2132765442674753629",
+          "type": "sha256",
+          "user": "tdatwja",
+          "value": "a150614db8802e3700db945c42f7e9c2fb03cfdcbea7854b0b072a2e35a11b77"
+        },
+        {
+          "ai": {
+            "threat_type": "malware"
+          },
           "date": "2026-12-15 06:55:33",
           "tags": [
             "#ValleyRAT"
@@ -343,10 +346,6 @@
             "threat_type": "malware"
           },
           "date": "2026-12-15 06:55:33",
-          "net": {
-            "country": "HK",
-            "org": "AS132203 Tencent Building, Kejizhongyi Avenue"
-          },
           "tags": [
             "#ValleyRAT"
           ],
@@ -373,10 +372,6 @@
             "threat_type": "malware"
           },
           "date": "2026-12-14 08:43:20",
-          "net": {
-            "country": "HK",
-            "org": "AS132203 Tencent Building, Kejizhongyi Avenue"
-          },
           "tags": [
             "#ValleyRAT"
           ],
@@ -398,19 +393,6 @@
           "type": "domain",
           "user": "tdatwja",
           "value": "inv2026121010651.zip"
-        },
-        {
-          "ai": {
-            "threat_type": "malware"
-          },
-          "date": "2026-12-11 09:11:22",
-          "tags": [
-            "#ValleyRAT"
-          ],
-          "tweet": "https://x.com/tdatwja/status/2131315895469568118",
-          "type": "domain",
-          "user": "tdatwja",
-          "value": "rkm-20260817-3684.zip"
         },
         {
           "ai": {
@@ -445,7 +427,7 @@
       "targeted_country": null,
       "targeted_sector": null,
       "threat_types": {
-        "c2": 6,
+        "c2": 4,
         "malware": 96
       },
       "ttps": [
@@ -458,7 +440,7 @@
         "ip": 11,
         "md5": 47,
         "sha256": 18,
-        "url": 19
+        "url": 17
       }
     },
     {
@@ -920,7 +902,8 @@
         "2026-12-04": 52,
         "2026-12-10": 25,
         "2026-12-11": 2,
-        "2026-12-15": 1
+        "2026-12-15": 1,
+        "2026-12-21": 2
       },
       "anchors": {
         "registered_domains": [
@@ -1001,11 +984,23 @@
           "org": "AS58061 Scalaxy B.V."
         }
       ],
-      "ioc_count": 85,
-      "ioc_count_1d": 0,
-      "ioc_count_30d": 85,
-      "ioc_count_7d": 1,
+      "ioc_count": 87,
+      "ioc_count_1d": 2,
+      "ioc_count_30d": 87,
+      "ioc_count_7d": 3,
       "iocs": [
+        {
+          "date": "2026-12-21 04:35:56",
+          "tags": [
+            "#Android",
+            "#Trojan",
+            "#malware"
+          ],
+          "tweet": "https://x.com/ReBensk/status/2134870458898219336",
+          "type": "md5",
+          "user": "ReBensk",
+          "value": "ba4fa7516e320dff17678e8a98ef4079"
+        },
         {
           "ai": {
             "family": "Shoulaoshou",
@@ -1203,19 +1198,6 @@
           "tweet": "https://x.com/Malwarehunterr/status/2128897118563909990",
           "type": "url",
           "user": "Malwarehunterr",
-          "value": "http://cc-okx.sh.cn"
-        },
-        {
-          "ai": {
-            "threat_type": "scam"
-          },
-          "date": "2026-12-04 17:00:00",
-          "tags": [
-            "#Android"
-          ],
-          "tweet": "https://x.com/Malwarehunterr/status/2128897118563909990",
-          "type": "url",
-          "user": "Malwarehunterr",
           "value": "http://9okx.cn"
         },
         {
@@ -1381,25 +1363,19 @@
           "value": "https://binancezhongwenguanwangdd.org.cn/udjs.js"
         }
       ],
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-21",
       "member_cluster_ids": [
         "tfc-d64110d8599d"
       ],
       "name": "Fake Binance and OKX download sites pushing Android APKs",
       "related": {
-        "checked_at": "2026-12-20T06:28:32Z",
-        "match_count": 2,
+        "checked_at": "2026-12-21T06:27:28Z",
+        "match_count": 1,
         "matches": [
           {
             "asn": "AS138415",
             "company": "binance",
             "domain": "binancezhongwenguanwangdd.org.cn",
-            "match": "exact"
-          },
-          {
-            "asn": "AS138415",
-            "company": "binance",
-            "domain": "ouegw.org.cn",
             "match": "exact"
           }
         ],
@@ -1438,7 +1414,7 @@
       "types": {
         "domain": 32,
         "ip": 5,
-        "md5": 1,
+        "md5": 3,
         "sha256": 4,
         "url": 43
       }
@@ -1672,7 +1648,7 @@
       "ioc_count": 74,
       "ioc_count_1d": 0,
       "ioc_count_30d": 74,
-      "ioc_count_7d": 13,
+      "ioc_count_7d": 9,
       "iocs": [
         {
           "ai": {
@@ -2531,7 +2507,7 @@
         ]
       },
       "confidence": "medium",
-      "context": "ScreenConnect MSI and EXE installers served from screenconnect.com instances, DigitalOcean Spaces, Cloudflare R2 buckets and other hosts. Enrichment ties them to fake DocuSign and Adobe pages and script droppers.",
+      "context": "ScreenConnect MSI and EXE installers served from screenconnect.com instances, DigitalOcean Spaces and Cloudflare R2 buckets, and other hosts. Enrichment ties them to fake DocuSign and Adobe pages and script droppers.",
       "enriched_count": 45,
       "families": {
         "ScreenConnect": 31
@@ -2550,7 +2526,7 @@
       "ioc_count": 45,
       "ioc_count_1d": 0,
       "ioc_count_30d": 45,
-      "ioc_count_7d": 15,
+      "ioc_count_7d": 13,
       "iocs": [
         {
           "ai": {
@@ -2936,6 +2912,934 @@
     },
     {
       "activity": {
+        "2026-11-21": 3,
+        "2026-11-22": 2,
+        "2026-11-23": 4,
+        "2026-11-24": 2,
+        "2026-11-25": 13,
+        "2026-11-27": 4,
+        "2026-12-04": 4,
+        "2026-12-10": 1,
+        "2026-12-11": 2,
+        "2026-12-15": 2,
+        "2026-12-20": 5
+      },
+      "anchors": {
+        "registered_domains": [
+          "google-917533.com",
+          "google-account-alerts.com",
+          "google-passkeycare.com",
+          "google-static-09.com",
+          "google.com",
+          "googlebytestream.com",
+          "googlecloudservices.com",
+          "gwebportal.duckdns.org"
+        ],
+        "tags": [
+          "#AiTM",
+          "#ClickFix",
+          "#GuLoader",
+          "#Remcos"
+        ],
+        "url_path_patterns": [
+          "/api/device",
+          "/capture",
+          "/capture/ws",
+          "/file/d",
+          "/g-bridge.js",
+          "/g-pages/signin.html",
+          "/macros/s"
+        ]
+      },
+      "confidence": "low",
+      "context": "Google-themed lookalike domains, a Drive download URL and a C2 IP tagged Remcos and GuLoader. Enrichment also notes EtherHiding on a googlecloudservices.com subdomain, so the families differ.",
+      "enriched_count": 42,
+      "families": {
+        "DcRat": 1,
+        "GuLoader": 1,
+        "Remcos": 5,
+        "Tripaul": 2,
+        "Tripaul Google AIO Panel": 11
+      },
+      "first_seen": "2026-11-21",
+      "history": {
+        "by_pattern": [],
+        "domains_365d": 8,
+        "first_seen_365d": "2026-01-04",
+        "iocs_365d": 87,
+        "iocs_before_window": 63,
+        "last_seen_365d": "2026-12-20",
+        "window_days": 365
+      },
+      "id": "tfc-dcdb1a914166",
+      "infra": [
+        {
+          "country": "SI",
+          "ip_count": 1,
+          "org": "AS197769 VPS Dedicated LLC"
+        },
+        {
+          "country": "US",
+          "ip_count": 1,
+          "org": "AS36352 HostPapa"
+        },
+        {
+          "country": "CH",
+          "ip_count": 1,
+          "org": "AS402253 SKN Subnet & Telecom Ltd"
+        },
+        {
+          "country": "NL",
+          "ip_count": 1,
+          "org": "AS49981 WorldStream B.V."
+        }
+      ],
+      "ioc_count": 42,
+      "ioc_count_1d": 3,
+      "ioc_count_30d": 42,
+      "ioc_count_7d": 7,
+      "iocs": [
+        {
+          "ai": {
+            "threat_type": "malware"
+          },
+          "date": "2026-12-20 21:39:28",
+          "tags": [
+            "#ClickFix",
+            "#malware"
+          ],
+          "tweet": "https://x.com/Malwarehunterr/status/2134765654117134426",
+          "type": "url",
+          "user": "Malwarehunterr",
+          "value": "https://script.google.com/macros/s/AKfycbzs0vQRvI-2Bx4VUUCxUA4k64HdkiHicTmuK3y1MXAl7AgjPIWtRBZqH0v6EzzeuBaH/exec"
+        },
+        {
+          "ai": {
+            "threat_type": "phishing"
+          },
+          "date": "2026-12-20 09:56:50",
+          "tags": [
+            "#AiTM",
+            "#phishing"
+          ],
+          "tweet": "https://x.com/Malwarehunterr/status/2134588831047536951",
+          "type": "url",
+          "user": "Malwarehunterr",
+          "value": "http://googlebytestream.com"
+        },
+        {
+          "ai": {
+            "threat_type": "phishing"
+          },
+          "date": "2026-12-20 05:04:41",
+          "tags": [
+            "#phishing"
+          ],
+          "tweet": "https://x.com/patialavii/status/2134515308857815334",
+          "type": "url",
+          "user": "patialavii",
+          "value": "http://google-account-alerts.com"
+        },
+        {
+          "ai": {
+            "threat_type": "phishing"
+          },
+          "date": "2026-12-15 08:39:08",
+          "tags": [
+            "#phishing"
+          ],
+          "tweet": "https://x.com/skocherhan/status/2132757337022607774",
+          "type": "url",
+          "user": "skocherhan",
+          "value": "http://google-passkeycare.com"
+        },
+        {
+          "ai": {
+            "family": "Remcos",
+            "threat_type": "malware"
+          },
+          "date": "2026-12-11 16:35:37",
+          "net": {
+            "country": "CH",
+            "org": "AS402253 SKN Subnet & Telecom Ltd"
+          },
+          "tags": [],
+          "tweet": "https://x.com/raghav127001/status/2131427695372501251",
+          "type": "ip",
+          "user": "raghav127001",
+          "value": "209.99.187.102"
+        },
+        {
+          "ai": {
+            "threat_type": "malware"
+          },
+          "date": "2026-12-11 08:47:22",
+          "tags": [],
+          "tweet": "https://x.com/bomccss/status/2131309856863015141",
+          "type": "url",
+          "user": "bomccss",
+          "value": "https://drive.google.com/uc?export=download&id=1AtTd3y5K6ala-9Bw_N5TY0F8xM2aYqkT"
+        },
+        {
+          "ai": {
+            "family": "DcRat",
+            "threat_type": "c2"
+          },
+          "date": "2026-12-10 15:15:35",
+          "tags": [],
+          "tweet": "https://x.com/0xb1lal/status/2131045169302786396",
+          "type": "url",
+          "user": "0xb1lal",
+          "value": "https://drive.google.com/file/d/invoice_202610.pdf"
+        },
+        {
+          "ai": {
+            "threat_type": "malware"
+          },
+          "date": "2026-12-04 16:36:30",
+          "tags": [],
+          "tweet": "https://x.com/skocherhan/status/2128891203890643229",
+          "type": "domain",
+          "user": "skocherhan",
+          "value": "lovelybake.googlecloudservices.com"
+        },
+        {
+          "ai": {
+            "threat_type": "malware"
+          },
+          "date": "2026-12-04 16:36:30",
+          "tags": [],
+          "tweet": "https://x.com/skocherhan/status/2128891203890643229",
+          "type": "url",
+          "user": "skocherhan",
+          "value": "http://lovelybake.googlecloudservices.com"
+        },
+        {
+          "ai": {
+            "threat_type": "malware"
+          },
+          "date": "2026-12-04 16:36:30",
+          "tags": [],
+          "tweet": "https://x.com/skocherhan/status/2128891203890643229",
+          "type": "url",
+          "user": "skocherhan",
+          "value": "http://googlecloudservices.com"
+        },
+        {
+          "ai": {
+            "threat_type": "c2"
+          },
+          "date": "2026-11-27 00:45:02",
+          "tags": [
+            "#GuLoader",
+            "#Remcos"
+          ],
+          "tweet": "https://x.com/bomccss/status/2126115042823459058",
+          "type": "url",
+          "user": "bomccss",
+          "value": "http://102.220.161.229:2404"
+        },
+        {
+          "ai": {
+            "threat_type": "c2"
+          },
+          "date": "2026-11-27 00:45:02",
+          "net": {
+            "country": "SI",
+            "org": "AS197769 VPS Dedicated LLC"
+          },
+          "tags": [
+            "#GuLoader",
+            "#Remcos"
+          ],
+          "tweet": "https://x.com/bomccss/status/2126115042823459058",
+          "type": "ip",
+          "user": "bomccss",
+          "value": "102.220.161.229"
+        },
+        {
+          "ai": {
+            "family": "GuLoader",
+            "threat_type": "malware"
+          },
+          "date": "2026-11-27 00:45:01",
+          "tags": [
+            "#GuLoader",
+            "#Remcos"
+          ],
+          "tweet": "https://x.com/bomccss/status/2126115040554307727",
+          "type": "sha256",
+          "user": "bomccss",
+          "value": "9a2db95eefbecfbb86b4307e76ff87e747503c07782dd8db2b0c3efafab1b601"
+        },
+        {
+          "ai": {
+            "family": "Tripaul Google AIO Panel",
+            "threat_type": "phishing"
+          },
+          "date": "2026-11-25 11:54:13",
+          "tags": [
+            "#AiTM",
+            "#ClickFix",
+            "#phishing"
+          ],
+          "tweet": "https://x.com/skocherhan/status/2125558673992753591",
+          "type": "url",
+          "user": "skocherhan",
+          "value": "https://gwebportal.duckdns.org/g-pages/signin.html"
+        },
+        {
+          "ai": {
+            "family": "Tripaul Google AIO Panel",
+            "threat_type": "phishing"
+          },
+          "date": "2026-11-25 11:54:13",
+          "tags": [
+            "#AiTM",
+            "#ClickFix",
+            "#phishing"
+          ],
+          "tweet": "https://x.com/skocherhan/status/2125558673992753591",
+          "type": "url",
+          "user": "skocherhan",
+          "value": "https://gwebportal.duckdns.org"
+        },
+        {
+          "ai": {
+            "family": "Tripaul",
+            "threat_type": "c2"
+          },
+          "date": "2026-11-25 11:54:13",
+          "tags": [
+            "#AiTM",
+            "#ClickFix",
+            "#phishing"
+          ],
+          "tweet": "https://x.com/momomopas/status/2111467680981246260",
+          "type": "url",
+          "user": "momomopas",
+          "value": "http://31.56.19.150"
+        },
+        {
+          "ai": {
+            "family": "Tripaul Google AIO Panel",
+            "threat_type": "phishing"
+          },
+          "date": "2026-11-25 11:54:13",
+          "tags": [
+            "#AiTM",
+            "#ClickFix",
+            "#phishing"
+          ],
+          "tweet": "https://x.com/skocherhan/status/2125558673992753591",
+          "type": "url",
+          "user": "skocherhan",
+          "value": "http://109.236.82.61:3000/ws"
+        },
+        {
+          "ai": {
+            "family": "Tripaul Google AIO Panel",
+            "threat_type": "phishing"
+          },
+          "date": "2026-11-25 11:54:13",
+          "tags": [
+            "#AiTM",
+            "#ClickFix",
+            "#phishing"
+          ],
+          "tweet": "https://x.com/skocherhan/status/2125558673992753591",
+          "type": "url",
+          "user": "skocherhan",
+          "value": "http://109.236.82.61:3000/g-pages/signin.html"
+        },
+        {
+          "ai": {
+            "family": "Tripaul Google AIO Panel",
+            "threat_type": "phishing"
+          },
+          "date": "2026-11-25 11:54:13",
+          "tags": [
+            "#AiTM",
+            "#ClickFix",
+            "#phishing"
+          ],
+          "tweet": "https://x.com/skocherhan/status/2125558673992753591",
+          "type": "url",
+          "user": "skocherhan",
+          "value": "http://109.236.82.61:3000/g-bridge.js"
+        },
+        {
+          "ai": {
+            "family": "Tripaul",
+            "threat_type": "c2"
+          },
+          "date": "2026-11-25 11:54:13",
+          "net": {
+            "country": "DE",
+            "org": null
+          },
+          "tags": [
+            "#AiTM",
+            "#ClickFix",
+            "#phishing"
+          ],
+          "tweet": "https://x.com/momomopas/status/2111467680981246260",
+          "type": "ip",
+          "user": "momomopas",
+          "value": "31.56.19.150"
+        },
+        {
+          "ai": {
+            "threat_type": "malware"
+          },
+          "date": "2026-11-24 07:15:18",
+          "tags": [],
+          "tweet": "https://x.com/LandscapeThreat/status/2125126093065605322",
+          "type": "url",
+          "user": "LandscapeThreat",
+          "value": "http://google-917533.com"
+        },
+        {
+          "ai": {
+            "threat_type": "malware"
+          },
+          "date": "2026-11-24 07:15:18",
+          "tags": [],
+          "tweet": "https://x.com/LandscapeThreat/status/2125126093065605322",
+          "type": "domain",
+          "user": "LandscapeThreat",
+          "value": "google-917533.com"
+        },
+        {
+          "ai": {
+            "threat_type": "scam"
+          },
+          "date": "2026-11-23 20:19:28",
+          "tags": [
+            "#phishing"
+          ],
+          "tweet": "https://x.com/Malwarehunterr/status/2124961048944062922",
+          "type": "url",
+          "user": "Malwarehunterr",
+          "value": "http://google-static-09.com"
+        },
+        {
+          "ai": {
+            "threat_type": "malware"
+          },
+          "date": "2026-11-23 12:42:14",
+          "tags": [],
+          "tweet": "https://x.com/skocherhan/status/2124845982403957006",
+          "type": "url",
+          "user": "skocherhan",
+          "value": "http://google-917533.com"
+        },
+        {
+          "ai": {
+            "family": "Remcos",
+            "threat_type": "malware"
+          },
+          "date": "2026-11-22 13:17:58",
+          "tags": [
+            "#Remcos"
+          ],
+          "tweet": "https://x.com/skocherhan/status/2124492587663011910",
+          "type": "sha256",
+          "user": "skocherhan",
+          "value": "5adde641ee0afab2f89eb04337085b4089685d90990f4d489ba317162b9245de"
+        }
+      ],
+      "last_seen": "2026-12-20",
+      "member_cluster_ids": [
+        "tfc-dcdb1a914166"
+      ],
+      "name": "Google-lookalike domains and Remcos/GuLoader infrastructure",
+      "related": {
+        "checked_at": "2026-12-21T06:27:28Z",
+        "match_count": 2,
+        "matches": [
+          {
+            "asn": "AS47583",
+            "company": "google",
+            "domain": "googlecloudservices.com",
+            "match": "exact"
+          },
+          {
+            "asn": "AS47583",
+            "company": "google",
+            "domain": "lovelybake.googlecloudservices.com",
+            "match": "exact"
+          }
+        ],
+        "source": "phishunt.io"
+      },
+      "reporters": [
+        "0xb1lal",
+        "LandscapeThreat",
+        "Malwarehunterr",
+        "bomccss",
+        "momomopas",
+        "patialavii",
+        "raghav127001",
+        "skocherhan",
+        "smica83"
+      ],
+      "tags": [
+        "#AiTM",
+        "#ClickFix",
+        "#GuLoader",
+        "#Remcos",
+        "#malware",
+        "#phishing"
+      ],
+      "targeted_brand": "Google",
+      "targeted_country": null,
+      "targeted_sector": "technology",
+      "threat_types": {
+        "c2": 6,
+        "malware": 17,
+        "phishing": 17,
+        "scam": 2
+      },
+      "ttps": [
+        "T1588.001",
+        "T1583.001",
+        "T1102"
+      ],
+      "types": {
+        "domain": 9,
+        "ip": 5,
+        "sha256": 4,
+        "url": 24
+      }
+    },
+    {
+      "activity": {
+        "2026-12-12": 10,
+        "2026-12-14": 4,
+        "2026-12-17": 6,
+        "2026-12-20": 18
+      },
+      "anchors": {
+        "registered_domains": [
+          "sagawa-exp10g.club",
+          "sagawa-exp1jj7m.club",
+          "sagawa-exp8whpr.club",
+          "sagawa-expalm.club",
+          "sagawa-expaqpus.club",
+          "sagawa-expawy99.club",
+          "sagawa-expcpo.club",
+          "sagawa-expduc.club",
+          "sagawa-expe9jbh.club",
+          "sagawa-expex780.club",
+          "sagawa-expf2far.club",
+          "sagawa-expf2uo5.club",
+          "sagawa-expg6b.club",
+          "sagawa-expigl.club",
+          "sagawa-expiin.club",
+          "sagawa-expntc.club",
+          "sagawa-expqnf.club",
+          "sagawa-expxgh.club",
+          "sagawa-expxkbcj.club"
+        ],
+        "tags": [],
+        "url_path_patterns": []
+      },
+      "confidence": "medium",
+      "context": "Domains following a sagawa-exp plus short suffix pattern on .club. Enrichment describes Sagawa Express phishing hosted on Alibaba infrastructure.",
+      "enriched_count": 38,
+      "families": {},
+      "first_seen": "2026-12-12",
+      "history": {
+        "by_pattern": [
+          {
+            "domains_365d": 19,
+            "first_seen_365d": "2026-12-12",
+            "regex": "^sagawa\\-exp[a-z0-9-]{3,5}\\.club$"
+          }
+        ],
+        "domains_365d": 19,
+        "first_seen_365d": "2026-12-12",
+        "iocs_365d": 38,
+        "iocs_before_window": 0,
+        "last_seen_365d": "2026-12-20",
+        "window_days": 365
+      },
+      "id": "tfc-59abe398b3b2",
+      "ioc_count": 38,
+      "ioc_count_1d": 14,
+      "ioc_count_30d": 38,
+      "ioc_count_7d": 28,
+      "iocs": [
+        {
+          "ai": {
+            "threat_type": "phishing"
+          },
+          "date": "2026-12-20 15:42:00",
+          "tags": [
+            "#phishing"
+          ],
+          "tweet": "https://x.com/kubotaa3/status/2134675695427284996",
+          "type": "domain",
+          "user": "kubotaa3",
+          "value": "sagawa-expf2far.club"
+        },
+        {
+          "ai": {
+            "threat_type": "phishing"
+          },
+          "date": "2026-12-20 15:42:00",
+          "tags": [
+            "#phishing"
+          ],
+          "tweet": "https://x.com/kubotaa3/status/2134675695427284996",
+          "type": "domain",
+          "user": "kubotaa3",
+          "value": "sagawa-expe9jbh.club"
+        },
+        {
+          "ai": {
+            "threat_type": "phishing"
+          },
+          "date": "2026-12-20 15:42:00",
+          "tags": [
+            "#phishing"
+          ],
+          "tweet": "https://x.com/kubotaa3/status/2134675695427284996",
+          "type": "domain",
+          "user": "kubotaa3",
+          "value": "sagawa-expawy99.club"
+        },
+        {
+          "ai": {
+            "threat_type": "phishing"
+          },
+          "date": "2026-12-20 15:42:00",
+          "tags": [
+            "#phishing"
+          ],
+          "tweet": "https://x.com/kubotaa3/status/2134675695427284996",
+          "type": "domain",
+          "user": "kubotaa3",
+          "value": "sagawa-exp8whpr.club"
+        },
+        {
+          "ai": {
+            "threat_type": "phishing"
+          },
+          "date": "2026-12-20 15:42:00",
+          "tags": [
+            "#phishing"
+          ],
+          "tweet": "https://x.com/kubotaa3/status/2134675695427284996",
+          "type": "domain",
+          "user": "kubotaa3",
+          "value": "sagawa-exp1jj7m.club"
+        },
+        {
+          "ai": {
+            "threat_type": "phishing"
+          },
+          "date": "2026-12-20 15:42:00",
+          "tags": [
+            "#phishing"
+          ],
+          "tweet": "https://x.com/kubotaa3/status/2134675695427284996",
+          "type": "url",
+          "user": "kubotaa3",
+          "value": "https://sagawa-expawy99.club"
+        },
+        {
+          "ai": {
+            "threat_type": "phishing"
+          },
+          "date": "2026-12-20 15:42:00",
+          "tags": [
+            "#phishing"
+          ],
+          "tweet": "https://x.com/kubotaa3/status/2134675695427284996",
+          "type": "url",
+          "user": "kubotaa3",
+          "value": "https://sagawa-exp8whpr.club"
+        },
+        {
+          "ai": {
+            "threat_type": "phishing"
+          },
+          "date": "2026-12-20 15:42:00",
+          "tags": [
+            "#phishing"
+          ],
+          "tweet": "https://x.com/kubotaa3/status/2134675695427284996",
+          "type": "url",
+          "user": "kubotaa3",
+          "value": "https://sagawa-exp1jj7m.club"
+        },
+        {
+          "ai": {
+            "threat_type": "phishing"
+          },
+          "date": "2026-12-20 15:28:36",
+          "tags": [
+            "#phishing"
+          ],
+          "tweet": "https://x.com/kubotaa3/status/2134672323819294805",
+          "type": "domain",
+          "user": "kubotaa3",
+          "value": "sagawa-expxkbcj.club"
+        },
+        {
+          "ai": {
+            "threat_type": "phishing"
+          },
+          "date": "2026-12-20 15:28:36",
+          "tags": [
+            "#phishing"
+          ],
+          "tweet": "https://x.com/kubotaa3/status/2134672323819294805",
+          "type": "domain",
+          "user": "kubotaa3",
+          "value": "sagawa-expaqpus.club"
+        },
+        {
+          "ai": {
+            "threat_type": "phishing"
+          },
+          "date": "2026-12-20 15:28:36",
+          "tags": [
+            "#phishing"
+          ],
+          "tweet": "https://x.com/kubotaa3/status/2134672323819294805",
+          "type": "url",
+          "user": "kubotaa3",
+          "value": "https://sagawa-expaqpus.club"
+        },
+        {
+          "ai": {
+            "threat_type": "phishing"
+          },
+          "date": "2026-12-20 02:49:23",
+          "tags": [
+            "#phishing"
+          ],
+          "tweet": "https://x.com/kubotaa3/status/2134481259053347298",
+          "type": "domain",
+          "user": "kubotaa3",
+          "value": "sagawa-expf2uo5.club"
+        },
+        {
+          "ai": {
+            "threat_type": "phishing"
+          },
+          "date": "2026-12-20 02:49:23",
+          "tags": [
+            "#phishing"
+          ],
+          "tweet": "https://x.com/kubotaa3/status/2134481259053347298",
+          "type": "domain",
+          "user": "kubotaa3",
+          "value": "sagawa-expex780.club"
+        },
+        {
+          "ai": {
+            "threat_type": "phishing"
+          },
+          "date": "2026-12-17 21:11:25",
+          "tags": [
+            "#phishing"
+          ],
+          "tweet": "https://x.com/kubotaa3/status/2133671432890790068",
+          "type": "domain",
+          "user": "kubotaa3",
+          "value": "sagawa-expxgh.club"
+        },
+        {
+          "ai": {
+            "threat_type": "phishing"
+          },
+          "date": "2026-12-17 21:11:25",
+          "tags": [
+            "#phishing"
+          ],
+          "tweet": "https://x.com/kubotaa3/status/2133671432890790068",
+          "type": "domain",
+          "user": "kubotaa3",
+          "value": "sagawa-expqnf.club"
+        },
+        {
+          "ai": {
+            "threat_type": "phishing"
+          },
+          "date": "2026-12-17 21:11:25",
+          "tags": [
+            "#phishing"
+          ],
+          "tweet": "https://x.com/kubotaa3/status/2133671432890790068",
+          "type": "domain",
+          "user": "kubotaa3",
+          "value": "sagawa-expalm.club"
+        },
+        {
+          "ai": {
+            "threat_type": "phishing"
+          },
+          "date": "2026-12-17 21:11:25",
+          "tags": [
+            "#phishing"
+          ],
+          "tweet": "https://x.com/kubotaa3/status/2133671432890790068",
+          "type": "url",
+          "user": "kubotaa3",
+          "value": "https://sagawa-expalm.club"
+        },
+        {
+          "ai": {
+            "threat_type": "phishing"
+          },
+          "date": "2026-12-14 14:15:51",
+          "tags": [
+            "#phishing"
+          ],
+          "tweet": "https://x.com/kubotaa3/status/2132479687524032893",
+          "type": "domain",
+          "user": "kubotaa3",
+          "value": "sagawa-expg6b.club"
+        },
+        {
+          "ai": {
+            "threat_type": "phishing"
+          },
+          "date": "2026-12-14 14:15:51",
+          "tags": [
+            "#phishing"
+          ],
+          "tweet": "https://x.com/kubotaa3/status/2132479687524032893",
+          "type": "domain",
+          "user": "kubotaa3",
+          "value": "sagawa-expcpo.club"
+        },
+        {
+          "ai": {
+            "threat_type": "phishing"
+          },
+          "date": "2026-12-12 16:54:34",
+          "tags": [
+            "#phishing"
+          ],
+          "tweet": "https://x.com/kubotaa3/status/2131794852367229065",
+          "type": "domain",
+          "user": "kubotaa3",
+          "value": "sagawa-expntc.club"
+        },
+        {
+          "ai": {
+            "threat_type": "phishing"
+          },
+          "date": "2026-12-12 16:54:34",
+          "tags": [
+            "#phishing"
+          ],
+          "tweet": "https://x.com/kubotaa3/status/2131794852367229065",
+          "type": "domain",
+          "user": "kubotaa3",
+          "value": "sagawa-expiin.club"
+        },
+        {
+          "ai": {
+            "threat_type": "phishing"
+          },
+          "date": "2026-12-12 01:14:49",
+          "tags": [
+            "#phishing"
+          ],
+          "tweet": "https://x.com/kubotaa3/status/2131558358885024138",
+          "type": "domain",
+          "user": "kubotaa3",
+          "value": "sagawa-expigl.club"
+        },
+        {
+          "ai": {
+            "threat_type": "phishing"
+          },
+          "date": "2026-12-12 01:14:49",
+          "tags": [
+            "#phishing"
+          ],
+          "tweet": "https://x.com/kubotaa3/status/2131558358885024138",
+          "type": "domain",
+          "user": "kubotaa3",
+          "value": "sagawa-expduc.club"
+        },
+        {
+          "ai": {
+            "threat_type": "phishing"
+          },
+          "date": "2026-12-12 01:14:49",
+          "tags": [
+            "#phishing"
+          ],
+          "tweet": "https://x.com/kubotaa3/status/2131558358885024138",
+          "type": "domain",
+          "user": "kubotaa3",
+          "value": "sagawa-exp10g.club"
+        },
+        {
+          "ai": {
+            "threat_type": "phishing"
+          },
+          "date": "2026-12-12 01:14:49",
+          "tags": [
+            "#phishing"
+          ],
+          "tweet": "https://x.com/kubotaa3/status/2131558358885024138",
+          "type": "url",
+          "user": "kubotaa3",
+          "value": "https://sagawa-exp10g.club"
+        }
+      ],
+      "last_seen": "2026-12-20",
+      "member_cluster_ids": [
+        "tfc-59abe398b3b2"
+      ],
+      "name": "Sagawa Express lookalike phishing on sagawa-exp* .club domains",
+      "patterns": [
+        {
+          "domain_count": 19,
+          "domains_elsewhere_30d": 0,
+          "examples": [
+            "sagawa-exp10g.club",
+            "sagawa-exp1jj7m.club",
+            "sagawa-exp8whpr.club"
+          ],
+          "first_seen": "2026-12-12",
+          "ioc_count": 38,
+          "last_seen": "2026-12-20",
+          "regex": "^sagawa\\-exp[a-z0-9-]{3,5}\\.club$"
+        }
+      ],
+      "reporters": [
+        "kubotaa3"
+      ],
+      "tags": [
+        "#phishing"
+      ],
+      "targeted_brand": "Sagawa Express",
+      "targeted_country": "JP",
+      "targeted_sector": "transportation",
+      "threat_types": {
+        "phishing": 38
+      },
+      "ttps": [
+        "T1583.001",
+        "T1684.001"
+      ],
+      "types": {
+        "domain": 19,
+        "url": 19
+      }
+    },
+    {
+      "activity": {
         "2026-11-25": 3,
         "2026-12-03": 2,
         "2026-12-04": 4,
@@ -2991,7 +3895,7 @@
       "ioc_count": 38,
       "ioc_count_1d": 0,
       "ioc_count_30d": 38,
-      "ioc_count_7d": 29,
+      "ioc_count_7d": 27,
       "iocs": [
         {
           "ai": {
@@ -3285,55 +4189,6 @@
         "tfc-c5bb70ef3686"
       ],
       "name": "Microsoft Teams and 365 lookalike phishing domains",
-      "related": {
-        "checked_at": "2026-12-20T06:28:32Z",
-        "match_count": 7,
-        "matches": [
-          {
-            "asn": "AS13335",
-            "company": "microsoft",
-            "domain": "microsoft-cloudinfra.com",
-            "match": "exact"
-          },
-          {
-            "asn": "AS13335",
-            "company": "microsoft",
-            "domain": "microsoft-cloudplatform.com",
-            "match": "exact"
-          },
-          {
-            "asn": "AS13335",
-            "company": "microsoft",
-            "domain": "microsoft-cloudresources.com",
-            "match": "exact"
-          },
-          {
-            "asn": "AS13335",
-            "company": "microsoft",
-            "domain": "microsoft-computeservices.com",
-            "match": "exact"
-          },
-          {
-            "asn": "AS13335",
-            "company": "microsoft",
-            "domain": "microsoft-virtualcompute.com",
-            "match": "exact"
-          },
-          {
-            "asn": "AS13335",
-            "company": "microsoft",
-            "domain": "microsoft-virtualservers.com",
-            "match": "exact"
-          },
-          {
-            "asn": "AS13335",
-            "company": "microsoft",
-            "domain": "microsoft-vpshosting.com",
-            "match": "exact"
-          }
-        ],
-        "source": "phishunt.io"
-      },
       "reporters": [
         "Malwarehunterr",
         "SpiderLabs",
@@ -3361,394 +4216,6 @@
     },
     {
       "activity": {
-        "2026-11-20": 2,
-        "2026-11-24": 2,
-        "2026-11-26": 4,
-        "2026-12-03": 3,
-        "2026-12-08": 8,
-        "2026-12-09": 8,
-        "2026-12-14": 4,
-        "2026-12-18": 2
-      },
-      "anchors": {
-        "registered_domains": [
-          "atwebpages.com",
-          "myartsonline.com",
-          "mypressonline.com",
-          "onlinewebshop.net"
-        ],
-        "tags": [
-          "#Kimsuky"
-        ],
-        "url_path_patterns": [
-          "/setting.php"
-        ]
-      },
-      "confidence": "medium",
-      "context": "Random-label subdomains on free-hosting domains, including onlinewebshop.net, share a /setting.php path and are linked by enrichment to Kimsuky and Korean-language LNK lures.",
-      "enriched_count": 31,
-      "families": {},
-      "first_seen": "2026-11-20",
-      "history": {
-        "by_pattern": [],
-        "domains_365d": 4,
-        "first_seen_365d": "2026-01-07",
-        "iocs_365d": 94,
-        "iocs_before_window": 60,
-        "last_seen_365d": "2026-12-18",
-        "window_days": 365
-      },
-      "id": "tfc-a2ffb7ff8e97",
-      "ioc_count": 33,
-      "ioc_count_1d": 0,
-      "ioc_count_30d": 33,
-      "ioc_count_7d": 6,
-      "iocs": [
-        {
-          "ai": {
-            "threat_type": "malware"
-          },
-          "date": "2026-12-18 10:48:46",
-          "tags": [],
-          "tweet": "https://x.com/smica83/status/2133877123743973743",
-          "type": "domain",
-          "user": "smica83",
-          "value": "zsder56y0okdv98.atwebpages.com"
-        },
-        {
-          "ai": {
-            "threat_type": "malware"
-          },
-          "date": "2026-12-18 10:48:46",
-          "tags": [],
-          "tweet": "https://x.com/smica83/status/2133877123743973743",
-          "type": "url",
-          "user": "smica83",
-          "value": "http://zsder56y0okdv98.atwebpages.com/setting.php?aaaaaa=DESKTOP-ET51AJO&bbbbbb=Bruno&cccccc=alpha"
-        },
-        {
-          "ai": {
-            "threat_type": "malware"
-          },
-          "date": "2026-12-14 12:25:03",
-          "tags": [
-            "#Kimsuky"
-          ],
-          "tweet": "https://x.com/copy_and_paster/status/2132451803384185038",
-          "type": "url",
-          "user": "copy_and_paster",
-          "value": "http://0ps52ec8.onlinewebshop.net"
-        },
-        {
-          "ai": {
-            "threat_type": "malware"
-          },
-          "date": "2026-12-14 12:25:03",
-          "tags": [
-            "#Kimsuky"
-          ],
-          "tweet": "https://x.com/copy_and_paster/status/2132451803384185038",
-          "type": "domain",
-          "user": "copy_and_paster",
-          "value": "0ps52ec8.onlinewebshop.net"
-        },
-        {
-          "date": "2026-12-14 12:06:10",
-          "tags": [
-            "#Kimsuky"
-          ],
-          "tweet": "https://x.com/copy_and_paster/status/2132447051124474003",
-          "type": "domain",
-          "user": "copy_and_paster",
-          "value": "nwrz0h.onlinewebshop.net"
-        },
-        {
-          "date": "2026-12-14 12:06:10",
-          "tags": [
-            "#Kimsuky"
-          ],
-          "tweet": "https://x.com/copy_and_paster/status/2132447051124474003",
-          "type": "url",
-          "user": "copy_and_paster",
-          "value": "http://nwrz0h.onlinewebshop.net"
-        },
-        {
-          "ai": {
-            "threat_type": "phishing"
-          },
-          "date": "2026-12-09 00:22:56",
-          "tags": [
-            "#Kimsuky"
-          ],
-          "tweet": "https://x.com/Cryptolaemus1/status/2130458135257354728",
-          "type": "domain",
-          "user": "Cryptolaemus1",
-          "value": "kf5wyd35.onlinewebshop.net"
-        },
-        {
-          "ai": {
-            "threat_type": "phishing"
-          },
-          "date": "2026-12-09 00:22:56",
-          "tags": [
-            "#Kimsuky"
-          ],
-          "tweet": "https://x.com/Cryptolaemus1/status/2130458135257354728",
-          "type": "domain",
-          "user": "Cryptolaemus1",
-          "value": "ih3byxdnpxjarft.onlinewebshop.net"
-        },
-        {
-          "ai": {
-            "threat_type": "phishing"
-          },
-          "date": "2026-12-09 00:22:56",
-          "tags": [
-            "#Kimsuky"
-          ],
-          "tweet": "https://x.com/Cryptolaemus1/status/2130458135257354728",
-          "type": "url",
-          "user": "Cryptolaemus1",
-          "value": "http://kf5wyd35.onlinewebshop.net"
-        },
-        {
-          "ai": {
-            "threat_type": "phishing"
-          },
-          "date": "2026-12-09 00:22:56",
-          "tags": [
-            "#Kimsuky"
-          ],
-          "tweet": "https://x.com/Cryptolaemus1/status/2130458135257354728",
-          "type": "url",
-          "user": "Cryptolaemus1",
-          "value": "http://ih3byxdnpxjarft.onlinewebshop.net"
-        },
-        {
-          "ai": {
-            "threat_type": "phishing"
-          },
-          "date": "2026-12-09 00:22:56",
-          "tags": [
-            "#Kimsuky"
-          ],
-          "tweet": "https://x.com/Cryptolaemus1/status/2130458135257354728",
-          "type": "url",
-          "user": "Cryptolaemus1",
-          "value": "http://hof0fa9i.onlinewebshop.net"
-        },
-        {
-          "ai": {
-            "threat_type": "phishing"
-          },
-          "date": "2026-12-09 00:22:56",
-          "tags": [
-            "#Kimsuky"
-          ],
-          "tweet": "https://x.com/Cryptolaemus1/status/2130458135257354728",
-          "type": "url",
-          "user": "Cryptolaemus1",
-          "value": "http://2kky2l5dvu.onlinewebshop.net"
-        },
-        {
-          "ai": {
-            "threat_type": "phishing"
-          },
-          "date": "2026-12-09 00:22:56",
-          "tags": [
-            "#Kimsuky"
-          ],
-          "tweet": "https://x.com/Cryptolaemus1/status/2130458135257354728",
-          "type": "domain",
-          "user": "Cryptolaemus1",
-          "value": "hof0fa9i.onlinewebshop.net"
-        },
-        {
-          "ai": {
-            "threat_type": "phishing"
-          },
-          "date": "2026-12-09 00:22:56",
-          "tags": [
-            "#Kimsuky"
-          ],
-          "tweet": "https://x.com/Cryptolaemus1/status/2130458135257354728",
-          "type": "domain",
-          "user": "Cryptolaemus1",
-          "value": "2kky2l5dvu.onlinewebshop.net"
-        },
-        {
-          "ai": {
-            "threat_type": "phishing"
-          },
-          "date": "2026-12-08 21:58:03",
-          "tags": [
-            "#Kimsuky"
-          ],
-          "tweet": "https://x.com/skocherhan/status/2130421675204177963",
-          "type": "domain",
-          "user": "skocherhan",
-          "value": "kf5wyd35.onlinewebshop.net"
-        },
-        {
-          "ai": {
-            "threat_type": "phishing"
-          },
-          "date": "2026-12-08 21:58:03",
-          "tags": [
-            "#Kimsuky"
-          ],
-          "tweet": "https://x.com/skocherhan/status/2130421675204177963",
-          "type": "domain",
-          "user": "skocherhan",
-          "value": "ih3byxdnpxjarft.onlinewebshop.net"
-        },
-        {
-          "ai": {
-            "threat_type": "phishing"
-          },
-          "date": "2026-12-08 21:58:03",
-          "tags": [
-            "#Kimsuky"
-          ],
-          "tweet": "https://x.com/skocherhan/status/2130421675204177963",
-          "type": "url",
-          "user": "skocherhan",
-          "value": "http://kf5wyd35.onlinewebshop.net"
-        },
-        {
-          "ai": {
-            "threat_type": "phishing"
-          },
-          "date": "2026-12-08 21:58:03",
-          "tags": [
-            "#Kimsuky"
-          ],
-          "tweet": "https://x.com/skocherhan/status/2130421675204177963",
-          "type": "url",
-          "user": "skocherhan",
-          "value": "http://ih3byxdnpxjarft.onlinewebshop.net"
-        },
-        {
-          "ai": {
-            "threat_type": "phishing"
-          },
-          "date": "2026-12-08 21:58:03",
-          "tags": [
-            "#Kimsuky"
-          ],
-          "tweet": "https://x.com/skocherhan/status/2130421675204177963",
-          "type": "url",
-          "user": "skocherhan",
-          "value": "http://hof0fa9i.onlinewebshop.net"
-        },
-        {
-          "ai": {
-            "threat_type": "malware"
-          },
-          "date": "2026-12-03 13:23:23",
-          "tags": [
-            "#APT"
-          ],
-          "tweet": "https://x.com/byrne_emmy12099/status/2128480217484407240",
-          "type": "url",
-          "user": "byrne_emmy12099",
-          "value": "http://he1d58ol.onlinewebshop.net/setting.php"
-        },
-        {
-          "ai": {
-            "threat_type": "malware"
-          },
-          "date": "2026-12-03 10:52:19",
-          "tags": [],
-          "tweet": "https://x.com/smica83/status/2128442200845434916",
-          "type": "domain",
-          "user": "smica83",
-          "value": "zsdrt67ki834567.mypressonline.com"
-        },
-        {
-          "ai": {
-            "threat_type": "malware"
-          },
-          "date": "2026-12-03 10:52:19",
-          "tags": [],
-          "tweet": "https://x.com/smica83/status/2128442200845434916",
-          "type": "url",
-          "user": "smica83",
-          "value": "http://zsdrt67ki834567.mypressonline.com/setting.php?aaaaaa=DESKTOP-ET51AJO&bbbbbb=Bruno&cccccc=alpha"
-        },
-        {
-          "ai": {
-            "threat_type": "malware"
-          },
-          "date": "2026-11-26 09:00:36",
-          "tags": [
-            "#APT"
-          ],
-          "tweet": "https://x.com/byrne_emmy12099/status/2125877368615207097",
-          "type": "url",
-          "user": "byrne_emmy12099",
-          "value": "http://biglobe.myartsonline.com/setting.php"
-        },
-        {
-          "ai": {
-            "threat_type": "malware"
-          },
-          "date": "2026-11-26 08:59:46",
-          "tags": [
-            "#APT"
-          ],
-          "tweet": "https://x.com/byrne_emmy12099/status/2125877160514908375",
-          "type": "domain",
-          "user": "byrne_emmy12099",
-          "value": "zsdrt67ki834567.mypressonline.com"
-        },
-        {
-          "ai": {
-            "threat_type": "malware"
-          },
-          "date": "2026-11-26 08:59:46",
-          "tags": [
-            "#APT"
-          ],
-          "tweet": "https://x.com/byrne_emmy12099/status/2125877160514908375",
-          "type": "url",
-          "user": "byrne_emmy12099",
-          "value": "http://zsdrt67ki834567.mypressonline.com/setting.php"
-        }
-      ],
-      "last_seen": "2026-12-18",
-      "member_cluster_ids": [
-        "tfc-a2ffb7ff8e97",
-        "tfc-e7e348536150"
-      ],
-      "name": "Kimsuky setting.php infrastructure on free-hosting domains",
-      "reporters": [
-        "Cryptolaemus1",
-        "byrne_emmy12099",
-        "copy_and_paster",
-        "curious_drac0",
-        "skocherhan",
-        "smica83"
-      ],
-      "tags": [
-        "#APT",
-        "#Kimsuky"
-      ],
-      "targeted_brand": null,
-      "targeted_country": null,
-      "targeted_sector": null,
-      "threat_types": {
-        "malware": 15,
-        "phishing": 16
-      },
-      "ttps": [],
-      "types": {
-        "domain": 16,
-        "url": 17
-      }
-    },
-    {
-      "activity": {
         "2026-12-11": 2,
         "2026-12-14": 12,
         "2026-12-15": 13
@@ -3766,7 +4233,7 @@
         ]
       },
       "confidence": "medium",
-      "context": "Hosts on jiancai008.com, vietnam852.com and trustx.cc relate to a /sys/iis.exe payload and an iispost.php reporting endpoint. Enrichment ties them to NemesIIS exploitation and the EdgeFetch downloader; the link is the shared payload name.",
+      "context": "Hosts on jiancai008.com, vietnam852.com and trustx.cc serve or relate to a /sys/iis.exe payload and an iispost.php reporting endpoint. Enrichment ties them to NemesIIS exploitation and the EdgeFetch downloader; the link is the shared payload name.",
       "enriched_count": 27,
       "families": {
         "EdgeFetch": 6,
@@ -4112,850 +4579,11 @@
       },
       "ttps": [
         "T1608.001",
-        "T1583.001",
-        "T1071.001"
+        "T1583.001"
       ],
       "types": {
         "domain": 12,
         "url": 15
-      }
-    },
-    {
-      "activity": {
-        "2026-11-21": 3,
-        "2026-11-22": 2,
-        "2026-11-23": 4,
-        "2026-11-24": 2,
-        "2026-11-27": 4,
-        "2026-12-04": 4,
-        "2026-12-10": 1,
-        "2026-12-11": 2,
-        "2026-12-15": 2,
-        "2026-12-20": 2
-      },
-      "anchors": {
-        "registered_domains": [
-          "google-917533.com",
-          "google-account-alerts.com",
-          "google-passkeycare.com",
-          "google-static-09.com",
-          "google.com",
-          "googlecloudservices.com"
-        ],
-        "tags": [
-          "#GuLoader",
-          "#Remcos"
-        ],
-        "url_path_patterns": [
-          "/file/d"
-        ]
-      },
-      "confidence": "low",
-      "context": "Google-themed lookalike domains, a Drive download URL and a C2 IP tagged Remcos and GuLoader. Enrichment also notes EtherHiding on a googlecloudservices.com subdomain, so the families differ.",
-      "enriched_count": 24,
-      "families": {
-        "DcRat": 1,
-        "GuLoader": 1,
-        "Remcos": 5
-      },
-      "first_seen": "2026-11-21",
-      "history": {
-        "by_pattern": [],
-        "domains_365d": 6,
-        "first_seen_365d": "2026-01-04",
-        "iocs_365d": 81,
-        "iocs_before_window": 63,
-        "last_seen_365d": "2026-12-20",
-        "window_days": 365
-      },
-      "id": "tfc-dcdb1a914166",
-      "infra": [
-        {
-          "country": "SI",
-          "ip_count": 1,
-          "org": "AS197769 VPS Dedicated LLC"
-        },
-        {
-          "country": "US",
-          "ip_count": 1,
-          "org": "AS36352 HostPapa"
-        },
-        {
-          "country": "CH",
-          "ip_count": 1,
-          "org": "AS402253 SKN Subnet & Telecom Ltd"
-        }
-      ],
-      "ioc_count": 26,
-      "ioc_count_1d": 2,
-      "ioc_count_30d": 26,
-      "ioc_count_7d": 4,
-      "iocs": [
-        {
-          "date": "2026-12-20 05:04:41",
-          "tags": [
-            "#phishing"
-          ],
-          "tweet": "https://x.com/patialavii/status/2134515308857815334",
-          "type": "url",
-          "user": "patialavii",
-          "value": "http://google-account-alerts.com"
-        },
-        {
-          "date": "2026-12-20 05:04:41",
-          "tags": [
-            "#phishing"
-          ],
-          "tweet": "https://x.com/patialavii/status/2134515308857815334",
-          "type": "domain",
-          "user": "patialavii",
-          "value": "google-account-alerts.com"
-        },
-        {
-          "ai": {
-            "threat_type": "phishing"
-          },
-          "date": "2026-12-15 08:39:08",
-          "tags": [
-            "#phishing"
-          ],
-          "tweet": "https://x.com/skocherhan/status/2132757337022607774",
-          "type": "url",
-          "user": "skocherhan",
-          "value": "http://google-passkeycare.com"
-        },
-        {
-          "ai": {
-            "threat_type": "phishing"
-          },
-          "date": "2026-12-15 08:39:08",
-          "tags": [
-            "#phishing"
-          ],
-          "tweet": "https://x.com/skocherhan/status/2132757337022607774",
-          "type": "domain",
-          "user": "skocherhan",
-          "value": "google-passkeycare.com"
-        },
-        {
-          "ai": {
-            "family": "Remcos",
-            "threat_type": "malware"
-          },
-          "date": "2026-12-11 16:35:37",
-          "net": {
-            "country": "CH",
-            "org": "AS402253 SKN Subnet & Telecom Ltd"
-          },
-          "tags": [],
-          "tweet": "https://x.com/raghav127001/status/2131427695372501251",
-          "type": "ip",
-          "user": "raghav127001",
-          "value": "209.99.187.102"
-        },
-        {
-          "ai": {
-            "threat_type": "malware"
-          },
-          "date": "2026-12-11 08:47:22",
-          "tags": [],
-          "tweet": "https://x.com/bomccss/status/2131309856863015141",
-          "type": "url",
-          "user": "bomccss",
-          "value": "https://drive.google.com/uc?export=download&id=1AtTd3y5K6ala-9Bw_N5TY0F8xM2aYqkT"
-        },
-        {
-          "ai": {
-            "family": "DcRat",
-            "threat_type": "c2"
-          },
-          "date": "2026-12-10 15:15:35",
-          "tags": [],
-          "tweet": "https://x.com/0xb1lal/status/2131045169302786396",
-          "type": "url",
-          "user": "0xb1lal",
-          "value": "https://drive.google.com/file/d/invoice_202610.pdf"
-        },
-        {
-          "ai": {
-            "threat_type": "malware"
-          },
-          "date": "2026-12-04 16:36:30",
-          "tags": [],
-          "tweet": "https://x.com/skocherhan/status/2128891203890643229",
-          "type": "domain",
-          "user": "skocherhan",
-          "value": "lovelybake.googlecloudservices.com"
-        },
-        {
-          "ai": {
-            "threat_type": "malware"
-          },
-          "date": "2026-12-04 16:36:30",
-          "tags": [],
-          "tweet": "https://x.com/skocherhan/status/2128891203890643229",
-          "type": "url",
-          "user": "skocherhan",
-          "value": "http://lovelybake.googlecloudservices.com"
-        },
-        {
-          "ai": {
-            "threat_type": "malware"
-          },
-          "date": "2026-12-04 16:36:30",
-          "tags": [],
-          "tweet": "https://x.com/skocherhan/status/2128891203890643229",
-          "type": "url",
-          "user": "skocherhan",
-          "value": "http://googlecloudservices.com"
-        },
-        {
-          "ai": {
-            "threat_type": "malware"
-          },
-          "date": "2026-12-04 16:36:30",
-          "tags": [],
-          "tweet": "https://x.com/skocherhan/status/2128891203890643229",
-          "type": "domain",
-          "user": "skocherhan",
-          "value": "googlecloudservices.com"
-        },
-        {
-          "ai": {
-            "threat_type": "c2"
-          },
-          "date": "2026-11-27 00:45:02",
-          "tags": [
-            "#GuLoader",
-            "#Remcos"
-          ],
-          "tweet": "https://x.com/bomccss/status/2126115042823459058",
-          "type": "url",
-          "user": "bomccss",
-          "value": "https://drive.google.com/uc?export=download&id=1AaPCrPPEo_YTSlLGJuFM602cOiCHct36"
-        },
-        {
-          "ai": {
-            "threat_type": "c2"
-          },
-          "date": "2026-11-27 00:45:02",
-          "tags": [
-            "#GuLoader",
-            "#Remcos"
-          ],
-          "tweet": "https://x.com/bomccss/status/2126115042823459058",
-          "type": "url",
-          "user": "bomccss",
-          "value": "http://102.220.161.229:2404"
-        },
-        {
-          "ai": {
-            "threat_type": "c2"
-          },
-          "date": "2026-11-27 00:45:02",
-          "net": {
-            "country": "SI",
-            "org": "AS197769 VPS Dedicated LLC"
-          },
-          "tags": [
-            "#GuLoader",
-            "#Remcos"
-          ],
-          "tweet": "https://x.com/bomccss/status/2126115042823459058",
-          "type": "ip",
-          "user": "bomccss",
-          "value": "102.220.161.229"
-        },
-        {
-          "ai": {
-            "family": "GuLoader",
-            "threat_type": "malware"
-          },
-          "date": "2026-11-27 00:45:01",
-          "tags": [
-            "#GuLoader",
-            "#Remcos"
-          ],
-          "tweet": "https://x.com/bomccss/status/2126115040554307727",
-          "type": "sha256",
-          "user": "bomccss",
-          "value": "9a2db95eefbecfbb86b4307e76ff87e747503c07782dd8db2b0c3efafab1b601"
-        },
-        {
-          "ai": {
-            "threat_type": "malware"
-          },
-          "date": "2026-11-24 07:15:18",
-          "tags": [],
-          "tweet": "https://x.com/LandscapeThreat/status/2125126093065605322",
-          "type": "url",
-          "user": "LandscapeThreat",
-          "value": "http://google-917533.com"
-        },
-        {
-          "ai": {
-            "threat_type": "malware"
-          },
-          "date": "2026-11-24 07:15:18",
-          "tags": [],
-          "tweet": "https://x.com/LandscapeThreat/status/2125126093065605322",
-          "type": "domain",
-          "user": "LandscapeThreat",
-          "value": "google-917533.com"
-        },
-        {
-          "ai": {
-            "threat_type": "scam"
-          },
-          "date": "2026-11-23 20:19:28",
-          "tags": [
-            "#phishing"
-          ],
-          "tweet": "https://x.com/Malwarehunterr/status/2124961048944062922",
-          "type": "url",
-          "user": "Malwarehunterr",
-          "value": "http://google-static-09.com"
-        },
-        {
-          "ai": {
-            "threat_type": "scam"
-          },
-          "date": "2026-11-23 20:19:28",
-          "tags": [
-            "#phishing"
-          ],
-          "tweet": "https://x.com/Malwarehunterr/status/2124961048944062922",
-          "type": "domain",
-          "user": "Malwarehunterr",
-          "value": "google-static-09.com"
-        },
-        {
-          "ai": {
-            "threat_type": "malware"
-          },
-          "date": "2026-11-23 12:42:14",
-          "tags": [],
-          "tweet": "https://x.com/skocherhan/status/2124845982403957006",
-          "type": "url",
-          "user": "skocherhan",
-          "value": "http://google-917533.com"
-        },
-        {
-          "ai": {
-            "threat_type": "malware"
-          },
-          "date": "2026-11-23 12:42:14",
-          "tags": [],
-          "tweet": "https://x.com/skocherhan/status/2124845982403957006",
-          "type": "domain",
-          "user": "skocherhan",
-          "value": "google-917533.com"
-        },
-        {
-          "ai": {
-            "threat_type": "malware"
-          },
-          "date": "2026-11-22 20:56:01",
-          "tags": [],
-          "tweet": "https://x.com/smica83/status/2124607857920491921",
-          "type": "url",
-          "user": "smica83",
-          "value": "https://docs.google.com/uc?id=0BxsMXGfPIZfSVzUyaHFYVkQxeFk&export=download"
-        },
-        {
-          "ai": {
-            "family": "Remcos",
-            "threat_type": "malware"
-          },
-          "date": "2026-11-22 13:17:58",
-          "tags": [
-            "#Remcos"
-          ],
-          "tweet": "https://x.com/skocherhan/status/2124492587663011910",
-          "type": "sha256",
-          "user": "skocherhan",
-          "value": "5adde641ee0afab2f89eb04337085b4089685d90990f4d489ba317162b9245de"
-        },
-        {
-          "ai": {
-            "family": "Remcos",
-            "threat_type": "malware"
-          },
-          "date": "2026-11-21 23:51:47",
-          "tags": [],
-          "tweet": "https://x.com/skocherhan/status/2124289704438702385",
-          "type": "sha256",
-          "user": "skocherhan",
-          "value": "a7f4380709f9b477b104ebc5edae07caf4799da59eee9ac2fcf7b7aaa568443c"
-        },
-        {
-          "ai": {
-            "family": "Remcos",
-            "threat_type": "malware"
-          },
-          "date": "2026-11-21 23:51:47",
-          "net": {
-            "country": "US",
-            "org": "AS36352 HostPapa"
-          },
-          "tags": [],
-          "tweet": "https://x.com/skocherhan/status/2124289704438702385",
-          "type": "ip",
-          "user": "skocherhan",
-          "value": "172.245.209.249"
-        }
-      ],
-      "last_seen": "2026-12-20",
-      "member_cluster_ids": [
-        "tfc-dcdb1a914166"
-      ],
-      "name": "Google-lookalike domains and Remcos/GuLoader infrastructure",
-      "related": {
-        "checked_at": "2026-12-20T06:28:32Z",
-        "match_count": 2,
-        "matches": [
-          {
-            "asn": "AS47583",
-            "company": "google",
-            "domain": "googlecloudservices.com",
-            "match": "exact"
-          },
-          {
-            "asn": "AS47583",
-            "company": "google",
-            "domain": "lovelybake.googlecloudservices.com",
-            "match": "exact"
-          }
-        ],
-        "source": "phishunt.io"
-      },
-      "reporters": [
-        "0xb1lal",
-        "LandscapeThreat",
-        "Malwarehunterr",
-        "bomccss",
-        "patialavii",
-        "raghav127001",
-        "skocherhan",
-        "smica83"
-      ],
-      "tags": [
-        "#GuLoader",
-        "#Remcos",
-        "#phishing"
-      ],
-      "targeted_brand": "Google",
-      "targeted_country": null,
-      "targeted_sector": "technology",
-      "threat_types": {
-        "c2": 4,
-        "malware": 16,
-        "phishing": 2,
-        "scam": 2
-      },
-      "ttps": [
-        "T1588.001",
-        "T1583.001",
-        "T1102"
-      ],
-      "types": {
-        "domain": 7,
-        "ip": 3,
-        "sha256": 4,
-        "url": 12
-      }
-    },
-    {
-      "activity": {
-        "2026-12-12": 10,
-        "2026-12-14": 4,
-        "2026-12-17": 6,
-        "2026-12-20": 4
-      },
-      "anchors": {
-        "registered_domains": [
-          "sagawa-exp10g.club",
-          "sagawa-expalm.club",
-          "sagawa-expcpo.club",
-          "sagawa-expduc.club",
-          "sagawa-expex780.club",
-          "sagawa-expf2uo5.club",
-          "sagawa-expg6b.club",
-          "sagawa-expigl.club",
-          "sagawa-expiin.club",
-          "sagawa-expntc.club",
-          "sagawa-expqnf.club",
-          "sagawa-expxgh.club"
-        ],
-        "tags": [],
-        "url_path_patterns": []
-      },
-      "confidence": "medium",
-      "context": "Domains following a sagawa-exp plus short suffix pattern on .club. Enrichment describes Sagawa Express phishing hosted on Alibaba infrastructure.",
-      "enriched_count": 20,
-      "families": {},
-      "first_seen": "2026-12-12",
-      "history": {
-        "by_pattern": [
-          {
-            "domains_365d": 12,
-            "first_seen_365d": "2026-12-12",
-            "regex": "^sagawa\\-exp[a-z0-9-]{3,5}\\.club$"
-          }
-        ],
-        "domains_365d": 12,
-        "first_seen_365d": "2026-12-12",
-        "iocs_365d": 24,
-        "iocs_before_window": 0,
-        "last_seen_365d": "2026-12-20",
-        "window_days": 365
-      },
-      "id": "tfc-59abe398b3b2",
-      "ioc_count": 24,
-      "ioc_count_1d": 4,
-      "ioc_count_30d": 24,
-      "ioc_count_7d": 14,
-      "iocs": [
-        {
-          "date": "2026-12-20 02:49:23",
-          "tags": [
-            "#phishing"
-          ],
-          "tweet": "https://x.com/kubotaa3/status/2134481259053347298",
-          "type": "domain",
-          "user": "kubotaa3",
-          "value": "sagawa-expf2uo5.club"
-        },
-        {
-          "date": "2026-12-20 02:49:23",
-          "tags": [
-            "#phishing"
-          ],
-          "tweet": "https://x.com/kubotaa3/status/2134481259053347298",
-          "type": "domain",
-          "user": "kubotaa3",
-          "value": "sagawa-expex780.club"
-        },
-        {
-          "date": "2026-12-20 02:49:23",
-          "tags": [
-            "#phishing"
-          ],
-          "tweet": "https://x.com/kubotaa3/status/2134481259053347298",
-          "type": "url",
-          "user": "kubotaa3",
-          "value": "https://sagawa-expf2uo5.club"
-        },
-        {
-          "date": "2026-12-20 02:49:23",
-          "tags": [
-            "#phishing"
-          ],
-          "tweet": "https://x.com/kubotaa3/status/2134481259053347298",
-          "type": "url",
-          "user": "kubotaa3",
-          "value": "https://sagawa-expex780.club"
-        },
-        {
-          "ai": {
-            "threat_type": "phishing"
-          },
-          "date": "2026-12-17 21:11:25",
-          "tags": [
-            "#phishing"
-          ],
-          "tweet": "https://x.com/kubotaa3/status/2133671432890790068",
-          "type": "domain",
-          "user": "kubotaa3",
-          "value": "sagawa-expxgh.club"
-        },
-        {
-          "ai": {
-            "threat_type": "phishing"
-          },
-          "date": "2026-12-17 21:11:25",
-          "tags": [
-            "#phishing"
-          ],
-          "tweet": "https://x.com/kubotaa3/status/2133671432890790068",
-          "type": "domain",
-          "user": "kubotaa3",
-          "value": "sagawa-expqnf.club"
-        },
-        {
-          "ai": {
-            "threat_type": "phishing"
-          },
-          "date": "2026-12-17 21:11:25",
-          "tags": [
-            "#phishing"
-          ],
-          "tweet": "https://x.com/kubotaa3/status/2133671432890790068",
-          "type": "domain",
-          "user": "kubotaa3",
-          "value": "sagawa-expalm.club"
-        },
-        {
-          "ai": {
-            "threat_type": "phishing"
-          },
-          "date": "2026-12-17 21:11:25",
-          "tags": [
-            "#phishing"
-          ],
-          "tweet": "https://x.com/kubotaa3/status/2133671432890790068",
-          "type": "url",
-          "user": "kubotaa3",
-          "value": "https://sagawa-expxgh.club"
-        },
-        {
-          "ai": {
-            "threat_type": "phishing"
-          },
-          "date": "2026-12-17 21:11:25",
-          "tags": [
-            "#phishing"
-          ],
-          "tweet": "https://x.com/kubotaa3/status/2133671432890790068",
-          "type": "url",
-          "user": "kubotaa3",
-          "value": "https://sagawa-expqnf.club"
-        },
-        {
-          "ai": {
-            "threat_type": "phishing"
-          },
-          "date": "2026-12-17 21:11:25",
-          "tags": [
-            "#phishing"
-          ],
-          "tweet": "https://x.com/kubotaa3/status/2133671432890790068",
-          "type": "url",
-          "user": "kubotaa3",
-          "value": "https://sagawa-expalm.club"
-        },
-        {
-          "ai": {
-            "threat_type": "phishing"
-          },
-          "date": "2026-12-14 14:15:51",
-          "tags": [
-            "#phishing"
-          ],
-          "tweet": "https://x.com/kubotaa3/status/2132479687524032893",
-          "type": "domain",
-          "user": "kubotaa3",
-          "value": "sagawa-expg6b.club"
-        },
-        {
-          "ai": {
-            "threat_type": "phishing"
-          },
-          "date": "2026-12-14 14:15:51",
-          "tags": [
-            "#phishing"
-          ],
-          "tweet": "https://x.com/kubotaa3/status/2132479687524032893",
-          "type": "domain",
-          "user": "kubotaa3",
-          "value": "sagawa-expcpo.club"
-        },
-        {
-          "ai": {
-            "threat_type": "phishing"
-          },
-          "date": "2026-12-14 14:15:51",
-          "tags": [
-            "#phishing"
-          ],
-          "tweet": "https://x.com/kubotaa3/status/2132479687524032893",
-          "type": "url",
-          "user": "kubotaa3",
-          "value": "https://sagawa-expg6b.club"
-        },
-        {
-          "ai": {
-            "threat_type": "phishing"
-          },
-          "date": "2026-12-14 14:15:51",
-          "tags": [
-            "#phishing"
-          ],
-          "tweet": "https://x.com/kubotaa3/status/2132479687524032893",
-          "type": "url",
-          "user": "kubotaa3",
-          "value": "https://sagawa-expcpo.club"
-        },
-        {
-          "ai": {
-            "threat_type": "phishing"
-          },
-          "date": "2026-12-12 16:54:34",
-          "tags": [
-            "#phishing"
-          ],
-          "tweet": "https://x.com/kubotaa3/status/2131794852367229065",
-          "type": "domain",
-          "user": "kubotaa3",
-          "value": "sagawa-expntc.club"
-        },
-        {
-          "ai": {
-            "threat_type": "phishing"
-          },
-          "date": "2026-12-12 16:54:34",
-          "tags": [
-            "#phishing"
-          ],
-          "tweet": "https://x.com/kubotaa3/status/2131794852367229065",
-          "type": "domain",
-          "user": "kubotaa3",
-          "value": "sagawa-expiin.club"
-        },
-        {
-          "ai": {
-            "threat_type": "phishing"
-          },
-          "date": "2026-12-12 16:54:34",
-          "tags": [
-            "#phishing"
-          ],
-          "tweet": "https://x.com/kubotaa3/status/2131794852367229065",
-          "type": "url",
-          "user": "kubotaa3",
-          "value": "https://sagawa-expntc.club"
-        },
-        {
-          "ai": {
-            "threat_type": "phishing"
-          },
-          "date": "2026-12-12 16:54:34",
-          "tags": [
-            "#phishing"
-          ],
-          "tweet": "https://x.com/kubotaa3/status/2131794852367229065",
-          "type": "url",
-          "user": "kubotaa3",
-          "value": "https://sagawa-expiin.club"
-        },
-        {
-          "ai": {
-            "threat_type": "phishing"
-          },
-          "date": "2026-12-12 01:14:49",
-          "tags": [
-            "#phishing"
-          ],
-          "tweet": "https://x.com/kubotaa3/status/2131558358885024138",
-          "type": "domain",
-          "user": "kubotaa3",
-          "value": "sagawa-expigl.club"
-        },
-        {
-          "ai": {
-            "threat_type": "phishing"
-          },
-          "date": "2026-12-12 01:14:49",
-          "tags": [
-            "#phishing"
-          ],
-          "tweet": "https://x.com/kubotaa3/status/2131558358885024138",
-          "type": "domain",
-          "user": "kubotaa3",
-          "value": "sagawa-expduc.club"
-        },
-        {
-          "ai": {
-            "threat_type": "phishing"
-          },
-          "date": "2026-12-12 01:14:49",
-          "tags": [
-            "#phishing"
-          ],
-          "tweet": "https://x.com/kubotaa3/status/2131558358885024138",
-          "type": "domain",
-          "user": "kubotaa3",
-          "value": "sagawa-exp10g.club"
-        },
-        {
-          "ai": {
-            "threat_type": "phishing"
-          },
-          "date": "2026-12-12 01:14:49",
-          "tags": [
-            "#phishing"
-          ],
-          "tweet": "https://x.com/kubotaa3/status/2131558358885024138",
-          "type": "url",
-          "user": "kubotaa3",
-          "value": "https://sagawa-expigl.club"
-        },
-        {
-          "ai": {
-            "threat_type": "phishing"
-          },
-          "date": "2026-12-12 01:14:49",
-          "tags": [
-            "#phishing"
-          ],
-          "tweet": "https://x.com/kubotaa3/status/2131558358885024138",
-          "type": "url",
-          "user": "kubotaa3",
-          "value": "https://sagawa-expduc.club"
-        },
-        {
-          "ai": {
-            "threat_type": "phishing"
-          },
-          "date": "2026-12-12 01:14:49",
-          "tags": [
-            "#phishing"
-          ],
-          "tweet": "https://x.com/kubotaa3/status/2131558358885024138",
-          "type": "url",
-          "user": "kubotaa3",
-          "value": "https://sagawa-exp10g.club"
-        }
-      ],
-      "last_seen": "2026-12-20",
-      "member_cluster_ids": [
-        "tfc-59abe398b3b2"
-      ],
-      "name": "Sagawa Express lookalike phishing on sagawa-exp* .club domains",
-      "patterns": [
-        {
-          "domain_count": 12,
-          "domains_elsewhere_30d": 0,
-          "examples": [
-            "sagawa-exp10g.club",
-            "sagawa-expalm.club",
-            "sagawa-expcpo.club"
-          ],
-          "first_seen": "2026-12-12",
-          "ioc_count": 24,
-          "last_seen": "2026-12-20",
-          "regex": "^sagawa\\-exp[a-z0-9-]{3,5}\\.club$"
-        }
-      ],
-      "reporters": [
-        "kubotaa3"
-      ],
-      "tags": [
-        "#phishing"
-      ],
-      "targeted_brand": "Sagawa Express",
-      "targeted_country": "JP",
-      "targeted_sector": "transportation",
-      "threat_types": {
-        "phishing": 20
-      },
-      "ttps": [
-        "T1583.001",
-        "T1684.001"
-      ],
-      "types": {
-        "domain": 12,
-        "url": 12
       }
     },
     {
@@ -5346,9 +4974,9 @@
       },
       "id": "tfc-acf5960a11c2",
       "ioc_count": 22,
-      "ioc_count_1d": 2,
+      "ioc_count_1d": 0,
       "ioc_count_30d": 22,
-      "ioc_count_7d": 10,
+      "ioc_count_7d": 8,
       "iocs": [
         {
           "ai": {
@@ -5697,11 +5325,6 @@
           "country": "TW",
           "ip_count": 1,
           "org": "AS154177 LIGHT NODE LIMITED"
-        },
-        {
-          "country": "HK",
-          "ip_count": 1,
-          "org": "AS61112 AkileCloud Network"
         }
       ],
       "ioc_count": 21,
@@ -5727,10 +5350,6 @@
             "threat_type": "malware"
           },
           "date": "2026-12-18 14:40:43",
-          "net": {
-            "country": "HK",
-            "org": "AS61112 AkileCloud Network"
-          },
           "tags": [],
           "tweet": "https://x.com/skocherhan/status/2133935495688155535",
           "type": "ip",
@@ -6091,7 +5710,7 @@
       "ioc_count": 19,
       "ioc_count_1d": 0,
       "ioc_count_30d": 19,
-      "ioc_count_7d": 8,
+      "ioc_count_7d": 6,
       "iocs": [
         {
           "ai": {
@@ -7019,6 +6638,272 @@
     },
     {
       "activity": {
+        "2026-12-15": 2,
+        "2026-12-16": 7,
+        "2026-12-17": 2,
+        "2026-12-18": 6
+      },
+      "anchors": {
+        "registered_domains": [
+          "camwhoreslut.com",
+          "gwingspassaic.com",
+          "mocwyl.com",
+          "ntago-jp.cyou",
+          "scaacsnet.com"
+        ],
+        "tags": [],
+        "url_path_patterns": [
+          "/RB/\u7a0e\u52d9\u7570\u5e38\u901a\u77e5\u66f8N.zip",
+          "/landing_N.html"
+        ]
+      },
+      "confidence": "medium",
+      "context": "Domains with jp subdomains serve landing_N.html pages, and a domain serves a ZIP named as a tax anomaly notice under /RB/. Enrichment describes year-end tax lures whose ZIP holds an ISO with event.dll and an exe, leading to DonutLoader or OverlordRAT.",
+      "enriched_count": 17,
+      "families": {
+        "Overlord": 6,
+        "OverlordRAT": 1
+      },
+      "first_seen": "2026-12-15",
+      "history": {
+        "by_pattern": [],
+        "domains_365d": 5,
+        "first_seen_365d": "2026-12-15",
+        "iocs_365d": 17,
+        "iocs_before_window": 0,
+        "last_seen_365d": "2026-12-18",
+        "window_days": 365
+      },
+      "id": "tfc-d42a95ae7ff0",
+      "ioc_count": 17,
+      "ioc_count_1d": 0,
+      "ioc_count_30d": 17,
+      "ioc_count_7d": 17,
+      "iocs": [
+        {
+          "ai": {
+            "family": "Overlord",
+            "threat_type": "malware"
+          },
+          "date": "2026-12-18 10:46:06",
+          "tags": [],
+          "tweet": "https://x.com/bomccss/status/2133876451053322624",
+          "type": "domain",
+          "user": "bomccss",
+          "value": "japan.gwingspassaic.com"
+        },
+        {
+          "ai": {
+            "family": "Overlord",
+            "threat_type": "malware"
+          },
+          "date": "2026-12-18 10:46:06",
+          "tags": [],
+          "tweet": "https://x.com/bomccss/status/2133876451053322624",
+          "type": "url",
+          "user": "bomccss",
+          "value": "https://japan.gwingspassaic.com/landing_1.html"
+        },
+        {
+          "ai": {
+            "family": "Overlord",
+            "threat_type": "malware"
+          },
+          "date": "2026-12-18 08:53:40",
+          "tags": [],
+          "tweet": "https://x.com/bomccss/status/2133848156077224149",
+          "type": "domain",
+          "user": "bomccss",
+          "value": "japan.camwhoreslut.com"
+        },
+        {
+          "ai": {
+            "family": "Overlord",
+            "threat_type": "malware"
+          },
+          "date": "2026-12-18 08:53:40",
+          "tags": [],
+          "tweet": "https://x.com/bomccss/status/2133848156077224149",
+          "type": "url",
+          "user": "bomccss",
+          "value": "https://japan.camwhoreslut.com/landing_2.html"
+        },
+        {
+          "ai": {
+            "family": "Overlord",
+            "threat_type": "malware"
+          },
+          "date": "2026-12-18 07:35:24",
+          "tags": [],
+          "tweet": "https://x.com/bomccss/status/2133828460305125768",
+          "type": "domain",
+          "user": "bomccss",
+          "value": "japan-ja.gwingspassaic.com"
+        },
+        {
+          "ai": {
+            "family": "Overlord",
+            "threat_type": "malware"
+          },
+          "date": "2026-12-18 07:35:24",
+          "tags": [],
+          "tweet": "https://x.com/bomccss/status/2133828460305125768",
+          "type": "url",
+          "user": "bomccss",
+          "value": "https://japan-ja.gwingspassaic.com/landing_1.html"
+        },
+        {
+          "ai": {
+            "threat_type": "malware"
+          },
+          "date": "2026-12-17 07:46:24",
+          "tags": [],
+          "tweet": "https://x.com/tdatwja/status/2133468842341085321",
+          "type": "domain",
+          "user": "tdatwja",
+          "value": "scaacsnet.com"
+        },
+        {
+          "ai": {
+            "family": "OverlordRAT",
+            "threat_type": "malware"
+          },
+          "date": "2026-12-17 07:46:24",
+          "tags": [],
+          "tweet": "https://x.com/tdatwja/status/2133468842341085321",
+          "type": "url",
+          "user": "tdatwja",
+          "value": "http://scaacsnet.com/RB/"
+        },
+        {
+          "ai": {
+            "threat_type": "malware"
+          },
+          "date": "2026-12-16 05:45:29",
+          "tags": [],
+          "tweet": "https://x.com/bomccss/status/2133076023109624006",
+          "type": "domain",
+          "user": "bomccss",
+          "value": "scaacsnet.com"
+        },
+        {
+          "ai": {
+            "threat_type": "malware"
+          },
+          "date": "2026-12-16 05:45:29",
+          "tags": [],
+          "tweet": "https://x.com/bomccss/status/2133076023109624006",
+          "type": "url",
+          "user": "bomccss",
+          "value": "https://www.scaacsnet.com/RB/\u7a0e\u52d9\u7570\u5e38\u901a\u77e5\u66f81.zip"
+        },
+        {
+          "ai": {
+            "threat_type": "malware"
+          },
+          "date": "2026-12-16 05:45:29",
+          "tags": [],
+          "tweet": "https://x.com/bomccss/status/2133076023109624006",
+          "type": "url",
+          "user": "bomccss",
+          "value": "https://www.scaacsnet.com/RB/"
+        },
+        {
+          "ai": {
+            "threat_type": "malware"
+          },
+          "date": "2026-12-16 04:47:59",
+          "tags": [],
+          "tweet": "https://x.com/bomccss/status/2133061554186895779",
+          "type": "domain",
+          "user": "bomccss",
+          "value": "jpjp.gwingspassaic.com"
+        },
+        {
+          "ai": {
+            "threat_type": "phishing"
+          },
+          "date": "2026-12-16 04:47:59",
+          "tags": [],
+          "tweet": "https://x.com/bomccss/status/2133061552429482090",
+          "type": "domain",
+          "user": "bomccss",
+          "value": "jp.mocwyl.com"
+        },
+        {
+          "ai": {
+            "threat_type": "malware"
+          },
+          "date": "2026-12-16 04:47:59",
+          "tags": [],
+          "tweet": "https://x.com/bomccss/status/2133061554186895779",
+          "type": "url",
+          "user": "bomccss",
+          "value": "https://jpjp.gwingspassaic.com/landing_1.html"
+        },
+        {
+          "ai": {
+            "threat_type": "phishing"
+          },
+          "date": "2026-12-16 04:47:59",
+          "tags": [],
+          "tweet": "https://x.com/bomccss/status/2133061552429482090",
+          "type": "url",
+          "user": "bomccss",
+          "value": "https://jp.mocwyl.com/landing_4.html"
+        },
+        {
+          "ai": {
+            "threat_type": "malware"
+          },
+          "date": "2026-12-15 09:45:38",
+          "tags": [],
+          "tweet": "https://x.com/bomccss/status/2132774073164066926",
+          "type": "domain",
+          "user": "bomccss",
+          "value": "jp.ntago-jp.cyou"
+        },
+        {
+          "ai": {
+            "threat_type": "malware"
+          },
+          "date": "2026-12-15 09:45:38",
+          "tags": [],
+          "tweet": "https://x.com/bomccss/status/2132774073164066926",
+          "type": "url",
+          "user": "bomccss",
+          "value": "https://jp.ntago-jp.cyou/landing_5.html"
+        }
+      ],
+      "last_seen": "2026-12-18",
+      "member_cluster_ids": [
+        "tfc-d42a95ae7ff0",
+        "tfc-ef6a77a93593"
+      ],
+      "name": "Japanese year-end tax lure landing pages delivering ZIPs",
+      "reporters": [
+        "bomccss",
+        "tdatwja"
+      ],
+      "tags": [],
+      "targeted_brand": null,
+      "targeted_country": "JP",
+      "targeted_sector": null,
+      "threat_types": {
+        "malware": 15,
+        "phishing": 2
+      },
+      "ttps": [
+        "T1583.001",
+        "T1608.001"
+      ],
+      "types": {
+        "domain": 8,
+        "url": 9
+      }
+    },
+    {
+      "activity": {
         "2026-11-30": 1,
         "2026-12-05": 1,
         "2026-12-08": 1,
@@ -7805,7 +7690,7 @@
       },
       "confidence": "low",
       "context": "Domains with French-style streaming names share a /captcha path behind Cloudflare. Enrichment reports them as phishing URLs; no brand is visible.",
-      "enriched_count": 10,
+      "enriched_count": 12,
       "families": {},
       "first_seen": "2026-11-24",
       "history": {
@@ -7819,11 +7704,14 @@
       },
       "id": "tfc-b8fe671faa76",
       "ioc_count": 12,
-      "ioc_count_1d": 2,
+      "ioc_count_1d": 0,
       "ioc_count_30d": 12,
       "ioc_count_7d": 4,
       "iocs": [
         {
+          "ai": {
+            "threat_type": "phishing"
+          },
           "date": "2026-12-20 02:03:39",
           "tags": [
             "#phishing"
@@ -7834,6 +7722,9 @@
           "value": "updatemy-subscription.com"
         },
         {
+          "ai": {
+            "threat_type": "phishing"
+          },
           "date": "2026-12-20 02:03:39",
           "tags": [
             "#phishing"
@@ -7989,7 +7880,7 @@
       "targeted_country": null,
       "targeted_sector": null,
       "threat_types": {
-        "phishing": 10
+        "phishing": 12
       },
       "ttps": [
         "T1566.002",
@@ -8002,204 +7893,196 @@
     },
     {
       "activity": {
-        "2026-12-15": 2,
-        "2026-12-16": 4,
-        "2026-12-18": 6
+        "2026-11-24": 2,
+        "2026-11-26": 4,
+        "2026-12-03": 3,
+        "2026-12-18": 2
       },
       "anchors": {
         "registered_domains": [
-          "camwhoreslut.com",
-          "gwingspassaic.com",
-          "mocwyl.com",
-          "ntago-jp.cyou"
+          "atwebpages.com",
+          "myartsonline.com",
+          "mypressonline.com",
+          "onlinewebshop.net"
         ],
         "tags": [],
         "url_path_patterns": [
-          "/landing_N.html"
+          "/setting.php"
         ]
       },
       "confidence": "medium",
-      "context": "Domains with jp subdomains serve landing_N.html pages. Enrichment describes a year-end tax adjustment lure whose ZIP holds an ISO with event.dll and an exe.",
-      "enriched_count": 12,
-      "families": {
-        "Overlord": 6
-      },
-      "first_seen": "2026-12-15",
+      "context": "Random-label subdomains on free-hosting domains share a /setting.php path and are linked by enrichment to Korean-language LNK lures with a possible DPRK connection.",
+      "enriched_count": 11,
+      "families": {},
+      "first_seen": "2026-11-24",
       "history": {
         "by_pattern": [],
         "domains_365d": 4,
-        "first_seen_365d": "2026-12-15",
-        "iocs_365d": 12,
-        "iocs_before_window": 0,
+        "first_seen_365d": "2026-01-07",
+        "iocs_365d": 94,
+        "iocs_before_window": 62,
         "last_seen_365d": "2026-12-18",
         "window_days": 365
       },
-      "id": "tfc-d42a95ae7ff0",
-      "ioc_count": 12,
+      "id": "tfc-e7e348536150",
+      "ioc_count": 11,
       "ioc_count_1d": 0,
-      "ioc_count_30d": 12,
-      "ioc_count_7d": 12,
+      "ioc_count_30d": 11,
+      "ioc_count_7d": 2,
       "iocs": [
         {
           "ai": {
-            "family": "Overlord",
             "threat_type": "malware"
           },
-          "date": "2026-12-18 10:46:06",
+          "date": "2026-12-18 10:48:46",
           "tags": [],
-          "tweet": "https://x.com/bomccss/status/2133876451053322624",
+          "tweet": "https://x.com/smica83/status/2133877123743973743",
           "type": "domain",
-          "user": "bomccss",
-          "value": "japan.gwingspassaic.com"
+          "user": "smica83",
+          "value": "zsder56y0okdv98.atwebpages.com"
         },
         {
           "ai": {
-            "family": "Overlord",
             "threat_type": "malware"
           },
-          "date": "2026-12-18 10:46:06",
+          "date": "2026-12-18 10:48:46",
           "tags": [],
-          "tweet": "https://x.com/bomccss/status/2133876451053322624",
+          "tweet": "https://x.com/smica83/status/2133877123743973743",
           "type": "url",
-          "user": "bomccss",
-          "value": "https://japan.gwingspassaic.com/landing_1.html"
+          "user": "smica83",
+          "value": "http://zsder56y0okdv98.atwebpages.com/setting.php?aaaaaa=DESKTOP-ET51AJO&bbbbbb=Bruno&cccccc=alpha"
         },
         {
           "ai": {
-            "family": "Overlord",
             "threat_type": "malware"
           },
-          "date": "2026-12-18 08:53:40",
+          "date": "2026-12-03 13:23:23",
+          "tags": [
+            "#APT"
+          ],
+          "tweet": "https://x.com/byrne_emmy12099/status/2128480217484407240",
+          "type": "url",
+          "user": "byrne_emmy12099",
+          "value": "http://he1d58ol.onlinewebshop.net/setting.php"
+        },
+        {
+          "ai": {
+            "threat_type": "malware"
+          },
+          "date": "2026-12-03 10:52:19",
           "tags": [],
-          "tweet": "https://x.com/bomccss/status/2133848156077224149",
+          "tweet": "https://x.com/smica83/status/2128442200845434916",
           "type": "domain",
-          "user": "bomccss",
-          "value": "japan.camwhoreslut.com"
+          "user": "smica83",
+          "value": "zsdrt67ki834567.mypressonline.com"
         },
         {
           "ai": {
-            "family": "Overlord",
             "threat_type": "malware"
           },
-          "date": "2026-12-18 08:53:40",
+          "date": "2026-12-03 10:52:19",
           "tags": [],
-          "tweet": "https://x.com/bomccss/status/2133848156077224149",
+          "tweet": "https://x.com/smica83/status/2128442200845434916",
           "type": "url",
-          "user": "bomccss",
-          "value": "https://japan.camwhoreslut.com/landing_2.html"
+          "user": "smica83",
+          "value": "http://zsdrt67ki834567.mypressonline.com/setting.php?aaaaaa=DESKTOP-ET51AJO&bbbbbb=Bruno&cccccc=alpha"
         },
         {
           "ai": {
-            "family": "Overlord",
             "threat_type": "malware"
           },
-          "date": "2026-12-18 07:35:24",
-          "tags": [],
-          "tweet": "https://x.com/bomccss/status/2133828460305125768",
+          "date": "2026-11-26 09:00:36",
+          "tags": [
+            "#APT"
+          ],
+          "tweet": "https://x.com/byrne_emmy12099/status/2125877368615207097",
+          "type": "url",
+          "user": "byrne_emmy12099",
+          "value": "http://biglobe.myartsonline.com/setting.php"
+        },
+        {
+          "ai": {
+            "threat_type": "malware"
+          },
+          "date": "2026-11-26 09:00:36",
+          "tags": [
+            "#APT"
+          ],
+          "tweet": "https://x.com/byrne_emmy12099/status/2125877368615207097",
           "type": "domain",
-          "user": "bomccss",
-          "value": "japan-ja.gwingspassaic.com"
-        },
-        {
-          "ai": {
-            "family": "Overlord",
-            "threat_type": "malware"
-          },
-          "date": "2026-12-18 07:35:24",
-          "tags": [],
-          "tweet": "https://x.com/bomccss/status/2133828460305125768",
-          "type": "url",
-          "user": "bomccss",
-          "value": "https://japan-ja.gwingspassaic.com/landing_1.html"
+          "user": "byrne_emmy12099",
+          "value": "biglobe.myartsonline.com"
         },
         {
           "ai": {
             "threat_type": "malware"
           },
-          "date": "2026-12-16 04:47:59",
-          "tags": [],
-          "tweet": "https://x.com/bomccss/status/2133061554186895779",
+          "date": "2026-11-26 08:59:46",
+          "tags": [
+            "#APT"
+          ],
+          "tweet": "https://x.com/byrne_emmy12099/status/2125877160514908375",
           "type": "domain",
-          "user": "bomccss",
-          "value": "jpjp.gwingspassaic.com"
+          "user": "byrne_emmy12099",
+          "value": "zsdrt67ki834567.mypressonline.com"
         },
         {
           "ai": {
-            "threat_type": "phishing"
+            "threat_type": "malware"
           },
-          "date": "2026-12-16 04:47:59",
+          "date": "2026-11-26 08:59:46",
+          "tags": [
+            "#APT"
+          ],
+          "tweet": "https://x.com/byrne_emmy12099/status/2125877160514908375",
+          "type": "url",
+          "user": "byrne_emmy12099",
+          "value": "http://zsdrt67ki834567.mypressonline.com/setting.php"
+        },
+        {
+          "ai": {
+            "threat_type": "malware"
+          },
+          "date": "2026-11-24 19:50:26",
           "tags": [],
-          "tweet": "https://x.com/bomccss/status/2133061552429482090",
+          "tweet": "https://x.com/smica83/status/2125316128175955992",
           "type": "domain",
-          "user": "bomccss",
-          "value": "jp.mocwyl.com"
+          "user": "smica83",
+          "value": "zsdrt67ki834567.mypressonline.com"
         },
         {
           "ai": {
             "threat_type": "malware"
           },
-          "date": "2026-12-16 04:47:59",
+          "date": "2026-11-24 19:50:26",
           "tags": [],
-          "tweet": "https://x.com/bomccss/status/2133061554186895779",
+          "tweet": "https://x.com/smica83/status/2125316128175955992",
           "type": "url",
-          "user": "bomccss",
-          "value": "https://jpjp.gwingspassaic.com/landing_1.html"
-        },
-        {
-          "ai": {
-            "threat_type": "phishing"
-          },
-          "date": "2026-12-16 04:47:59",
-          "tags": [],
-          "tweet": "https://x.com/bomccss/status/2133061552429482090",
-          "type": "url",
-          "user": "bomccss",
-          "value": "https://jp.mocwyl.com/landing_4.html"
-        },
-        {
-          "ai": {
-            "threat_type": "malware"
-          },
-          "date": "2026-12-15 09:45:38",
-          "tags": [],
-          "tweet": "https://x.com/bomccss/status/2132774073164066926",
-          "type": "domain",
-          "user": "bomccss",
-          "value": "jp.ntago-jp.cyou"
-        },
-        {
-          "ai": {
-            "threat_type": "malware"
-          },
-          "date": "2026-12-15 09:45:38",
-          "tags": [],
-          "tweet": "https://x.com/bomccss/status/2132774073164066926",
-          "type": "url",
-          "user": "bomccss",
-          "value": "https://jp.ntago-jp.cyou/landing_5.html"
+          "user": "smica83",
+          "value": "http://zsdrt67ki834567.mypressonline.com/setting.php?aaaaaa="
         }
       ],
       "last_seen": "2026-12-18",
       "member_cluster_ids": [
-        "tfc-d42a95ae7ff0"
+        "tfc-e7e348536150"
       ],
-      "name": "Japanese year-end tax lure landing pages delivering ZIPs",
+      "name": "Kimsuky setting.php infrastructure on free-hosting domains",
       "reporters": [
-        "bomccss"
+        "byrne_emmy12099",
+        "smica83"
       ],
-      "tags": [],
+      "tags": [
+        "#APT"
+      ],
       "targeted_brand": null,
-      "targeted_country": "JP",
+      "targeted_country": null,
       "targeted_sector": null,
       "threat_types": {
-        "malware": 10,
-        "phishing": 2
+        "malware": 11
       },
-      "ttps": [
-        "T1583.001"
-      ],
+      "ttps": [],
       "types": {
-        "domain": 6,
+        "domain": 5,
         "url": 6
       }
     },
@@ -9332,7 +9215,7 @@
       },
       "id": "tfc-0c9898912b26",
       "ioc_count": 8,
-      "ioc_count_1d": 6,
+      "ioc_count_1d": 0,
       "ioc_count_30d": 8,
       "ioc_count_7d": 6,
       "iocs": [
@@ -9449,177 +9332,6 @@
         "other": 2
       },
       "ttps": [
-        "T1583.001"
-      ],
-      "types": {
-        "domain": 4,
-        "url": 4
-      }
-    },
-    {
-      "activity": {
-        "2026-11-21": 2,
-        "2026-11-25": 2,
-        "2026-12-10": 2,
-        "2026-12-14": 2
-      },
-      "anchors": {
-        "registered_domains": [
-          "ioqddjdk.cn",
-          "iwfdtu.cn",
-          "maevwd.asia",
-          "vpzfup.asia"
-        ],
-        "tags": [],
-        "url_path_patterns": [
-          "/NmSWcgGq"
-        ]
-      },
-      "confidence": "medium",
-      "context": "Random-label domains on .cn and .asia share the same /NmSWcgGq path. Enrichment describes phishing pages impersonating VISA.",
-      "enriched_count": 8,
-      "families": {},
-      "first_seen": "2026-11-21",
-      "history": {
-        "by_pattern": [],
-        "domains_365d": 4,
-        "first_seen_365d": "2026-11-17",
-        "iocs_365d": 10,
-        "iocs_before_window": 2,
-        "last_seen_365d": "2026-12-14",
-        "window_days": 365
-      },
-      "id": "tfc-2b7fd812c4e0",
-      "ioc_count": 8,
-      "ioc_count_1d": 0,
-      "ioc_count_30d": 8,
-      "ioc_count_7d": 2,
-      "iocs": [
-        {
-          "ai": {
-            "threat_type": "phishing"
-          },
-          "date": "2026-12-14 09:49:42",
-          "tags": [
-            "#phishing"
-          ],
-          "tweet": "https://x.com/Metemcyber/status/2132412708725362847",
-          "type": "domain",
-          "user": "Metemcyber",
-          "value": "summer.vpzfup.asia"
-        },
-        {
-          "ai": {
-            "threat_type": "phishing"
-          },
-          "date": "2026-12-14 09:49:42",
-          "tags": [
-            "#phishing"
-          ],
-          "tweet": "https://x.com/Metemcyber/status/2132412708725362847",
-          "type": "url",
-          "user": "Metemcyber",
-          "value": "https://summer.vpzfup.asia/NmSWcgGq/"
-        },
-        {
-          "ai": {
-            "threat_type": "phishing"
-          },
-          "date": "2026-12-10 05:10:48",
-          "tags": [
-            "#phishing"
-          ],
-          "tweet": "https://x.com/Metemcyber/status/2130892970123788572",
-          "type": "domain",
-          "user": "Metemcyber",
-          "value": "red.iwfdtu.cn"
-        },
-        {
-          "ai": {
-            "threat_type": "phishing"
-          },
-          "date": "2026-12-10 05:10:48",
-          "tags": [
-            "#phishing"
-          ],
-          "tweet": "https://x.com/Metemcyber/status/2130892970123788572",
-          "type": "url",
-          "user": "Metemcyber",
-          "value": "https://red.iwfdtu.cn/NmSWcgGq/"
-        },
-        {
-          "ai": {
-            "threat_type": "phishing"
-          },
-          "date": "2026-11-25 00:05:57",
-          "tags": [
-            "#phishing"
-          ],
-          "tweet": "https://x.com/masaomi346/status/2125380434368631258",
-          "type": "domain",
-          "user": "masaomi346",
-          "value": "ocean.ioqddjdk.cn"
-        },
-        {
-          "ai": {
-            "threat_type": "phishing"
-          },
-          "date": "2026-11-25 00:05:57",
-          "tags": [
-            "#phishing"
-          ],
-          "tweet": "https://x.com/masaomi346/status/2125380434368631258",
-          "type": "url",
-          "user": "masaomi346",
-          "value": "https://ocean.ioqddjdk.cn/NmSWcgGq/"
-        },
-        {
-          "ai": {
-            "threat_type": "phishing"
-          },
-          "date": "2026-11-21 04:03:35",
-          "tags": [
-            "#phishing"
-          ],
-          "tweet": "https://x.com/masaomi346/status/2123990683723911548",
-          "type": "domain",
-          "user": "masaomi346",
-          "value": "violet.maevwd.asia"
-        },
-        {
-          "ai": {
-            "threat_type": "phishing"
-          },
-          "date": "2026-11-21 04:03:35",
-          "tags": [
-            "#phishing"
-          ],
-          "tweet": "https://x.com/masaomi346/status/2123990683723911548",
-          "type": "url",
-          "user": "masaomi346",
-          "value": "https://violet.maevwd.asia/NmSWcgGq/"
-        }
-      ],
-      "last_seen": "2026-12-14",
-      "member_cluster_ids": [
-        "tfc-2b7fd812c4e0"
-      ],
-      "name": "VISA phishing on random subdomains with shared /NmSWcgGq path",
-      "reporters": [
-        "Metemcyber",
-        "masaomi346"
-      ],
-      "tags": [
-        "#phishing"
-      ],
-      "targeted_brand": "VISA",
-      "targeted_country": null,
-      "targeted_sector": "financial-services",
-      "threat_types": {
-        "phishing": 8
-      },
-      "ttps": [
-        "T1566.002",
         "T1583.001"
       ],
       "types": {
@@ -9819,7 +9531,7 @@
       },
       "id": "tfc-7cf97a0001ff",
       "ioc_count": 8,
-      "ioc_count_1d": 2,
+      "ioc_count_1d": 0,
       "ioc_count_30d": 8,
       "ioc_count_7d": 2,
       "iocs": [
@@ -9946,174 +9658,6 @@
         "phishing": 8
       },
       "ttps": [],
-      "types": {
-        "domain": 4,
-        "url": 4
-      }
-    },
-    {
-      "activity": {
-        "2026-12-13": 6,
-        "2026-12-14": 2
-      },
-      "anchors": {
-        "registered_domains": [
-          "asrqd.com",
-          "bcznp.com",
-          "ertyhj.com",
-          "modaycalzadofemenino.com"
-        ],
-        "tags": [],
-        "url_path_patterns": [
-          "/fukuoku"
-        ]
-      },
-      "confidence": "medium",
-      "context": "Four short random .com domains share a /fukuoku path. Enrichment describes Fukuoka Bank phishing hosted on one Tencent IP.",
-      "enriched_count": 8,
-      "families": {},
-      "first_seen": "2026-12-13",
-      "history": {
-        "by_pattern": [],
-        "domains_365d": 4,
-        "first_seen_365d": "2026-12-13",
-        "iocs_365d": 8,
-        "iocs_before_window": 0,
-        "last_seen_365d": "2026-12-14",
-        "window_days": 365
-      },
-      "id": "tfc-a2673d5f54f9",
-      "ioc_count": 8,
-      "ioc_count_1d": 0,
-      "ioc_count_30d": 8,
-      "ioc_count_7d": 8,
-      "iocs": [
-        {
-          "ai": {
-            "threat_type": "phishing"
-          },
-          "date": "2026-12-14 14:23:40",
-          "tags": [
-            "#phishing"
-          ],
-          "tweet": "https://x.com/kubotaa3/status/2132481651733344490",
-          "type": "domain",
-          "user": "kubotaa3",
-          "value": "modaycalzadofemenino.com"
-        },
-        {
-          "ai": {
-            "threat_type": "phishing"
-          },
-          "date": "2026-12-14 14:23:40",
-          "tags": [
-            "#phishing"
-          ],
-          "tweet": "https://x.com/kubotaa3/status/2132481651733344490",
-          "type": "url",
-          "user": "kubotaa3",
-          "value": "https://modaycalzadofemenino.com/fukuoku"
-        },
-        {
-          "ai": {
-            "threat_type": "phishing"
-          },
-          "date": "2026-12-13 21:16:51",
-          "tags": [
-            "#phishing"
-          ],
-          "tweet": "https://x.com/kubotaa3/status/2132223246192009372",
-          "type": "url",
-          "user": "kubotaa3",
-          "value": "https://ertyhj.com/fukuoku"
-        },
-        {
-          "ai": {
-            "threat_type": "phishing"
-          },
-          "date": "2026-12-13 21:16:51",
-          "tags": [
-            "#phishing"
-          ],
-          "tweet": "https://x.com/kubotaa3/status/2132223246192009372",
-          "type": "url",
-          "user": "kubotaa3",
-          "value": "https://bcznp.com/fukuoku"
-        },
-        {
-          "ai": {
-            "threat_type": "phishing"
-          },
-          "date": "2026-12-13 21:16:51",
-          "tags": [
-            "#phishing"
-          ],
-          "tweet": "https://x.com/kubotaa3/status/2132223246192009372",
-          "type": "url",
-          "user": "kubotaa3",
-          "value": "https://asrqd.com/fukuoku"
-        },
-        {
-          "ai": {
-            "threat_type": "phishing"
-          },
-          "date": "2026-12-13 21:16:51",
-          "tags": [
-            "#phishing"
-          ],
-          "tweet": "https://x.com/kubotaa3/status/2132223246192009372",
-          "type": "domain",
-          "user": "kubotaa3",
-          "value": "ertyhj.com"
-        },
-        {
-          "ai": {
-            "threat_type": "phishing"
-          },
-          "date": "2026-12-13 21:16:51",
-          "tags": [
-            "#phishing"
-          ],
-          "tweet": "https://x.com/kubotaa3/status/2132223246192009372",
-          "type": "domain",
-          "user": "kubotaa3",
-          "value": "bcznp.com"
-        },
-        {
-          "ai": {
-            "threat_type": "phishing"
-          },
-          "date": "2026-12-13 21:16:51",
-          "tags": [
-            "#phishing"
-          ],
-          "tweet": "https://x.com/kubotaa3/status/2132223246192009372",
-          "type": "domain",
-          "user": "kubotaa3",
-          "value": "asrqd.com"
-        }
-      ],
-      "last_seen": "2026-12-14",
-      "member_cluster_ids": [
-        "tfc-a2673d5f54f9"
-      ],
-      "name": "Fukuoka Bank phishing on random .com domains with /fukuoku path",
-      "reporters": [
-        "kubotaa3"
-      ],
-      "tags": [
-        "#phishing"
-      ],
-      "targeted_brand": "Fukuoka Bank",
-      "targeted_country": "JP",
-      "targeted_sector": "financial-services",
-      "threat_types": {
-        "phishing": 8
-      },
-      "ttps": [
-        "T1566.002",
-        "T1583.001"
-      ],
       "types": {
         "domain": 4,
         "url": 4
@@ -10438,159 +9982,6 @@
       ],
       "types": {
         "domain": 4,
-        "url": 4
-      }
-    },
-    {
-      "activity": {
-        "2026-11-30": 4,
-        "2026-12-13": 3
-      },
-      "anchors": {
-        "registered_domains": [
-          "elloryai.com"
-        ],
-        "tags": [
-          "#ClickFix"
-        ],
-        "url_path_patterns": [
-          "/api/vN"
-        ]
-      },
-      "confidence": "medium",
-      "context": "A domain and its node subdomain serve /api/v1/installer download URLs. Enrichment describes a fake CAPTCHA that makes users run PowerShell and fetch an EXE payload.",
-      "enriched_count": 7,
-      "families": {},
-      "first_seen": "2026-11-30",
-      "history": {
-        "by_pattern": [],
-        "domains_365d": 1,
-        "first_seen_365d": "2026-11-30",
-        "iocs_365d": 7,
-        "iocs_before_window": 0,
-        "last_seen_365d": "2026-12-13",
-        "window_days": 365
-      },
-      "id": "tfc-05752a9f7b16",
-      "ioc_count": 7,
-      "ioc_count_1d": 0,
-      "ioc_count_30d": 7,
-      "ioc_count_7d": 3,
-      "iocs": [
-        {
-          "ai": {
-            "threat_type": "malware"
-          },
-          "date": "2026-12-13 18:27:02",
-          "tags": [
-            "#ClickFix",
-            "#malware"
-          ],
-          "tweet": "https://x.com/Malwarehunterr/status/2132180512433414602",
-          "type": "domain",
-          "user": "Malwarehunterr",
-          "value": "node.elloryai.com"
-        },
-        {
-          "ai": {
-            "threat_type": "malware"
-          },
-          "date": "2026-12-13 18:27:02",
-          "tags": [
-            "#ClickFix",
-            "#malware"
-          ],
-          "tweet": "https://x.com/Malwarehunterr/status/2132180512433414602",
-          "type": "url",
-          "user": "Malwarehunterr",
-          "value": "https://node.elloryai.com/api/v1/installer/e85352a1-1063-48cd-9675-d05a118e622e/468a24a596e0c7b765f0/download"
-        },
-        {
-          "ai": {
-            "threat_type": "malware"
-          },
-          "date": "2026-12-13 18:27:02",
-          "tags": [
-            "#ClickFix",
-            "#malware"
-          ],
-          "tweet": "https://x.com/Malwarehunterr/status/2132180512433414602",
-          "type": "url",
-          "user": "Malwarehunterr",
-          "value": "http://node.elloryai.com"
-        },
-        {
-          "ai": {
-            "threat_type": "malware"
-          },
-          "date": "2026-11-30 21:47:31",
-          "tags": [],
-          "tweet": "https://x.com/smica83/status/2127519924046438898",
-          "type": "domain",
-          "user": "smica83",
-          "value": "node.elloryai.com"
-        },
-        {
-          "ai": {
-            "threat_type": "malware"
-          },
-          "date": "2026-11-30 21:47:31",
-          "tags": [],
-          "tweet": "https://x.com/smica83/status/2127519924046438898",
-          "type": "url",
-          "user": "smica83",
-          "value": "https://node.elloryai.com/api/v1/installer/4a4bb5fa-fb3f-48d5-9049-5b051afd6f3a/8cdbf9ac69a691617e18/download"
-        },
-        {
-          "ai": {
-            "threat_type": "other"
-          },
-          "date": "2026-11-30 21:41:28",
-          "tags": [],
-          "tweet": "https://x.com/malwrhunterteam/status/2127518401455394886",
-          "type": "url",
-          "user": "malwrhunterteam",
-          "value": "http://elloryai.com"
-        },
-        {
-          "ai": {
-            "threat_type": "other"
-          },
-          "date": "2026-11-30 21:41:28",
-          "tags": [],
-          "tweet": "https://x.com/malwrhunterteam/status/2127518401455394886",
-          "type": "domain",
-          "user": "malwrhunterteam",
-          "value": "elloryai.com"
-        }
-      ],
-      "last_seen": "2026-12-13",
-      "member_cluster_ids": [
-        "tfc-05752a9f7b16"
-      ],
-      "name": "ClickFix lure delivering installers from elloryai.com",
-      "reporters": [
-        "Malwarehunterr",
-        "malwrhunterteam",
-        "smica83"
-      ],
-      "tags": [
-        "#ClickFix",
-        "#malware"
-      ],
-      "targeted_brand": null,
-      "targeted_country": null,
-      "targeted_sector": null,
-      "threat_types": {
-        "malware": 5,
-        "other": 2
-      },
-      "ttps": [
-        "T1204.004",
-        "T1583.001"
-      ],
-      "types": {
-        "domain": 3,
         "url": 4
       }
     },
@@ -11215,9 +10606,9 @@
       "history": {
         "by_pattern": [],
         "domains_365d": 1,
-        "first_seen_365d": "2025-12-21",
-        "iocs_365d": 29,
-        "iocs_before_window": 23,
+        "first_seen_365d": "2026-01-20",
+        "iocs_365d": 27,
+        "iocs_before_window": 21,
         "last_seen_365d": "2026-12-18",
         "window_days": 365
       },
@@ -11630,7 +11021,7 @@
       },
       "id": "tfc-8df30536ae23",
       "ioc_count": 6,
-      "ioc_count_1d": 6,
+      "ioc_count_1d": 0,
       "ioc_count_30d": 6,
       "ioc_count_7d": 6,
       "iocs": [
@@ -11865,148 +11256,6 @@
     {
       "activity": {
         "2026-12-08": 2,
-        "2026-12-09": 2,
-        "2026-12-14": 2
-      },
-      "anchors": {
-        "registered_domains": [
-          "prime-factu-11.com",
-          "prime-facture-traitement.com",
-          "prime-restitution.com"
-        ],
-        "tags": [],
-        "url_path_patterns": [
-          "/blog"
-        ]
-      },
-      "confidence": "low",
-      "context": "Three domains named prime-factu, prime-facture and prime-restitution share a /blog/ path. Enrichment calls them phishing sites; the impersonated brand is not visible.",
-      "enriched_count": 6,
-      "families": {},
-      "first_seen": "2026-12-08",
-      "history": {
-        "by_pattern": [],
-        "domains_365d": 3,
-        "first_seen_365d": "2026-12-08",
-        "iocs_365d": 6,
-        "iocs_before_window": 0,
-        "last_seen_365d": "2026-12-14",
-        "window_days": 365
-      },
-      "id": "tfc-ca969dd34472",
-      "ioc_count": 6,
-      "ioc_count_1d": 0,
-      "ioc_count_30d": 6,
-      "ioc_count_7d": 2,
-      "iocs": [
-        {
-          "ai": {
-            "threat_type": "phishing"
-          },
-          "date": "2026-12-14 00:01:04",
-          "tags": [
-            "#phishing"
-          ],
-          "tweet": "https://x.com/PhishStats/status/2132264574472618201",
-          "type": "domain",
-          "user": "PhishStats",
-          "value": "prime-restitution.com"
-        },
-        {
-          "ai": {
-            "threat_type": "phishing"
-          },
-          "date": "2026-12-14 00:01:04",
-          "tags": [
-            "#phishing"
-          ],
-          "tweet": "https://x.com/PhishStats/status/2132264574472618201",
-          "type": "url",
-          "user": "PhishStats",
-          "value": "https://prime-restitution.com/blog/"
-        },
-        {
-          "ai": {
-            "threat_type": "phishing"
-          },
-          "date": "2026-12-09 16:01:43",
-          "tags": [
-            "#phishing"
-          ],
-          "tweet": "https://x.com/PhishStats/status/2130694388737053177",
-          "type": "domain",
-          "user": "PhishStats",
-          "value": "prime-facture-traitement.com"
-        },
-        {
-          "ai": {
-            "threat_type": "phishing"
-          },
-          "date": "2026-12-09 16:01:43",
-          "tags": [
-            "#phishing"
-          ],
-          "tweet": "https://x.com/PhishStats/status/2130694388737053177",
-          "type": "url",
-          "user": "PhishStats",
-          "value": "https://prime-facture-traitement.com/blog/"
-        },
-        {
-          "ai": {
-            "threat_type": "phishing"
-          },
-          "date": "2026-12-08 12:47:08",
-          "tags": [
-            "#phishing"
-          ],
-          "tweet": "https://x.com/PhishStats/status/2130283034297635077",
-          "type": "domain",
-          "user": "PhishStats",
-          "value": "prime-factu-11.com"
-        },
-        {
-          "ai": {
-            "threat_type": "phishing"
-          },
-          "date": "2026-12-08 12:47:08",
-          "tags": [
-            "#phishing"
-          ],
-          "tweet": "https://x.com/PhishStats/status/2130283034297635077",
-          "type": "url",
-          "user": "PhishStats",
-          "value": "https://prime-factu-11.com/blog/"
-        }
-      ],
-      "last_seen": "2026-12-14",
-      "member_cluster_ids": [
-        "tfc-ca969dd34472"
-      ],
-      "name": "prime-* phishing domains with /blog path behind Cloudflare",
-      "reporters": [
-        "PhishStats"
-      ],
-      "tags": [
-        "#phishing"
-      ],
-      "targeted_brand": null,
-      "targeted_country": null,
-      "targeted_sector": null,
-      "threat_types": {
-        "phishing": 6
-      },
-      "ttps": [
-        "T1566.002",
-        "T1583.001"
-      ],
-      "types": {
-        "domain": 3,
-        "url": 3
-      }
-    },
-    {
-      "activity": {
-        "2026-12-08": 2,
         "2026-12-15": 2,
         "2026-12-17": 2
       },
@@ -12126,6 +11375,138 @@
       ],
       "types": {
         "domain": 3,
+        "url": 3
+      }
+    },
+    {
+      "activity": {
+        "2026-12-20": 5
+      },
+      "anchors": {
+        "registered_domains": [
+          "usnbweb.blue"
+        ],
+        "tags": [
+          "#AiTM"
+        ],
+        "url_path_patterns": []
+      },
+      "confidence": "medium",
+      "context": "Lookalike domain and accounts subdomain tagged AiTM and phishing. Enrichment describes Binance clone sites with a service worker reverse proxy and obfuscated APK downloads.",
+      "enriched_count": 5,
+      "families": {},
+      "first_seen": "2026-12-20",
+      "history": {
+        "by_pattern": [],
+        "domains_365d": 1,
+        "first_seen_365d": "2026-12-20",
+        "iocs_365d": 5,
+        "iocs_before_window": 0,
+        "last_seen_365d": "2026-12-20",
+        "window_days": 365
+      },
+      "id": "tfc-6a0a3158d4b7",
+      "ioc_count": 5,
+      "ioc_count_1d": 5,
+      "ioc_count_30d": 5,
+      "ioc_count_7d": 5,
+      "iocs": [
+        {
+          "ai": {
+            "threat_type": "phishing"
+          },
+          "date": "2026-12-20 09:56:50",
+          "tags": [
+            "#AiTM",
+            "#phishing"
+          ],
+          "tweet": "https://x.com/Malwarehunterr/status/2134588831047536951",
+          "type": "domain",
+          "user": "Malwarehunterr",
+          "value": "usnbweb.blue"
+        },
+        {
+          "ai": {
+            "threat_type": "phishing"
+          },
+          "date": "2026-12-20 09:56:50",
+          "tags": [
+            "#AiTM",
+            "#phishing"
+          ],
+          "tweet": "https://x.com/Malwarehunterr/status/2134588831047536951",
+          "type": "url",
+          "user": "Malwarehunterr",
+          "value": "http://www.usnbweb.blue"
+        },
+        {
+          "ai": {
+            "threat_type": "phishing"
+          },
+          "date": "2026-12-20 09:56:50",
+          "tags": [
+            "#AiTM",
+            "#phishing"
+          ],
+          "tweet": "https://x.com/Malwarehunterr/status/2134588831047536951",
+          "type": "url",
+          "user": "Malwarehunterr",
+          "value": "http://usnbweb.blue"
+        },
+        {
+          "ai": {
+            "threat_type": "phishing"
+          },
+          "date": "2026-12-20 09:56:50",
+          "tags": [
+            "#AiTM",
+            "#phishing"
+          ],
+          "tweet": "https://x.com/Malwarehunterr/status/2134588831047536951",
+          "type": "url",
+          "user": "Malwarehunterr",
+          "value": "http://accounts.usnbweb.blue"
+        },
+        {
+          "ai": {
+            "threat_type": "phishing"
+          },
+          "date": "2026-12-20 09:56:50",
+          "tags": [
+            "#AiTM",
+            "#phishing"
+          ],
+          "tweet": "https://x.com/Malwarehunterr/status/2134588831047536951",
+          "type": "domain",
+          "user": "Malwarehunterr",
+          "value": "accounts.usnbweb.blue"
+        }
+      ],
+      "last_seen": "2026-12-20",
+      "member_cluster_ids": [
+        "tfc-6a0a3158d4b7"
+      ],
+      "name": "Binance impersonation with AiTM proxy on usnbweb.blue",
+      "reporters": [
+        "Malwarehunterr"
+      ],
+      "tags": [
+        "#AiTM",
+        "#phishing"
+      ],
+      "targeted_brand": "Binance",
+      "targeted_country": null,
+      "targeted_sector": "financial-services",
+      "threat_types": {
+        "phishing": 5
+      },
+      "ttps": [
+        "T1566.002",
+        "T1657",
+        "T1583.001"
+      ],
+      "types": {
+        "domain": 2,
         "url": 3
       }
     },
@@ -13254,7 +12635,7 @@
       }
     }
   ],
-  "generated_at": "2026-12-20T06:28:32Z",
+  "generated_at": "2026-12-21T06:27:28Z",
   "stale": false,
   "stale_since": null,
   "version": 1,
