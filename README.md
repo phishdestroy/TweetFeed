@@ -54,7 +54,7 @@ If you like the project, please consider:
     </thead>
     <tbody>
     <tr>
-        <th colspan=4>2026-12-21 13:45:31 (UTC)</th>
+        <th colspan=4>2026-12-21 14:00:35 (UTC)</th>
     </tr>
     <tr>
             <th>Today</th>
@@ -187,10 +187,10 @@ Full request/response shapes live in the <a href="https://tweetfeed.live/openapi
 
 | Type | Today | Week | Month | Year |
 | :--- | :---: | :---: | :---: | :---: |
-| **:link: URLs** | 223 | 859 | 4026 | 43843 |
-| **:globe_with_meridians: Domains** | 120 | 586 | 2920 | 36948 |
-| **:triangular_flag_on_post: IPs** | 104 | 342 | 1257 | 9199 |
-| **:1234: SHA256** | 10 | 267 | 1136 | 4573 |
+| **:link: URLs** | 226 | 862 | 4029 | 43846 |
+| **:globe_with_meridians: Domains** | 123 | 589 | 2923 | 36951 |
+| **:triangular_flag_on_post: IPs** | 106 | 344 | 1259 | 9201 |
+| **:1234: SHA256** | 12 | 269 | 1138 | 4575 |
 | **:1234: MD5** | 4 | 71 | 238 | 2180 |
 
 </div>
@@ -204,7 +204,7 @@ Full request/response shapes live in the <a href="https://tweetfeed.live/openapi
 <!-- TAG_TABLE_START -->
 | Tag | Today | Week | Month | Year |
 | :--- | :---: | :---: | :---: | :---: |
-| **#phishing** | 37 | 538 | 2340 | 31221 |
+| **#phishing** | 43 | 544 | 2346 | 31227 |
 | **#Kimsuky** | 0 | 0 | 75 | 13456 |
 | **#DPRK** | 0 | 1 | 9 | 11696 |
 | **#malware** | 29 | 282 | 1470 | 6155 |
@@ -231,9 +231,9 @@ These are the busiest 10 of <!-- TAG_COUNT_START -->95<!-- TAG_COUNT_END --> tag
 | :--- | :---: | :---: |
 | **#1** | [TheM3gatr0n](https://x.com/TheM3gatr0n) | 240 |
 | **#2** | [Malwarehunterr](https://x.com/Malwarehunterr) | 102 |
-| **#3** | [Metemcyber](https://x.com/Metemcyber) | 12 |
-| **#4** | [LupovisDefence](https://x.com/LupovisDefence) | 12 |
-| **#5** | [harugasumi](https://x.com/harugasumi) | 11 |
+| **#3** | [harugasumi](https://x.com/harugasumi) | 21 |
+| **#4** | [Metemcyber](https://x.com/Metemcyber) | 12 |
+| **#5** | [LupovisDefence](https://x.com/LupovisDefence) | 12 |
 | **#6** | [masaomi346](https://x.com/masaomi346) | 10 |
 | **#7** | [Scott_Helme](https://x.com/Scott_Helme) | 10 |
 | **#8** | [JAMESWT_WT](https://x.com/JAMESWT_WT) | 9 |
