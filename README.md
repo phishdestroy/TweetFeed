@@ -54,7 +54,7 @@ If you like the project, please consider:
     </thead>
     <tbody>
     <tr>
-        <th colspan=4>2026-12-21 10:45:32 (UTC)</th>
+        <th colspan=4>2026-12-21 11:00:34 (UTC)</th>
     </tr>
     <tr>
             <th>Today</th>
@@ -187,9 +187,9 @@ Full request/response shapes live in the <a href="https://tweetfeed.live/openapi
 
 | Type | Today | Week | Month | Year |
 | :--- | :---: | :---: | :---: | :---: |
-| **:link: URLs** | 75 | 711 | 3878 | 43695 |
-| **:globe_with_meridians: Domains** | 58 | 524 | 2858 | 36886 |
-| **:triangular_flag_on_post: IPs** | 16 | 254 | 1169 | 9111 |
+| **:link: URLs** | 98 | 734 | 3901 | 43718 |
+| **:globe_with_meridians: Domains** | 79 | 545 | 2879 | 36907 |
+| **:triangular_flag_on_post: IPs** | 18 | 256 | 1171 | 9113 |
 | **:1234: SHA256** | 6 | 263 | 1132 | 4569 |
 | **:1234: MD5** | 4 | 71 | 238 | 2180 |
 
@@ -230,15 +230,15 @@ These are the busiest 10 of <!-- TAG_COUNT_START -->95<!-- TAG_COUNT_END --> tag
 | Number | User | IOCs |
 | :--- | :---: | :---: |
 | **#1** | [Malwarehunterr](https://x.com/Malwarehunterr) | 102 |
-| **#2** | [masaomi346](https://x.com/masaomi346) | 9 |
-| **#3** | [JAMESWT_WT](https://x.com/JAMESWT_WT) | 9 |
-| **#4** | [ElementalX2](https://x.com/ElementalX2) | 8 |
-| **#5** | [skocherhan](https://x.com/skocherhan) | 5 |
-| **#6** | [bomccss](https://x.com/bomccss) | 5 |
-| **#7** | [Darkfibr3](https://x.com/Darkfibr3) | 4 |
-| **#8** | [suyog41](https://x.com/suyog41) | 3 |
-| **#9** | [phishunt_io](https://x.com/phishunt_io) | 3 |
-| **#10** | [byrne_emmy12099](https://x.com/byrne_emmy12099) | 3 |
+| **#2** | [TheM3gatr0n](https://x.com/TheM3gatr0n) | 40 |
+| **#3** | [masaomi346](https://x.com/masaomi346) | 9 |
+| **#4** | [JAMESWT_WT](https://x.com/JAMESWT_WT) | 9 |
+| **#5** | [ElementalX2](https://x.com/ElementalX2) | 8 |
+| **#6** | [AaronCTI](https://x.com/AaronCTI) | 6 |
+| **#7** | [skocherhan](https://x.com/skocherhan) | 5 |
+| **#8** | [bomccss](https://x.com/bomccss) | 5 |
+| **#9** | [Darkfibr3](https://x.com/Darkfibr3) | 4 |
+| **#10** | [suyog41](https://x.com/suyog41) | 3 |
 <!-- TOP_REPORTERS_END -->
 
 </div>
