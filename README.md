@@ -54,7 +54,7 @@ If you like the project, please consider:
     </thead>
     <tbody>
     <tr>
-        <th colspan=4>2026-12-21 10:30:32 (UTC)</th>
+        <th colspan=4>2026-12-21 10:45:32 (UTC)</th>
     </tr>
     <tr>
             <th>Today</th>
@@ -187,10 +187,10 @@ Full request/response shapes live in the <a href="https://tweetfeed.live/openapi
 
 | Type | Today | Week | Month | Year |
 | :--- | :---: | :---: | :---: | :---: |
-| **:link: URLs** | 74 | 710 | 3877 | 43694 |
-| **:globe_with_meridians: Domains** | 57 | 523 | 2857 | 36885 |
+| **:link: URLs** | 75 | 711 | 3878 | 43695 |
+| **:globe_with_meridians: Domains** | 58 | 524 | 2858 | 36886 |
 | **:triangular_flag_on_post: IPs** | 16 | 254 | 1169 | 9111 |
-| **:1234: SHA256** | 5 | 262 | 1131 | 4568 |
+| **:1234: SHA256** | 6 | 263 | 1132 | 4569 |
 | **:1234: MD5** | 4 | 71 | 238 | 2180 |
 
 </div>
@@ -204,10 +204,10 @@ Full request/response shapes live in the <a href="https://tweetfeed.live/openapi
 <!-- TAG_TABLE_START -->
 | Tag | Today | Week | Month | Year |
 | :--- | :---: | :---: | :---: | :---: |
-| **#phishing** | 10 | 511 | 2313 | 31194 |
+| **#phishing** | 13 | 514 | 2316 | 31197 |
 | **#Kimsuky** | 0 | 0 | 75 | 13456 |
 | **#DPRK** | 0 | 1 | 9 | 11696 |
-| **#malware** | 25 | 278 | 1466 | 6151 |
+| **#malware** | 28 | 281 | 1469 | 6154 |
 | **#C2** | 1 | 39 | 205 | 2240 |
 | **#scam** | 0 | 0 | 30 | 1907 |
 | **#ClickFix** | 17 | 162 | 361 | 1841 |
@@ -230,9 +230,9 @@ These are the busiest 10 of <!-- TAG_COUNT_START -->95<!-- TAG_COUNT_END --> tag
 | Number | User | IOCs |
 | :--- | :---: | :---: |
 | **#1** | [Malwarehunterr](https://x.com/Malwarehunterr) | 102 |
-| **#2** | [JAMESWT_WT](https://x.com/JAMESWT_WT) | 9 |
-| **#3** | [ElementalX2](https://x.com/ElementalX2) | 8 |
-| **#4** | [masaomi346](https://x.com/masaomi346) | 6 |
+| **#2** | [masaomi346](https://x.com/masaomi346) | 9 |
+| **#3** | [JAMESWT_WT](https://x.com/JAMESWT_WT) | 9 |
+| **#4** | [ElementalX2](https://x.com/ElementalX2) | 8 |
 | **#5** | [skocherhan](https://x.com/skocherhan) | 5 |
 | **#6** | [bomccss](https://x.com/bomccss) | 5 |
 | **#7** | [Darkfibr3](https://x.com/Darkfibr3) | 4 |
