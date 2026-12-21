@@ -54,7 +54,7 @@ If you like the project, please consider:
     </thead>
     <tbody>
     <tr>
-        <th colspan=4>2026-12-21 08:00:35 (UTC)</th>
+        <th colspan=4>2026-12-21 08:15:33 (UTC)</th>
     </tr>
     <tr>
             <th>Today</th>
@@ -187,9 +187,9 @@ Full request/response shapes live in the <a href="https://tweetfeed.live/openapi
 
 | Type | Today | Week | Month | Year |
 | :--- | :---: | :---: | :---: | :---: |
-| **:link: URLs** | 18 | 654 | 3821 | 43638 |
-| **:globe_with_meridians: Domains** | 8 | 474 | 2808 | 36836 |
-| **:triangular_flag_on_post: IPs** | 6 | 244 | 1159 | 9101 |
+| **:link: URLs** | 62 | 698 | 3865 | 43682 |
+| **:globe_with_meridians: Domains** | 51 | 517 | 2851 | 36879 |
+| **:triangular_flag_on_post: IPs** | 8 | 246 | 1161 | 9103 |
 | **:1234: SHA256** | 4 | 261 | 1130 | 4567 |
 | **:1234: MD5** | 3 | 70 | 237 | 2179 |
 
@@ -204,7 +204,7 @@ Full request/response shapes live in the <a href="https://tweetfeed.live/openapi
 <!-- TAG_TABLE_START -->
 | Tag | Today | Week | Month | Year |
 | :--- | :---: | :---: | :---: | :---: |
-| **#phishing** | 6 | 507 | 2309 | 31190 |
+| **#phishing** | 10 | 511 | 2313 | 31194 |
 | **#Kimsuky** | 0 | 0 | 75 | 13456 |
 | **#DPRK** | 0 | 1 | 9 | 11696 |
 | **#malware** | 25 | 278 | 1466 | 6151 |
@@ -229,16 +229,16 @@ These are the busiest 10 of <!-- TAG_COUNT_START -->95<!-- TAG_COUNT_END --> tag
 <!-- TOP_REPORTERS_START -->
 | Number | User | IOCs |
 | :--- | :---: | :---: |
-| **#1** | [Malwarehunterr](https://x.com/Malwarehunterr) | 17 |
+| **#1** | [Malwarehunterr](https://x.com/Malwarehunterr) | 102 |
 | **#2** | [masaomi346](https://x.com/masaomi346) | 6 |
 | **#3** | [Darkfibr3](https://x.com/Darkfibr3) | 4 |
 | **#4** | [skocherhan](https://x.com/skocherhan) | 3 |
 | **#5** | [suyog41](https://x.com/suyog41) | 3 |
-| **#6** | [ReBensk](https://x.com/ReBensk) | 2 |
-| **#7** | [ElementalX2](https://x.com/ElementalX2) | 2 |
-| **#8** | [hipdead010](https://x.com/hipdead010) | 1 |
-| **#9** | [solostalking](https://x.com/solostalking) | 1 |
-| **#10** | [-](https://x.com/-) | 0 |
+| **#6** | [phishunt_io](https://x.com/phishunt_io) | 3 |
+| **#7** | [ReBensk](https://x.com/ReBensk) | 2 |
+| **#8** | [ElementalX2](https://x.com/ElementalX2) | 2 |
+| **#9** | [hipdead010](https://x.com/hipdead010) | 1 |
+| **#10** | [solostalking](https://x.com/solostalking) | 1 |
 <!-- TOP_REPORTERS_END -->
 
 </div>
