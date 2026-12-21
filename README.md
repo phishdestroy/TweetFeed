@@ -54,7 +54,7 @@ If you like the project, please consider:
     </thead>
     <tbody>
     <tr>
-        <th colspan=4>2026-12-21 12:00:38 (UTC)</th>
+        <th colspan=4>2026-12-21 12:15:33 (UTC)</th>
     </tr>
     <tr>
             <th>Today</th>
@@ -187,10 +187,10 @@ Full request/response shapes live in the <a href="https://tweetfeed.live/openapi
 
 | Type | Today | Week | Month | Year |
 | :--- | :---: | :---: | :---: | :---: |
-| **:link: URLs** | 104 | 740 | 3907 | 43724 |
-| **:globe_with_meridians: Domains** | 84 | 550 | 2884 | 36912 |
-| **:triangular_flag_on_post: IPs** | 21 | 259 | 1174 | 9116 |
-| **:1234: SHA256** | 7 | 264 | 1133 | 4570 |
+| **:link: URLs** | 207 | 843 | 4010 | 43827 |
+| **:globe_with_meridians: Domains** | 107 | 573 | 2907 | 36935 |
+| **:triangular_flag_on_post: IPs** | 101 | 339 | 1254 | 9196 |
+| **:1234: SHA256** | 10 | 267 | 1136 | 4573 |
 | **:1234: MD5** | 4 | 71 | 238 | 2180 |
 
 </div>
@@ -204,10 +204,10 @@ Full request/response shapes live in the <a href="https://tweetfeed.live/openapi
 <!-- TAG_TABLE_START -->
 | Tag | Today | Week | Month | Year |
 | :--- | :---: | :---: | :---: | :---: |
-| **#phishing** | 24 | 525 | 2327 | 31208 |
+| **#phishing** | 33 | 534 | 2336 | 31217 |
 | **#Kimsuky** | 0 | 0 | 75 | 13456 |
 | **#DPRK** | 0 | 1 | 9 | 11696 |
-| **#malware** | 28 | 281 | 1469 | 6154 |
+| **#malware** | 29 | 282 | 1470 | 6155 |
 | **#C2** | 1 | 39 | 205 | 2240 |
 | **#scam** | 0 | 0 | 30 | 1907 |
 | **#ClickFix** | 17 | 162 | 361 | 1841 |
@@ -229,16 +229,16 @@ These are the busiest 10 of <!-- TAG_COUNT_START -->95<!-- TAG_COUNT_END --> tag
 <!-- TOP_REPORTERS_START -->
 | Number | User | IOCs |
 | :--- | :---: | :---: |
-| **#1** | [Malwarehunterr](https://x.com/Malwarehunterr) | 102 |
-| **#2** | [TheM3gatr0n](https://x.com/TheM3gatr0n) | 40 |
-| **#3** | [harugasumi](https://x.com/harugasumi) | 11 |
-| **#4** | [masaomi346](https://x.com/masaomi346) | 9 |
-| **#5** | [JAMESWT_WT](https://x.com/JAMESWT_WT) | 9 |
-| **#6** | [ElementalX2](https://x.com/ElementalX2) | 8 |
-| **#7** | [AaronCTI](https://x.com/AaronCTI) | 6 |
-| **#8** | [skocherhan](https://x.com/skocherhan) | 5 |
-| **#9** | [bomccss](https://x.com/bomccss) | 5 |
-| **#10** | [Darkfibr3](https://x.com/Darkfibr3) | 4 |
+| **#1** | [TheM3gatr0n](https://x.com/TheM3gatr0n) | 240 |
+| **#2** | [Malwarehunterr](https://x.com/Malwarehunterr) | 102 |
+| **#3** | [Metemcyber](https://x.com/Metemcyber) | 12 |
+| **#4** | [harugasumi](https://x.com/harugasumi) | 11 |
+| **#5** | [masaomi346](https://x.com/masaomi346) | 10 |
+| **#6** | [JAMESWT_WT](https://x.com/JAMESWT_WT) | 9 |
+| **#7** | [ElementalX2](https://x.com/ElementalX2) | 8 |
+| **#8** | [AaronCTI](https://x.com/AaronCTI) | 6 |
+| **#9** | [skocherhan](https://x.com/skocherhan) | 5 |
+| **#10** | [bomccss](https://x.com/bomccss) | 5 |
 <!-- TOP_REPORTERS_END -->
 
 </div>
