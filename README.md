@@ -54,7 +54,7 @@ If you like the project, please consider:
     </thead>
     <tbody>
     <tr>
-        <th colspan=4>2026-12-21 06:45:28 (UTC)</th>
+        <th colspan=4>2026-12-21 07:00:34 (UTC)</th>
     </tr>
     <tr>
             <th>Today</th>
@@ -187,11 +187,11 @@ Full request/response shapes live in the <a href="https://tweetfeed.live/openapi
 
 | Type | Today | Week | Month | Year |
 | :--- | :---: | :---: | :---: | :---: |
-| **:link: URLs** | 4 | 640 | 3807 | 43624 |
-| **:globe_with_meridians: Domains** | 2 | 468 | 2802 | 36830 |
+| **:link: URLs** | 13 | 649 | 3816 | 43633 |
+| **:globe_with_meridians: Domains** | 5 | 471 | 2805 | 36833 |
 | **:triangular_flag_on_post: IPs** | 5 | 243 | 1158 | 9100 |
-| **:1234: SHA256** | 1 | 258 | 1127 | 4564 |
-| **:1234: MD5** | 2 | 69 | 236 | 2178 |
+| **:1234: SHA256** | 3 | 260 | 1129 | 4566 |
+| **:1234: MD5** | 3 | 70 | 237 | 2179 |
 
 </div>
 
@@ -207,10 +207,10 @@ Full request/response shapes live in the <a href="https://tweetfeed.live/openapi
 | **#phishing** | 3 | 504 | 2306 | 31187 |
 | **#Kimsuky** | 0 | 0 | 75 | 13456 |
 | **#DPRK** | 0 | 1 | 9 | 11696 |
-| **#malware** | 5 | 258 | 1446 | 6131 |
+| **#malware** | 17 | 270 | 1458 | 6143 |
 | **#C2** | 0 | 38 | 204 | 2239 |
 | **#scam** | 0 | 0 | 30 | 1907 |
-| **#ClickFix** | 0 | 145 | 344 | 1824 |
+| **#ClickFix** | 12 | 157 | 356 | 1836 |
 | **#APT** | 0 | 41 | 92 | 1544 |
 | **#opendir** | 0 | 1 | 16 | 677 |
 | **#ransomware** | 0 | 3 | 43 | 674 |
@@ -229,14 +229,14 @@ These are the busiest 10 of <!-- TAG_COUNT_START -->95<!-- TAG_COUNT_END --> tag
 <!-- TOP_REPORTERS_START -->
 | Number | User | IOCs |
 | :--- | :---: | :---: |
-| **#1** | [Darkfibr3](https://x.com/Darkfibr3) | 4 |
-| **#2** | [masaomi346](https://x.com/masaomi346) | 3 |
-| **#3** | [skocherhan](https://x.com/skocherhan) | 3 |
-| **#4** | [ReBensk](https://x.com/ReBensk) | 2 |
-| **#5** | [hipdead010](https://x.com/hipdead010) | 1 |
-| **#6** | [solostalking](https://x.com/solostalking) | 1 |
-| **#7** | [-](https://x.com/-) | 0 |
-| **#8** | [-](https://x.com/-) | 0 |
+| **#1** | [Malwarehunterr](https://x.com/Malwarehunterr) | 12 |
+| **#2** | [Darkfibr3](https://x.com/Darkfibr3) | 4 |
+| **#3** | [masaomi346](https://x.com/masaomi346) | 3 |
+| **#4** | [skocherhan](https://x.com/skocherhan) | 3 |
+| **#5** | [suyog41](https://x.com/suyog41) | 3 |
+| **#6** | [ReBensk](https://x.com/ReBensk) | 2 |
+| **#7** | [hipdead010](https://x.com/hipdead010) | 1 |
+| **#8** | [solostalking](https://x.com/solostalking) | 1 |
 | **#9** | [-](https://x.com/-) | 0 |
 | **#10** | [-](https://x.com/-) | 0 |
 <!-- TOP_REPORTERS_END -->
