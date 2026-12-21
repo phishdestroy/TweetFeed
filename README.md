@@ -54,7 +54,7 @@ If you like the project, please consider:
     </thead>
     <tbody>
     <tr>
-        <th colspan=4>2026-12-21 13:15:32 (UTC)</th>
+        <th colspan=4>2026-12-21 13:30:34 (UTC)</th>
     </tr>
     <tr>
             <th>Today</th>
@@ -187,9 +187,9 @@ Full request/response shapes live in the <a href="https://tweetfeed.live/openapi
 
 | Type | Today | Week | Month | Year |
 | :--- | :---: | :---: | :---: | :---: |
-| **:link: URLs** | 215 | 851 | 4018 | 43835 |
-| **:globe_with_meridians: Domains** | 115 | 581 | 2915 | 36943 |
-| **:triangular_flag_on_post: IPs** | 101 | 339 | 1254 | 9196 |
+| **:link: URLs** | 222 | 858 | 4025 | 43842 |
+| **:globe_with_meridians: Domains** | 120 | 586 | 2920 | 36948 |
+| **:triangular_flag_on_post: IPs** | 103 | 341 | 1256 | 9198 |
 | **:1234: SHA256** | 10 | 267 | 1136 | 4573 |
 | **:1234: MD5** | 4 | 71 | 238 | 2180 |
 
@@ -204,7 +204,7 @@ Full request/response shapes live in the <a href="https://tweetfeed.live/openapi
 <!-- TAG_TABLE_START -->
 | Tag | Today | Week | Month | Year |
 | :--- | :---: | :---: | :---: | :---: |
-| **#phishing** | 35 | 536 | 2338 | 31219 |
+| **#phishing** | 37 | 538 | 2340 | 31221 |
 | **#Kimsuky** | 0 | 0 | 75 | 13456 |
 | **#DPRK** | 0 | 1 | 9 | 11696 |
 | **#malware** | 29 | 282 | 1470 | 6155 |
@@ -232,13 +232,13 @@ These are the busiest 10 of <!-- TAG_COUNT_START -->95<!-- TAG_COUNT_END --> tag
 | **#1** | [TheM3gatr0n](https://x.com/TheM3gatr0n) | 240 |
 | **#2** | [Malwarehunterr](https://x.com/Malwarehunterr) | 102 |
 | **#3** | [Metemcyber](https://x.com/Metemcyber) | 12 |
-| **#4** | [harugasumi](https://x.com/harugasumi) | 11 |
-| **#5** | [masaomi346](https://x.com/masaomi346) | 10 |
-| **#6** | [Scott_Helme](https://x.com/Scott_Helme) | 10 |
-| **#7** | [JAMESWT_WT](https://x.com/JAMESWT_WT) | 9 |
-| **#8** | [ElementalX2](https://x.com/ElementalX2) | 8 |
-| **#9** | [byrne_emmy12099](https://x.com/byrne_emmy12099) | 7 |
-| **#10** | [AaronCTI](https://x.com/AaronCTI) | 6 |
+| **#4** | [LupovisDefence](https://x.com/LupovisDefence) | 12 |
+| **#5** | [harugasumi](https://x.com/harugasumi) | 11 |
+| **#6** | [masaomi346](https://x.com/masaomi346) | 10 |
+| **#7** | [Scott_Helme](https://x.com/Scott_Helme) | 10 |
+| **#8** | [JAMESWT_WT](https://x.com/JAMESWT_WT) | 9 |
+| **#9** | [ElementalX2](https://x.com/ElementalX2) | 8 |
+| **#10** | [byrne_emmy12099](https://x.com/byrne_emmy12099) | 7 |
 <!-- TOP_REPORTERS_END -->
 
 </div>
