@@ -54,7 +54,7 @@ If you like the project, please consider:
     </thead>
     <tbody>
     <tr>
-        <th colspan=4>2026-12-21 13:00:33 (UTC)</th>
+        <th colspan=4>2026-12-21 13:15:32 (UTC)</th>
     </tr>
     <tr>
             <th>Today</th>
@@ -187,8 +187,8 @@ Full request/response shapes live in the <a href="https://tweetfeed.live/openapi
 
 | Type | Today | Week | Month | Year |
 | :--- | :---: | :---: | :---: | :---: |
-| **:link: URLs** | 211 | 847 | 4014 | 43831 |
-| **:globe_with_meridians: Domains** | 111 | 577 | 2911 | 36939 |
+| **:link: URLs** | 215 | 851 | 4018 | 43835 |
+| **:globe_with_meridians: Domains** | 115 | 581 | 2915 | 36943 |
 | **:triangular_flag_on_post: IPs** | 101 | 339 | 1254 | 9196 |
 | **:1234: SHA256** | 10 | 267 | 1136 | 4573 |
 | **:1234: MD5** | 4 | 71 | 238 | 2180 |
@@ -204,7 +204,7 @@ Full request/response shapes live in the <a href="https://tweetfeed.live/openapi
 <!-- TAG_TABLE_START -->
 | Tag | Today | Week | Month | Year |
 | :--- | :---: | :---: | :---: | :---: |
-| **#phishing** | 33 | 534 | 2336 | 31217 |
+| **#phishing** | 35 | 536 | 2338 | 31219 |
 | **#Kimsuky** | 0 | 0 | 75 | 13456 |
 | **#DPRK** | 0 | 1 | 9 | 11696 |
 | **#malware** | 29 | 282 | 1470 | 6155 |
@@ -234,11 +234,11 @@ These are the busiest 10 of <!-- TAG_COUNT_START -->95<!-- TAG_COUNT_END --> tag
 | **#3** | [Metemcyber](https://x.com/Metemcyber) | 12 |
 | **#4** | [harugasumi](https://x.com/harugasumi) | 11 |
 | **#5** | [masaomi346](https://x.com/masaomi346) | 10 |
-| **#6** | [JAMESWT_WT](https://x.com/JAMESWT_WT) | 9 |
-| **#7** | [ElementalX2](https://x.com/ElementalX2) | 8 |
-| **#8** | [byrne_emmy12099](https://x.com/byrne_emmy12099) | 7 |
-| **#9** | [AaronCTI](https://x.com/AaronCTI) | 6 |
-| **#10** | [skocherhan](https://x.com/skocherhan) | 5 |
+| **#6** | [Scott_Helme](https://x.com/Scott_Helme) | 10 |
+| **#7** | [JAMESWT_WT](https://x.com/JAMESWT_WT) | 9 |
+| **#8** | [ElementalX2](https://x.com/ElementalX2) | 8 |
+| **#9** | [byrne_emmy12099](https://x.com/byrne_emmy12099) | 7 |
+| **#10** | [AaronCTI](https://x.com/AaronCTI) | 6 |
 <!-- TOP_REPORTERS_END -->
 
 </div>
