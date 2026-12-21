@@ -1,7 +1,7 @@
 ; TweetFeed blocklist - Response Policy Zone (BIND/Unbound/PowerDNS Recursor)
 ; Window: 30 days
-; Entries: 2590
-; Updated: 2026-12-21T09:30:34Z
+; Entries: 2591
+; Updated: 2026-12-21T10:15:28Z
 ; Regenerated every 15 min - poll at most every 15 min
 ; Send If-None-Match (ETag) or If-Modified-Since to receive 304 Not Modified
 ; License: CC0
@@ -10,7 +10,7 @@
 ; Community-reported IOCs. Use at your own risk.
 
 $TTL 300
-@ IN SOA localhost. root.localhost. (1797845434 43200 3600 259200 300)
+@ IN SOA localhost. root.localhost. (1797848128 43200 3600 259200 300)
 @ IN NS localhost.
 
 ; == entries ==
@@ -2664,6 +2664,8 @@ kbra.mountmykey.com CNAME .
 *.kbra.mountmykey.com CNAME .
 kefu.n3ws.net CNAME .
 *.kefu.n3ws.net CNAME .
+keissgroup.com CNAME .
+*.keissgroup.com CNAME .
 kenamobile.supportassistances.com CNAME .
 *.kenamobile.supportassistances.com CNAME .
 kendaaeurope.com CNAME .
