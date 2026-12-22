@@ -1,5 +1,5 @@
 {
-  "count": 6087,
+  "count": 6128,
   "dead_tweets": {
     "2124925176165056710": {
       "attempts": 2,
@@ -40,10 +40,6 @@
     "2131732605070393659": {
       "attempts": 2,
       "last_attempt": "2026-12-20T12:40:04Z"
-    },
-    "2132447051124474003": {
-      "attempts": 2,
-      "last_attempt": "2026-12-14T18:40:05Z"
     },
     "2133557361860391180": {
       "attempts": 2,
@@ -672,6 +668,21 @@
       "type": "sha256",
       "value": "0778202b7477dfd29b5d091e5b6cd4bc95c9960e5b07b1579a8ab0a9833f9b56"
     },
+    "0783558c0f91ca13c3cd2309f1ff09b5": {
+      "confidence": 0.6,
+      "date": "2026-12-21 19:58:37",
+      "enriched_at": "2026-12-22T00:40:04Z",
+      "family": "YouAreAnIdiot",
+      "suggested_tags": [
+        "malware",
+        "c2"
+      ],
+      "summary": "Prank-style malware showing bouncing 'you are an idiot' windows triggered by a heartbeat reply; C2 domain and hash provided.",
+      "threat_type": "malware",
+      "tweet_id": "2135102661997342958",
+      "type": "md5",
+      "value": "0783558c0f91ca13c3cd2309f1ff09b5"
+    },
     "07b5af87bb962b204ee92a750e8afce32b7763d22f9d69d2121130c5798c8505": {
       "confidence": 0.7,
       "date": "2026-12-15 00:26:45",
@@ -1205,24 +1216,6 @@
       "type": "sha256",
       "value": "0e178997831f78d6765ca7b4605e5902e7ffd5a23acae315513f52595eaa1470"
     },
-    "0e2956241ae7ccedde5cd953c4a85715160643f1c6c1306c2cb297fc57bf6592": {
-      "confidence": 0.9,
-      "date": "2026-11-21 21:45:39",
-      "enriched_at": "2026-11-22T00:40:03Z",
-      "family": "AZORult",
-      "suggested_tags": [
-        "clickfix",
-        "fakecaptcha",
-        "infostealer",
-        "stealer",
-        "malware"
-      ],
-      "summary": "Fake Cloudflare CAPTCHA ClickFix page runs PowerShell that loads a .NET AZORult-labeled infostealer from a PNG in Chrome cache, targeting wallets and browsers.",
-      "threat_type": "malware",
-      "tweet_id": "2124257961472381042",
-      "type": "sha256",
-      "value": "0e2956241ae7ccedde5cd953c4a85715160643f1c6c1306c2cb297fc57bf6592"
-    },
     "0e594a4ab3af00ce6fa9acf75535a2188a72d70590b0ee20db4af3e1e5222507": {
       "confidence": 0.8,
       "date": "2026-12-10 08:35:27",
@@ -1318,6 +1311,21 @@
       "type": "sha256",
       "value": "0eb1e1a3dceced5083ce62933128085a64b6de36966d90861672c7596e0cc191"
     },
+    "0eec1ddc39ebe899412e7925c5414cee5667ac9baf0801db7ae8f87b2ab5036b": {
+      "confidence": 0.5,
+      "date": "2026-12-21 18:02:31",
+      "enriched_at": "2026-12-22T00:40:04Z",
+      "family": "Ghostloader",
+      "suggested_tags": [
+        "malware",
+        "c2"
+      ],
+      "summary": "Suspected 'Ghostloader' PowerShell loader samples using a fake Cloudflare-themed domain and sslip.io fallback tied to an IP.",
+      "threat_type": "malware",
+      "tweet_id": "2135073446165950886",
+      "type": "sha256",
+      "value": "0eec1ddc39ebe899412e7925c5414cee5667ac9baf0801db7ae8f87b2ab5036b"
+    },
     "0f7a766341cb047aa840893ce4fe7eca36bbfe90c16c9813cce336d92b05dfd7": {
       "confidence": 0.5,
       "date": "2026-12-16 05:45:29",
@@ -1345,6 +1353,20 @@
       "tweet_id": "2130308869129642478",
       "type": "sha256",
       "value": "0fb78a18f750a0c3565f006bea279f0003280ea79f521b5233a866f73ed0a7b8"
+    },
+    "0neclaw.com": {
+      "confidence": 0.6,
+      "date": "2026-12-21 20:03:39",
+      "enriched_at": "2026-12-22T00:40:04Z",
+      "family": "Coruna",
+      "suggested_tags": [
+        "malware"
+      ],
+      "summary": "Infrastructure linked to Coruna and DarkSword iOS exploit-kit deployments, including hacked websites and test pages, identified via VirusTotal.",
+      "threat_type": "malware",
+      "tweet_id": "2135103927796302267",
+      "type": "domain",
+      "value": "0neclaw.com"
     },
     "0nedrive2026docusign.info": {
       "confidence": 0.82,
@@ -1465,6 +1487,22 @@
       "tweet_id": "2131802591164342736",
       "type": "sha256",
       "value": "100f84fdb457481dff8a393e974e9991fd683880723b3bf39fe0d6d525fad4f0"
+    },
+    "100kinks.com": {
+      "confidence": 0.85,
+      "date": "2026-11-22 14:26:48",
+      "enriched_at": "2026-12-22T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "clickfix",
+        "fakecaptcha",
+        "malware"
+      ],
+      "summary": "ClickFix campaign with fake Cloudflare verification on likely compromised legitimate sites delivering multi-stage PowerShell loaders and shellcode.",
+      "threat_type": "malware",
+      "tweet_id": "2124509907508445362",
+      "type": "domain",
+      "value": "100kinks.com"
     },
     "101.34.208.175": {
       "confidence": 0.5,
@@ -3949,6 +3987,22 @@
       "type": "md5",
       "value": "1119a657b435e3ad0a58fb04512505f9"
     },
+    "111rvstorage.com": {
+      "confidence": 0.85,
+      "date": "2026-11-22 14:26:48",
+      "enriched_at": "2026-12-22T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "clickfix",
+        "fakecaptcha",
+        "malware"
+      ],
+      "summary": "ClickFix campaign with fake Cloudflare verification on likely compromised legitimate sites delivering multi-stage PowerShell loaders and shellcode.",
+      "threat_type": "malware",
+      "tweet_id": "2124509907508445362",
+      "type": "domain",
+      "value": "111rvstorage.com"
+    },
     "112.121.177.220": {
       "confidence": 0.5,
       "date": "2026-11-30 15:51:54",
@@ -6340,6 +6394,38 @@
       "type": "ip",
       "value": "143.198.192.178"
     },
+    "143.92.36.159": {
+      "confidence": 0.9,
+      "date": "2026-12-21 22:10:37",
+      "enriched_at": "2026-12-22T00:40:04Z",
+      "family": "DanaBot",
+      "suggested_tags": [
+        "malware",
+        "c2",
+        "trojan"
+      ],
+      "summary": "DanaBot multi-stage loader using Inno Setup installers, DLL side-loading, and a custom binary TCP C2 protocol with XOR and LZ4; C2 IPs and domains listed.",
+      "threat_type": "c2",
+      "tweet_id": "2135075879634260276",
+      "type": "ip",
+      "value": "143.92.36.159"
+    },
+    "143.92.36.159:6159": {
+      "confidence": 0.9,
+      "date": "2026-12-21 22:10:37",
+      "enriched_at": "2026-12-22T00:40:04Z",
+      "family": "DanaBot",
+      "suggested_tags": [
+        "malware",
+        "c2",
+        "trojan"
+      ],
+      "summary": "DanaBot multi-stage loader using Inno Setup installers, DLL side-loading, and a custom binary TCP C2 protocol with XOR and LZ4; C2 IPs and domains listed.",
+      "threat_type": "c2",
+      "tweet_id": "2135075879634260276",
+      "type": "url",
+      "value": "http://143.92.36.159:6159"
+    },
     "143.92.37.131": {
       "confidence": 0.4,
       "date": "2026-11-25 13:18:28",
@@ -7446,6 +7532,38 @@
       "type": "ip",
       "value": "151.243.236.126"
     },
+    "152.233.49.11": {
+      "confidence": 0.9,
+      "date": "2026-12-21 22:10:37",
+      "enriched_at": "2026-12-22T00:40:04Z",
+      "family": "DanaBot",
+      "suggested_tags": [
+        "malware",
+        "c2",
+        "trojan"
+      ],
+      "summary": "DanaBot multi-stage loader using Inno Setup installers, DLL side-loading, and a custom binary TCP C2 protocol with XOR and LZ4; C2 IPs and domains listed.",
+      "threat_type": "c2",
+      "tweet_id": "2135075879634260276",
+      "type": "ip",
+      "value": "152.233.49.11"
+    },
+    "152.233.49.11:4911": {
+      "confidence": 0.9,
+      "date": "2026-12-21 22:10:37",
+      "enriched_at": "2026-12-22T00:40:04Z",
+      "family": "DanaBot",
+      "suggested_tags": [
+        "malware",
+        "c2",
+        "trojan"
+      ],
+      "summary": "DanaBot multi-stage loader using Inno Setup installers, DLL side-loading, and a custom binary TCP C2 protocol with XOR and LZ4; C2 IPs and domains listed.",
+      "threat_type": "c2",
+      "tweet_id": "2135075879634260276",
+      "type": "url",
+      "value": "http://152.233.49.11:4911"
+    },
     "152.32.203.142": {
       "confidence": 0.85,
       "date": "2026-11-24 20:02:35",
@@ -8231,40 +8349,6 @@
       "tweet_id": "2134981688308732294",
       "type": "url",
       "value": "http://156.240.52.133"
-    },
-    "156.240.52.250": {
-      "confidence": 0.85,
-      "date": "2026-11-21 19:37:56",
-      "enriched_at": "2026-11-22T00:40:03Z",
-      "family": null,
-      "suggested_tags": [
-        "opendir",
-        "infostealer",
-        "stealer",
-        "malware"
-      ],
-      "summary": "Open directories hosting PowerShell browser stealer scripts (ck.ps1, cklogin.ps1) that steal Chrome cookies, passwords and card data; linked to an ARTEX attack console.",
-      "threat_type": "malware",
-      "tweet_id": "2124225820264636892",
-      "type": "url",
-      "value": "http://156.240.52.250"
-    },
-    "156.240.52.251": {
-      "confidence": 0.85,
-      "date": "2026-11-21 19:37:56",
-      "enriched_at": "2026-11-22T00:40:03Z",
-      "family": null,
-      "suggested_tags": [
-        "opendir",
-        "infostealer",
-        "stealer",
-        "malware"
-      ],
-      "summary": "Open directories hosting PowerShell browser stealer scripts (ck.ps1, cklogin.ps1) that steal Chrome cookies, passwords and card data; linked to an ARTEX attack console.",
-      "threat_type": "malware",
-      "tweet_id": "2124225820264636892",
-      "type": "url",
-      "value": "http://156.240.52.251"
     },
     "156.240.9.93": {
       "confidence": 0.6,
@@ -10266,40 +10350,6 @@
       "type": "url",
       "value": "http://172.239.237.188/update.ps1"
     },
-    "172.245.209.249": {
-      "confidence": 0.9,
-      "date": "2026-11-21 23:51:47",
-      "enriched_at": "2026-11-22T00:40:03Z",
-      "family": "Remcos",
-      "suggested_tags": [
-        "remcos",
-        "remcosrat",
-        "rat",
-        "malware"
-      ],
-      "summary": "Malicious RemcosRAT .xls exploiting CVE-2017-0199 via OLE2Link, fetching a remote document from a hosted IP address.",
-      "threat_type": "malware",
-      "tweet_id": "2124289704438702385",
-      "type": "url",
-      "value": "http://172.245.209.249"
-    },
-    "172.245.209.249/h": {
-      "confidence": 0.9,
-      "date": "2026-11-21 23:51:47",
-      "enriched_at": "2026-11-22T00:40:03Z",
-      "family": "Remcos",
-      "suggested_tags": [
-        "remcos",
-        "remcosrat",
-        "rat",
-        "malware"
-      ],
-      "summary": "Malicious RemcosRAT .xls exploiting CVE-2017-0199 via OLE2Link, fetching a remote document from a hosted IP address.",
-      "threat_type": "malware",
-      "tweet_id": "2124289704438702385",
-      "type": "url",
-      "value": "http://172.245.209.249/h"
-    },
     "172.86.74.151": {
       "confidence": 0.75,
       "date": "2026-11-23 10:26:11",
@@ -11529,6 +11579,30 @@
       "type": "ip",
       "value": "185.205.187.108"
     },
+    "185.207.15.254": {
+      "confidence": 0.3,
+      "date": "2026-12-21 19:24:30",
+      "enriched_at": "2026-12-22T00:40:04Z",
+      "family": null,
+      "suggested_tags": [],
+      "summary": "Web panel with a Ukrainian-language login titled 'Fantastika' on an IP at port 8001; purpose unclear.",
+      "threat_type": "other",
+      "tweet_id": "2135094076315693508",
+      "type": "ip",
+      "value": "185.207.15.254"
+    },
+    "185.207.15.254:8001/login?next=": {
+      "confidence": 0.3,
+      "date": "2026-12-21 19:24:30",
+      "enriched_at": "2026-12-22T00:40:04Z",
+      "family": null,
+      "suggested_tags": [],
+      "summary": "Web panel with a Ukrainian-language login titled 'Fantastika' on an IP at port 8001; purpose unclear.",
+      "threat_type": "other",
+      "tweet_id": "2135094076315693508",
+      "type": "url",
+      "value": "http://185.207.15.254:8001/login?next=/"
+    },
     "185.215.151.182": {
       "confidence": 0.8,
       "date": "2026-12-09 19:30:56",
@@ -12723,6 +12797,64 @@
       "type": "url",
       "value": "http://192.252.178.174:8083"
     },
+    "192.30.240.26": {
+      "confidence": 0.8,
+      "date": "2026-12-05 09:42:53",
+      "enriched_at": "2026-12-22T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware",
+        "infostealer",
+        "stealer"
+      ],
+      "summary": "Fake GTA VI malware campaign still active, with multiple domains, IPs and URLs reported by ReversingLabs.",
+      "threat_type": "malware",
+      "tweet_id": "2129149500031705431",
+      "type": "url",
+      "value": "http://192.30.240.26"
+    },
+    "192.88.180.161": {
+      "confidence": 0.5,
+      "date": "2026-12-21 20:35:00",
+      "enriched_at": "2026-12-22T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware"
+      ],
+      "summary": "Zip archive with Russian-language name linking to executables hosted on an open IP on non-standard ports.",
+      "threat_type": "malware",
+      "tweet_id": "2135111818792030569",
+      "type": "ip",
+      "value": "192.88.180.161"
+    },
+    "192.88.180.161:22766/7ad7047ac81c718": {
+      "confidence": 0.5,
+      "date": "2026-12-21 20:35:00",
+      "enriched_at": "2026-12-22T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware"
+      ],
+      "summary": "Zip archive with Russian-language name linking to executables hosted on an open IP on non-standard ports.",
+      "threat_type": "malware",
+      "tweet_id": "2135111818792030569",
+      "type": "url",
+      "value": "http://192.88.180.161:22766/7ad7047ac81c718"
+    },
+    "192.88.180.161:44553/xthv2jmp0bf.exe": {
+      "confidence": 0.5,
+      "date": "2026-12-21 20:35:00",
+      "enriched_at": "2026-12-22T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware"
+      ],
+      "summary": "Zip archive with Russian-language name linking to executables hosted on an open IP on non-standard ports.",
+      "threat_type": "malware",
+      "tweet_id": "2135111818792030569",
+      "type": "url",
+      "value": "http://192.88.180.161:44553/xthv2jmp0bf.exe"
+    },
     "193.111.117.36": {
       "confidence": 0.8,
       "date": "2026-11-30 18:38:04",
@@ -13493,6 +13625,20 @@
       "type": "ip",
       "value": "199.192.27.207"
     },
+    "19c0589b40664fe441da4b5722847afd5addb5ff17102829e333ccb8ee8365c1": {
+      "confidence": 0.5,
+      "date": "2026-12-21 20:26:05",
+      "enriched_at": "2026-12-22T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware"
+      ],
+      "summary": "Undetected executable posing as WindowsHealth.exe that retrieves a binary payload from catbox.moe.",
+      "threat_type": "malware",
+      "tweet_id": "2135109571915973096",
+      "type": "sha256",
+      "value": "19c0589b40664fe441da4b5722847afd5addb5ff17102829e333ccb8ee8365c1"
+    },
     "1a02ea79f3e8f881fa9a4064cd1c8a16": {
       "confidence": 0.8,
       "date": "2026-12-18 06:33:59",
@@ -13932,6 +14078,22 @@
       "tweet_id": "2127628708353908931",
       "type": "url",
       "value": "https://1h70pym3.s3.us-east-1.amazonaws.com/index.html"
+    },
+    "1lotterys.net": {
+      "confidence": 0.85,
+      "date": "2026-11-22 14:26:48",
+      "enriched_at": "2026-12-22T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "clickfix",
+        "fakecaptcha",
+        "malware"
+      ],
+      "summary": "ClickFix campaign with fake Cloudflare verification on likely compromised legitimate sites delivering multi-stage PowerShell loaders and shellcode.",
+      "threat_type": "malware",
+      "tweet_id": "2124509907508445362",
+      "type": "domain",
+      "value": "1lotterys.net"
     },
     "1rpc.io/matic": {
       "confidence": 0.85,
@@ -15996,21 +16158,6 @@
       "type": "sha256",
       "value": "236a5409a4b4d5a8cb2a4994cc673a2b3462e27388b4681c16b0277137b3fece"
     },
-    "23b76012b1e522352e99d15e7cf20d9c": {
-      "confidence": 0.8,
-      "date": "2026-11-21 19:37:02",
-      "enriched_at": "2026-11-22T00:40:03Z",
-      "family": "Lindnor",
-      "suggested_tags": [
-        "c2",
-        "malware"
-      ],
-      "summary": "Lindnor malware IOCs: primary and fallback C2 domains on port 443 and a payload cfgsync.exe hosted on an IP address.",
-      "threat_type": "c2",
-      "tweet_id": "2124225595357999112",
-      "type": "md5",
-      "value": "23b76012b1e522352e99d15e7cf20d9c"
-    },
     "23d7db7559a279555d42fdd508d4be23cef58468597df1f697b6be01bc75c9f5": {
       "confidence": 0.6,
       "date": "2026-12-05 21:09:41",
@@ -16057,6 +16204,22 @@
       "tweet_id": "2134344026375790684",
       "type": "url",
       "value": "http://24357.6skw.com:24357"
+    },
+    "247productions.nl": {
+      "confidence": 0.85,
+      "date": "2026-11-22 14:26:48",
+      "enriched_at": "2026-12-22T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "clickfix",
+        "fakecaptcha",
+        "malware"
+      ],
+      "summary": "ClickFix campaign with fake Cloudflare verification on likely compromised legitimate sites delivering multi-stage PowerShell loaders and shellcode.",
+      "threat_type": "malware",
+      "tweet_id": "2124509907508445362",
+      "type": "domain",
+      "value": "247productions.nl"
     },
     "2481d52a30729ab545f85c8a40d0c2d4": {
       "confidence": 0.85,
@@ -16607,6 +16770,23 @@
       "type": "md5",
       "value": "28cc7a702d0775d91473a1f50915313e"
     },
+    "28f9725fc6a701fc5d3e06c5687c2a842e0cdf79b9b2780fb5a804fc006410e8": {
+      "confidence": 0.8,
+      "date": "2026-11-22 16:52:18",
+      "enriched_at": "2026-12-22T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "clickfix",
+        "infostealer",
+        "stealer",
+        "malware"
+      ],
+      "summary": "Fake GTA VI cloud-streaming client infects Windows with a Rust-based stealer via a ClickFix chain; two related samples referenced.",
+      "threat_type": "malware",
+      "tweet_id": "2124546526764728700",
+      "type": "sha256",
+      "value": "28f9725fc6a701fc5d3e06c5687c2a842e0cdf79b9b2780fb5a804fc006410e8"
+    },
     "2915b3f8b703eb744fc54c81f4a9c67f": {
       "confidence": 0.4,
       "date": "2026-12-04 11:38:33",
@@ -16621,24 +16801,6 @@
       "tweet_id": "2128816223227895906",
       "type": "md5",
       "value": "2915b3f8b703eb744fc54c81f4a9c67f"
-    },
-    "292fad9247d8111e5c765825e9b1e142be70f53daf2469062d0532ff44b5f4b8": {
-      "confidence": 0.9,
-      "date": "2026-11-21 21:45:39",
-      "enriched_at": "2026-11-22T00:40:03Z",
-      "family": "AZORult",
-      "suggested_tags": [
-        "clickfix",
-        "fakecaptcha",
-        "infostealer",
-        "stealer",
-        "malware"
-      ],
-      "summary": "Fake Cloudflare CAPTCHA ClickFix page runs PowerShell that loads a .NET AZORult-labeled infostealer from a PNG in Chrome cache, targeting wallets and browsers.",
-      "threat_type": "malware",
-      "tweet_id": "2124257961472381042",
-      "type": "sha256",
-      "value": "292fad9247d8111e5c765825e9b1e142be70f53daf2469062d0532ff44b5f4b8"
     },
     "29d2c70d36b5713d4e6523514ee49d0198a8e8aff4ca02ca86ac429dee908be3": {
       "confidence": 0.8,
@@ -17092,6 +17254,20 @@
       "tweet_id": "2129966419848622499",
       "type": "sha256",
       "value": "2f6b1c490a0adddb11bf63724699a0df29cece48e44f66c30b99f0d6396e9f5d"
+    },
+    "2fe1da0f9e6c6b557053e87f49916077e0edb6ab932eb7f98dc7bc948d659db1": {
+      "confidence": 0.7,
+      "date": "2026-12-21 20:48:47",
+      "enriched_at": "2026-12-22T00:40:04Z",
+      "family": "ScreenConnect",
+      "suggested_tags": [
+        "malware"
+      ],
+      "summary": "Fake Adobe Reader setup JS dropper contacting filerelay-cloud.sbs and downloading a ScreenConnect client MSI from b-cdn.net.",
+      "threat_type": "malware",
+      "tweet_id": "2135115287196483685",
+      "type": "sha256",
+      "value": "2fe1da0f9e6c6b557053e87f49916077e0edb6ab932eb7f98dc7bc948d659db1"
     },
     "2fe46ea7ef86058f2362670b240fd78c3a66f23a9210c1d53097cc6bd018ca43": {
       "confidence": 0.5,
@@ -18716,6 +18892,22 @@
       "type": "url",
       "value": "http://360bh-microsoft.com/ws"
     },
+    "360careeradvice.com": {
+      "confidence": 0.85,
+      "date": "2026-11-22 14:26:48",
+      "enriched_at": "2026-12-22T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "clickfix",
+        "fakecaptcha",
+        "malware"
+      ],
+      "summary": "ClickFix campaign with fake Cloudflare verification on likely compromised legitimate sites delivering multi-stage PowerShell loaders and shellcode.",
+      "threat_type": "malware",
+      "tweet_id": "2124509907508445362",
+      "type": "domain",
+      "value": "360careeradvice.com"
+    },
     "362d37a27d1afcfdd2e92430bf9dbb6ef40f209c9d3f5d43340d3874beb5b3ae": {
       "confidence": 0.9,
       "date": "2026-12-19 10:11:34",
@@ -18838,6 +19030,22 @@
       "type": "sha256",
       "value": "369de180d290e2f770f95229dcf0b70b3d70a2909867fbdd4c4c86a784d486b5"
     },
+    "369group.co": {
+      "confidence": 0.85,
+      "date": "2026-11-22 14:26:48",
+      "enriched_at": "2026-12-22T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "clickfix",
+        "fakecaptcha",
+        "malware"
+      ],
+      "summary": "ClickFix campaign with fake Cloudflare verification on likely compromised legitimate sites delivering multi-stage PowerShell loaders and shellcode.",
+      "threat_type": "malware",
+      "tweet_id": "2124509907508445362",
+      "type": "domain",
+      "value": "369group.co"
+    },
     "36e04e10b4667e59b0a3a25147b032dc038c5a9971a7df88be80f8882e30dd87": {
       "confidence": 0.7,
       "date": "2026-11-29 15:32:34",
@@ -18907,18 +19115,6 @@
       "tweet_id": "2124847736843390982",
       "type": "sha256",
       "value": "3731e2537e3527d8ba68b98c0dbca68d6f684053a288136f41ab4f6dc100b171"
-    },
-    "374708fff7719dd5979ec875d56cd2286f6d3cf7ec317a3b25632aab28ec37bb": {
-      "confidence": 0.3,
-      "date": "2026-11-21 21:54:20",
-      "enriched_at": "2026-11-22T00:40:03Z",
-      "family": null,
-      "suggested_tags": [],
-      "summary": "Analyst note expanding a SHA-256 of an executable related to a prior thread; no threat details given.",
-      "threat_type": "other",
-      "tweet_id": "2124260147492958683",
-      "type": "sha256",
-      "value": "374708fff7719dd5979ec875d56cd2286f6d3cf7ec317a3b25632aab28ec37bb"
     },
     "37539c4bd9a656b12c766ff36f8e4f63bb3b7ba96baba7ee2adda2ac248da13f": {
       "confidence": 0.4,
@@ -20187,6 +20383,22 @@
       "type": "domain",
       "value": "3okx.cn"
     },
+    "3segundos.com.br": {
+      "confidence": 0.85,
+      "date": "2026-11-22 14:26:48",
+      "enriched_at": "2026-12-22T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "clickfix",
+        "fakecaptcha",
+        "malware"
+      ],
+      "summary": "ClickFix campaign with fake Cloudflare verification on likely compromised legitimate sites delivering multi-stage PowerShell loaders and shellcode.",
+      "threat_type": "malware",
+      "tweet_id": "2124509907508445362",
+      "type": "domain",
+      "value": "3segundos.com.br"
+    },
     "3z4.xyz": {
       "confidence": 0.6,
       "date": "2026-12-01 11:35:30",
@@ -21111,6 +21323,34 @@
       "tweet_id": "2125579874718908568",
       "type": "ip",
       "value": "43.172.40.251"
+    },
+    "43.172.87.151": {
+      "confidence": 0.7,
+      "date": "2026-12-21 20:30:06",
+      "enriched_at": "2026-12-22T00:40:04Z",
+      "family": "ScreenConnect",
+      "suggested_tags": [
+        "malware"
+      ],
+      "summary": "Fake PDF viewer update JS downloader fetching a ScreenConnect client MSI from an IP-hosted server, seen from India.",
+      "threat_type": "malware",
+      "tweet_id": "2135110585260064851",
+      "type": "ip",
+      "value": "43.172.87.151"
+    },
+    "43.172.87.151:8040/bin/screenconnect.clientsetup.msi?e=access&y=guest": {
+      "confidence": 0.7,
+      "date": "2026-12-21 20:30:06",
+      "enriched_at": "2026-12-22T00:40:04Z",
+      "family": "ScreenConnect",
+      "suggested_tags": [
+        "malware"
+      ],
+      "summary": "Fake PDF viewer update JS downloader fetching a ScreenConnect client MSI from an IP-hosted server, seen from India.",
+      "threat_type": "malware",
+      "tweet_id": "2135110585260064851",
+      "type": "url",
+      "value": "http://43.172.87.151:8040/Bin/ScreenConnect.ClientSetup.msi?e=Access&y=Guest"
     },
     "43.198.45.88": {
       "confidence": 0.65,
@@ -22226,6 +22466,21 @@
       "type": "url",
       "value": "http://45.61.164.38"
     },
+    "45.61.178.110": {
+      "confidence": 0.5,
+      "date": "2026-12-21 18:02:31",
+      "enriched_at": "2026-12-22T00:40:04Z",
+      "family": "Ghostloader",
+      "suggested_tags": [
+        "malware",
+        "c2"
+      ],
+      "summary": "Suspected 'Ghostloader' PowerShell loader samples using a fake Cloudflare-themed domain and sslip.io fallback tied to an IP.",
+      "threat_type": "malware",
+      "tweet_id": "2135073446165950886",
+      "type": "ip",
+      "value": "45.61.178.110"
+    },
     "45.66.150.24": {
       "confidence": 0.65,
       "date": "2026-12-14 22:52:09",
@@ -22964,6 +23219,23 @@
       "type": "sha256",
       "value": "478ed7c1f029f317a6859f8b4fab54fc50a9cc72f5e55d772c27da26b1f1868f"
     },
+    "47bf36bcbb91fe8b103f574bb9b05eecdf2386b962df1a3291a0ccb7f69f66ba": {
+      "confidence": 0.8,
+      "date": "2026-11-22 16:52:18",
+      "enriched_at": "2026-12-22T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "clickfix",
+        "infostealer",
+        "stealer",
+        "malware"
+      ],
+      "summary": "Fake GTA VI cloud-streaming client infects Windows with a Rust-based stealer via a ClickFix chain; two related samples referenced.",
+      "threat_type": "malware",
+      "tweet_id": "2124546526764728700",
+      "type": "sha256",
+      "value": "47bf36bcbb91fe8b103f574bb9b05eecdf2386b962df1a3291a0ccb7f69f66ba"
+    },
     "47compliance.org": {
       "confidence": 0.35,
       "date": "2026-12-17 15:57:57",
@@ -23389,6 +23661,22 @@
       "tweet_id": "2129150538088337415",
       "type": "sha256",
       "value": "4cffb5068950840571d20f1d6c24eb4b6b122cf8e471a961f5498eba2bd6f95c"
+    },
+    "4d03080c29d1782dd753f9ce81264545253caa346f699716d0533762b651d837": {
+      "confidence": 0.8,
+      "date": "2026-12-21 23:28:35",
+      "enriched_at": "2026-12-22T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing",
+        "android",
+        "malware"
+      ],
+      "summary": "Android malware masquerading as a Lawson app, delivered via phishing site on eu.cc domain.",
+      "threat_type": "phishing",
+      "tweet_id": "2135155502317531192",
+      "type": "sha256",
+      "value": "4d03080c29d1782dd753f9ce81264545253caa346f699716d0533762b651d837"
     },
     "4d1853268dda099a6bdff6184dd347587851f7eb4709a5423a3d2c4623938deb": {
       "confidence": 0.45,
@@ -25044,23 +25332,6 @@
       "type": "sha256",
       "value": "5aaec53db59897d84e55e4ba85545e57afaf8e5809ba8d8d782e9949b9641e42"
     },
-    "5adde641ee0afab2f89eb04337085b4089685d90990f4d489ba317162b9245de": {
-      "confidence": 0.85,
-      "date": "2026-11-21 23:08:57",
-      "enriched_at": "2026-11-22T00:40:03Z",
-      "family": "Remcos",
-      "suggested_tags": [
-        "remcos",
-        "remcosrat",
-        "rat",
-        "malware"
-      ],
-      "summary": "Fresh RemcosRAT .xls sample shared from abuse.ch and run through MaldocTrace analysis.",
-      "threat_type": "malware",
-      "tweet_id": "2124278923714232741",
-      "type": "sha256",
-      "value": "5adde641ee0afab2f89eb04337085b4089685d90990f4d489ba317162b9245de"
-    },
     "5b162de9a52e08ced040535209d051e7": {
       "confidence": 0.55,
       "date": "2026-12-15 09:11:20",
@@ -25347,23 +25618,6 @@
       "tweet_id": "2129626073394557419",
       "type": "sha256",
       "value": "5efba4af3f204c996105a6ac9c4f6bb3b25726f215946db3b201c6daf256154d"
-    },
-    "5eplay.skin": {
-      "confidence": 0.85,
-      "date": "2026-11-21 20:00:20",
-      "enriched_at": "2026-11-22T00:40:03Z",
-      "family": null,
-      "suggested_tags": [
-        "clickfix",
-        "fakecaptcha",
-        "c2",
-        "malware"
-      ],
-      "summary": "ClickFix site impersonating 5EPlay with a fake CS2 giveaway runs obfuscated PowerShell, disables Defender, tampers with Steam files and reports to C2.",
-      "threat_type": "malware",
-      "tweet_id": "2124231456905953437",
-      "type": "domain",
-      "value": "5eplay.skin"
     },
     "5f0921061c42c7a2dd80743bdb0f1be0b52830b954fd8f9147ea36cceb28bfde": {
       "confidence": 0.7,
@@ -25918,6 +26172,20 @@
       "type": "sha256",
       "value": "6300b155f256da3da0fb94192682c1277d72a70a8e9453a00ebfa1fff9dc4b3f"
     },
+    "630ef1d0123b02384706e6356f6205d504d55cfec1c4b3d78e30c97a9e969518": {
+      "confidence": 0.6,
+      "date": "2026-12-21 21:35:11",
+      "enriched_at": "2026-12-22T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware"
+      ],
+      "summary": "Fake ZOOM ISO sample fetching an MSI payload from a Cloudflare workers.dev lookalike Zoom domain.",
+      "threat_type": "malware",
+      "tweet_id": "2135126961684975839",
+      "type": "sha256",
+      "value": "630ef1d0123b02384706e6356f6205d504d55cfec1c4b3d78e30c97a9e969518"
+    },
     "6375d03c5cd8cc16037f7ae832a09291ba36d42bc96850f8723adc0790da93fd": {
       "confidence": 0.5,
       "date": "2026-11-24 14:46:29",
@@ -26244,36 +26512,6 @@
       "type": "url",
       "value": "http://64.89.163.223:443"
     },
-    "64.94.84.173": {
-      "confidence": 0.8,
-      "date": "2026-11-21 19:37:02",
-      "enriched_at": "2026-11-22T00:40:03Z",
-      "family": "Lindnor",
-      "suggested_tags": [
-        "c2",
-        "malware"
-      ],
-      "summary": "Lindnor malware IOCs: primary and fallback C2 domains on port 443 and a payload cfgsync.exe hosted on an IP address.",
-      "threat_type": "c2",
-      "tweet_id": "2124225595357999112",
-      "type": "ip",
-      "value": "64.94.84.173"
-    },
-    "64.94.84.173:8000/cfgsync.exe": {
-      "confidence": 0.8,
-      "date": "2026-11-21 19:37:02",
-      "enriched_at": "2026-11-22T00:40:03Z",
-      "family": "Lindnor",
-      "suggested_tags": [
-        "c2",
-        "malware"
-      ],
-      "summary": "Lindnor malware IOCs: primary and fallback C2 domains on port 443 and a payload cfgsync.exe hosted on an IP address.",
-      "threat_type": "c2",
-      "tweet_id": "2124225595357999112",
-      "type": "url",
-      "value": "http://64.94.84.173:8000/cfgsync.exe"
-    },
     "6437fc6a8255b8070955a6a805046dbf0a635bbb148836c6a025088ffd9779ac": {
       "confidence": 0.35,
       "date": "2026-12-05 22:30:12",
@@ -26335,6 +26573,20 @@
       "type": "sha256",
       "value": "648e7fc76bb8122c7990e61125e41eeb715d893439c6a3d00c01431141c6a289"
     },
+    "649e2201786cf4870ea69f25cff1db7bdc27eb29aebe375a0d9d9da0c36e2bca": {
+      "confidence": 0.5,
+      "date": "2026-12-21 20:35:00",
+      "enriched_at": "2026-12-22T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware"
+      ],
+      "summary": "Zip archive with Russian-language name linking to executables hosted on an open IP on non-standard ports.",
+      "threat_type": "malware",
+      "tweet_id": "2135111818792030569",
+      "type": "sha256",
+      "value": "649e2201786cf4870ea69f25cff1db7bdc27eb29aebe375a0d9d9da0c36e2bca"
+    },
     "649e90086a269053ea4e1295efcf865d": {
       "confidence": 0.2,
       "date": "2026-11-26 07:32:33",
@@ -26362,6 +26614,22 @@
       "tweet_id": "2124938776938000463",
       "type": "sha256",
       "value": "64a9d7bfd8fe46440f80f3e5a878406c3370a8f5288e722e38865cba3db665eb"
+    },
+    "64def55831c5fbfee1a2e72f2ff02766606329a073f2a5b532b5f847b48450ac": {
+      "confidence": 0.8,
+      "date": "2026-12-21 22:51:50",
+      "enriched_at": "2026-12-22T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing",
+        "android",
+        "malware"
+      ],
+      "summary": "Android malware disguised as ENEOS, distributed through a phishing site on ccwu.cc domain.",
+      "threat_type": "phishing",
+      "tweet_id": "2135146254942486738",
+      "type": "sha256",
+      "value": "64def55831c5fbfee1a2e72f2ff02766606329a073f2a5b532b5f847b48450ac"
     },
     "65.0.68.234": {
       "confidence": 0.2,
@@ -26591,23 +26859,6 @@
       "tweet_id": "2132778646645727579",
       "type": "ip",
       "value": "66.85.46.240"
-    },
-    "660e82db8e57f5065b916f77739f1e9d": {
-      "confidence": 0.8,
-      "date": "2026-11-21 22:06:27",
-      "enriched_at": "2026-11-22T00:40:03Z",
-      "family": null,
-      "suggested_tags": [
-        "clickfix",
-        "infostealer",
-        "stealer",
-        "malware"
-      ],
-      "summary": "Fake GTA VI cloud-streaming client delivers a Rust-based infostealer via a ClickFix chain; downloader GTA6Cloud.exe fetches loadperf.dll.",
-      "threat_type": "malware",
-      "tweet_id": "2124263194713629041",
-      "type": "md5",
-      "value": "660e82db8e57f5065b916f77739f1e9d"
     },
     "662cd55f21ee7fbd9666eebd0a0ec3c83ccdfdb7c913b71bcc7124b0b0125f3e": {
       "confidence": 0.4,
@@ -29393,24 +29644,6 @@
       "type": "sha256",
       "value": "7c8d61172f1fdad865a01e75c27e7acef146bd915e46bf42420f20179bb721b0"
     },
-    "7d0038a2e934200ab9eb7ad8eed5eb651ac5a9f878c41b1a9ddd11d6f0485fc4": {
-      "confidence": 0.9,
-      "date": "2026-11-21 21:45:39",
-      "enriched_at": "2026-11-22T00:40:03Z",
-      "family": "AZORult",
-      "suggested_tags": [
-        "clickfix",
-        "fakecaptcha",
-        "infostealer",
-        "stealer",
-        "malware"
-      ],
-      "summary": "Fake Cloudflare CAPTCHA ClickFix page runs PowerShell that loads a .NET AZORult-labeled infostealer from a PNG in Chrome cache, targeting wallets and browsers.",
-      "threat_type": "malware",
-      "tweet_id": "2124257961472381042",
-      "type": "sha256",
-      "value": "7d0038a2e934200ab9eb7ad8eed5eb651ac5a9f878c41b1a9ddd11d6f0485fc4"
-    },
     "7d21007262261255d26e0f0a1d17181d1ec6b3cefc4731405a8f045ab7cd8f55": {
       "confidence": 0.75,
       "date": "2026-11-22 17:11:36",
@@ -30009,24 +30242,6 @@
       "type": "sha256",
       "value": "80cfd41a9372830fda61cee57733a9a0234fa0de5c77817038074fc0b536e03e"
     },
-    "810739de52d83995aa408c670068395c8b51f302bfd556cf564040fd19fb75fd": {
-      "confidence": 0.9,
-      "date": "2026-11-21 21:45:39",
-      "enriched_at": "2026-11-22T00:40:03Z",
-      "family": "AZORult",
-      "suggested_tags": [
-        "clickfix",
-        "fakecaptcha",
-        "infostealer",
-        "stealer",
-        "malware"
-      ],
-      "summary": "Fake Cloudflare CAPTCHA ClickFix page runs PowerShell that loads a .NET AZORult-labeled infostealer from a PNG in Chrome cache, targeting wallets and browsers.",
-      "threat_type": "malware",
-      "tweet_id": "2124257961472381042",
-      "type": "sha256",
-      "value": "810739de52d83995aa408c670068395c8b51f302bfd556cf564040fd19fb75fd"
-    },
     "8113f742786c510accf8016749066f9acda3131403bedbbd42cdc31c35ab40d6": {
       "confidence": 0.65,
       "date": "2026-12-14 08:23:33",
@@ -30395,23 +30610,6 @@
       "tweet_id": "2131111637147140391",
       "type": "sha256",
       "value": "825d7889287b74d44ae7c0c2b600636a5e4ebc16fbe8738be6497e9a9c1a6e40"
-    },
-    "826a66da85619a6d198d89d16dbffc3aa1326225d469c5d9159d6098b7a0da23": {
-      "confidence": 0.85,
-      "date": "2026-11-21 19:37:56",
-      "enriched_at": "2026-11-22T00:40:03Z",
-      "family": null,
-      "suggested_tags": [
-        "opendir",
-        "infostealer",
-        "stealer",
-        "malware"
-      ],
-      "summary": "Open directories hosting PowerShell browser stealer scripts (ck.ps1, cklogin.ps1) that steal Chrome cookies, passwords and card data; linked to an ARTEX attack console.",
-      "threat_type": "malware",
-      "tweet_id": "2124225820264636892",
-      "type": "sha256",
-      "value": "826a66da85619a6d198d89d16dbffc3aa1326225d469c5d9159d6098b7a0da23"
     },
     "8278611c63a252c7ec591ce7b7dc12090331a4183063107d10df4e1e2d9f1a7b": {
       "confidence": 0.9,
@@ -32249,24 +32447,6 @@
       "type": "domain",
       "value": "8exa3ilq.3uts.workers.dev"
     },
-    "8f12f3e6ce701b4a1865426cce5c4bceb316faa2ebee7cabc91d4b6769cca08f": {
-      "confidence": 0.9,
-      "date": "2026-11-21 21:45:39",
-      "enriched_at": "2026-11-22T00:40:03Z",
-      "family": "AZORult",
-      "suggested_tags": [
-        "clickfix",
-        "fakecaptcha",
-        "infostealer",
-        "stealer",
-        "malware"
-      ],
-      "summary": "Fake Cloudflare CAPTCHA ClickFix page runs PowerShell that loads a .NET AZORult-labeled infostealer from a PNG in Chrome cache, targeting wallets and browsers.",
-      "threat_type": "malware",
-      "tweet_id": "2124257961472381042",
-      "type": "sha256",
-      "value": "8f12f3e6ce701b4a1865426cce5c4bceb316faa2ebee7cabc91d4b6769cca08f"
-    },
     "8f78b24d52a5bc317698ddc9cf23a2bee33b90c7e9e522a3c33145e634684bea": {
       "confidence": 0.4,
       "date": "2026-12-02 20:02:58",
@@ -32452,6 +32632,20 @@
       "tweet_id": "2128822074319995325",
       "type": "domain",
       "value": "8x7973.com"
+    },
+    "9.110.221.1": {
+      "confidence": 0.7,
+      "date": "2026-12-21 20:48:47",
+      "enriched_at": "2026-12-22T00:40:04Z",
+      "family": "ScreenConnect",
+      "suggested_tags": [
+        "malware"
+      ],
+      "summary": "Fake Adobe Reader setup JS dropper contacting filerelay-cloud.sbs and downloading a ScreenConnect client MSI from b-cdn.net.",
+      "threat_type": "malware",
+      "tweet_id": "2135115287196483685",
+      "type": "ip",
+      "value": "9.110.221.1"
     },
     "9.205.17.75": {
       "confidence": 0.85,
@@ -33216,23 +33410,6 @@
       "tweet_id": "2132263089169190968",
       "type": "sha256",
       "value": "933c91732f579489d651046ae3e74ea40bf718b79bfc36c6207a1b05c475a111"
-    },
-    "93446c5aa047bdaf24f735e11c211b42a32fc6545c4421ecdbf769e27cd1961c": {
-      "confidence": 0.85,
-      "date": "2026-11-21 19:37:56",
-      "enriched_at": "2026-11-22T00:40:03Z",
-      "family": null,
-      "suggested_tags": [
-        "opendir",
-        "infostealer",
-        "stealer",
-        "malware"
-      ],
-      "summary": "Open directories hosting PowerShell browser stealer scripts (ck.ps1, cklogin.ps1) that steal Chrome cookies, passwords and card data; linked to an ARTEX attack console.",
-      "threat_type": "malware",
-      "tweet_id": "2124225820264636892",
-      "type": "sha256",
-      "value": "93446c5aa047bdaf24f735e11c211b42a32fc6545c4421ecdbf769e27cd1961c"
     },
     "93510d2837b1b7e508887ba69e274fb6": {
       "confidence": 0.5,
@@ -34003,6 +34180,20 @@
       "type": "url",
       "value": "http://96.126.191.254"
     },
+    "961532a6ae4d755f9b85f3f6c9e40cd7bbad55b12326b9b74cb0e93b64c1b084": {
+      "confidence": 0.5,
+      "date": "2026-12-21 22:14:38",
+      "enriched_at": "2026-12-22T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware"
+      ],
+      "summary": "Malicious ISO file 'Newfile.iso' hosted on a .cc domain; malware reports to a Telegram bot API endpoint for exfiltration or C2.",
+      "threat_type": "malware",
+      "tweet_id": "2135136892601393462",
+      "type": "sha256",
+      "value": "961532a6ae4d755f9b85f3f6c9e40cd7bbad55b12326b9b74cb0e93b64c1b084"
+    },
     "9627c8115cc37de5d1020375dd363d77f9a5e60f4cf0dfb2bb6272589b413b4f": {
       "confidence": 0.85,
       "date": "2026-12-14 11:08:19",
@@ -34064,6 +34255,20 @@
       "tweet_id": "2127391936428626214",
       "type": "sha256",
       "value": "96ea35e40a6318091439058d0dac62feea7eb613c622f76a41d748b9b8cc7845"
+    },
+    "96ead7c745c1bbe28796801cf4ac7ee88820697d5dff0f16f7f5f6a6c802fa65": {
+      "confidence": 0.45,
+      "date": "2026-12-21 22:10:38",
+      "enriched_at": "2026-12-22T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware"
+      ],
+      "summary": "Malicious ISO file disguised as a statement notice PDF, seen from Indonesia and submitted to MalwareBazaar.",
+      "threat_type": "malware",
+      "tweet_id": "2135135886505353548",
+      "type": "sha256",
+      "value": "96ead7c745c1bbe28796801cf4ac7ee88820697d5dff0f16f7f5f6a6c802fa65"
     },
     "96faf54b040d92a482351fc4bf788e71": {
       "confidence": 0.75,
@@ -34987,23 +35192,6 @@
       "type": "sha256",
       "value": "a0c2a1ba63a94b750b1bc8402f7e0e433b40b3afa52195e4d7f9bbf835ad6824"
     },
-    "a1037de205ac91010c198a1531ecfb92d486378f244e3810ff91f102a19cd243": {
-      "confidence": 0.85,
-      "date": "2026-11-21 20:00:20",
-      "enriched_at": "2026-11-22T00:40:03Z",
-      "family": null,
-      "suggested_tags": [
-        "clickfix",
-        "fakecaptcha",
-        "c2",
-        "malware"
-      ],
-      "summary": "ClickFix site impersonating 5EPlay with a fake CS2 giveaway runs obfuscated PowerShell, disables Defender, tampers with Steam files and reports to C2.",
-      "threat_type": "malware",
-      "tweet_id": "2124231456905953437",
-      "type": "sha256",
-      "value": "a1037de205ac91010c198a1531ecfb92d486378f244e3810ff91f102a19cd243"
-    },
     "a10a08c960f720e24053b8cff2cf7a8eaef791aa20b30f42c82c46e8121555a4": {
       "confidence": 0.7,
       "date": "2026-12-08 23:46:40",
@@ -35362,23 +35550,6 @@
       "type": "sha256",
       "value": "a473ba884eab3b951300358535cb44067299612b1d075a2de7aa3af19b01e544"
     },
-    "a4892efe4846fed9db31a08c3747e9ffcc62981350f2cdfd581e7f1b64b9438f": {
-      "confidence": 0.85,
-      "date": "2026-11-21 20:00:20",
-      "enriched_at": "2026-11-22T00:40:03Z",
-      "family": null,
-      "suggested_tags": [
-        "clickfix",
-        "fakecaptcha",
-        "c2",
-        "malware"
-      ],
-      "summary": "ClickFix site impersonating 5EPlay with a fake CS2 giveaway runs obfuscated PowerShell, disables Defender, tampers with Steam files and reports to C2.",
-      "threat_type": "malware",
-      "tweet_id": "2124231456905953437",
-      "type": "sha256",
-      "value": "a4892efe4846fed9db31a08c3747e9ffcc62981350f2cdfd581e7f1b64b9438f"
-    },
     "a489dcbcf43c941fe50d2f0de1c59548e0637d9deb5d3b14b3862717587eb3ea": {
       "confidence": 0.7,
       "date": "2026-12-16 13:00:19",
@@ -35554,23 +35725,6 @@
       "tweet_id": "2128876716349325563",
       "type": "sha256",
       "value": "a7f02027858161472bd03189db883120022236a4b4fc357f031985c245df8f53"
-    },
-    "a7f4380709f9b477b104ebc5edae07caf4799da59eee9ac2fcf7b7aaa568443c": {
-      "confidence": 0.9,
-      "date": "2026-11-21 23:51:47",
-      "enriched_at": "2026-11-22T00:40:03Z",
-      "family": "Remcos",
-      "suggested_tags": [
-        "remcos",
-        "remcosrat",
-        "rat",
-        "malware"
-      ],
-      "summary": "Malicious RemcosRAT .xls exploiting CVE-2017-0199 via OLE2Link, fetching a remote document from a hosted IP address.",
-      "threat_type": "malware",
-      "tweet_id": "2124289704438702385",
-      "type": "sha256",
-      "value": "a7f4380709f9b477b104ebc5edae07caf4799da59eee9ac2fcf7b7aaa568443c"
     },
     "a807ef286890f45413a7a13f70948633": {
       "confidence": 0.85,
@@ -37088,6 +37242,20 @@
       "type": "domain",
       "value": "ai.stacklab.bid"
     },
+    "ai2.0neclaw.com": {
+      "confidence": 0.6,
+      "date": "2026-12-21 20:03:39",
+      "enriched_at": "2026-12-22T00:40:04Z",
+      "family": "Coruna",
+      "suggested_tags": [
+        "malware"
+      ],
+      "summary": "Infrastructure linked to Coruna and DarkSword iOS exploit-kit deployments, including hacked websites and test pages, identified via VirusTotal.",
+      "threat_type": "malware",
+      "tweet_id": "2135103927796302267",
+      "type": "domain",
+      "value": "ai2.0neclaw.com"
+    },
     "aibigdatausa.com": {
       "confidence": 0.8,
       "date": "2026-11-30 09:04:30",
@@ -38228,34 +38396,6 @@
       "type": "url",
       "value": "https://americasnexparesafesocryd.613cgr-download.cyou/2ymmlo/hepe"
     },
-    "americaxpsbregiliv.bzdzx.com": {
-      "confidence": 0.9,
-      "date": "2026-11-21 23:03:00",
-      "enriched_at": "2026-11-22T00:40:03Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Phishing site impersonating American Express (Japanese-language report).",
-      "threat_type": "phishing",
-      "tweet_id": "2124277425660109311",
-      "type": "domain",
-      "value": "americaxpsbregiliv.bzdzx.com"
-    },
-    "americaxpsbregiliv.bzdzx.com/2ymmlo/hepe": {
-      "confidence": 0.9,
-      "date": "2026-11-21 23:03:00",
-      "enriched_at": "2026-11-22T00:40:03Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Phishing site impersonating American Express (Japanese-language report).",
-      "threat_type": "phishing",
-      "tweet_id": "2124277425660109311",
-      "type": "url",
-      "value": "https://americaxpsbregiliv.bzdzx.com/2ymmlo/hepe"
-    },
     "americaxpsisyzow.mysickowner.com": {
       "confidence": 0.9,
       "date": "2026-11-30 12:27:16",
@@ -39091,6 +39231,20 @@
       "tweet_id": "2125317169709810048",
       "type": "url",
       "value": "https://api.telegram.org/bot8531205750:AAGmREUmc6rhf75UeAm8ak1gYVFcGCb3ViY/sendMessage?chat_id=8451921654&text=%E2%9C%85%20Installation%20Complete%0A%E2%94%80%E2%94%80%E2%94%80%E2%94%80%E2%94%80%E2%94%80%E2%94%80%E2%94%80%E2%94%80%E2%94%80%E2%94%80%E2%94%80%E2%94%80%E2%94%80%E2%94%80%E2%94%80%E2%94%80%0ADevice%3A%20%20DESKTOP-ET51AJO%0AModel%3A%20%20%20QEMU%20Standard%20PC%20(Q35%20%2B%20ICH9%2C%202009)%0AIP%3A%20%20%20%20%20%20107.167.166.66%0ACountry%3A%20%F0%9F%87%BA%F0%9F%87%B8%20United%20States%0ATime%3A%20%20%20%202026-11-24T17%3A58%3A10Z"
+    },
+    "api.telegram.org/bot8964982616:aafddngsdh6-dd5t473ir21b5fkeotwh2wo/sendmessage": {
+      "confidence": 0.5,
+      "date": "2026-12-21 22:14:38",
+      "enriched_at": "2026-12-22T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware"
+      ],
+      "summary": "Malicious ISO file 'Newfile.iso' hosted on a .cc domain; malware reports to a Telegram bot API endpoint for exfiltration or C2.",
+      "threat_type": "malware",
+      "tweet_id": "2135136892601393462",
+      "type": "url",
+      "value": "https://api.telegram.org/bot8964982616:AAFdDNGsdH6-dD5t473iR21B5FkEotwH2Wo/sendMessage"
     },
     "api.telegram.org:443/bot9153299845:aahjlwb_mzs2logiqq-lbosrengrtqdxty0/senddocument": {
       "confidence": 0.6,
@@ -41275,23 +41429,6 @@
       "tweet_id": "2133847497001099631",
       "type": "md5",
       "value": "b2554c2f6583d69b992b56a9fb5cd45d"
-    },
-    "b2a75808295ca37d7ebc2587968edbaa7fdf388d3a792054ce2c414f21a97f84": {
-      "confidence": 0.8,
-      "date": "2026-11-21 22:06:27",
-      "enriched_at": "2026-11-22T00:40:03Z",
-      "family": null,
-      "suggested_tags": [
-        "clickfix",
-        "infostealer",
-        "stealer",
-        "malware"
-      ],
-      "summary": "Fake GTA VI cloud-streaming client delivers a Rust-based infostealer via a ClickFix chain; downloader GTA6Cloud.exe fetches loadperf.dll.",
-      "threat_type": "malware",
-      "tweet_id": "2124263194713629041",
-      "type": "sha256",
-      "value": "b2a75808295ca37d7ebc2587968edbaa7fdf388d3a792054ce2c414f21a97f84"
     },
     "b2add16fcf89b235c839939772b8a5d9a0ab43f6c0331373927410ee16ce05be": {
       "confidence": 0.2,
@@ -44500,6 +44637,20 @@
       "type": "domain",
       "value": "bybit.mail-verify-center.com"
     },
+    "c.0tx.bar": {
+      "confidence": 0.6,
+      "date": "2026-12-21 20:03:39",
+      "enriched_at": "2026-12-22T00:40:04Z",
+      "family": "Coruna",
+      "suggested_tags": [
+        "malware"
+      ],
+      "summary": "Infrastructure linked to Coruna and DarkSword iOS exploit-kit deployments, including hacked websites and test pages, identified via VirusTotal.",
+      "threat_type": "malware",
+      "tweet_id": "2135103927796302267",
+      "type": "domain",
+      "value": "c.0tx.bar"
+    },
     "c02822545654341c888cce46cb0cb15b300dc7eac246e44ab24154c1ea446c75": {
       "confidence": 0.9,
       "date": "2026-11-27 16:04:35",
@@ -45708,6 +45859,20 @@
       "type": "domain",
       "value": "carltonfields.secureappsettings.com"
     },
+    "carrieronboardpack.com": {
+      "confidence": 0.6,
+      "date": "2026-12-21 20:03:39",
+      "enriched_at": "2026-12-22T00:40:04Z",
+      "family": "Coruna",
+      "suggested_tags": [
+        "malware"
+      ],
+      "summary": "Infrastructure linked to Coruna and DarkSword iOS exploit-kit deployments, including hacked websites and test pages, identified via VirusTotal.",
+      "threat_type": "malware",
+      "tweet_id": "2135103927796302267",
+      "type": "domain",
+      "value": "carrieronboardpack.com"
+    },
     "cart-registration-payment-1492725479.asarico21.com": {
       "confidence": 0.85,
       "date": "2026-12-19 23:20:51",
@@ -46460,36 +46625,6 @@
       "tweet_id": "2133888541038109161",
       "type": "domain",
       "value": "cfghvbjknmk.com"
-    },
-    "cfgsync-relay.eastus.cloudapp.azure.com": {
-      "confidence": 0.8,
-      "date": "2026-11-21 19:37:02",
-      "enriched_at": "2026-11-22T00:40:03Z",
-      "family": "Lindnor",
-      "suggested_tags": [
-        "c2",
-        "malware"
-      ],
-      "summary": "Lindnor malware IOCs: primary and fallback C2 domains on port 443 and a payload cfgsync.exe hosted on an IP address.",
-      "threat_type": "c2",
-      "tweet_id": "2124225595357999112",
-      "type": "domain",
-      "value": "cfgsync-relay.eastus.cloudapp.azure.com"
-    },
-    "cfgsync-relay.eastus.cloudapp.azure.com:443": {
-      "confidence": 0.8,
-      "date": "2026-11-21 19:37:02",
-      "enriched_at": "2026-11-22T00:40:03Z",
-      "family": "Lindnor",
-      "suggested_tags": [
-        "c2",
-        "malware"
-      ],
-      "summary": "Lindnor malware IOCs: primary and fallback C2 domains on port 443 and a payload cfgsync.exe hosted on an IP address.",
-      "threat_type": "c2",
-      "tweet_id": "2124225595357999112",
-      "type": "url",
-      "value": "http://cfgsync-relay.eastus.cloudapp.azure.com:443"
     },
     "cglue-154-18-187-47.run.pinggy-free.link": {
       "confidence": 0.4,
@@ -49636,6 +49771,21 @@
       "tweet_id": "2131366096057848011",
       "type": "domain",
       "value": "dav.shakras.org"
+    },
+    "db6dd622e002b36e74aa48f06252df4db952f9de21475541a1bf7bd77ee54546": {
+      "confidence": 0.5,
+      "date": "2026-12-21 18:02:31",
+      "enriched_at": "2026-12-22T00:40:04Z",
+      "family": "Ghostloader",
+      "suggested_tags": [
+        "malware",
+        "c2"
+      ],
+      "summary": "Suspected 'Ghostloader' PowerShell loader samples using a fake Cloudflare-themed domain and sslip.io fallback tied to an IP.",
+      "threat_type": "malware",
+      "tweet_id": "2135073446165950886",
+      "type": "sha256",
+      "value": "db6dd622e002b36e74aa48f06252df4db952f9de21475541a1bf7bd77ee54546"
     },
     "db962f92c09dd6733b7b77fe987b02fac9a61d5d598ed77f9b86b94ee6a86623": {
       "confidence": 0.8,
@@ -55243,6 +55393,20 @@
       "type": "sha256",
       "value": "f96cab94d9f0e0000dfef8b9fce16bcefd23679443cc8ba8f7811a55ea5799ec"
     },
+    "f97d15ea6ee1bada8c1e7a258ea003f9f4a9378e664121f0b2065990a2cd128c": {
+      "confidence": 0.7,
+      "date": "2026-12-21 20:30:06",
+      "enriched_at": "2026-12-22T00:40:04Z",
+      "family": "ScreenConnect",
+      "suggested_tags": [
+        "malware"
+      ],
+      "summary": "Fake PDF viewer update JS downloader fetching a ScreenConnect client MSI from an IP-hosted server, seen from India.",
+      "threat_type": "malware",
+      "tweet_id": "2135110585260064851",
+      "type": "sha256",
+      "value": "f97d15ea6ee1bada8c1e7a258ea003f9f4a9378e664121f0b2065990a2cd128c"
+    },
     "f9a5ff1ec469926f6f26fad937022db702b28719e78406998250018f9cf4a46c": {
       "confidence": 0.8,
       "date": "2026-12-21 11:30:50",
@@ -55849,6 +56013,20 @@
       "type": "sha256",
       "value": "fea27949328ba5b7bde681289d13f42d49bbeec76e830e4aca0a2fdced5bb74c"
     },
+    "feb8cbad8a4e388e700d90744a8733217eb0735779685388ea293d9ec4ff1409": {
+      "confidence": 0.6,
+      "date": "2026-12-21 21:35:11",
+      "enriched_at": "2026-12-22T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware"
+      ],
+      "summary": "Fake ZOOM ISO sample fetching an MSI payload from a Cloudflare workers.dev lookalike Zoom domain.",
+      "threat_type": "malware",
+      "tweet_id": "2135126961684975839",
+      "type": "sha256",
+      "value": "feb8cbad8a4e388e700d90744a8733217eb0735779685388ea293d9ec4ff1409"
+    },
     "feddb10673b1a06b53de61fd871c66f13b199244ad3a58686a4d834674837838": {
       "confidence": 0.6,
       "date": "2026-12-12 05:55:35",
@@ -55894,6 +56072,20 @@
       "tweet_id": "2131265826867351663",
       "type": "domain",
       "value": "fedex.mail-verify-center.com"
+    },
+    "feedbuzzly.com": {
+      "confidence": 0.6,
+      "date": "2026-12-21 20:03:39",
+      "enriched_at": "2026-12-22T00:40:04Z",
+      "family": "Coruna",
+      "suggested_tags": [
+        "malware"
+      ],
+      "summary": "Infrastructure linked to Coruna and DarkSword iOS exploit-kit deployments, including hacked websites and test pages, identified via VirusTotal.",
+      "threat_type": "malware",
+      "tweet_id": "2135103927796302267",
+      "type": "domain",
+      "value": "feedbuzzly.com"
     },
     "fef862af572cb236359ffa6bbef9bc3d": {
       "confidence": 0.75,
@@ -56044,6 +56236,20 @@
       "type": "md5",
       "value": "ff2db1f757b3c270b9845c0361bc8595"
     },
+    "ff4509546592485dfb97d3eccc938ffa7676413082e7c371196ba23f311f655a": {
+      "confidence": 0.55,
+      "date": "2026-12-21 20:44:16",
+      "enriched_at": "2026-12-22T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Malicious PDF attachment linking through a postmark tracking redirect abusing an Intuit notification link, likely phishing lure.",
+      "threat_type": "phishing",
+      "tweet_id": "2135114150728675499",
+      "type": "sha256",
+      "value": "ff4509546592485dfb97d3eccc938ffa7676413082e7c371196ba23f311f655a"
+    },
     "ff4ec1cca4746e33d1205ed434e1e2ac9cee71fec477b032f56d3bde577626d2": {
       "confidence": 0.85,
       "date": "2026-11-27 11:33:16",
@@ -56103,6 +56309,22 @@
       "tweet_id": "2131295055470375330",
       "type": "sha256",
       "value": "ffeaef9bc1ce54c3fac9b9517804ca1b73b905c6c0b10ab6fd1dd5615c15bc47"
+    },
+    "fgbvtrewsd09879809.eu.cc": {
+      "confidence": 0.8,
+      "date": "2026-12-21 23:28:35",
+      "enriched_at": "2026-12-22T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing",
+        "android",
+        "malware"
+      ],
+      "summary": "Android malware masquerading as a Lawson app, delivered via phishing site on eu.cc domain.",
+      "threat_type": "phishing",
+      "tweet_id": "2135155502317531192",
+      "type": "domain",
+      "value": "fgbvtrewsd09879809.eu.cc"
     },
     "fhxwkbs.com": {
       "confidence": 0.7,
@@ -56225,6 +56447,34 @@
       "type": "url",
       "value": "https://filedump.dk/download/419a44be-b684-453c-be01-5747a08f575e/nw.exe"
     },
+    "filerelay-cloud.sbs": {
+      "confidence": 0.7,
+      "date": "2026-12-21 20:48:47",
+      "enriched_at": "2026-12-22T00:40:04Z",
+      "family": "ScreenConnect",
+      "suggested_tags": [
+        "malware"
+      ],
+      "summary": "Fake Adobe Reader setup JS dropper contacting filerelay-cloud.sbs and downloading a ScreenConnect client MSI from b-cdn.net.",
+      "threat_type": "malware",
+      "tweet_id": "2135115287196483685",
+      "type": "domain",
+      "value": "filerelay-cloud.sbs"
+    },
+    "filerelay-cloud.sbs/rmm/?doc=585864&ref=6d8f2676eb51254709521514950555c9.110.221.1": {
+      "confidence": 0.7,
+      "date": "2026-12-21 20:48:47",
+      "enriched_at": "2026-12-22T00:40:04Z",
+      "family": "ScreenConnect",
+      "suggested_tags": [
+        "malware"
+      ],
+      "summary": "Fake Adobe Reader setup JS dropper contacting filerelay-cloud.sbs and downloading a ScreenConnect client MSI from b-cdn.net.",
+      "threat_type": "malware",
+      "tweet_id": "2135115287196483685",
+      "type": "url",
+      "value": "https://filerelay-cloud.sbs/rmm/?doc=585864&ref=6d8f2676eb51254709521514950555c9.110.221.1"
+    },
     "files.catbox.moe/lrtf5h.msi": {
       "confidence": 0.6,
       "date": "2026-11-28 12:07:05",
@@ -56239,6 +56489,20 @@
       "tweet_id": "2126649075818782748",
       "type": "url",
       "value": "https://files.catbox.moe/lrtf5h.msi"
+    },
+    "files.catbox.moe/vtinsw.bin": {
+      "confidence": 0.5,
+      "date": "2026-12-21 20:26:05",
+      "enriched_at": "2026-12-22T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware"
+      ],
+      "summary": "Undetected executable posing as WindowsHealth.exe that retrieves a binary payload from catbox.moe.",
+      "threat_type": "malware",
+      "tweet_id": "2135109571915973096",
+      "type": "url",
+      "value": "https://files.catbox.moe/vtinsw.bin"
     },
     "files.catbox.moe/zzfqc1.msi": {
       "confidence": 0.65,
@@ -60714,6 +60978,22 @@
       "type": "domain",
       "value": "goandrozidapk.com"
     },
+    "goatallinsas.com": {
+      "confidence": 0.9,
+      "date": "2026-12-21 22:10:37",
+      "enriched_at": "2026-12-22T00:40:04Z",
+      "family": "DanaBot",
+      "suggested_tags": [
+        "malware",
+        "c2",
+        "trojan"
+      ],
+      "summary": "DanaBot multi-stage loader using Inno Setup installers, DLL side-loading, and a custom binary TCP C2 protocol with XOR and LZ4; C2 IPs and domains listed.",
+      "threat_type": "c2",
+      "tweet_id": "2135075879634260276",
+      "type": "domain",
+      "value": "goatallinsas.com"
+    },
     "goibibo.mail-verify-center.com": {
       "confidence": 0.85,
       "date": "2026-12-11 05:52:24",
@@ -61102,6 +61382,23 @@
       "type": "domain",
       "value": "gri\u00f1anasesoria.com"
     },
+    "grove-satin.com": {
+      "confidence": 0.9,
+      "date": "2026-11-24 00:29:36",
+      "enriched_at": "2026-12-22T00:40:04Z",
+      "family": "Atomic macOS Stealer",
+      "suggested_tags": [
+        "amosstealer",
+        "malvertising",
+        "stealer",
+        "infostealer"
+      ],
+      "summary": "Malicious Google search ads promoting fake Codex, Claude Code and Homebrew downloads that lead macOS users to install Atomic macOS Stealer.",
+      "threat_type": "malware",
+      "tweet_id": "2125023995175080005",
+      "type": "domain",
+      "value": "grove-satin.com"
+    },
     "growfuturedev.surf": {
       "confidence": 0.6,
       "date": "2026-12-05 16:28:26",
@@ -61177,6 +61474,23 @@
       "tweet_id": "2124861006157328875",
       "type": "domain",
       "value": "gta6cloud.cc"
+    },
+    "gta6cloud.nexus": {
+      "confidence": 0.85,
+      "date": "2026-11-22 13:59:48",
+      "enriched_at": "2026-12-22T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "clickfix",
+        "infostealer",
+        "stealer",
+        "malware"
+      ],
+      "summary": "Fake GTA 6 cloud gaming site uses ClickFix to deliver a Rust-based infostealer to Windows users, per Bitdefender.",
+      "threat_type": "malware",
+      "tweet_id": "2124503114451685415",
+      "type": "domain",
+      "value": "gta6cloud.nexus"
     },
     "gta6cloudplay.com": {
       "confidence": 0.8,
@@ -61427,6 +61741,20 @@
       "type": "url",
       "value": "https://gwfl8lu4p9jhw.s3.ap-northeast-1.amazonaws.com/MHLW.apk"
     },
+    "gxsygz.cn": {
+      "confidence": 0.6,
+      "date": "2026-12-21 20:03:39",
+      "enriched_at": "2026-12-22T00:40:04Z",
+      "family": "Coruna",
+      "suggested_tags": [
+        "malware"
+      ],
+      "summary": "Infrastructure linked to Coruna and DarkSword iOS exploit-kit deployments, including hacked websites and test pages, identified via VirusTotal.",
+      "threat_type": "malware",
+      "tweet_id": "2135103927796302267",
+      "type": "domain",
+      "value": "gxsygz.cn"
+    },
     "gxyrvmd.cfd": {
       "confidence": 0.9,
       "date": "2026-12-15 02:06:19",
@@ -61580,6 +61908,20 @@
       "tweet_id": "2134686398330659120",
       "type": "domain",
       "value": "haiyu2006.com"
+    },
+    "hallo.jiaoyang677.sbs": {
+      "confidence": 0.6,
+      "date": "2026-12-21 20:03:39",
+      "enriched_at": "2026-12-22T00:40:04Z",
+      "family": "Coruna",
+      "suggested_tags": [
+        "malware"
+      ],
+      "summary": "Infrastructure linked to Coruna and DarkSword iOS exploit-kit deployments, including hacked websites and test pages, identified via VirusTotal.",
+      "threat_type": "malware",
+      "tweet_id": "2135103927796302267",
+      "type": "domain",
+      "value": "hallo.jiaoyang677.sbs"
     },
     "hana.mail-verify-center.com": {
       "confidence": 0.85,
@@ -61879,6 +62221,21 @@
       "tweet_id": "2129275742395527497",
       "type": "domain",
       "value": "hekrondal.sbs"
+    },
+    "hello-skids.swdm.my.id": {
+      "confidence": 0.6,
+      "date": "2026-12-21 19:58:37",
+      "enriched_at": "2026-12-22T00:40:04Z",
+      "family": "YouAreAnIdiot",
+      "suggested_tags": [
+        "malware",
+        "c2"
+      ],
+      "summary": "Prank-style malware showing bouncing 'you are an idiot' windows triggered by a heartbeat reply; C2 domain and hash provided.",
+      "threat_type": "malware",
+      "tweet_id": "2135102661997342958",
+      "type": "domain",
+      "value": "hello-skids.swdm.my.id"
     },
     "help-team.zendesk.com": {
       "confidence": 0.55,
@@ -62426,6 +62783,23 @@
       "tweet_id": "2128507717761589472",
       "type": "domain",
       "value": "home.paydayloanssaginawmi.com"
+    },
+    "homebrexwin.com": {
+      "confidence": 0.9,
+      "date": "2026-11-24 00:29:36",
+      "enriched_at": "2026-12-22T00:40:04Z",
+      "family": "Atomic macOS Stealer",
+      "suggested_tags": [
+        "amosstealer",
+        "malvertising",
+        "stealer",
+        "infostealer"
+      ],
+      "summary": "Malicious Google search ads promoting fake Codex, Claude Code and Homebrew downloads that lead macOS users to install Atomic macOS Stealer.",
+      "threat_type": "malware",
+      "tweet_id": "2125023995175080005",
+      "type": "domain",
+      "value": "homebrexwin.com"
     },
     "hor.kaitorinihon.jp": {
       "confidence": 0.95,
@@ -68524,24 +68898,6 @@
       "type": "url",
       "value": "https://manager-eid927479-wordpress-checkrenewal.colosseum-winterberg.de/Woerd/16eaa7a5d10e6b7430a5c2d027a70ad6/cart.html"
     },
-    "manera.vip": {
-      "confidence": 0.9,
-      "date": "2026-11-21 21:45:39",
-      "enriched_at": "2026-11-22T00:40:03Z",
-      "family": "AZORult",
-      "suggested_tags": [
-        "clickfix",
-        "fakecaptcha",
-        "infostealer",
-        "stealer",
-        "malware"
-      ],
-      "summary": "Fake Cloudflare CAPTCHA ClickFix page runs PowerShell that loads a .NET AZORult-labeled infostealer from a PNG in Chrome cache, targeting wallets and browsers.",
-      "threat_type": "malware",
-      "tweet_id": "2124257961472381042",
-      "type": "domain",
-      "value": "manera.vip"
-    },
     "manlivep.org": {
       "confidence": 0.3,
       "date": "2026-12-03 18:05:44",
@@ -70508,36 +70864,6 @@
       "type": "url",
       "value": "http://msk-energo.net/msk-mail/?vix=bcm-5.341935986211174245-afl"
     },
-    "msrcontrib.com": {
-      "confidence": 0.8,
-      "date": "2026-11-21 19:37:02",
-      "enriched_at": "2026-11-22T00:40:03Z",
-      "family": "Lindnor",
-      "suggested_tags": [
-        "c2",
-        "malware"
-      ],
-      "summary": "Lindnor malware IOCs: primary and fallback C2 domains on port 443 and a payload cfgsync.exe hosted on an IP address.",
-      "threat_type": "c2",
-      "tweet_id": "2124225595357999112",
-      "type": "domain",
-      "value": "msrcontrib.com"
-    },
-    "msrcontrib.com:443": {
-      "confidence": 0.8,
-      "date": "2026-11-21 19:37:02",
-      "enriched_at": "2026-11-22T00:40:03Z",
-      "family": "Lindnor",
-      "suggested_tags": [
-        "c2",
-        "malware"
-      ],
-      "summary": "Lindnor malware IOCs: primary and fallback C2 domains on port 443 and a payload cfgsync.exe hosted on an IP address.",
-      "threat_type": "c2",
-      "tweet_id": "2124225595357999112",
-      "type": "url",
-      "value": "http://msrcontrib.com:443"
-    },
     "mu.tl1ic.shop": {
       "confidence": 0.95,
       "date": "2026-12-06 21:01:17",
@@ -72015,6 +72341,20 @@
       "type": "url",
       "value": "http://nexs.my:443/api/client/"
     },
+    "nfhz6f2pl1izzr6.icu": {
+      "confidence": 0.6,
+      "date": "2026-12-21 20:03:39",
+      "enriched_at": "2026-12-22T00:40:04Z",
+      "family": "Coruna",
+      "suggested_tags": [
+        "malware"
+      ],
+      "summary": "Infrastructure linked to Coruna and DarkSword iOS exploit-kit deployments, including hacked websites and test pages, identified via VirusTotal.",
+      "threat_type": "malware",
+      "tweet_id": "2135103927796302267",
+      "type": "domain",
+      "value": "nfhz6f2pl1izzr6.icu"
+    },
     "nfiles42.dothome.co.kr": {
       "confidence": 0.85,
       "date": "2026-11-23 23:26:43",
@@ -72138,6 +72478,22 @@
       "tweet_id": "2128127491986399290",
       "type": "domain",
       "value": "nikejob.careers"
+    },
+    "nimbuskeep.com": {
+      "confidence": 0.8,
+      "date": "2026-12-05 09:42:53",
+      "enriched_at": "2026-12-22T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware",
+        "infostealer",
+        "stealer"
+      ],
+      "summary": "Fake GTA VI malware campaign still active, with multiple domains, IPs and URLs reported by ReversingLabs.",
+      "threat_type": "malware",
+      "tweet_id": "2129149500031705431",
+      "type": "domain",
+      "value": "nimbuskeep.com"
     },
     "nimbuskeep.com/api/bootstrap": {
       "confidence": 0.8,
@@ -73050,6 +73406,34 @@
       "tweet_id": "2129848744317477314",
       "type": "url",
       "value": "https://ojo7nnjskoaamfqvhv5lsffc5m0vbteg.lambda-url.ap-northeast-1.on.aws/MYNA"
+    },
+    "okiedokie.b-cdn.net": {
+      "confidence": 0.7,
+      "date": "2026-12-21 20:53:19",
+      "enriched_at": "2026-12-22T00:40:04Z",
+      "family": "ScreenConnect",
+      "suggested_tags": [
+        "malware"
+      ],
+      "summary": "Fake Adobe Reader setup JS dropper retrieving a ScreenConnect client MSI from a b-cdn.net host, abusing remote management tooling.",
+      "threat_type": "malware",
+      "tweet_id": "2135116426562396360",
+      "type": "domain",
+      "value": "okiedokie.b-cdn.net"
+    },
+    "okiedokie.b-cdn.net/screenconnect.clientsetup.msi": {
+      "confidence": 0.7,
+      "date": "2026-12-21 20:48:47",
+      "enriched_at": "2026-12-22T00:40:04Z",
+      "family": "ScreenConnect",
+      "suggested_tags": [
+        "malware"
+      ],
+      "summary": "Fake Adobe Reader setup JS dropper contacting filerelay-cloud.sbs and downloading a ScreenConnect client MSI from b-cdn.net.",
+      "threat_type": "malware",
+      "tweet_id": "2135115287196483685",
+      "type": "url",
+      "value": "https://okiedokie.b-cdn.net/ScreenConnect.ClientSetup.msi"
     },
     "okoxtu56sdu3fe67psul637lesspv723sdmfei26xwg57m6i44qjfwad.onion": {
       "confidence": 0.85,
@@ -74319,6 +74703,20 @@
       "type": "domain",
       "value": "pcupdate.click"
     },
+    "pdcore01.com": {
+      "confidence": 0.6,
+      "date": "2026-12-21 20:03:39",
+      "enriched_at": "2026-12-22T00:40:04Z",
+      "family": "Coruna",
+      "suggested_tags": [
+        "malware"
+      ],
+      "summary": "Infrastructure linked to Coruna and DarkSword iOS exploit-kit deployments, including hacked websites and test pages, identified via VirusTotal.",
+      "threat_type": "malware",
+      "tweet_id": "2135103927796302267",
+      "type": "domain",
+      "value": "pdcore01.com"
+    },
     "pdfclick.icu": {
       "confidence": 0.6,
       "date": "2026-11-24 10:35:43",
@@ -75261,34 +75659,6 @@
       "tweet_id": "2127809878920220954",
       "type": "domain",
       "value": "pre.hifive.net.au"
-    },
-    "precos-imperdiveis.com": {
-      "confidence": 0.85,
-      "date": "2026-11-21 22:23:25",
-      "enriched_at": "2026-11-22T00:40:03Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Phishing URL on a Brazilian-themed fake product page hosted behind Cloudflare, detected by PhishStats.",
-      "threat_type": "phishing",
-      "tweet_id": "2124267463986848250",
-      "type": "domain",
-      "value": "precos-imperdiveis.com"
-    },
-    "precos-imperdiveis.com/produto/6553455": {
-      "confidence": 0.85,
-      "date": "2026-11-21 22:23:25",
-      "enriched_at": "2026-11-22T00:40:03Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Phishing URL on a Brazilian-themed fake product page hosted behind Cloudflare, detected by PhishStats.",
-      "threat_type": "phishing",
-      "tweet_id": "2124267463986848250",
-      "type": "url",
-      "value": "https://precos-imperdiveis.com/produto/6553455"
     },
     "prem1um.onl": {
       "confidence": 0.6,
@@ -77584,6 +77954,22 @@
       "tweet_id": "2132665886863462472",
       "type": "domain",
       "value": "redhouzsespace.com"
+    },
+    "redirect-ee-com.ccwu.cc": {
+      "confidence": 0.8,
+      "date": "2026-12-21 22:51:50",
+      "enriched_at": "2026-12-22T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing",
+        "android",
+        "malware"
+      ],
+      "summary": "Android malware disguised as ENEOS, distributed through a phishing site on ccwu.cc domain.",
+      "threat_type": "phishing",
+      "tweet_id": "2135146254942486738",
+      "type": "domain",
+      "value": "redirect-ee-com.ccwu.cc"
     },
     "redjaxfire.com": {
       "confidence": 0.8,
@@ -80433,6 +80819,22 @@
       "type": "domain",
       "value": "sfiegy.surf"
     },
+    "sfunawngswtg.com": {
+      "confidence": 0.9,
+      "date": "2026-12-21 22:10:37",
+      "enriched_at": "2026-12-22T00:40:04Z",
+      "family": "DanaBot",
+      "suggested_tags": [
+        "malware",
+        "c2",
+        "trojan"
+      ],
+      "summary": "DanaBot multi-stage loader using Inno Setup installers, DLL side-loading, and a custom binary TCP C2 protocol with XOR and LZ4; C2 IPs and domains listed.",
+      "threat_type": "c2",
+      "tweet_id": "2135075879634260276",
+      "type": "domain",
+      "value": "sfunawngswtg.com"
+    },
     "shaftgaft.click": {
       "confidence": 0.7,
       "date": "2026-12-08 07:40:02",
@@ -81680,6 +82082,20 @@
       "type": "domain",
       "value": "sofi.mail-verify-center.com"
     },
+    "solidgatedomain.com": {
+      "confidence": 0.6,
+      "date": "2026-12-21 20:03:39",
+      "enriched_at": "2026-12-22T00:40:04Z",
+      "family": "Coruna",
+      "suggested_tags": [
+        "malware"
+      ],
+      "summary": "Infrastructure linked to Coruna and DarkSword iOS exploit-kit deployments, including hacked websites and test pages, identified via VirusTotal.",
+      "threat_type": "malware",
+      "tweet_id": "2135103927796302267",
+      "type": "domain",
+      "value": "solidgatedomain.com"
+    },
     "sonoraquest.mountmykey.com": {
       "confidence": 0.7,
       "date": "2026-12-03 08:16:46",
@@ -81890,21 +82306,6 @@
       "type": "domain",
       "value": "spycorp.pro"
     },
-    "src.img-codes-cloude.info": {
-      "confidence": 0.5,
-      "date": "2026-11-21 22:59:50",
-      "enriched_at": "2026-11-22T00:40:03Z",
-      "family": null,
-      "suggested_tags": [
-        "clickfix",
-        "malware"
-      ],
-      "summary": "Additional domain src.img-codes-cloude.info, related to ClickFix PowerShell delivery infrastructure using the img-codes-cloude.info domain.",
-      "threat_type": "malware",
-      "tweet_id": "2124276631191568797",
-      "type": "domain",
-      "value": "src.img-codes-cloude.info"
-    },
     "sso.valoreempreendimentos.com.br": {
       "confidence": 0.85,
       "date": "2026-11-26 00:56:23",
@@ -82109,6 +82510,34 @@
       "type": "domain",
       "value": "station.northbridgeads.com"
     },
+    "sterlingarchitecturegroup.cc": {
+      "confidence": 0.5,
+      "date": "2026-12-21 22:14:38",
+      "enriched_at": "2026-12-22T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware"
+      ],
+      "summary": "Malicious ISO file 'Newfile.iso' hosted on a .cc domain; malware reports to a Telegram bot API endpoint for exfiltration or C2.",
+      "threat_type": "malware",
+      "tweet_id": "2135136892601393462",
+      "type": "domain",
+      "value": "sterlingarchitecturegroup.cc"
+    },
+    "sterlingarchitecturegroup.cc/files/newfile.iso": {
+      "confidence": 0.5,
+      "date": "2026-12-21 22:14:38",
+      "enriched_at": "2026-12-22T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware"
+      ],
+      "summary": "Malicious ISO file 'Newfile.iso' hosted on a .cc domain; malware reports to a Telegram bot API endpoint for exfiltration or C2.",
+      "threat_type": "malware",
+      "tweet_id": "2135136892601393462",
+      "type": "url",
+      "value": "https://sterlingarchitecturegroup.cc/files/Newfile.iso"
+    },
     "stgeorge.mail-verify-center.com": {
       "confidence": 0.85,
       "date": "2026-12-11 05:52:24",
@@ -82173,6 +82602,23 @@
       "tweet_id": "2128032175211581485",
       "type": "domain",
       "value": "storage-api.ultra-pa2.robcospa.com"
+    },
+    "storageprofiler.com": {
+      "confidence": 0.9,
+      "date": "2026-11-24 00:29:36",
+      "enriched_at": "2026-12-22T00:40:04Z",
+      "family": "Atomic macOS Stealer",
+      "suggested_tags": [
+        "amosstealer",
+        "malvertising",
+        "stealer",
+        "infostealer"
+      ],
+      "summary": "Malicious Google search ads promoting fake Codex, Claude Code and Homebrew downloads that lead macOS users to install Atomic macOS Stealer.",
+      "threat_type": "malware",
+      "tweet_id": "2125023995175080005",
+      "type": "domain",
+      "value": "storageprofiler.com"
     },
     "store-eu-par-6.gofile.io/download/direct/2cb7922d-7fbb-4579-9080-3d5f9e9c89a4/bazingax.zip": {
       "confidence": 0.85,
@@ -84248,6 +84694,34 @@
       "type": "domain",
       "value": "tpr-shop.life"
     },
+    "track.pstmrk.it": {
+      "confidence": 0.55,
+      "date": "2026-12-21 20:44:16",
+      "enriched_at": "2026-12-22T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Malicious PDF attachment linking through a postmark tracking redirect abusing an Intuit notification link, likely phishing lure.",
+      "threat_type": "phishing",
+      "tweet_id": "2135114150728675499",
+      "type": "domain",
+      "value": "track.pstmrk.it"
+    },
+    "track.pstmrk.it/3s/links.notification.intuit.com%2fss%2fc%2fu001.zrgliuw-man8dhw4p9idphxry4deab5kgpr3ovm_ombd5dmbwnabaig41d2vv0uo%2f4wq%2f9hs9sum0teae27veelbknw%2fh0%2fh001.hilujtcbzhyqneixun7bbfesawoso_iv-quh66kvrya/zudfaq/uy-kaq/aq/8ed637b2-2382-4231-a08a-b64fec1c57e0/7/9fholb45fc": {
+      "confidence": 0.55,
+      "date": "2026-12-21 20:44:16",
+      "enriched_at": "2026-12-22T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Malicious PDF attachment linking through a postmark tracking redirect abusing an Intuit notification link, likely phishing lure.",
+      "threat_type": "phishing",
+      "tweet_id": "2135114150728675499",
+      "type": "url",
+      "value": "https://track.pstmrk.it/3s/links.notification.intuit.com%2Fss%2Fc%2Fu001.ZRglIuw-MAn8dHW4P9Idphxry4DEAb5kgpr3ovm_Ombd5DmBwnABAig41D2Vv0Uo%2F4wq%2F9hS9SuM0TeaE27veelbKNw%2Fh0%2Fh001.HILUjtcBzhyQNeixUn7bBFeSAwoSO_iv-Quh66KVrYA/ZudFAQ/Uy-KAQ/AQ/8ed637b2-2382-4231-a08a-b64fec1c57e0/7/9FHOLB45fC"
+    },
     "traefik.robcospa.com": {
       "confidence": 0.8,
       "date": "2026-12-02 07:43:02",
@@ -85681,6 +86155,23 @@
       "type": "domain",
       "value": "velera.mountmykey.com"
     },
+    "velmontriq.net": {
+      "confidence": 0.85,
+      "date": "2026-11-24 09:09:13",
+      "enriched_at": "2026-12-22T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "infostealer",
+        "stealer",
+        "malware",
+        "c2"
+      ],
+      "summary": "Fake GTA 6 launcher delivers a Windows infostealer via DLL side-loading and process injection; includes crypto clipper and C2 over TCP 7777.",
+      "threat_type": "malware",
+      "tweet_id": "2125154761741647922",
+      "type": "domain",
+      "value": "velmontriq.net"
+    },
     "velorantis34.org": {
       "confidence": 0.5,
       "date": "2026-12-10 19:41:59",
@@ -85899,23 +86390,6 @@
       "type": "domain",
       "value": "verify.yalesymposia.com"
     },
-    "verifyni.cfd": {
-      "confidence": 0.85,
-      "date": "2026-11-21 20:00:20",
-      "enriched_at": "2026-11-22T00:40:03Z",
-      "family": null,
-      "suggested_tags": [
-        "clickfix",
-        "fakecaptcha",
-        "c2",
-        "malware"
-      ],
-      "summary": "ClickFix site impersonating 5EPlay with a fake CS2 giveaway runs obfuscated PowerShell, disables Defender, tampers with Steam files and reports to C2.",
-      "threat_type": "malware",
-      "tweet_id": "2124231456905953437",
-      "type": "domain",
-      "value": "verifyni.cfd"
-    },
     "vero.mail-verify-center.com": {
       "confidence": 0.85,
       "date": "2026-12-11 05:52:24",
@@ -86098,6 +86572,23 @@
       "tweet_id": "2134397813295309074",
       "type": "domain",
       "value": "vijaysales.com"
+    },
+    "vine-96.com": {
+      "confidence": 0.9,
+      "date": "2026-11-24 00:29:36",
+      "enriched_at": "2026-12-22T00:40:04Z",
+      "family": "Atomic macOS Stealer",
+      "suggested_tags": [
+        "amosstealer",
+        "malvertising",
+        "stealer",
+        "infostealer"
+      ],
+      "summary": "Malicious Google search ads promoting fake Codex, Claude Code and Homebrew downloads that lead macOS users to install Atomic macOS Stealer.",
+      "threat_type": "malware",
+      "tweet_id": "2125023995175080005",
+      "type": "domain",
+      "value": "vine-96.com"
     },
     "virginmoney.mail-verify-center.com": {
       "confidence": 0.85,
@@ -86415,23 +86906,6 @@
       "tweet_id": "2132916007123476962",
       "type": "url",
       "value": "https://vpn.estore.ua/owa/auth/logon.aspx?url=https%3a%2f%2fvpn.estore.ua%2fowa%2f&reason=0"
-    },
-    "vrefnoconst.cfd": {
-      "confidence": 0.85,
-      "date": "2026-11-21 20:00:20",
-      "enriched_at": "2026-11-22T00:40:03Z",
-      "family": null,
-      "suggested_tags": [
-        "clickfix",
-        "fakecaptcha",
-        "c2",
-        "malware"
-      ],
-      "summary": "ClickFix site impersonating 5EPlay with a fake CS2 giveaway runs obfuscated PowerShell, disables Defender, tampers with Steam files and reports to C2.",
-      "threat_type": "malware",
-      "tweet_id": "2124231456905953437",
-      "type": "domain",
-      "value": "vrefnoconst.cfd"
     },
     "vsdhjjt.club": {
       "confidence": 0.92,
@@ -87167,6 +87641,20 @@
       "type": "domain",
       "value": "whatsjsme.com"
     },
+    "whcltjkyl.com": {
+      "confidence": 0.6,
+      "date": "2026-12-21 20:03:39",
+      "enriched_at": "2026-12-22T00:40:04Z",
+      "family": "Coruna",
+      "suggested_tags": [
+        "malware"
+      ],
+      "summary": "Infrastructure linked to Coruna and DarkSword iOS exploit-kit deployments, including hacked websites and test pages, identified via VirusTotal.",
+      "threat_type": "malware",
+      "tweet_id": "2135103927796302267",
+      "type": "domain",
+      "value": "whcltjkyl.com"
+    },
     "whisperingjessie.com": {
       "confidence": 0.85,
       "date": "2026-12-18 04:52:56",
@@ -87733,6 +88221,38 @@
       "type": "domain",
       "value": "wwppodd6688.com"
     },
+    "www.100kinks.com": {
+      "confidence": 0.85,
+      "date": "2026-11-22 14:26:48",
+      "enriched_at": "2026-12-22T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "clickfix",
+        "fakecaptcha",
+        "malware"
+      ],
+      "summary": "ClickFix campaign with fake Cloudflare verification on likely compromised legitimate sites delivering multi-stage PowerShell loaders and shellcode.",
+      "threat_type": "malware",
+      "tweet_id": "2124509907508445362",
+      "type": "url",
+      "value": "https://www.100kinks.com"
+    },
+    "www.247productions.nl": {
+      "confidence": 0.85,
+      "date": "2026-11-22 14:26:48",
+      "enriched_at": "2026-12-22T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "clickfix",
+        "fakecaptcha",
+        "malware"
+      ],
+      "summary": "ClickFix campaign with fake Cloudflare verification on likely compromised legitimate sites delivering multi-stage PowerShell loaders and shellcode.",
+      "threat_type": "malware",
+      "tweet_id": "2124509907508445362",
+      "type": "url",
+      "value": "https://www.247productions.nl"
+    },
     "www.3z9oi6ksnc1uifi.icu": {
       "confidence": 0.5,
       "date": "2026-12-11 05:30:35",
@@ -88201,6 +88721,20 @@
       "tweet_id": "2134924412092899647",
       "type": "url",
       "value": "http://www.gotenpublishing.com"
+    },
+    "www.gxsygz.cn": {
+      "confidence": 0.6,
+      "date": "2026-12-21 20:03:39",
+      "enriched_at": "2026-12-22T00:40:04Z",
+      "family": "Coruna",
+      "suggested_tags": [
+        "malware"
+      ],
+      "summary": "Infrastructure linked to Coruna and DarkSword iOS exploit-kit deployments, including hacked websites and test pages, identified via VirusTotal.",
+      "threat_type": "malware",
+      "tweet_id": "2135103927796302267",
+      "type": "url",
+      "value": "https://www.gxsygz.cn"
     },
     "www.idpassgoogle.com": {
       "confidence": 0.9,
@@ -90034,6 +90568,34 @@
       "type": "domain",
       "value": "zmodrelay.com"
     },
+    "zoom.us-us05web-id2721.workers.dev": {
+      "confidence": 0.6,
+      "date": "2026-12-21 21:35:11",
+      "enriched_at": "2026-12-22T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware"
+      ],
+      "summary": "Fake ZOOM ISO sample fetching an MSI payload from a Cloudflare workers.dev lookalike Zoom domain.",
+      "threat_type": "malware",
+      "tweet_id": "2135126961684975839",
+      "type": "domain",
+      "value": "zoom.us-us05web-id2721.workers.dev"
+    },
+    "zoom.us-us05web-id2721.workers.dev/x.msi": {
+      "confidence": 0.6,
+      "date": "2026-12-21 21:35:11",
+      "enriched_at": "2026-12-22T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware"
+      ],
+      "summary": "Fake ZOOM ISO sample fetching an MSI payload from a Cloudflare workers.dev lookalike Zoom domain.",
+      "threat_type": "malware",
+      "tweet_id": "2135126961684975839",
+      "type": "url",
+      "value": "https://zoom.us-us05web-id2721.workers.dev/x.msi"
+    },
     "zoom03z.us": {
       "confidence": 0.8,
       "date": "2026-12-01 23:20:28",
@@ -90500,6 +91062,6 @@
       "value": "\u8acb\u6c42\u66f8\u660e\u7d30\u66f8.pdf.zip"
     }
   },
-  "generated_at": "2026-12-21T18:40:04Z",
+  "generated_at": "2026-12-22T00:40:04Z",
   "window_days": 30
 }
