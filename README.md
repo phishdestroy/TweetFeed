@@ -54,7 +54,7 @@ If you like the project, please consider:
     </thead>
     <tbody>
     <tr>
-        <th colspan=4>2026-12-22 09:45:29 (UTC)</th>
+        <th colspan=4>2026-12-22 10:00:33 (UTC)</th>
     </tr>
     <tr>
             <th>Today</th>
@@ -187,10 +187,10 @@ Full request/response shapes live in the <a href="https://tweetfeed.live/openapi
 
 | Type | Today | Week | Month | Year |
 | :--- | :---: | :---: | :---: | :---: |
-| **:link: URLs** | 36 | 820 | 4032 | 43730 |
-| **:globe_with_meridians: Domains** | 26 | 551 | 2914 | 36824 |
+| **:link: URLs** | 37 | 821 | 4033 | 43731 |
+| **:globe_with_meridians: Domains** | 27 | 552 | 2915 | 36825 |
 | **:triangular_flag_on_post: IPs** | 10 | 321 | 1269 | 9209 |
-| **:1234: SHA256** | 14 | 248 | 1146 | 4606 |
+| **:1234: SHA256** | 15 | 249 | 1147 | 4607 |
 | **:1234: MD5** | 12 | 66 | 246 | 2188 |
 
 </div>
@@ -236,9 +236,9 @@ These are the busiest 10 of <!-- TAG_COUNT_START -->95<!-- TAG_COUNT_END --> tag
 | **#5** | [bomccss](https://x.com/bomccss) | 8 |
 | **#6** | [sicehice](https://x.com/sicehice) | 5 |
 | **#7** | [ShanHolo](https://x.com/ShanHolo) | 4 |
-| **#8** | [volrant136](https://x.com/volrant136) | 2 |
-| **#9** | [TMRansomMon](https://x.com/TMRansomMon) | 2 |
-| **#10** | [PhishStats](https://x.com/PhishStats) | 1 |
+| **#8** | [SquiblydooBlog](https://x.com/SquiblydooBlog) | 3 |
+| **#9** | [volrant136](https://x.com/volrant136) | 2 |
+| **#10** | [TMRansomMon](https://x.com/TMRansomMon) | 2 |
 <!-- TOP_REPORTERS_END -->
 
 </div>
