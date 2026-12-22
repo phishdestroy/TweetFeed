@@ -1,7 +1,7 @@
 ; TweetFeed blocklist - Response Policy Zone (BIND/Unbound/PowerDNS Recursor)
 ; Window: 30 days
-; Entries: 2636
-; Updated: 2026-12-22T06:00:33Z
+; Entries: 2637
+; Updated: 2026-12-22T06:30:32Z
 ; Regenerated every 15 min - poll at most every 15 min
 ; Send If-None-Match (ETag) or If-Modified-Since to receive 304 Not Modified
 ; License: CC0
@@ -10,7 +10,7 @@
 ; Community-reported IOCs. Use at your own risk.
 
 $TTL 300
-@ IN SOA localhost. root.localhost. (1797919233 43200 3600 259200 300)
+@ IN SOA localhost. root.localhost. (1797921032 43200 3600 259200 300)
 @ IN NS localhost.
 
 ; == entries ==
@@ -4506,6 +4506,8 @@ static.docs-helper.top CNAME .
 *.static.docs-helper.top CNAME .
 station.northbridgeads.com CNAME .
 *.station.northbridgeads.com CNAME .
+stealer.xyz CNAME .
+*.stealer.xyz CNAME .
 sterlingarchitecturegroup.cc CNAME .
 *.sterlingarchitecturegroup.cc CNAME .
 stgeorge.mail-verify-center.com CNAME .
