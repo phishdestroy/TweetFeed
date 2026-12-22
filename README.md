@@ -54,7 +54,7 @@ If you like the project, please consider:
     </thead>
     <tbody>
     <tr>
-        <th colspan=4>2026-12-22 12:30:20 (UTC)</th>
+        <th colspan=4>2026-12-22 12:45:27 (UTC)</th>
     </tr>
     <tr>
             <th>Today</th>
@@ -187,11 +187,11 @@ Full request/response shapes live in the <a href="https://tweetfeed.live/openapi
 
 | Type | Today | Week | Month | Year |
 | :--- | :---: | :---: | :---: | :---: |
-| **:link: URLs** | 97 | 880 | 4092 | 43790 |
-| **:globe_with_meridians: Domains** | 66 | 590 | 2953 | 36863 |
-| **:triangular_flag_on_post: IPs** | 50 | 361 | 1309 | 9249 |
-| **:1234: SHA256** | 25 | 259 | 1157 | 4617 |
-| **:1234: MD5** | 36 | 90 | 270 | 2212 |
+| **:link: URLs** | 98 | 881 | 4093 | 43791 |
+| **:globe_with_meridians: Domains** | 67 | 591 | 2954 | 36864 |
+| **:triangular_flag_on_post: IPs** | 52 | 363 | 1311 | 9251 |
+| **:1234: SHA256** | 27 | 261 | 1159 | 4619 |
+| **:1234: MD5** | 39 | 93 | 273 | 2215 |
 
 </div>
 
@@ -229,15 +229,15 @@ These are the busiest 10 of <!-- TAG_COUNT_START -->95<!-- TAG_COUNT_END --> tag
 <!-- TOP_REPORTERS_START -->
 | Number | User | IOCs |
 | :--- | :---: | :---: |
-| **#1** | [tdatwja](https://x.com/tdatwja) | 97 |
+| **#1** | [tdatwja](https://x.com/tdatwja) | 105 |
 | **#2** | [Malwarehunterr](https://x.com/Malwarehunterr) | 50 |
-| **#3** | [TheM3gatr0n](https://x.com/TheM3gatr0n) | 25 |
-| **#4** | [LandscapeThreat](https://x.com/LandscapeThreat) | 23 |
+| **#3** | [LandscapeThreat](https://x.com/LandscapeThreat) | 23 |
+| **#4** | [TheM3gatr0n](https://x.com/TheM3gatr0n) | 23 |
 | **#5** | [masaomi346](https://x.com/masaomi346) | 18 |
 | **#6** | [sicehice](https://x.com/sicehice) | 14 |
 | **#7** | [Fact_Finder03](https://x.com/Fact_Finder03) | 10 |
 | **#8** | [suyog41](https://x.com/suyog41) | 9 |
-| **#9** | [bomccss](https://x.com/bomccss) | 8 |
+| **#9** | [bomccss](https://x.com/bomccss) | 9 |
 | **#10** | [ShanHolo](https://x.com/ShanHolo) | 4 |
 <!-- TOP_REPORTERS_END -->
 

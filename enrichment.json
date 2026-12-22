@@ -1,5 +1,5 @@
 {
-  "count": 6142,
+  "count": 6269,
   "dead_tweets": {
     "2124925176165056710": {
       "attempts": 2,
@@ -42,8 +42,8 @@
       "last_attempt": "2026-12-20T12:40:04Z"
     },
     "2132447051124474003": {
-      "attempts": 1,
-      "last_attempt": "2026-12-22T06:40:05Z"
+      "attempts": 2,
+      "last_attempt": "2026-12-22T12:40:05Z"
     },
     "2133557361860391180": {
       "attempts": 2,
@@ -52,6 +52,10 @@
     "2133683186605437095": {
       "attempts": 2,
       "last_attempt": "2026-12-18T06:40:04Z"
+    },
+    "2135297116461473840": {
+      "attempts": 1,
+      "last_attempt": "2026-12-22T12:40:05Z"
     }
   },
   "entries": {
@@ -229,6 +233,23 @@
       "tweet_id": "2128540981670932542",
       "type": "domain",
       "value": "01hdkasiihfn.vu"
+    },
+    "0206fbbecf98e725ecc56ce6d49dbad1ace86a1bff2406422cf26384777e86be": {
+      "confidence": 0.85,
+      "date": "2026-12-22 07:10:45",
+      "enriched_at": "2026-12-22T12:40:05Z",
+      "family": "EXDY Stealer",
+      "suggested_tags": [
+        "stealer",
+        "infostealer",
+        "c2",
+        "malware"
+      ],
+      "summary": "EXDY Stealer panel/C2 infrastructure stealing credentials and evading Windows Defender, with associated domains, an IP and a sample hash.",
+      "threat_type": "c2",
+      "tweet_id": "2135271809214038134",
+      "type": "sha256",
+      "value": "0206fbbecf98e725ecc56ce6d49dbad1ace86a1bff2406422cf26384777e86be"
     },
     "024025bc9af3c85ed3791084780780585d828ad033fe2c38c4a6088ee8a2f034": {
       "confidence": 0.8,
@@ -818,6 +839,20 @@
       "type": "sha256",
       "value": "087133144f61bd6b376a2856c2aebba39f4c142759dab801dd2fdd6fe27aaf13"
     },
+    "0890a1a643f8eb681dd5a9050eae3c9f230f03abe0866ebddb0e42f08278a3e7": {
+      "confidence": 0.5,
+      "date": "2026-12-22 10:59:54",
+      "enriched_at": "2026-12-22T12:40:05Z",
+      "family": null,
+      "suggested_tags": [
+        "malware"
+      ],
+      "summary": "Two variants of malicious VSPMsg.dll used in DLL side-loading from a Japanese malspam campaign.",
+      "threat_type": "malware",
+      "tweet_id": "2135329478687801512",
+      "type": "sha256",
+      "value": "0890a1a643f8eb681dd5a9050eae3c9f230f03abe0866ebddb0e42f08278a3e7"
+    },
     "089ff8628d2b8018fc246edb42535377a9a2d9485b7a11c7464239df6f68e7f9": {
       "confidence": 0.55,
       "date": "2026-12-04 20:44:18",
@@ -1023,20 +1058,6 @@
       "type": "sha256",
       "value": "0a8a93b6fab493a669fcb2b4a88b47954b1b510ecb14c90e956f8405c1fa8d90"
     },
-    "0a91898089fa573fb2bb4c531761a034fcd81dd82d2a24a5248e119368de9d9a": {
-      "confidence": 0.4,
-      "date": "2026-11-22 11:57:02",
-      "enriched_at": "2026-11-22T12:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "malware"
-      ],
-      "summary": "File hash shared with VirusTotal behavior and Tria.ge sandbox links; tweet mentions a Mega storage link. Malware family not identified from the text.",
-      "threat_type": "malware",
-      "tweet_id": "2124472219485327515",
-      "type": "sha256",
-      "value": "0a91898089fa573fb2bb4c531761a034fcd81dd82d2a24a5248e119368de9d9a"
-    },
     "0aae7b23cde71d5e16726ae96ad136ae": {
       "confidence": 0.8,
       "date": "2026-12-03 12:16:14",
@@ -1204,6 +1225,20 @@
       "tweet_id": "2133579075595780218",
       "type": "sha256",
       "value": "0deb165601a0118255cc7005933afbaae6b3c3696e22b04105bcbc8c3dd9fe9f"
+    },
+    "0e1604daebe8897737f19e0cf441faf7": {
+      "confidence": 0.7,
+      "date": "2026-12-22 08:59:35",
+      "enriched_at": "2026-12-22T12:40:05Z",
+      "family": "AvalancheLoader",
+      "suggested_tags": [
+        "malware"
+      ],
+      "summary": "AvalancheLoader malware containing indirect prompt injection text in the binary meant to hinder AI-assisted reverse engineering.",
+      "threat_type": "malware",
+      "tweet_id": "2135299200208257248",
+      "type": "md5",
+      "value": "0e1604daebe8897737f19e0cf441faf7"
     },
     "0e178997831f78d6765ca7b4605e5902e7ffd5a23acae315513f52595eaa1470": {
       "confidence": 0.7,
@@ -1414,6 +1449,24 @@
       "type": "domain",
       "value": "0tx.bar"
     },
+    "1.1.1.1/dns-query?name=": {
+      "confidence": 0.95,
+      "date": "2026-12-22 11:56:56",
+      "enriched_at": "2026-12-22T12:40:05Z",
+      "family": "SalatStealer",
+      "suggested_tags": [
+        "salatstealer",
+        "stealer",
+        "infostealer",
+        "c2",
+        "malware"
+      ],
+      "summary": "SalatStealer loader (AppHost_r62_a.exe) with sandbox evasion, reflective payload loading from bitmap resources; exfiltrates over HTTPS with DoH fallback to listed C2 domains.",
+      "threat_type": "malware",
+      "tweet_id": "2135343830060970232",
+      "type": "url",
+      "value": "https://1.1.1.1/dns-query?name="
+    },
     "1.12.226.246": {
       "confidence": 0.2,
       "date": "2026-12-08 11:06:13",
@@ -1507,6 +1560,54 @@
       "tweet_id": "2124509907508445362",
       "type": "domain",
       "value": "100kinks.com"
+    },
+    "101.32.202.214": {
+      "confidence": 0.45,
+      "date": "2026-12-22 09:45:53",
+      "enriched_at": "2026-12-22T12:40:05Z",
+      "family": null,
+      "suggested_tags": [],
+      "summary": "Suspicious sign-ins from a list of Tencent Cloud IPs after credentials shared with Ivanti's cloud ITSM service were accessed.",
+      "threat_type": "vulnerability",
+      "tweet_id": "2135310848981626906",
+      "type": "ip",
+      "value": "101.32.202.214"
+    },
+    "101.32.207.229": {
+      "confidence": 0.45,
+      "date": "2026-12-22 09:45:53",
+      "enriched_at": "2026-12-22T12:40:05Z",
+      "family": null,
+      "suggested_tags": [],
+      "summary": "Suspicious sign-ins from a list of Tencent Cloud IPs after credentials shared with Ivanti's cloud ITSM service were accessed.",
+      "threat_type": "vulnerability",
+      "tweet_id": "2135310848981626906",
+      "type": "ip",
+      "value": "101.32.207.229"
+    },
+    "101.32.72.225": {
+      "confidence": 0.45,
+      "date": "2026-12-22 09:45:53",
+      "enriched_at": "2026-12-22T12:40:05Z",
+      "family": null,
+      "suggested_tags": [],
+      "summary": "Suspicious sign-ins from a list of Tencent Cloud IPs after credentials shared with Ivanti's cloud ITSM service were accessed.",
+      "threat_type": "vulnerability",
+      "tweet_id": "2135310848981626906",
+      "type": "ip",
+      "value": "101.32.72.225"
+    },
+    "101.32.76.2": {
+      "confidence": 0.45,
+      "date": "2026-12-22 09:45:53",
+      "enriched_at": "2026-12-22T12:40:05Z",
+      "family": null,
+      "suggested_tags": [],
+      "summary": "Suspicious sign-ins from a list of Tencent Cloud IPs after credentials shared with Ivanti's cloud ITSM service were accessed.",
+      "threat_type": "vulnerability",
+      "tweet_id": "2135310848981626906",
+      "type": "ip",
+      "value": "101.32.76.2"
     },
     "101.34.208.175": {
       "confidence": 0.5,
@@ -1744,6 +1845,20 @@
       "tweet_id": "2132401755602456876",
       "type": "ip",
       "value": "102.220.163.156"
+    },
+    "102.220.163.30": {
+      "confidence": 0.8,
+      "date": "2026-12-22 11:54:21",
+      "enriched_at": "2026-12-22T12:40:05Z",
+      "family": "Jaws",
+      "suggested_tags": [
+        "malware"
+      ],
+      "summary": "RCE attempt against MVPower DVR via /shell command injection, downloading and executing a 'jaws' payload from 102.220.163.30.",
+      "threat_type": "vulnerability",
+      "tweet_id": "2135343179775840301",
+      "type": "ip",
+      "value": "102.220.163.30"
     },
     "102.220.163.79": {
       "confidence": 0.7,
@@ -2959,6 +3074,21 @@
       "type": "url",
       "value": "http://104.239.66.104:8888/1/reosmesf967rgeaveon.jug"
     },
+    "104.249.10.123": {
+      "confidence": 0.7,
+      "date": "2026-12-22 11:56:25",
+      "enriched_at": "2026-12-22T12:40:05Z",
+      "family": "Coruna/DarkSword",
+      "suggested_tags": [
+        "malware",
+        "c2"
+      ],
+      "summary": "Websites injected with rce_loader.js, an iOS exploit loader referencing Coruna, SilkPath, DarkSword and GhostWave; additional domains and IPs for delivery and C2.",
+      "threat_type": "malware",
+      "tweet_id": "2135343700909735995",
+      "type": "url",
+      "value": "http://104.249.10.123"
+    },
     "104.249.59.97": {
       "confidence": 0.8,
       "date": "2026-11-22 17:16:39",
@@ -3269,6 +3399,20 @@
       "type": "ip",
       "value": "107.173.104.66"
     },
+    "107.173.52.164": {
+      "confidence": 0.5,
+      "date": "2026-12-22 10:27:37",
+      "enriched_at": "2026-12-22T12:40:05Z",
+      "family": null,
+      "suggested_tags": [
+        "stealer"
+      ],
+      "summary": "OSINT finding of a clearnet IP (107.173.52.164, port 3000) associated with the RussianMarket stolen-credentials marketplace.",
+      "threat_type": "other",
+      "tweet_id": "2135321351561097452",
+      "type": "ip",
+      "value": "107.173.52.164"
+    },
     "107.174.30.93": {
       "confidence": 0.3,
       "date": "2026-12-20 04:19:48",
@@ -3448,6 +3592,23 @@
       "tweet_id": "2128069415023386816",
       "type": "ip",
       "value": "108.179.193.39"
+    },
+    "10858bca9cfe68ef1461358d5743f9cd286f9c4151e6d998deeff42becf47c88": {
+      "confidence": 0.85,
+      "date": "2026-12-22 09:42:54",
+      "enriched_at": "2026-12-22T12:40:05Z",
+      "family": "NeRAT",
+      "suggested_tags": [
+        "rat",
+        "stealer",
+        "malware",
+        "c2"
+      ],
+      "summary": "Fake Java updater delivering NeRAT, a stealer, clipper and proxy; C2 v.nginx.at.",
+      "threat_type": "malware",
+      "tweet_id": "2135310100177059885",
+      "type": "sha256",
+      "value": "10858bca9cfe68ef1461358d5743f9cd286f9c4151e6d998deeff42becf47c88"
     },
     "109.107.168.187": {
       "confidence": 0.8,
@@ -4244,6 +4405,18 @@
       "type": "url",
       "value": "http://119.10.136.190:3389"
     },
+    "119.28.10.96": {
+      "confidence": 0.45,
+      "date": "2026-12-22 09:45:53",
+      "enriched_at": "2026-12-22T12:40:05Z",
+      "family": null,
+      "suggested_tags": [],
+      "summary": "Suspicious sign-ins from a list of Tencent Cloud IPs after credentials shared with Ivanti's cloud ITSM service were accessed.",
+      "threat_type": "vulnerability",
+      "tweet_id": "2135310848981626906",
+      "type": "ip",
+      "value": "119.28.10.96"
+    },
     "119.28.112.56": {
       "confidence": 0.9,
       "date": "2026-11-27 14:49:32",
@@ -4413,6 +4586,20 @@
       "type": "url",
       "value": "http://122.10.68.238"
     },
+    "122.187.230.183": {
+      "confidence": 0.8,
+      "date": "2026-12-22 11:54:18",
+      "enriched_at": "2026-12-22T12:40:05Z",
+      "family": "Jaws",
+      "suggested_tags": [
+        "malware"
+      ],
+      "summary": "RCE attempt against MVPower DVR (CVE-2016-20016) downloading and executing a 'jaws' payload from 130.12.183.210.",
+      "threat_type": "vulnerability",
+      "tweet_id": "2135343167486456113",
+      "type": "ip",
+      "value": "122.187.230.183"
+    },
     "122.51.94.36": {
       "confidence": 0.8,
       "date": "2026-12-07 13:53:40",
@@ -4547,6 +4734,18 @@
       "type": "url",
       "value": "http://124.153.23.6:55555/login"
     },
+    "124.156.107.54": {
+      "confidence": 0.45,
+      "date": "2026-12-22 09:45:53",
+      "enriched_at": "2026-12-22T12:40:05Z",
+      "family": null,
+      "suggested_tags": [],
+      "summary": "Suspicious sign-ins from a list of Tencent Cloud IPs after credentials shared with Ivanti's cloud ITSM service were accessed.",
+      "threat_type": "vulnerability",
+      "tweet_id": "2135310848981626906",
+      "type": "ip",
+      "value": "124.156.107.54"
+    },
     "124.156.129.153": {
       "confidence": 0.5,
       "date": "2026-12-21 08:38:26",
@@ -4598,6 +4797,21 @@
       "tweet_id": "2134981688308732294",
       "type": "url",
       "value": "http://124.223.220.151:8891/login"
+    },
+    "124.71.202.47": {
+      "confidence": 0.7,
+      "date": "2026-12-22 11:56:25",
+      "enriched_at": "2026-12-22T12:40:05Z",
+      "family": "Coruna/DarkSword",
+      "suggested_tags": [
+        "malware",
+        "c2"
+      ],
+      "summary": "Websites injected with rce_loader.js, an iOS exploit loader referencing Coruna, SilkPath, DarkSword and GhostWave; additional domains and IPs for delivery and C2.",
+      "threat_type": "malware",
+      "tweet_id": "2135343700909735995",
+      "type": "url",
+      "value": "http://124.71.202.47"
     },
     "125.122.98.121": {
       "confidence": 0.5,
@@ -4778,6 +4992,18 @@
       "tweet_id": "2125579874718908568",
       "type": "ip",
       "value": "129.226.56.74"
+    },
+    "129.226.67.248": {
+      "confidence": 0.45,
+      "date": "2026-12-22 09:45:53",
+      "enriched_at": "2026-12-22T12:40:05Z",
+      "family": null,
+      "suggested_tags": [],
+      "summary": "Suspicious sign-ins from a list of Tencent Cloud IPs after credentials shared with Ivanti's cloud ITSM service were accessed.",
+      "threat_type": "vulnerability",
+      "tweet_id": "2135310848981626906",
+      "type": "ip",
+      "value": "129.226.67.248"
     },
     "129.80.215.35": {
       "confidence": 0.4,
@@ -5025,6 +5251,20 @@
       "tweet_id": "2126708242445127894",
       "type": "ip",
       "value": "130.12.182.58"
+    },
+    "130.12.183.210": {
+      "confidence": 0.8,
+      "date": "2026-12-22 11:54:18",
+      "enriched_at": "2026-12-22T12:40:05Z",
+      "family": "Jaws",
+      "suggested_tags": [
+        "malware"
+      ],
+      "summary": "RCE attempt against MVPower DVR (CVE-2016-20016) downloading and executing a 'jaws' payload from 130.12.183.210.",
+      "threat_type": "vulnerability",
+      "tweet_id": "2135343167486456113",
+      "type": "ip",
+      "value": "130.12.183.210"
     },
     "130.210.114.34": {
       "confidence": 0.6,
@@ -7170,20 +7410,6 @@
       "type": "ip",
       "value": "149.255.35.138"
     },
-    "149.28.255.71": {
-      "confidence": 0.7,
-      "date": "2026-11-22 08:35:59",
-      "enriched_at": "2026-11-22T12:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "c2"
-      ],
-      "summary": "Sentinel C2 panel hosted at an IP address, reported by the community.",
-      "threat_type": "c2",
-      "tweet_id": "2124421621431795750",
-      "type": "ip",
-      "value": "149.28.255.71"
-    },
     "149.33.24.135": {
       "confidence": 0.9,
       "date": "2026-11-27 21:22:17",
@@ -7456,6 +7682,18 @@
       "tweet_id": "2133689657166856479",
       "type": "url",
       "value": "http://15.235.65.221:4006"
+    },
+    "150.109.104.46": {
+      "confidence": 0.45,
+      "date": "2026-12-22 09:45:53",
+      "enriched_at": "2026-12-22T12:40:05Z",
+      "family": null,
+      "suggested_tags": [],
+      "summary": "Suspicious sign-ins from a list of Tencent Cloud IPs after credentials shared with Ivanti's cloud ITSM service were accessed.",
+      "threat_type": "vulnerability",
+      "tweet_id": "2135310848981626906",
+      "type": "ip",
+      "value": "150.109.104.46"
     },
     "150.158.93.134": {
       "confidence": 0.5,
@@ -8218,6 +8456,21 @@
       "tweet_id": "2125349342370218048",
       "type": "url",
       "value": "http://156.225.76.97:9400"
+    },
+    "156.233.231.135": {
+      "confidence": 0.7,
+      "date": "2026-12-22 11:56:25",
+      "enriched_at": "2026-12-22T12:40:05Z",
+      "family": "Coruna/DarkSword",
+      "suggested_tags": [
+        "malware",
+        "c2"
+      ],
+      "summary": "Websites injected with rce_loader.js, an iOS exploit loader referencing Coruna, SilkPath, DarkSword and GhostWave; additional domains and IPs for delivery and C2.",
+      "threat_type": "malware",
+      "tweet_id": "2135343700909735995",
+      "type": "url",
+      "value": "http://156.233.231.135"
     },
     "156.233.233.67": {
       "confidence": 0.9,
@@ -9503,6 +9756,22 @@
       "type": "ip",
       "value": "165.22.247.105"
     },
+    "165.232.60.112": {
+      "confidence": 0.55,
+      "date": "2026-11-30 22:35:31",
+      "enriched_at": "2026-12-22T12:40:05Z",
+      "family": null,
+      "suggested_tags": [
+        "malware",
+        "infostealer",
+        "opendir"
+      ],
+      "summary": "Malicious UMPDC.dll sample seen from France; host serves hbd.bin and chromelevator.exe (Chrome credential/cookie extraction tool) on port 1975.",
+      "threat_type": "malware",
+      "tweet_id": "2127532001418793006",
+      "type": "ip",
+      "value": "165.232.60.112"
+    },
     "165.232.60.112:1975/chromelevator.exe": {
       "confidence": 0.5,
       "date": "2026-11-30 22:35:31",
@@ -10324,6 +10593,34 @@
       "tweet_id": "2134652276115489080",
       "type": "url",
       "value": "http://172.236.135.238/login"
+    },
+    "172.237.60.65": {
+      "confidence": 0.75,
+      "date": "2026-12-22 11:14:26",
+      "enriched_at": "2026-12-22T12:40:05Z",
+      "family": null,
+      "suggested_tags": [
+        "opendir"
+      ],
+      "summary": "Attacker infrastructure re-published via python http.server on 172.237.60.65:8000, hosting CVE PoCs, scanners, priv-esc tooling and a registry of deployed webshells.",
+      "threat_type": "other",
+      "tweet_id": "2135333133398798406",
+      "type": "ip",
+      "value": "172.237.60.65"
+    },
+    "172.237.60.65:8000": {
+      "confidence": 0.75,
+      "date": "2026-12-22 11:14:26",
+      "enriched_at": "2026-12-22T12:40:05Z",
+      "family": null,
+      "suggested_tags": [
+        "opendir"
+      ],
+      "summary": "Attacker infrastructure re-published via python http.server on 172.237.60.65:8000, hosting CVE PoCs, scanners, priv-esc tooling and a registry of deployed webshells.",
+      "threat_type": "other",
+      "tweet_id": "2135333133398798406",
+      "type": "url",
+      "value": "http://172.237.60.65:8000"
     },
     "172.239.237.188": {
       "confidence": 0.6,
@@ -11744,6 +12041,21 @@
       "type": "ip",
       "value": "185.239.69.96"
     },
+    "185.242.3.103": {
+      "confidence": 0.85,
+      "date": "2026-12-22 11:51:18",
+      "enriched_at": "2026-12-22T12:40:05Z",
+      "family": "Mirai",
+      "suggested_tags": [
+        "malware",
+        "trojan"
+      ],
+      "summary": "RCE attempt against Hikvision IP cameras (CVE-2021-36260) via PUT /SDK/webLanguage to deliver Mirai; payload host 185.242.3.103.",
+      "threat_type": "vulnerability",
+      "tweet_id": "2135342412729856375",
+      "type": "url",
+      "value": "http://185.242.3.103"
+    },
     "185.244.182.222": {
       "confidence": 0.8,
       "date": "2026-12-20 12:06:35",
@@ -12064,6 +12376,36 @@
       "tweet_id": "2125350488296087965",
       "type": "ip",
       "value": "186.240.201.110"
+    },
+    "186.240.201.226": {
+      "confidence": 0.7,
+      "date": "2026-12-22 11:56:25",
+      "enriched_at": "2026-12-22T12:40:05Z",
+      "family": "Coruna/DarkSword",
+      "suggested_tags": [
+        "malware",
+        "c2"
+      ],
+      "summary": "Websites injected with rce_loader.js, an iOS exploit loader referencing Coruna, SilkPath, DarkSword and GhostWave; additional domains and IPs for delivery and C2.",
+      "threat_type": "malware",
+      "tweet_id": "2135343700909735995",
+      "type": "ip",
+      "value": "186.240.201.226"
+    },
+    "186.240.201.226:2087": {
+      "confidence": 0.7,
+      "date": "2026-12-22 11:56:25",
+      "enriched_at": "2026-12-22T12:40:05Z",
+      "family": "Coruna/DarkSword",
+      "suggested_tags": [
+        "malware",
+        "c2"
+      ],
+      "summary": "Websites injected with rce_loader.js, an iOS exploit loader referencing Coruna, SilkPath, DarkSword and GhostWave; additional domains and IPs for delivery and C2.",
+      "threat_type": "malware",
+      "tweet_id": "2135343700909735995",
+      "type": "url",
+      "value": "http://186.240.201.226:2087"
     },
     "186.240.202.35": {
       "confidence": 0.55,
@@ -13005,6 +13347,21 @@
       "tweet_id": "2125862330663661698",
       "type": "ip",
       "value": "193.34.145.201"
+    },
+    "193.36.84.21": {
+      "confidence": 0.8,
+      "date": "2026-12-22 10:19:54",
+      "enriched_at": "2026-12-22T12:40:05Z",
+      "family": "Omni RAT",
+      "suggested_tags": [
+        "rat",
+        "c2"
+      ],
+      "summary": "Omni RAT C2 panel observed at 193.36.84.21:9443.",
+      "threat_type": "c2",
+      "tweet_id": "2135319410286133276",
+      "type": "ip",
+      "value": "193.36.84.21"
     },
     "194.147.35.34": {
       "confidence": 0.2,
@@ -14598,6 +14955,35 @@
       "type": "url",
       "value": "http://202.95.9.50"
     },
+    "2026-12-20.zip": {
+      "confidence": 0.5,
+      "date": "2026-12-22 10:59:53",
+      "enriched_at": "2026-12-22T12:40:05Z",
+      "family": null,
+      "suggested_tags": [
+        "malware"
+      ],
+      "summary": "Japanese malspam zip attachments containing VHDX with a fake PDF statement of account executable.",
+      "threat_type": "malware",
+      "tweet_id": "2135329474560626927",
+      "type": "domain",
+      "value": "2026-12-20.zip"
+    },
+    "2026-12-22.zip": {
+      "confidence": 0.55,
+      "date": "2026-12-22 11:40:18",
+      "enriched_at": "2026-12-22T12:40:05Z",
+      "family": null,
+      "suggested_tags": [
+        "malware",
+        "phishing"
+      ],
+      "summary": "Japanese malspam about a completed remittance procedure, with a zip attachment containing a VHDX holding a fake PDF account statement executable.",
+      "threat_type": "malware",
+      "tweet_id": "2135339643919012170",
+      "type": "domain",
+      "value": "2026-12-22.zip"
+    },
     "2027-dataleaks.at": {
       "confidence": 0.7,
       "date": "2026-12-06 17:29:46",
@@ -15248,6 +15634,21 @@
       "tweet_id": "2130520630063772087",
       "type": "sha256",
       "value": "20a834ee1f864bf62132556a132124490855c2ecf592eed8589a9ed065f9387c"
+    },
+    "20ec5fca39e9a988d3653e38abaa485b9cc02bcaf0c111f818548896c5a39543": {
+      "confidence": 0.6,
+      "date": "2026-12-22 11:08:48",
+      "enriched_at": "2026-12-22T12:40:05Z",
+      "family": null,
+      "suggested_tags": [
+        "malware",
+        "c2"
+      ],
+      "summary": "Japanese malspam delivering an .img with an executable side-loading ENcrashrEp.dll; C2 bernamu.my.",
+      "threat_type": "malware",
+      "tweet_id": "2135331715778527324",
+      "type": "sha256",
+      "value": "20ec5fca39e9a988d3653e38abaa485b9cc02bcaf0c111f818548896c5a39543"
     },
     "210.134.60.132": {
       "confidence": 0.3,
@@ -16261,6 +16662,20 @@
       "type": "sha256",
       "value": "24fd79984ddb286154ca98d9f4ff6621592c64115b60660a6d70bc947f413dc4"
     },
+    "2508a917d11ee5c27825f3df3b6c17d6": {
+      "confidence": 0.5,
+      "date": "2026-12-22 10:59:55",
+      "enriched_at": "2026-12-22T12:40:05Z",
+      "family": null,
+      "suggested_tags": [
+        "malware"
+      ],
+      "summary": "Executable disguised as a PDF account statement (PC Version) from a Japanese malspam campaign.",
+      "threat_type": "malware",
+      "tweet_id": "2135329481321849263",
+      "type": "md5",
+      "value": "2508a917d11ee5c27825f3df3b6c17d6"
+    },
     "251126.ngrok.app": {
       "confidence": 0.6,
       "date": "2026-11-28 10:40:02",
@@ -17038,6 +17453,20 @@
       "type": "md5",
       "value": "2c38f035aae7adef5b679a12ed72a7e9"
     },
+    "2c6faecdcf1e46f372c459a1e9e6b5eced6795163b1f0e0c5c224b7aea2dbd4f": {
+      "confidence": 0.45,
+      "date": "2026-12-22 08:04:47",
+      "enriched_at": "2026-12-22T12:40:05Z",
+      "family": null,
+      "suggested_tags": [
+        "malware"
+      ],
+      "summary": "Malicious event.dll sample from a Japanese malspam campaign.",
+      "threat_type": "malware",
+      "tweet_id": "2135285407646654903",
+      "type": "sha256",
+      "value": "2c6faecdcf1e46f372c459a1e9e6b5eced6795163b1f0e0c5c224b7aea2dbd4f"
+    },
     "2c7c7e149859ded77ba42fa47cae72616aa1b003693b52e8038923da1e2f30e5": {
       "confidence": 0.85,
       "date": "2026-12-05 09:47:00",
@@ -17200,6 +17629,20 @@
       "type": "sha256",
       "value": "2ef8fead7ea21cd22005c4f952f633c6cc54eac2c972420c8cf89190fc675606"
     },
+    "2f05f62e970cc03a5efb97baa7fe235724c741a1a2b692f5e0a3c09e206a82ad": {
+      "confidence": 0.5,
+      "date": "2026-12-22 11:53:23",
+      "enriched_at": "2026-12-22T12:40:05Z",
+      "family": null,
+      "suggested_tags": [
+        "malware"
+      ],
+      "summary": "Executable 1221.exe and Rainmeter.bin payload files from a Japanese malspam campaign using DLL side-loading.",
+      "threat_type": "malware",
+      "tweet_id": "2135342938519650724",
+      "type": "sha256",
+      "value": "2f05f62e970cc03a5efb97baa7fe235724c741a1a2b692f5e0a3c09e206a82ad"
+    },
     "2f16181ca024a580b13431d1108bff739720ea18b2dc9f987b5587c40490151d": {
       "confidence": 0.8,
       "date": "2026-12-14 23:55:12",
@@ -17289,22 +17732,6 @@
       "tweet_id": "2131295053339639967",
       "type": "md5",
       "value": "2ff4d73854b39c1426e4bf25666960a5"
-    },
-    "2jcoasr.top": {
-      "confidence": 0.75,
-      "date": "2026-11-22 10:04:29",
-      "enriched_at": "2026-11-22T12:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "c2",
-        "apt",
-        "malware"
-      ],
-      "summary": "TA446/Callisto/Star Blizzard November campaign: payload analysis with VHDX ChatGPT speech decoy downloader and .top C2 domains.",
-      "threat_type": "c2",
-      "tweet_id": "2124443893693649156",
-      "type": "domain",
-      "value": "2jcoasr.top"
     },
     "2kky2l5dvu.onlinewebshop.net": {
       "confidence": 0.6,
@@ -17691,6 +18118,23 @@
       "tweet_id": "2131721364545638430",
       "type": "ip",
       "value": "31.57.147.144"
+    },
+    "31.57.147.67": {
+      "confidence": 0.85,
+      "date": "2026-12-22 06:24:46",
+      "enriched_at": "2026-12-22T12:40:05Z",
+      "family": "Tarantula Stealer",
+      "suggested_tags": [
+        "stealer",
+        "infostealer",
+        "c2",
+        "malware"
+      ],
+      "summary": "Tarantula Stealer panel/C2 advertising credential theft, session hijacking and AV evasion against Windows users, hosted on an IP and domain.",
+      "threat_type": "c2",
+      "tweet_id": "2135260236223218133",
+      "type": "ip",
+      "value": "31.57.147.67"
     },
     "31.57.24.204": {
       "confidence": 0.5,
@@ -18916,6 +19360,21 @@
       "type": "domain",
       "value": "360careeradvice.com"
     },
+    "360gq.com": {
+      "confidence": 0.7,
+      "date": "2026-12-22 11:56:25",
+      "enriched_at": "2026-12-22T12:40:05Z",
+      "family": "Coruna/DarkSword",
+      "suggested_tags": [
+        "malware",
+        "c2"
+      ],
+      "summary": "Websites injected with rce_loader.js, an iOS exploit loader referencing Coruna, SilkPath, DarkSword and GhostWave; additional domains and IPs for delivery and C2.",
+      "threat_type": "malware",
+      "tweet_id": "2135343700909735995",
+      "type": "domain",
+      "value": "360gq.com"
+    },
     "362d37a27d1afcfdd2e92430bf9dbb6ef40f209c9d3f5d43340d3874beb5b3ae": {
       "confidence": 0.9,
       "date": "2026-12-19 10:11:34",
@@ -19023,6 +19482,21 @@
       "tweet_id": "2132908227444543641",
       "type": "sha256",
       "value": "3673dc23e76c362a519c3b2bb7791ad819326ad131f40902bf1ef95943d4e3ce"
+    },
+    "3675a5e69a8df1cb7ac301972976098280eaf491f08d758a857a1d54dce25217": {
+      "confidence": 0.8,
+      "date": "2026-12-22 07:20:37",
+      "enriched_at": "2026-12-22T12:40:05Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing",
+        "malware"
+      ],
+      "summary": "Malware-spreading phishing email impersonating SBI Securities, linking to xasmhg.com.",
+      "threat_type": "phishing",
+      "tweet_id": "2135274290870444135",
+      "type": "sha256",
+      "value": "3675a5e69a8df1cb7ac301972976098280eaf491f08d758a857a1d54dce25217"
     },
     "369de180d290e2f770f95229dcf0b70b3d70a2909867fbdd4c4c86a784d486b5": {
       "confidence": 0.5,
@@ -20013,6 +20487,20 @@
       "type": "sha256",
       "value": "3afce1ae01a8b346338fe7348e3f470655ffb9fa833a5977af33aafd27241684"
     },
+    "3b0a3313cdc965d36a48021755b19718": {
+      "confidence": 0.5,
+      "date": "2026-12-22 07:52:09",
+      "enriched_at": "2026-12-22T12:40:05Z",
+      "family": null,
+      "suggested_tags": [
+        "malware"
+      ],
+      "summary": "Fake invoice PDF executable and g2m.dll side-loaded DLL from a Japanese malspam campaign.",
+      "threat_type": "malware",
+      "tweet_id": "2135282230008414500",
+      "type": "md5",
+      "value": "3b0a3313cdc965d36a48021755b19718"
+    },
     "3b0b83e1a7c5090626ac93da8da02094c111e643576de4aa0eec63123602b30b": {
       "confidence": 0.85,
       "date": "2026-11-30 12:22:50",
@@ -20609,6 +21097,20 @@
       "type": "sha256",
       "value": "421902a709c4d0fb33976c0baa4b64119667a54f29b1849f87794cff40c05774"
     },
+    "4259861ba618ab7e5d5c409fbea9f4acd73af13ea6b897b7ca8b2bfc1c8772f0": {
+      "confidence": 0.55,
+      "date": "2026-12-22 08:04:46",
+      "enriched_at": "2026-12-22T12:40:05Z",
+      "family": null,
+      "suggested_tags": [
+        "malware"
+      ],
+      "summary": "Stress check themed Japanese malspam delivering a zip with an ISO containing an executable (ExplorerBroker.exe).",
+      "threat_type": "malware",
+      "tweet_id": "2135285405285273978",
+      "type": "sha256",
+      "value": "4259861ba618ab7e5d5c409fbea9f4acd73af13ea6b897b7ca8b2bfc1c8772f0"
+    },
     "427771e87cbc62f64e21e6b6dc28cdea4c24c689f21b76f546066dcc390d324c": {
       "confidence": 0.85,
       "date": "2026-12-05 09:47:00",
@@ -20702,6 +21204,18 @@
       "type": "ip",
       "value": "43.128.252.22"
     },
+    "43.129.162.44": {
+      "confidence": 0.45,
+      "date": "2026-12-22 09:45:53",
+      "enriched_at": "2026-12-22T12:40:05Z",
+      "family": null,
+      "suggested_tags": [],
+      "summary": "Suspicious sign-ins from a list of Tencent Cloud IPs after credentials shared with Ivanti's cloud ITSM service were accessed.",
+      "threat_type": "vulnerability",
+      "tweet_id": "2135310848981626906",
+      "type": "ip",
+      "value": "43.129.162.44"
+    },
     "43.129.194.231": {
       "confidence": 0.5,
       "date": "2026-12-11 07:48:35",
@@ -20729,6 +21243,66 @@
       "tweet_id": "2131295063804391435",
       "type": "url",
       "value": "http://43.129.194.231:443"
+    },
+    "43.132.115.221": {
+      "confidence": 0.45,
+      "date": "2026-12-22 09:45:53",
+      "enriched_at": "2026-12-22T12:40:05Z",
+      "family": null,
+      "suggested_tags": [],
+      "summary": "Suspicious sign-ins from a list of Tencent Cloud IPs after credentials shared with Ivanti's cloud ITSM service were accessed.",
+      "threat_type": "vulnerability",
+      "tweet_id": "2135310848981626906",
+      "type": "ip",
+      "value": "43.132.115.221"
+    },
+    "43.132.131.52": {
+      "confidence": 0.45,
+      "date": "2026-12-22 09:45:53",
+      "enriched_at": "2026-12-22T12:40:05Z",
+      "family": null,
+      "suggested_tags": [],
+      "summary": "Suspicious sign-ins from a list of Tencent Cloud IPs after credentials shared with Ivanti's cloud ITSM service were accessed.",
+      "threat_type": "vulnerability",
+      "tweet_id": "2135310848981626906",
+      "type": "ip",
+      "value": "43.132.131.52"
+    },
+    "43.132.192.10": {
+      "confidence": 0.45,
+      "date": "2026-12-22 09:45:53",
+      "enriched_at": "2026-12-22T12:40:05Z",
+      "family": null,
+      "suggested_tags": [],
+      "summary": "Suspicious sign-ins from a list of Tencent Cloud IPs after credentials shared with Ivanti's cloud ITSM service were accessed.",
+      "threat_type": "vulnerability",
+      "tweet_id": "2135310848981626906",
+      "type": "ip",
+      "value": "43.132.192.10"
+    },
+    "43.132.193.105": {
+      "confidence": 0.45,
+      "date": "2026-12-22 09:45:53",
+      "enriched_at": "2026-12-22T12:40:05Z",
+      "family": null,
+      "suggested_tags": [],
+      "summary": "Suspicious sign-ins from a list of Tencent Cloud IPs after credentials shared with Ivanti's cloud ITSM service were accessed.",
+      "threat_type": "vulnerability",
+      "tweet_id": "2135310848981626906",
+      "type": "ip",
+      "value": "43.132.193.105"
+    },
+    "43.132.198.185": {
+      "confidence": 0.45,
+      "date": "2026-12-22 09:45:53",
+      "enriched_at": "2026-12-22T12:40:05Z",
+      "family": null,
+      "suggested_tags": [],
+      "summary": "Suspicious sign-ins from a list of Tencent Cloud IPs after credentials shared with Ivanti's cloud ITSM service were accessed.",
+      "threat_type": "vulnerability",
+      "tweet_id": "2135310848981626906",
+      "type": "ip",
+      "value": "43.132.198.185"
     },
     "43.132.212.50": {
       "confidence": 0.6,
@@ -20834,6 +21408,54 @@
       "type": "url",
       "value": "http://43.135.148.43:18080"
     },
+    "43.135.15.21": {
+      "confidence": 0.45,
+      "date": "2026-12-22 09:45:53",
+      "enriched_at": "2026-12-22T12:40:05Z",
+      "family": null,
+      "suggested_tags": [],
+      "summary": "Suspicious sign-ins from a list of Tencent Cloud IPs after credentials shared with Ivanti's cloud ITSM service were accessed.",
+      "threat_type": "vulnerability",
+      "tweet_id": "2135310848981626906",
+      "type": "ip",
+      "value": "43.135.15.21"
+    },
+    "43.135.19.148": {
+      "confidence": 0.45,
+      "date": "2026-12-22 09:45:53",
+      "enriched_at": "2026-12-22T12:40:05Z",
+      "family": null,
+      "suggested_tags": [],
+      "summary": "Suspicious sign-ins from a list of Tencent Cloud IPs after credentials shared with Ivanti's cloud ITSM service were accessed.",
+      "threat_type": "vulnerability",
+      "tweet_id": "2135310848981626906",
+      "type": "ip",
+      "value": "43.135.19.148"
+    },
+    "43.135.41.35": {
+      "confidence": 0.45,
+      "date": "2026-12-22 09:45:53",
+      "enriched_at": "2026-12-22T12:40:05Z",
+      "family": null,
+      "suggested_tags": [],
+      "summary": "Suspicious sign-ins from a list of Tencent Cloud IPs after credentials shared with Ivanti's cloud ITSM service were accessed.",
+      "threat_type": "vulnerability",
+      "tweet_id": "2135310848981626906",
+      "type": "ip",
+      "value": "43.135.41.35"
+    },
+    "43.135.87.132": {
+      "confidence": 0.45,
+      "date": "2026-12-22 09:45:53",
+      "enriched_at": "2026-12-22T12:40:05Z",
+      "family": null,
+      "suggested_tags": [],
+      "summary": "Suspicious sign-ins from a list of Tencent Cloud IPs after credentials shared with Ivanti's cloud ITSM service were accessed.",
+      "threat_type": "vulnerability",
+      "tweet_id": "2135310848981626906",
+      "type": "ip",
+      "value": "43.135.87.132"
+    },
     "43.142.38.41": {
       "confidence": 0.55,
       "date": "2026-11-24 11:16:39",
@@ -20878,6 +21500,30 @@
       "type": "ip",
       "value": "43.153.162.234"
     },
+    "43.154.207.124": {
+      "confidence": 0.45,
+      "date": "2026-12-22 09:45:53",
+      "enriched_at": "2026-12-22T12:40:05Z",
+      "family": null,
+      "suggested_tags": [],
+      "summary": "Suspicious sign-ins from a list of Tencent Cloud IPs after credentials shared with Ivanti's cloud ITSM service were accessed.",
+      "threat_type": "vulnerability",
+      "tweet_id": "2135310848981626906",
+      "type": "ip",
+      "value": "43.154.207.124"
+    },
+    "43.159.193.195": {
+      "confidence": 0.45,
+      "date": "2026-12-22 09:45:53",
+      "enriched_at": "2026-12-22T12:40:05Z",
+      "family": null,
+      "suggested_tags": [],
+      "summary": "Suspicious sign-ins from a list of Tencent Cloud IPs after credentials shared with Ivanti's cloud ITSM service were accessed.",
+      "threat_type": "vulnerability",
+      "tweet_id": "2135310848981626906",
+      "type": "ip",
+      "value": "43.159.193.195"
+    },
     "43.160.239.37": {
       "confidence": 0.2,
       "date": "2026-12-20 04:37:23",
@@ -20889,6 +21535,42 @@
       "tweet_id": "2134508436696297668",
       "type": "ip",
       "value": "43.160.239.37"
+    },
+    "43.162.132.81": {
+      "confidence": 0.45,
+      "date": "2026-12-22 09:45:53",
+      "enriched_at": "2026-12-22T12:40:05Z",
+      "family": null,
+      "suggested_tags": [],
+      "summary": "Suspicious sign-ins from a list of Tencent Cloud IPs after credentials shared with Ivanti's cloud ITSM service were accessed.",
+      "threat_type": "vulnerability",
+      "tweet_id": "2135310848981626906",
+      "type": "ip",
+      "value": "43.162.132.81"
+    },
+    "43.162.133.89": {
+      "confidence": 0.45,
+      "date": "2026-12-22 09:45:53",
+      "enriched_at": "2026-12-22T12:40:05Z",
+      "family": null,
+      "suggested_tags": [],
+      "summary": "Suspicious sign-ins from a list of Tencent Cloud IPs after credentials shared with Ivanti's cloud ITSM service were accessed.",
+      "threat_type": "vulnerability",
+      "tweet_id": "2135310848981626906",
+      "type": "ip",
+      "value": "43.162.133.89"
+    },
+    "43.162.217.241": {
+      "confidence": 0.45,
+      "date": "2026-12-22 09:45:53",
+      "enriched_at": "2026-12-22T12:40:05Z",
+      "family": null,
+      "suggested_tags": [],
+      "summary": "Suspicious sign-ins from a list of Tencent Cloud IPs after credentials shared with Ivanti's cloud ITSM service were accessed.",
+      "threat_type": "vulnerability",
+      "tweet_id": "2135310848981626906",
+      "type": "ip",
+      "value": "43.162.217.241"
     },
     "43.163.120.106": {
       "confidence": 0.9,
@@ -21275,6 +21957,20 @@
       "type": "ip",
       "value": "43.167.84.113"
     },
+    "43.167.85.90": {
+      "confidence": 0.85,
+      "date": "2026-12-22 10:01:03",
+      "enriched_at": "2026-12-22T12:40:05Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Phishing site xasmhg.com hosted on a Tencent IP (43.167.85.90).",
+      "threat_type": "phishing",
+      "tweet_id": "2135314665207120364",
+      "type": "ip",
+      "value": "43.167.85.90"
+    },
     "43.167.86.238": {
       "confidence": 0.5,
       "date": "2026-12-12 06:19:40",
@@ -21415,6 +22111,21 @@
       "tweet_id": "2131279549711487203",
       "type": "url",
       "value": "http://43.198.45.88:8040/Bin/ScreenConnect.ClientSetup.msi?e=Access&y=Guest"
+    },
+    "43.198.45.88:8041": {
+      "confidence": 0.8,
+      "date": "2026-12-22 07:52:08",
+      "enriched_at": "2026-12-22T12:40:05Z",
+      "family": "ScreenConnect",
+      "suggested_tags": [
+        "malware",
+        "rat"
+      ],
+      "summary": "Japanese malspam posing as invoice delivery notice, installing ScreenConnect remote access client from 43.198.45.88.",
+      "threat_type": "malware",
+      "tweet_id": "2135282225382031508",
+      "type": "url",
+      "value": "http://43.198.45.88:8041"
     },
     "43.224.224.23": {
       "confidence": 0.7,
@@ -21922,6 +22633,21 @@
       "tweet_id": "2134618468620403149",
       "type": "ip",
       "value": "45.145.12.163"
+    },
+    "45.145.12.163.sslip.io": {
+      "confidence": 0.7,
+      "date": "2026-12-22 11:56:25",
+      "enriched_at": "2026-12-22T12:40:05Z",
+      "family": "Coruna/DarkSword",
+      "suggested_tags": [
+        "malware",
+        "c2"
+      ],
+      "summary": "Websites injected with rce_loader.js, an iOS exploit loader referencing Coruna, SilkPath, DarkSword and GhostWave; additional domains and IPs for delivery and C2.",
+      "threat_type": "malware",
+      "tweet_id": "2135343700909735995",
+      "type": "domain",
+      "value": "45.145.12.163.sslip.io"
     },
     "45.145.12.163:8888": {
       "confidence": 0.7,
@@ -24131,6 +24857,23 @@
       "type": "url",
       "value": "http://5.231.63.11:8787/login"
     },
+    "5.250.253.8": {
+      "confidence": 0.85,
+      "date": "2026-12-22 07:10:45",
+      "enriched_at": "2026-12-22T12:40:05Z",
+      "family": "EXDY Stealer",
+      "suggested_tags": [
+        "stealer",
+        "infostealer",
+        "c2",
+        "malware"
+      ],
+      "summary": "EXDY Stealer panel/C2 infrastructure stealing credentials and evading Windows Defender, with associated domains, an IP and a sample hash.",
+      "threat_type": "c2",
+      "tweet_id": "2135271809214038134",
+      "type": "ip",
+      "value": "5.250.253.8"
+    },
     "5.253.86.163": {
       "confidence": 0.3,
       "date": "2026-12-04 19:04:45",
@@ -24282,21 +25025,6 @@
       "type": "url",
       "value": "http://51.79.181.136:56001"
     },
-    "51.79.226.248": {
-      "confidence": 0.7,
-      "date": "2026-11-22 07:02:50",
-      "enriched_at": "2026-11-22T12:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "rat",
-        "c2"
-      ],
-      "summary": "DeepSeek-themed RAT C2 panel hosted at an IP address.",
-      "threat_type": "c2",
-      "tweet_id": "2124398179651310070",
-      "type": "ip",
-      "value": "51.79.226.248"
-    },
     "51.89.164.107": {
       "confidence": 0.7,
       "date": "2026-12-18 14:02:44",
@@ -24311,6 +25039,21 @@
       "tweet_id": "2133925936353460550",
       "type": "ip",
       "value": "51.89.164.107"
+    },
+    "5111111.xyz": {
+      "confidence": 0.7,
+      "date": "2026-12-22 11:56:25",
+      "enriched_at": "2026-12-22T12:40:05Z",
+      "family": "Coruna/DarkSword",
+      "suggested_tags": [
+        "malware",
+        "c2"
+      ],
+      "summary": "Websites injected with rce_loader.js, an iOS exploit loader referencing Coruna, SilkPath, DarkSword and GhostWave; additional domains and IPs for delivery and C2.",
+      "threat_type": "malware",
+      "tweet_id": "2135343700909735995",
+      "type": "domain",
+      "value": "5111111.xyz"
     },
     "512487ba5b72d7e3ec02f84f19c2ae3516b9a62b5f6f5675587bd7d9dd94ae86": {
       "confidence": 0.7,
@@ -24798,6 +25541,21 @@
       "type": "sha256",
       "value": "5547fa8c4fc76486cd99a98bd9e33ffedd980c848430c494322e18ad3d6284f1"
     },
+    "557f3d9dcea0207bc334935a3d81e5d8": {
+      "confidence": 0.85,
+      "date": "2026-12-22 11:51:18",
+      "enriched_at": "2026-12-22T12:40:05Z",
+      "family": "Mirai",
+      "suggested_tags": [
+        "malware",
+        "trojan"
+      ],
+      "summary": "RCE attempt against Hikvision IP cameras (CVE-2021-36260) via PUT /SDK/webLanguage to deliver Mirai; payload host 185.242.3.103.",
+      "threat_type": "vulnerability",
+      "tweet_id": "2135342412729856375",
+      "type": "md5",
+      "value": "557f3d9dcea0207bc334935a3d81e5d8"
+    },
     "55b165f3386241d983450e87cb55f27c61792f088435d0a4a57cbb5fffb1a895": {
       "confidence": 0.85,
       "date": "2026-12-20 19:21:59",
@@ -25042,6 +25800,21 @@
       "tweet_id": "2128697361434349893",
       "type": "sha256",
       "value": "5819709d6a70c7d84a776814b2830c51690cbfa9c2476302a6ac6fca6f9dccb5"
+    },
+    "587aa1655596fb3169b0b5f8519e8038": {
+      "confidence": 0.6,
+      "date": "2026-12-22 11:08:48",
+      "enriched_at": "2026-12-22T12:40:05Z",
+      "family": null,
+      "suggested_tags": [
+        "malware",
+        "c2"
+      ],
+      "summary": "Japanese malspam delivering an .img with an executable side-loading ENcrashrEp.dll; C2 bernamu.my.",
+      "threat_type": "malware",
+      "tweet_id": "2135331715778527324",
+      "type": "md5",
+      "value": "587aa1655596fb3169b0b5f8519e8038"
     },
     "58b0b0d4ef3b2ce6e0b9bbd7490880e1": {
       "confidence": 0.35,
@@ -27692,6 +28465,20 @@
       "type": "sha256",
       "value": "6a64df47c1b6dffdf7f4239dfc961d100c0393f7890343bde57c7b317264fe00"
     },
+    "6a67bf520e7ebcf0d1c611abb18a543e": {
+      "confidence": 0.5,
+      "date": "2026-12-22 11:53:24",
+      "enriched_at": "2026-12-22T12:40:05Z",
+      "family": null,
+      "suggested_tags": [
+        "malware"
+      ],
+      "summary": "Malicious Rainmeter.dll sample (DLL side-loading) tied to a Japanese malspam campaign; hash shared with VirusTotal link.",
+      "threat_type": "malware",
+      "tweet_id": "2135342941216665607",
+      "type": "md5",
+      "value": "6a67bf520e7ebcf0d1c611abb18a543e"
+    },
     "6a689238af8db3b26b4327ec1a7ac82e925f44547cb8e2777af1e8bf23df1ce6": {
       "confidence": 0.85,
       "date": "2026-12-05 09:47:00",
@@ -28437,6 +29224,35 @@
       "tweet_id": "2129150538088337415",
       "type": "sha256",
       "value": "70ec4814a3eeaf9267d68e7421ef7afdcbaf2e2767fc33d660007e7f3fffb8d8"
+    },
+    "70ec615cb9505bc419173e2a9f946bc2d4c2e9a001652b616a1ee18591cbac1d": {
+      "confidence": 0.6,
+      "date": "2026-12-22 11:08:48",
+      "enriched_at": "2026-12-22T12:40:05Z",
+      "family": null,
+      "suggested_tags": [
+        "malware",
+        "c2"
+      ],
+      "summary": "Japanese malspam delivering an .img with an executable side-loading ENcrashrEp.dll; C2 bernamu.my.",
+      "threat_type": "malware",
+      "tweet_id": "2135331715778527324",
+      "type": "sha256",
+      "value": "70ec615cb9505bc419173e2a9f946bc2d4c2e9a001652b616a1ee18591cbac1d"
+    },
+    "71630074caf77314dfceedc2f3ab78d1": {
+      "confidence": 0.8,
+      "date": "2026-12-22 11:54:21",
+      "enriched_at": "2026-12-22T12:40:05Z",
+      "family": "Jaws",
+      "suggested_tags": [
+        "malware"
+      ],
+      "summary": "RCE attempt against MVPower DVR via /shell command injection, downloading and executing a 'jaws' payload from 102.220.163.30.",
+      "threat_type": "vulnerability",
+      "tweet_id": "2135343179775840301",
+      "type": "md5",
+      "value": "71630074caf77314dfceedc2f3ab78d1"
     },
     "716c5ee5d164ad62009025f4f8d4ee85": {
       "confidence": 0.5,
@@ -29686,6 +30502,20 @@
       "type": "sha256",
       "value": "7c8d61172f1fdad865a01e75c27e7acef146bd915e46bf42420f20179bb721b0"
     },
+    "7ce5a50e4cfe053d494758cc2cb72911": {
+      "confidence": 0.5,
+      "date": "2026-12-22 10:59:54",
+      "enriched_at": "2026-12-22T12:40:05Z",
+      "family": null,
+      "suggested_tags": [
+        "malware"
+      ],
+      "summary": "Two variants of malicious VSPMsg.dll used in DLL side-loading from a Japanese malspam campaign.",
+      "threat_type": "malware",
+      "tweet_id": "2135329478687801512",
+      "type": "md5",
+      "value": "7ce5a50e4cfe053d494758cc2cb72911"
+    },
     "7d21007262261255d26e0f0a1d17181d1ec6b3cefc4731405a8f045ab7cd8f55": {
       "confidence": 0.75,
       "date": "2026-11-22 17:11:36",
@@ -30162,6 +30992,24 @@
       "type": "ip",
       "value": "8.222.148.117"
     },
+    "8.8.8.8/resolve?name=": {
+      "confidence": 0.95,
+      "date": "2026-12-22 11:56:56",
+      "enriched_at": "2026-12-22T12:40:05Z",
+      "family": "SalatStealer",
+      "suggested_tags": [
+        "salatstealer",
+        "stealer",
+        "infostealer",
+        "c2",
+        "malware"
+      ],
+      "summary": "SalatStealer loader (AppHost_r62_a.exe) with sandbox evasion, reflective payload loading from bitmap resources; exfiltrates over HTTPS with DoH fallback to listed C2 domains.",
+      "threat_type": "malware",
+      "tweet_id": "2135343830060970232",
+      "type": "url",
+      "value": "https://8.8.8.8/resolve?name="
+    },
     "80.253.249.165": {
       "confidence": 0.9,
       "date": "2026-12-08 13:57:08",
@@ -30283,6 +31131,20 @@
       "tweet_id": "2128817746351669258",
       "type": "sha256",
       "value": "80cfd41a9372830fda61cee57733a9a0234fa0de5c77817038074fc0b536e03e"
+    },
+    "810bbfcce8bdc8a25b7713aafce68aa0b8567dee8e4eeafad4417aea27d9ceac": {
+      "confidence": 0.5,
+      "date": "2026-12-22 11:53:24",
+      "enriched_at": "2026-12-22T12:40:05Z",
+      "family": null,
+      "suggested_tags": [
+        "malware"
+      ],
+      "summary": "Malicious Rainmeter.dll sample (DLL side-loading) tied to a Japanese malspam campaign; hash shared with VirusTotal link.",
+      "threat_type": "malware",
+      "tweet_id": "2135342941216665607",
+      "type": "sha256",
+      "value": "810bbfcce8bdc8a25b7713aafce68aa0b8567dee8e4eeafad4417aea27d9ceac"
     },
     "8113f742786c510accf8016749066f9acda3131403bedbbd42cdc31c35ab40d6": {
       "confidence": 0.65,
@@ -31076,6 +31938,23 @@
       "type": "sha256",
       "value": "847945ee0357ba428a66f3f6d39caa42ae1d326a657998335fd4488de341febf"
     },
+    "84d977bd5474a66ed354ebf2a24f2ce92455f6885bb35bb1f6e7fc6c045ab780": {
+      "confidence": 0.9,
+      "date": "2026-12-22 08:25:59",
+      "enriched_at": "2026-12-22T12:40:05Z",
+      "family": "ValleyRAT",
+      "suggested_tags": [
+        "valleyrat",
+        "rat",
+        "c2",
+        "malware"
+      ],
+      "summary": "ValleyRAT delivered via EnCRAsHrEP.dll from a Japanese malspam campaign; C2 bernamu.my (27.124.4.169).",
+      "threat_type": "malware",
+      "tweet_id": "2135290742788800737",
+      "type": "sha256",
+      "value": "84d977bd5474a66ed354ebf2a24f2ce92455f6885bb35bb1f6e7fc6c045ab780"
+    },
     "84ok.cn": {
       "confidence": 0.75,
       "date": "2026-12-04 17:00:00",
@@ -31810,6 +32689,24 @@
       "type": "sha256",
       "value": "88850c7b8233443f692d3997da55825a0684ef725e6fa044afb30e931748eada"
     },
+    "889419b20e85f17c22e4850efdd65ce56aead4baf4efd0d8678b3284e4f82143": {
+      "confidence": 0.95,
+      "date": "2026-12-22 11:56:56",
+      "enriched_at": "2026-12-22T12:40:05Z",
+      "family": "SalatStealer",
+      "suggested_tags": [
+        "salatstealer",
+        "stealer",
+        "infostealer",
+        "c2",
+        "malware"
+      ],
+      "summary": "SalatStealer loader (AppHost_r62_a.exe) with sandbox evasion, reflective payload loading from bitmap resources; exfiltrates over HTTPS with DoH fallback to listed C2 domains.",
+      "threat_type": "malware",
+      "tweet_id": "2135343830060970232",
+      "type": "sha256",
+      "value": "889419b20e85f17c22e4850efdd65ce56aead4baf4efd0d8678b3284e4f82143"
+    },
     "88d03f8ac84467285c8d5730840c69f7ff7eb80d10416b9b4844acd30110838c": {
       "confidence": 0.65,
       "date": "2026-12-13 01:28:02",
@@ -32035,6 +32932,21 @@
       "tweet_id": "2125959331631792306",
       "type": "sha256",
       "value": "89f0a42704db46de0340c13413de81b59830fa6727cb79cb6d3b1d28b2b74a2d"
+    },
+    "89fj.com": {
+      "confidence": 0.7,
+      "date": "2026-12-22 11:56:25",
+      "enriched_at": "2026-12-22T12:40:05Z",
+      "family": "Coruna/DarkSword",
+      "suggested_tags": [
+        "malware",
+        "c2"
+      ],
+      "summary": "Websites injected with rce_loader.js, an iOS exploit loader referencing Coruna, SilkPath, DarkSword and GhostWave; additional domains and IPs for delivery and C2.",
+      "threat_type": "malware",
+      "tweet_id": "2135343700909735995",
+      "type": "domain",
+      "value": "89fj.com"
     },
     "8a7e85ac6f02a2d3cf8a4a0ba83a905c2cec0d2b23c8b4122183fc9b9398c6f6": {
       "confidence": 0.65,
@@ -32579,6 +33491,21 @@
       "tweet_id": "2126128046575178054",
       "type": "sha256",
       "value": "8fda1727e8c4406bc14d61fbc64fb4e2e8f9710e61047c67b477741c6cb9bf86"
+    },
+    "8h7k482tcsooqc8o9hvoy2ye.icu": {
+      "confidence": 0.7,
+      "date": "2026-12-22 11:56:25",
+      "enriched_at": "2026-12-22T12:40:05Z",
+      "family": "Coruna/DarkSword",
+      "suggested_tags": [
+        "malware",
+        "c2"
+      ],
+      "summary": "Websites injected with rce_loader.js, an iOS exploit loader referencing Coruna, SilkPath, DarkSword and GhostWave; additional domains and IPs for delivery and C2.",
+      "threat_type": "malware",
+      "tweet_id": "2135343700909735995",
+      "type": "domain",
+      "value": "8h7k482tcsooqc8o9hvoy2ye.icu"
     },
     "8nr.driftfuturedev.surf": {
       "confidence": 0.85,
@@ -33824,6 +34751,20 @@
       "type": "url",
       "value": "http://95.135.181.84"
     },
+    "95.137.189.219": {
+      "confidence": 0.8,
+      "date": "2026-12-22 11:54:21",
+      "enriched_at": "2026-12-22T12:40:05Z",
+      "family": "Jaws",
+      "suggested_tags": [
+        "malware"
+      ],
+      "summary": "RCE attempt against MVPower DVR via /shell command injection, downloading and executing a 'jaws' payload from 102.220.163.30.",
+      "threat_type": "vulnerability",
+      "tweet_id": "2135343179775840301",
+      "type": "ip",
+      "value": "95.137.189.219"
+    },
     "95.179.147.13": {
       "confidence": 0.65,
       "date": "2026-12-20 11:54:36",
@@ -34787,6 +35728,20 @@
       "type": "sha256",
       "value": "9bfc5bc539ab0b9ac055f73b8b02cbecf7ee3ad2a336053868e0607f2fe5dc62"
     },
+    "9c043c2bd1ef8e37d80e9aafeddb15fd": {
+      "confidence": 0.8,
+      "date": "2026-12-22 11:54:18",
+      "enriched_at": "2026-12-22T12:40:05Z",
+      "family": "Jaws",
+      "suggested_tags": [
+        "malware"
+      ],
+      "summary": "RCE attempt against MVPower DVR (CVE-2016-20016) downloading and executing a 'jaws' payload from 130.12.183.210.",
+      "threat_type": "vulnerability",
+      "tweet_id": "2135343167486456113",
+      "type": "md5",
+      "value": "9c043c2bd1ef8e37d80e9aafeddb15fd"
+    },
     "9c2754fb92b9da8540fa2a270dd47e1230178f4261c429cc47123ef44d802d7f": {
       "confidence": 0.7,
       "date": "2026-12-09 23:48:24",
@@ -35392,6 +36347,20 @@
       "type": "sha256",
       "value": "a25ed990cacaf654debe228047370dadc6862093f0b9131f15325699ac10849f"
     },
+    "a28670f0e89f22b22b3fb6c796e9c9fc": {
+      "confidence": 0.55,
+      "date": "2026-12-22 11:40:19",
+      "enriched_at": "2026-12-22T12:40:05Z",
+      "family": null,
+      "suggested_tags": [
+        "malware"
+      ],
+      "summary": "Japanese malspam: fake PDF account statement executable side-loading malicious VSPMsg.dll.",
+      "threat_type": "malware",
+      "tweet_id": "2135339646221713819",
+      "type": "md5",
+      "value": "a28670f0e89f22b22b3fb6c796e9c9fc"
+    },
     "a2a16226200528e03c8a466fa867f845": {
       "confidence": 0.55,
       "date": "2026-12-11 08:24:18",
@@ -35668,6 +36637,20 @@
       "tweet_id": "2129863383822348398",
       "type": "sha256",
       "value": "a51e7a9d2e32eaf091fc7de11d3dbfacd2d9c898ab8130129f59ac54f24f0285"
+    },
+    "a545ae652599b1c57431ee916f126749ce7eb0a986848da64a49f5b04c402bdb": {
+      "confidence": 0.5,
+      "date": "2026-12-22 10:59:55",
+      "enriched_at": "2026-12-22T12:40:05Z",
+      "family": null,
+      "suggested_tags": [
+        "malware"
+      ],
+      "summary": "Executable disguised as a PDF account statement (PC Version) from a Japanese malspam campaign.",
+      "threat_type": "malware",
+      "tweet_id": "2135329481321849263",
+      "type": "sha256",
+      "value": "a545ae652599b1c57431ee916f126749ce7eb0a986848da64a49f5b04c402bdb"
     },
     "a570f39e623af65cce8e18230a8e6606": {
       "confidence": 0.2,
@@ -37210,20 +38193,6 @@
       "type": "domain",
       "value": "agoda.mail-verify-center.com"
     },
-    "agznlsyqig44nihyodfjay3fnk33ktjduynv2kwcbsm5nbyarc42q4ad.onion": {
-      "confidence": 0.85,
-      "date": "2026-11-22 12:10:22",
-      "enriched_at": "2026-12-20T06:40:04Z",
-      "family": "GptLocker",
-      "suggested_tags": [
-        "ransomware"
-      ],
-      "summary": "GptLocker ransomware Tor onion site.",
-      "threat_type": "ransomware",
-      "tweet_id": "2124475573095543222",
-      "type": "domain",
-      "value": "agznlsyqig44nihyodfjay3fnk33ktjduynv2kwcbsm5nbyarc42q4ad.onion"
-    },
     "ahcztfsy.com": {
       "confidence": 0.8,
       "date": "2026-12-04 03:46:14",
@@ -37631,6 +38600,34 @@
       "tweet_id": "2131265826867351663",
       "type": "domain",
       "value": "alby.mail-verify-center.com"
+    },
+    "alchemysounds.com": {
+      "confidence": 0.5,
+      "date": "2026-12-22 07:12:24",
+      "enriched_at": "2026-12-22T12:40:05Z",
+      "family": null,
+      "suggested_tags": [
+        "malware"
+      ],
+      "summary": "Japanese-language lure distributing ZIP files named 'invoice' (\u8acb\u6c42\u66f8) from two domains; the ZIP downloads an IMG disk-image file, likely a malware delivery chain.",
+      "threat_type": "malware",
+      "tweet_id": "2135272225435758861",
+      "type": "domain",
+      "value": "alchemysounds.com"
+    },
+    "alchemysounds.com/\u8acb\u6c42\u66f8.zip": {
+      "confidence": 0.5,
+      "date": "2026-12-22 07:12:24",
+      "enriched_at": "2026-12-22T12:40:05Z",
+      "family": null,
+      "suggested_tags": [
+        "malware"
+      ],
+      "summary": "Japanese-language lure distributing ZIP files named 'invoice' (\u8acb\u6c42\u66f8) from two domains; the ZIP downloads an IMG disk-image file, likely a malware delivery chain.",
+      "threat_type": "malware",
+      "tweet_id": "2135272225435758861",
+      "type": "url",
+      "value": "http://alchemysounds.com/\u8acb\u6c42\u66f8.zip"
     },
     "alexion.mountmykey.com": {
       "confidence": 0.7,
@@ -38356,6 +39353,21 @@
       "tweet_id": "2128403055179956707",
       "type": "domain",
       "value": "ameriben.mountmykey.com"
+    },
+    "america2iceland.com": {
+      "confidence": 0.55,
+      "date": "2026-12-22 07:52:09",
+      "enriched_at": "2026-12-22T12:40:05Z",
+      "family": null,
+      "suggested_tags": [
+        "malware",
+        "phishing"
+      ],
+      "summary": "Japanese malspam with links to several compromised domains delivering a zipped fake invoice PDF.",
+      "threat_type": "malware",
+      "tweet_id": "2135282227860897839",
+      "type": "domain",
+      "value": "america2iceland.com"
     },
     "americanair.mail-verify-center.com": {
       "confidence": 0.85,
@@ -41722,6 +42734,20 @@
       "type": "sha256",
       "value": "b4af6914c049a7186f4911a01d22cf60baa99a9b43e6cf8fdb777317f62033db"
     },
+    "b4b8e678e9006be52836a6b615c3985f": {
+      "confidence": 0.5,
+      "date": "2026-12-22 11:53:23",
+      "enriched_at": "2026-12-22T12:40:05Z",
+      "family": null,
+      "suggested_tags": [
+        "malware"
+      ],
+      "summary": "Executable 1221.exe and Rainmeter.bin payload files from a Japanese malspam campaign using DLL side-loading.",
+      "threat_type": "malware",
+      "tweet_id": "2135342938519650724",
+      "type": "md5",
+      "value": "b4b8e678e9006be52836a6b615c3985f"
+    },
     "b4c20f0c2bdc6cdae60b4a71b2179920bff0d2cd29c306115b2cba1144ad374b": {
       "confidence": 0.85,
       "date": "2026-12-01 23:44:00",
@@ -42099,6 +43125,21 @@
       "type": "sha256",
       "value": "b8b0854126f2f3d37013e524bf9457820a0be6972f4a570ef9722b59ee3d155b"
     },
+    "b924eff6ccdbdc671ca0f44e85fad561": {
+      "confidence": 0.5,
+      "date": "2026-12-22 11:30:06",
+      "enriched_at": "2026-12-22T12:40:05Z",
+      "family": null,
+      "suggested_tags": [
+        "malware",
+        "c2"
+      ],
+      "summary": "Downloaded setup.exe malware sample communicating with sss.didinew6.com/api/vm-hit.",
+      "threat_type": "malware",
+      "tweet_id": "2135337077042737246",
+      "type": "md5",
+      "value": "b924eff6ccdbdc671ca0f44e85fad561"
+    },
     "b97730ba59b158f400e67050406cb3ea": {
       "confidence": 0.8,
       "date": "2026-11-23 18:28:28",
@@ -42184,34 +43225,6 @@
       "tweet_id": "2134870458898219336",
       "type": "md5",
       "value": "ba4fa7516e320dff17678e8a98ef4079"
-    },
-    "bafvgy.asia": {
-      "confidence": 0.9,
-      "date": "2026-11-22 10:27:48",
-      "enriched_at": "2026-11-22T12:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Phishing sites impersonating Takashimaya card hosted on multiple .asia domains with the same URL path.",
-      "threat_type": "phishing",
-      "tweet_id": "2124449763433345373",
-      "type": "domain",
-      "value": "bafvgy.asia"
-    },
-    "bafvgy.asia/epdofrrq": {
-      "confidence": 0.9,
-      "date": "2026-11-22 10:27:48",
-      "enriched_at": "2026-11-22T12:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Phishing sites impersonating Takashimaya card hosted on multiple .asia domains with the same URL path.",
-      "threat_type": "phishing",
-      "tweet_id": "2124449763433345373",
-      "type": "url",
-      "value": "https://bafvgy.asia/EpdOFRrq/"
     },
     "bain.mountmykey.com": {
       "confidence": 0.7,
@@ -42628,6 +43641,21 @@
       "tweet_id": "2127349970713927680",
       "type": "sha256",
       "value": "bd62689771d1303d665e3fe9baa27afb40c77453f611a7519c72b14e538fb0f0"
+    },
+    "bda7836d74489d7551de76ae95872161": {
+      "confidence": 0.6,
+      "date": "2026-12-22 11:08:47",
+      "enriched_at": "2026-12-22T12:40:05Z",
+      "family": null,
+      "suggested_tags": [
+        "malware",
+        "phishing"
+      ],
+      "summary": "Japanese malspam about a completed payment with a PDF bank transfer statement linking to an .img download on poslaiytw.com.",
+      "threat_type": "malware",
+      "tweet_id": "2135331713454928242",
+      "type": "md5",
+      "value": "bda7836d74489d7551de76ae95872161"
     },
     "bdbbe28cde3dee061536e524bc2a14316015db0c958cad83023790d32a4f8d99": {
       "confidence": 0.85,
@@ -43699,6 +44727,21 @@
       "type": "domain",
       "value": "bitstamp.mail-verify-center.com"
     },
+    "bitter-snowflake-5d40.ptcl-gov-pk.workers.dev": {
+      "confidence": 0.75,
+      "date": "2026-12-22 08:47:18",
+      "enriched_at": "2026-12-22T12:40:05Z",
+      "family": null,
+      "suggested_tags": [
+        "apt",
+        "phishing"
+      ],
+      "summary": "APT SideWinder targeting Pakistan Telecommunication Company Limited (PTCL) via a fake PTCL page on Cloudflare workers.dev.",
+      "threat_type": "phishing",
+      "tweet_id": "2135296108704551299",
+      "type": "domain",
+      "value": "bitter-snowflake-5d40.ptcl-gov-pk.workers.dev"
+    },
     "bizmonit.com": {
       "confidence": 0.8,
       "date": "2026-12-21 08:10:19",
@@ -44728,6 +45771,20 @@
       "tweet_id": "2135103927796302267",
       "type": "domain",
       "value": "c.0tx.bar"
+    },
+    "c01075dd2f5e339bd80a9cc7f0b1c197": {
+      "confidence": 0.5,
+      "date": "2026-12-22 10:59:54",
+      "enriched_at": "2026-12-22T12:40:05Z",
+      "family": null,
+      "suggested_tags": [
+        "malware"
+      ],
+      "summary": "Two variants of malicious VSPMsg.dll used in DLL side-loading from a Japanese malspam campaign.",
+      "threat_type": "malware",
+      "tweet_id": "2135329478687801512",
+      "type": "md5",
+      "value": "c01075dd2f5e339bd80a9cc7f0b1c197"
     },
     "c02822545654341c888cce46cb0cb15b300dc7eac246e44ab24154c1ea446c75": {
       "confidence": 0.9,
@@ -46094,6 +47151,24 @@
       "type": "url",
       "value": "https://cayenne.to/threads/1025-breached-st-database-leak"
     },
+    "cazar.cc": {
+      "confidence": 0.95,
+      "date": "2026-12-22 11:56:56",
+      "enriched_at": "2026-12-22T12:40:05Z",
+      "family": "SalatStealer",
+      "suggested_tags": [
+        "salatstealer",
+        "stealer",
+        "infostealer",
+        "c2",
+        "malware"
+      ],
+      "summary": "SalatStealer loader (AppHost_r62_a.exe) with sandbox evasion, reflective payload loading from bitmap resources; exfiltrates over HTTPS with DoH fallback to listed C2 domains.",
+      "threat_type": "malware",
+      "tweet_id": "2135343830060970232",
+      "type": "domain",
+      "value": "cazar.cc"
+    },
     "cb1ee613a8195136e4a231eed42306a4f837b38dd14f1ba512d030a3c456284b": {
       "confidence": 0.8,
       "date": "2026-12-07 15:49:02",
@@ -46124,34 +47199,6 @@
       "tweet_id": "2128747745074614331",
       "type": "md5",
       "value": "cb78d3ad750acc62343532401de51ef3"
-    },
-    "cbcgsil.asia": {
-      "confidence": 0.9,
-      "date": "2026-11-22 10:27:48",
-      "enriched_at": "2026-11-22T12:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Phishing sites impersonating Takashimaya card hosted on multiple .asia domains with the same URL path.",
-      "threat_type": "phishing",
-      "tweet_id": "2124449763433345373",
-      "type": "domain",
-      "value": "cbcgsil.asia"
-    },
-    "cbcgsil.asia/epdofrrq": {
-      "confidence": 0.9,
-      "date": "2026-11-22 10:27:48",
-      "enriched_at": "2026-11-22T12:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Phishing sites impersonating Takashimaya card hosted on multiple .asia domains with the same URL path.",
-      "threat_type": "phishing",
-      "tweet_id": "2124449763433345373",
-      "type": "url",
-      "value": "https://cbcgsil.asia/EpdOFRrq/"
     },
     "cbsnews.date": {
       "confidence": 0.85,
@@ -46329,6 +47376,20 @@
       "type": "md5",
       "value": "cd813c8547b6653cb62fedd3375ba38d"
     },
+    "cd8d0cc168fc9c5efccc46785a21ad3f": {
+      "confidence": 0.45,
+      "date": "2026-12-22 08:04:47",
+      "enriched_at": "2026-12-22T12:40:05Z",
+      "family": null,
+      "suggested_tags": [
+        "malware"
+      ],
+      "summary": "Malicious event.dll sample from a Japanese malspam campaign.",
+      "threat_type": "malware",
+      "tweet_id": "2135285407646654903",
+      "type": "md5",
+      "value": "cd8d0cc168fc9c5efccc46785a21ad3f"
+    },
     "cdb4dfa3ea16401643475964749d8f114b8b1d0ce8563dda1787e3b4dca762e5": {
       "confidence": 0.9,
       "date": "2026-12-19 10:11:34",
@@ -46466,6 +47527,20 @@
       "tweet_id": "2130733031463788636",
       "type": "domain",
       "value": "cduserly.com"
+    },
+    "ce18ea679a656ff4be3672483bb61df0": {
+      "confidence": 0.55,
+      "date": "2026-12-22 08:04:46",
+      "enriched_at": "2026-12-22T12:40:05Z",
+      "family": null,
+      "suggested_tags": [
+        "malware"
+      ],
+      "summary": "Stress check themed Japanese malspam delivering a zip with an ISO containing an executable (ExplorerBroker.exe).",
+      "threat_type": "malware",
+      "tweet_id": "2135285405285273978",
+      "type": "md5",
+      "value": "ce18ea679a656ff4be3672483bb61df0"
     },
     "ce4682fadbc2ba03debcb34adc37fbb9a1625e0f88251a1ba413103456468717": {
       "confidence": 0.8,
@@ -47678,6 +48753,34 @@
       "type": "domain",
       "value": "cmbc.mail-verify-center.com"
     },
+    "cmcmarketsinvast.com": {
+      "confidence": 0.6,
+      "date": "2026-12-22 11:30:05",
+      "enriched_at": "2026-12-22T12:40:05Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Japanese malspam posing as a shared-album notification, linking to cmcmarketsinvast.com/click which redirects onward; abuses an Unsplash image.",
+      "threat_type": "phishing",
+      "tweet_id": "2135337074358386782",
+      "type": "domain",
+      "value": "cmcmarketsinvast.com"
+    },
+    "cmcmarketsinvast.com/click": {
+      "confidence": 0.6,
+      "date": "2026-12-22 11:30:05",
+      "enriched_at": "2026-12-22T12:40:05Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Japanese malspam posing as a shared-album notification, linking to cmcmarketsinvast.com/click which redirects onward; abuses an Unsplash image.",
+      "threat_type": "phishing",
+      "tweet_id": "2135337074358386782",
+      "type": "url",
+      "value": "http://cmcmarketsinvast.com/click"
+    },
     "cnhrhh.com": {
       "confidence": 0.7,
       "date": "2026-12-15 09:46:21",
@@ -48522,6 +49625,21 @@
       "type": "domain",
       "value": "cry.lat"
     },
+    "cry.wyl1.cc.cd": {
+      "confidence": 0.7,
+      "date": "2026-12-22 11:56:25",
+      "enriched_at": "2026-12-22T12:40:05Z",
+      "family": "Coruna/DarkSword",
+      "suggested_tags": [
+        "malware",
+        "c2"
+      ],
+      "summary": "Websites injected with rce_loader.js, an iOS exploit loader referencing Coruna, SilkPath, DarkSword and GhostWave; additional domains and IPs for delivery and C2.",
+      "threat_type": "malware",
+      "tweet_id": "2135343700909735995",
+      "type": "domain",
+      "value": "cry.wyl1.cc.cd"
+    },
     "crycrycry.lat": {
       "confidence": 0.85,
       "date": "2026-12-18 09:23:41",
@@ -49178,6 +50296,20 @@
       "type": "sha256",
       "value": "d4131d94d95a82195ff5bc4cb8c3e53493bbfdb30528234c4676a6c9272b51cf"
     },
+    "d43925daee633bf9494286a7aeacac12": {
+      "confidence": 0.5,
+      "date": "2026-12-22 11:53:23",
+      "enriched_at": "2026-12-22T12:40:05Z",
+      "family": null,
+      "suggested_tags": [
+        "malware"
+      ],
+      "summary": "Executable 1221.exe and Rainmeter.bin payload files from a Japanese malspam campaign using DLL side-loading.",
+      "threat_type": "malware",
+      "tweet_id": "2135342938519650724",
+      "type": "md5",
+      "value": "d43925daee633bf9494286a7aeacac12"
+    },
     "d455b3b0529d73929fb2f2ecd43b4f75": {
       "confidence": 0.55,
       "date": "2026-12-11 07:48:33",
@@ -49191,6 +50323,21 @@
       "tweet_id": "2131295057538060720",
       "type": "md5",
       "value": "d455b3b0529d73929fb2f2ecd43b4f75"
+    },
+    "d4ae974f2a6cea21ef83928a222b97b9": {
+      "confidence": 0.6,
+      "date": "2026-12-22 11:08:48",
+      "enriched_at": "2026-12-22T12:40:05Z",
+      "family": null,
+      "suggested_tags": [
+        "malware",
+        "c2"
+      ],
+      "summary": "Japanese malspam delivering an .img with an executable side-loading ENcrashrEp.dll; C2 bernamu.my.",
+      "threat_type": "malware",
+      "tweet_id": "2135331715778527324",
+      "type": "md5",
+      "value": "d4ae974f2a6cea21ef83928a222b97b9"
     },
     "d4f81aa2afbacf3e3d086297936ae13ed427c9c9604d4d1e38ab93edc1698c1c": {
       "confidence": 0.85,
@@ -49286,6 +50433,20 @@
       "tweet_id": "2131840786559864881",
       "type": "sha256",
       "value": "d599a6b48393a5c086b2588f292b3fcd014e0d55632ad197250902e865ce51ce"
+    },
+    "d5a0d0bc6b1c55587f9decee84e60ce5a16caee61698f18a3d76f11bd24ebe04": {
+      "confidence": 0.5,
+      "date": "2026-12-22 07:52:09",
+      "enriched_at": "2026-12-22T12:40:05Z",
+      "family": null,
+      "suggested_tags": [
+        "malware"
+      ],
+      "summary": "Fake invoice PDF executable and g2m.dll side-loaded DLL from a Japanese malspam campaign.",
+      "threat_type": "malware",
+      "tweet_id": "2135282230008414500",
+      "type": "sha256",
+      "value": "d5a0d0bc6b1c55587f9decee84e60ce5a16caee61698f18a3d76f11bd24ebe04"
     },
     "d5bybeuh.com": {
       "confidence": 0.7,
@@ -49717,6 +50878,21 @@
       "type": "domain",
       "value": "dainam.bot.cd"
     },
+    "damcilarmobilya.com": {
+      "confidence": 0.55,
+      "date": "2026-12-22 07:52:09",
+      "enriched_at": "2026-12-22T12:40:05Z",
+      "family": null,
+      "suggested_tags": [
+        "malware",
+        "phishing"
+      ],
+      "summary": "Japanese malspam with links to several compromised domains delivering a zipped fake invoice PDF.",
+      "threat_type": "malware",
+      "tweet_id": "2135282227860897839",
+      "type": "domain",
+      "value": "damcilarmobilya.com"
+    },
     "danske.mail-verify-center.com": {
       "confidence": 0.85,
       "date": "2026-12-11 05:52:24",
@@ -50023,34 +51199,6 @@
       "type": "sha256",
       "value": "dce3db144023af36badb3d3f5c2bdc91395e89552e08b54b16a379a1a2116c20"
     },
-    "dcvbnm.asia": {
-      "confidence": 0.9,
-      "date": "2026-11-22 10:27:48",
-      "enriched_at": "2026-11-22T12:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Phishing sites impersonating Takashimaya card hosted on multiple .asia domains with the same URL path.",
-      "threat_type": "phishing",
-      "tweet_id": "2124449763433345373",
-      "type": "domain",
-      "value": "dcvbnm.asia"
-    },
-    "dcvbnm.asia/epdofrrq": {
-      "confidence": 0.9,
-      "date": "2026-11-22 10:27:48",
-      "enriched_at": "2026-11-22T12:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Phishing sites impersonating Takashimaya card hosted on multiple .asia domains with the same URL path.",
-      "threat_type": "phishing",
-      "tweet_id": "2124449763433345373",
-      "type": "url",
-      "value": "https://dcvbnm.asia/EpdOFRrq/"
-    },
     "dd.localhost.run": {
       "confidence": 0.3,
       "date": "2026-12-20 06:43:54",
@@ -50349,6 +51497,34 @@
       "tweet_id": "2134731054736969932",
       "type": "sha256",
       "value": "de9c6aa1e76d9da100e70d19eb75156b033d561bc4d2afb6eedd24d8a70b3df7"
+    },
+    "dearskyyler.com": {
+      "confidence": 0.5,
+      "date": "2026-12-22 07:12:24",
+      "enriched_at": "2026-12-22T12:40:05Z",
+      "family": null,
+      "suggested_tags": [
+        "malware"
+      ],
+      "summary": "Japanese-language lure distributing ZIP files named 'invoice' (\u8acb\u6c42\u66f8) from two domains; the ZIP downloads an IMG disk-image file, likely a malware delivery chain.",
+      "threat_type": "malware",
+      "tweet_id": "2135272225435758861",
+      "type": "domain",
+      "value": "dearskyyler.com"
+    },
+    "dearskyyler.com/\u8acb\u6c42\u66f8\u78ba\u8a8d.zip": {
+      "confidence": 0.5,
+      "date": "2026-12-22 07:12:24",
+      "enriched_at": "2026-12-22T12:40:05Z",
+      "family": null,
+      "suggested_tags": [
+        "malware"
+      ],
+      "summary": "Japanese-language lure distributing ZIP files named 'invoice' (\u8acb\u6c42\u66f8) from two domains; the ZIP downloads an IMG disk-image file, likely a malware delivery chain.",
+      "threat_type": "malware",
+      "tweet_id": "2135272225435758861",
+      "type": "url",
+      "value": "http://dearskyyler.com/\u8acb\u6c42\u66f8\u78ba\u8a8d.zip"
     },
     "deathorgloryi.com": {
       "confidence": 0.8,
@@ -51141,6 +52317,21 @@
       "tweet_id": "2128403055179956707",
       "type": "domain",
       "value": "diamondv.mountmykey.com"
+    },
+    "diaochaxxxx.top": {
+      "confidence": 0.7,
+      "date": "2026-12-22 11:56:25",
+      "enriched_at": "2026-12-22T12:40:05Z",
+      "family": "Coruna/DarkSword",
+      "suggested_tags": [
+        "malware",
+        "c2"
+      ],
+      "summary": "Websites injected with rce_loader.js, an iOS exploit loader referencing Coruna, SilkPath, DarkSword and GhostWave; additional domains and IPs for delivery and C2.",
+      "threat_type": "malware",
+      "tweet_id": "2135343700909735995",
+      "type": "domain",
+      "value": "diaochaxxxx.top"
     },
     "diasorin.mountmykey.com": {
       "confidence": 0.7,
@@ -52146,6 +53337,48 @@
       "tweet_id": "2131897107577545025",
       "type": "domain",
       "value": "drivewindows.com"
+    },
+    "dropbox.com/scl/fi/8a58a58n1ngqmw39ais26/pdf_account_statement_-pc_version-a-2-0-26-3175-8472-1213.zip": {
+      "confidence": 0.5,
+      "date": "2026-12-22 08:13:28",
+      "enriched_at": "2026-12-22T12:40:05Z",
+      "family": null,
+      "suggested_tags": [
+        "malware"
+      ],
+      "summary": "Continuation of Japanese malspam Dropbox link hosting a zip of a fake PDF account statement.",
+      "threat_type": "malware",
+      "tweet_id": "2135287593113960822",
+      "type": "url",
+      "value": "http://dropbox.com/scl/fi/8a58a58n1ngqmw39ais26/PDF_Account_Statement_-PC_Version-A-2-0-26-3175-8472-1213.zip"
+    },
+    "dropbox.com/scl/fi/ag6ta0ic9ve8y6g2ryg4d/pdf_account_statement_-pc_version-a-2-0-26-3175-8472-1214.zip": {
+      "confidence": 0.5,
+      "date": "2026-12-22 08:13:28",
+      "enriched_at": "2026-12-22T12:40:05Z",
+      "family": null,
+      "suggested_tags": [
+        "malware"
+      ],
+      "summary": "Japanese malspam attachment links on Dropbox hosting zips of fake PDF account statements.",
+      "threat_type": "malware",
+      "tweet_id": "2135287591230718147",
+      "type": "url",
+      "value": "http://dropbox.com/scl/fi/ag6ta0ic9ve8y6g2ryg4d/PDF_Account_Statement_-PC_Version-A-2-0-26-3175-8472-1214.zip"
+    },
+    "dropbox.com/scl/fi/vhpggg47fqnjkcpicyxhe/pdf_account_statement_-pc_version-a-2-0-26-384675-843172-12118.zip": {
+      "confidence": 0.5,
+      "date": "2026-12-22 08:13:28",
+      "enriched_at": "2026-12-22T12:40:05Z",
+      "family": null,
+      "suggested_tags": [
+        "malware"
+      ],
+      "summary": "Japanese malspam attachment links on Dropbox hosting zips of fake PDF account statements.",
+      "threat_type": "malware",
+      "tweet_id": "2135287591230718147",
+      "type": "url",
+      "value": "http://dropbox.com/scl/fi/vhpggg47fqnjkcpicyxhe/PDF_Account_Statement_-PC_Version-A-2-0-26-384675-843172-12118.zip"
     },
     "dropboxpdf.com": {
       "confidence": 0.55,
@@ -57215,6 +58448,42 @@
       "type": "url",
       "value": "https://frulwqg.cfd/trade/#/index"
     },
+    "fsbrf.org": {
+      "confidence": 0.95,
+      "date": "2026-12-22 11:56:56",
+      "enriched_at": "2026-12-22T12:40:05Z",
+      "family": "SalatStealer",
+      "suggested_tags": [
+        "salatstealer",
+        "stealer",
+        "infostealer",
+        "c2",
+        "malware"
+      ],
+      "summary": "SalatStealer loader (AppHost_r62_a.exe) with sandbox evasion, reflective payload loading from bitmap resources; exfiltrates over HTTPS with DoH fallback to listed C2 domains.",
+      "threat_type": "malware",
+      "tweet_id": "2135343830060970232",
+      "type": "domain",
+      "value": "fsbrf.org"
+    },
+    "fsbrf.org/sal": {
+      "confidence": 0.95,
+      "date": "2026-12-22 11:56:56",
+      "enriched_at": "2026-12-22T12:40:05Z",
+      "family": "SalatStealer",
+      "suggested_tags": [
+        "salatstealer",
+        "stealer",
+        "infostealer",
+        "c2",
+        "malware"
+      ],
+      "summary": "SalatStealer loader (AppHost_r62_a.exe) with sandbox evasion, reflective payload loading from bitmap resources; exfiltrates over HTTPS with DoH fallback to listed C2 domains.",
+      "threat_type": "malware",
+      "tweet_id": "2135343830060970232",
+      "type": "url",
+      "value": "https://fsbrf.org/sal/"
+    },
     "ftp.jiancai008.com": {
       "confidence": 0.6,
       "date": "2026-12-14 17:43:03",
@@ -57933,6 +59202,21 @@
       "tweet_id": "2126882658110341515",
       "type": "url",
       "value": "https://gfgwjbn.com/contact/siqq"
+    },
+    "gfojh7pxbv33e3egmjzq.info": {
+      "confidence": 0.7,
+      "date": "2026-12-22 11:56:25",
+      "enriched_at": "2026-12-22T12:40:05Z",
+      "family": "Coruna/DarkSword",
+      "suggested_tags": [
+        "malware",
+        "c2"
+      ],
+      "summary": "Websites injected with rce_loader.js, an iOS exploit loader referencing Coruna, SilkPath, DarkSword and GhostWave; additional domains and IPs for delivery and C2.",
+      "threat_type": "malware",
+      "tweet_id": "2135343700909735995",
+      "type": "domain",
+      "value": "gfojh7pxbv33e3egmjzq.info"
     },
     "gglchrome.com.cn": {
       "confidence": 0.85,
@@ -63409,6 +64693,21 @@
       "type": "domain",
       "value": "hyygu2.top"
     },
+    "i.189190.cfd": {
+      "confidence": 0.7,
+      "date": "2026-12-22 11:56:25",
+      "enriched_at": "2026-12-22T12:40:05Z",
+      "family": "Coruna/DarkSword",
+      "suggested_tags": [
+        "malware",
+        "c2"
+      ],
+      "summary": "Websites injected with rce_loader.js, an iOS exploit loader referencing Coruna, SilkPath, DarkSword and GhostWave; additional domains and IPs for delivery and C2.",
+      "threat_type": "malware",
+      "tweet_id": "2135343700909735995",
+      "type": "domain",
+      "value": "i.189190.cfd"
+    },
     "i.jiancai008.com": {
       "confidence": 0.6,
       "date": "2026-12-14 17:43:03",
@@ -63512,6 +64811,21 @@
       "tweet_id": "2130414333259579609",
       "type": "domain",
       "value": "icefozomd2irxtl7ozyycevs4ggvffxmyvecninrczdv3j2vpmx23tad.onion"
+    },
+    "icfande.com": {
+      "confidence": 0.8,
+      "date": "2026-12-22 08:04:46",
+      "enriched_at": "2026-12-22T12:40:05Z",
+      "family": "DonutLoader",
+      "suggested_tags": [
+        "malware",
+        "c2"
+      ],
+      "summary": "Japanese malspam posing as a stress check exam notice delivering DonutLoader; C2 icfande.com.",
+      "threat_type": "malware",
+      "tweet_id": "2135285402961674508",
+      "type": "domain",
+      "value": "icfande.com"
     },
     "icloud.delacion.com": {
       "confidence": 0.9,
@@ -63778,6 +65092,20 @@
       "tweet_id": "2130573817693008162",
       "type": "url",
       "value": "https://illustror.ink/lognarub.it4f1e68e4e43c6b931-5614-4cd9-a682-dc4f1e43bd69ee4c6b931-5614-4cd9-a682-dc4f1e43bd694c6b931e4c6b93e431-5614-4cd9-a682e43-"
+    },
+    "images.unsplash.com/photo-1517486808906-6ca8b3f04846?q=80&w=600&auto=format&fit=crop": {
+      "confidence": 0.6,
+      "date": "2026-12-22 11:30:05",
+      "enriched_at": "2026-12-22T12:40:05Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Japanese malspam posing as a shared-album notification, linking to cmcmarketsinvast.com/click which redirects onward; abuses an Unsplash image.",
+      "threat_type": "phishing",
+      "tweet_id": "2135337074358386782",
+      "type": "url",
+      "value": "http://images.unsplash.com/photo-1517486808906-6ca8b3f04846?q=80&w=600&auto=format&fit=crop"
     },
     "imanage.mountmykey.com": {
       "confidence": 0.7,
@@ -64244,6 +65572,21 @@
       "tweet_id": "2135003040927056043",
       "type": "domain",
       "value": "ios.dh222.icu"
+    },
+    "ios.yunmeng999.store": {
+      "confidence": 0.7,
+      "date": "2026-12-22 11:56:25",
+      "enriched_at": "2026-12-22T12:40:05Z",
+      "family": "Coruna/DarkSword",
+      "suggested_tags": [
+        "malware",
+        "c2"
+      ],
+      "summary": "Websites injected with rce_loader.js, an iOS exploit loader referencing Coruna, SilkPath, DarkSword and GhostWave; additional domains and IPs for delivery and C2.",
+      "threat_type": "malware",
+      "tweet_id": "2135343700909735995",
+      "type": "domain",
+      "value": "ios.yunmeng999.store"
     },
     "iosusclient.icu": {
       "confidence": 0.4,
@@ -66027,22 +67370,6 @@
       "type": "domain",
       "value": "kland.75511.site"
     },
-    "klenna.top": {
-      "confidence": 0.75,
-      "date": "2026-11-22 10:04:29",
-      "enriched_at": "2026-12-10T18:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "c2",
-        "apt",
-        "malware"
-      ],
-      "summary": "Analysis of payloads from the November TA446/Callisto/Star Blizzard campaign; C2 domains include klenna.top.",
-      "threat_type": "c2",
-      "tweet_id": "2124443893693649156",
-      "type": "domain",
-      "value": "klenna.top"
-    },
     "klm.mail-verify-center.com": {
       "confidence": 0.85,
       "date": "2026-12-11 05:52:24",
@@ -66130,6 +67457,20 @@
       "tweet_id": "2130300648956539322",
       "type": "domain",
       "value": "knal2wa.com"
+    },
+    "knottqkzn5zrqwpwhw6ebolftmwupbzidtjjpx3femppas4hscx76cad.onion": {
+      "confidence": 0.85,
+      "date": "2026-12-22 09:22:51",
+      "enriched_at": "2026-12-22T12:40:05Z",
+      "family": "Kn0tt",
+      "suggested_tags": [
+        "ransomware"
+      ],
+      "summary": "New ransomware group Kn0tt listed with a Tor onion leak site.",
+      "threat_type": "ransomware",
+      "tweet_id": "2135305054638752113",
+      "type": "domain",
+      "value": "knottqkzn5zrqwpwhw6ebolftmwupbzidtjjpx3femppas4hscx76cad.onion"
     },
     "kocturlogs.com": {
       "confidence": 0.8,
@@ -68493,34 +69834,6 @@
       "type": "url",
       "value": "https://lvdgksb.cfd/auth/#/index"
     },
-    "lwgshuv.asia": {
-      "confidence": 0.9,
-      "date": "2026-11-22 10:27:48",
-      "enriched_at": "2026-11-22T12:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Phishing sites impersonating Takashimaya card hosted on multiple .asia domains with the same URL path.",
-      "threat_type": "phishing",
-      "tweet_id": "2124449763433345373",
-      "type": "domain",
-      "value": "lwgshuv.asia"
-    },
-    "lwgshuv.asia/epdofrrq": {
-      "confidence": 0.9,
-      "date": "2026-11-22 10:27:48",
-      "enriched_at": "2026-11-22T12:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Phishing sites impersonating Takashimaya card hosted on multiple .asia domains with the same URL path.",
-      "threat_type": "phishing",
-      "tweet_id": "2124449763433345373",
-      "type": "url",
-      "value": "https://lwgshuv.asia/EpdOFRrq/"
-    },
     "lycamobile.supportassistances.com": {
       "confidence": 0.8,
       "date": "2026-12-02 07:43:02",
@@ -70469,6 +71782,21 @@
       "type": "domain",
       "value": "mizuho.mail-verify-center.com"
     },
+    "mmdsgn.com": {
+      "confidence": 0.7,
+      "date": "2026-12-22 11:56:25",
+      "enriched_at": "2026-12-22T12:40:05Z",
+      "family": "Coruna/DarkSword",
+      "suggested_tags": [
+        "malware",
+        "c2"
+      ],
+      "summary": "Websites injected with rce_loader.js, an iOS exploit loader referencing Coruna, SilkPath, DarkSword and GhostWave; additional domains and IPs for delivery and C2.",
+      "threat_type": "malware",
+      "tweet_id": "2135343700909735995",
+      "type": "domain",
+      "value": "mmdsgn.com"
+    },
     "mncacompany.com": {
       "confidence": 0.85,
       "date": "2026-12-18 04:52:56",
@@ -70838,6 +72166,24 @@
       "type": "domain",
       "value": "morganstanley.mail-verify-center.com"
     },
+    "morkovka.cn": {
+      "confidence": 0.95,
+      "date": "2026-12-22 11:56:56",
+      "enriched_at": "2026-12-22T12:40:05Z",
+      "family": "SalatStealer",
+      "suggested_tags": [
+        "salatstealer",
+        "stealer",
+        "infostealer",
+        "c2",
+        "malware"
+      ],
+      "summary": "SalatStealer loader (AppHost_r62_a.exe) with sandbox evasion, reflective payload loading from bitmap resources; exfiltrates over HTTPS with DoH fallback to listed C2 domains.",
+      "threat_type": "malware",
+      "tweet_id": "2135343830060970232",
+      "type": "domain",
+      "value": "morkovka.cn"
+    },
     "morrisons.mail-verify-center.com": {
       "confidence": 0.85,
       "date": "2026-12-11 05:52:24",
@@ -70959,6 +72305,21 @@
       "tweet_id": "2133192705756758380",
       "type": "domain",
       "value": "mrmoney-docs.com"
+    },
+    "mrsparky-nassau.com": {
+      "confidence": 0.55,
+      "date": "2026-12-22 07:52:09",
+      "enriched_at": "2026-12-22T12:40:05Z",
+      "family": null,
+      "suggested_tags": [
+        "malware",
+        "phishing"
+      ],
+      "summary": "Japanese malspam with links to several compromised domains delivering a zipped fake invoice PDF.",
+      "threat_type": "malware",
+      "tweet_id": "2135282227860897839",
+      "type": "domain",
+      "value": "mrsparky-nassau.com"
     },
     "msi.swadeshcomputer.com": {
       "confidence": 0.95,
@@ -71759,22 +73120,6 @@
       "type": "domain",
       "value": "nab.mail-verify-center.com"
     },
-    "naconda.top": {
-      "confidence": 0.75,
-      "date": "2026-11-22 10:04:29",
-      "enriched_at": "2026-11-22T12:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "c2",
-        "apt",
-        "malware"
-      ],
-      "summary": "TA446/Callisto/Star Blizzard November campaign: payload analysis with VHDX ChatGPT speech decoy downloader and .top C2 domains.",
-      "threat_type": "c2",
-      "tweet_id": "2124443893693649156",
-      "type": "domain",
-      "value": "naconda.top"
-    },
     "nailproxy.space": {
       "confidence": 0.7,
       "date": "2026-12-08 07:40:02",
@@ -72468,6 +73813,51 @@
       "type": "domain",
       "value": "nexs.my"
     },
+    "nexs.my/p/6339afc8af3a15a7e12f315b8c8dcad6.bin": {
+      "confidence": 0.6,
+      "date": "2026-12-22 11:40:19",
+      "enriched_at": "2026-12-22T12:40:05Z",
+      "family": null,
+      "suggested_tags": [
+        "c2",
+        "malware"
+      ],
+      "summary": "Malware communication endpoints on nexs.my, including a .bin payload download, /ws websocket and /api/bridge/push API paths.",
+      "threat_type": "c2",
+      "tweet_id": "2135339648348291227",
+      "type": "url",
+      "value": "http://nexs.my/p/6339afc8af3a15a7e12f315b8c8dcad6.bin"
+    },
+    "nexs.my/p/ec15755ba29d2276bea041b695ecdf9f.bin": {
+      "confidence": 0.6,
+      "date": "2026-12-22 10:59:56",
+      "enriched_at": "2026-12-22T12:40:05Z",
+      "family": null,
+      "suggested_tags": [
+        "c2",
+        "malware"
+      ],
+      "summary": "Malware C2 and payload endpoints on nexs.my, including .bin downloads, client update, bridge push and websocket paths.",
+      "threat_type": "c2",
+      "tweet_id": "2135329483444175333",
+      "type": "url",
+      "value": "http://nexs.my/p/ec15755ba29d2276bea041b695ecdf9f.bin"
+    },
+    "nexs.my/p/ef8470ab068a4fc9aca1f67b968df965.bin": {
+      "confidence": 0.6,
+      "date": "2026-12-22 10:59:56",
+      "enriched_at": "2026-12-22T12:40:05Z",
+      "family": null,
+      "suggested_tags": [
+        "c2",
+        "malware"
+      ],
+      "summary": "Malware C2 and payload endpoints on nexs.my, including .bin downloads, client update, bridge push and websocket paths.",
+      "threat_type": "c2",
+      "tweet_id": "2135329483444175333",
+      "type": "url",
+      "value": "http://nexs.my/p/ef8470ab068a4fc9aca1f67b968df965.bin"
+    },
     "nexs.my/p/fda29c2d0d9e988aeae5dc888df4909f.bin": {
       "confidence": 0.55,
       "date": "2026-12-11 08:24:18",
@@ -72498,6 +73888,21 @@
       "type": "url",
       "value": "http://nexs.my/ws"
     },
+    "nexs.my:443/api/bridge/push": {
+      "confidence": 0.6,
+      "date": "2026-12-22 10:59:56",
+      "enriched_at": "2026-12-22T12:40:05Z",
+      "family": null,
+      "suggested_tags": [
+        "c2",
+        "malware"
+      ],
+      "summary": "Malware C2 and payload endpoints on nexs.my, including .bin downloads, client update, bridge push and websocket paths.",
+      "threat_type": "c2",
+      "tweet_id": "2135329483444175333",
+      "type": "url",
+      "value": "http://nexs.my:443/api/bridge/push"
+    },
     "nexs.my:443/api/client": {
       "confidence": 0.55,
       "date": "2026-12-11 08:24:18",
@@ -72512,6 +73917,21 @@
       "tweet_id": "2131304054290890764",
       "type": "url",
       "value": "http://nexs.my:443/api/client/"
+    },
+    "nexs.my:443/api/client/cupdate": {
+      "confidence": 0.6,
+      "date": "2026-12-22 10:59:56",
+      "enriched_at": "2026-12-22T12:40:05Z",
+      "family": null,
+      "suggested_tags": [
+        "c2",
+        "malware"
+      ],
+      "summary": "Malware C2 and payload endpoints on nexs.my, including .bin downloads, client update, bridge push and websocket paths.",
+      "threat_type": "c2",
+      "tweet_id": "2135329483444175333",
+      "type": "url",
+      "value": "http://nexs.my:443/api/client/cupdate"
     },
     "nfhz6f2pl1izzr6.icu": {
       "confidence": 0.6,
@@ -74653,20 +76073,6 @@
       "type": "url",
       "value": "https://pastebin.com/raw/bts1Yn4Z"
     },
-    "patialaviioffice365-secure.com": {
-      "confidence": 0.85,
-      "date": "2026-12-20 05:43:19",
-      "enriched_at": "2026-12-20T06:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Typosquatted Office 365 phishing domain impersonating Microsoft secure login.",
-      "threat_type": "phishing",
-      "tweet_id": "2134525031510081964",
-      "type": "domain",
-      "value": "patialaviioffice365-secure.com"
-    },
     "patient-recipe-e9ce.wertooo174.workers.dev": {
       "confidence": 0.9,
       "date": "2026-12-19 10:11:34",
@@ -75690,6 +77096,21 @@
       "tweet_id": "2128403055179956707",
       "type": "domain",
       "value": "portalpasskey.com"
+    },
+    "poslaivtw.com": {
+      "confidence": 0.6,
+      "date": "2026-12-22 08:25:59",
+      "enriched_at": "2026-12-22T12:40:05Z",
+      "family": null,
+      "suggested_tags": [
+        "malware",
+        "phishing"
+      ],
+      "summary": "Japanese malspam about tax investigation electronic ledger data, linking to a zip on poslaivtw.com that leads to an ISO.",
+      "threat_type": "malware",
+      "tweet_id": "2135290740800684527",
+      "type": "domain",
+      "value": "poslaivtw.com"
     },
     "poslaiytw.com": {
       "confidence": 0.6,
@@ -76997,6 +78418,50 @@
       "type": "url",
       "value": "https://qhzhusu.com/code/qzyobt/activate"
     },
+    "qi.jisuyun.ca": {
+      "confidence": 0.7,
+      "date": "2026-12-22 11:56:25",
+      "enriched_at": "2026-12-22T12:40:05Z",
+      "family": "Coruna/DarkSword",
+      "suggested_tags": [
+        "malware",
+        "c2"
+      ],
+      "summary": "Websites injected with rce_loader.js, an iOS exploit loader referencing Coruna, SilkPath, DarkSword and GhostWave; additional domains and IPs for delivery and C2.",
+      "threat_type": "malware",
+      "tweet_id": "2135343700909735995",
+      "type": "domain",
+      "value": "qi.jisuyun.ca"
+    },
+    "qjvuxi.com": {
+      "confidence": 0.7,
+      "date": "2026-12-22 07:39:58",
+      "enriched_at": "2026-12-22T12:40:05Z",
+      "family": null,
+      "suggested_tags": [
+        "magecart"
+      ],
+      "summary": "The Children's Place checkout JavaScript tampered (Brotli copy only) with a hidden iframe able to collect data; staged skimmer using qjvuxi.com.",
+      "threat_type": "malware",
+      "tweet_id": "2135279162268975366",
+      "type": "domain",
+      "value": "qjvuxi.com"
+    },
+    "qnvid.icu": {
+      "confidence": 0.7,
+      "date": "2026-12-22 11:56:25",
+      "enriched_at": "2026-12-22T12:40:05Z",
+      "family": "Coruna/DarkSword",
+      "suggested_tags": [
+        "malware",
+        "c2"
+      ],
+      "summary": "Websites injected with rce_loader.js, an iOS exploit loader referencing Coruna, SilkPath, DarkSword and GhostWave; additional domains and IPs for delivery and C2.",
+      "threat_type": "malware",
+      "tweet_id": "2135343700909735995",
+      "type": "domain",
+      "value": "qnvid.icu"
+    },
     "qomirel.shop": {
       "confidence": 0.9,
       "date": "2026-12-15 10:03:49",
@@ -77161,6 +78626,21 @@
       "tweet_id": "2130362634549469548",
       "type": "domain",
       "value": "quvanel.sbs"
+    },
+    "qvwkg.shop": {
+      "confidence": 0.7,
+      "date": "2026-12-22 11:56:25",
+      "enriched_at": "2026-12-22T12:40:05Z",
+      "family": "Coruna/DarkSword",
+      "suggested_tags": [
+        "malware",
+        "c2"
+      ],
+      "summary": "Websites injected with rce_loader.js, an iOS exploit loader referencing Coruna, SilkPath, DarkSword and GhostWave; additional domains and IPs for delivery and C2.",
+      "threat_type": "malware",
+      "tweet_id": "2135343700909735995",
+      "type": "domain",
+      "value": "qvwkg.shop"
     },
     "qvzxen.com": {
       "confidence": 0.8,
@@ -78921,6 +80401,21 @@
       "type": "domain",
       "value": "robloxteammate.com"
     },
+    "rodcdavis.com": {
+      "confidence": 0.55,
+      "date": "2026-12-22 07:52:09",
+      "enriched_at": "2026-12-22T12:40:05Z",
+      "family": null,
+      "suggested_tags": [
+        "malware",
+        "phishing"
+      ],
+      "summary": "Japanese malspam with links to several compromised domains delivering a zipped fake invoice PDF.",
+      "threat_type": "malware",
+      "tweet_id": "2135282227860897839",
+      "type": "domain",
+      "value": "rodcdavis.com"
+    },
     "rodeep.io": {
       "confidence": 0.85,
       "date": "2026-12-05 09:47:00",
@@ -79336,6 +80831,24 @@
       "tweet_id": "2126635194421502356",
       "type": "domain",
       "value": "s7pypa5fecvqqjh65y4sxa56wqs5oh4apvc3kwyvrvac6wer7uiesuyd.onion"
+    },
+    "sa1atik.cn": {
+      "confidence": 0.95,
+      "date": "2026-12-22 11:56:56",
+      "enriched_at": "2026-12-22T12:40:05Z",
+      "family": "SalatStealer",
+      "suggested_tags": [
+        "salatstealer",
+        "stealer",
+        "infostealer",
+        "c2",
+        "malware"
+      ],
+      "summary": "SalatStealer loader (AppHost_r62_a.exe) with sandbox evasion, reflective payload loading from bitmap resources; exfiltrates over HTTPS with DoH fallback to listed C2 domains.",
+      "threat_type": "malware",
+      "tweet_id": "2135343830060970232",
+      "type": "domain",
+      "value": "sa1atik.cn"
     },
     "sabadell.mail-verify-center.com": {
       "confidence": 0.85,
@@ -79760,6 +81273,60 @@
       "type": "domain",
       "value": "salarisanatate.com"
     },
+    "salat.cn": {
+      "confidence": 0.95,
+      "date": "2026-12-22 11:56:56",
+      "enriched_at": "2026-12-22T12:40:05Z",
+      "family": "SalatStealer",
+      "suggested_tags": [
+        "salatstealer",
+        "stealer",
+        "infostealer",
+        "c2",
+        "malware"
+      ],
+      "summary": "SalatStealer loader (AppHost_r62_a.exe) with sandbox evasion, reflective payload loading from bitmap resources; exfiltrates over HTTPS with DoH fallback to listed C2 domains.",
+      "threat_type": "malware",
+      "tweet_id": "2135343830060970232",
+      "type": "domain",
+      "value": "salat.cn"
+    },
+    "salator.es": {
+      "confidence": 0.95,
+      "date": "2026-12-22 11:56:56",
+      "enriched_at": "2026-12-22T12:40:05Z",
+      "family": "SalatStealer",
+      "suggested_tags": [
+        "salatstealer",
+        "stealer",
+        "infostealer",
+        "c2",
+        "malware"
+      ],
+      "summary": "SalatStealer loader (AppHost_r62_a.exe) with sandbox evasion, reflective payload loading from bitmap resources; exfiltrates over HTTPS with DoH fallback to listed C2 domains.",
+      "threat_type": "malware",
+      "tweet_id": "2135343830060970232",
+      "type": "domain",
+      "value": "salator.es"
+    },
+    "salator.ru": {
+      "confidence": 0.95,
+      "date": "2026-12-22 11:56:56",
+      "enriched_at": "2026-12-22T12:40:05Z",
+      "family": "SalatStealer",
+      "suggested_tags": [
+        "salatstealer",
+        "stealer",
+        "infostealer",
+        "c2",
+        "malware"
+      ],
+      "summary": "SalatStealer loader (AppHost_r62_a.exe) with sandbox evasion, reflective payload loading from bitmap resources; exfiltrates over HTTPS with DoH fallback to listed C2 domains.",
+      "threat_type": "malware",
+      "tweet_id": "2135343830060970232",
+      "type": "domain",
+      "value": "salator.ru"
+    },
     "sanpaul.ae": {
       "confidence": 0.95,
       "date": "2026-11-26 02:11:53",
@@ -80043,6 +81610,21 @@
       "tweet_id": "2134931485761450028",
       "type": "domain",
       "value": "scaqas.com"
+    },
+    "scaqas.com/rb1": {
+      "confidence": 0.65,
+      "date": "2026-12-22 11:53:23",
+      "enriched_at": "2026-12-22T12:40:05Z",
+      "family": null,
+      "suggested_tags": [
+        "malware",
+        "phishing"
+      ],
+      "summary": "Japanese malspam posing as a tax anomaly notice, linking to a downloadable .img file hosted on scaqas.com; C2 at 124.156.129.153:2222.",
+      "threat_type": "malware",
+      "tweet_id": "2135342935881454025",
+      "type": "url",
+      "value": "http://scaqas.com/RB1/"
     },
     "schubert-kamphausen.de": {
       "confidence": 0.9,
@@ -82506,6 +84088,21 @@
       "type": "domain",
       "value": "spycorp.pro"
     },
+    "sqhd1kytsqd32h735vu02.site": {
+      "confidence": 0.7,
+      "date": "2026-12-22 11:56:25",
+      "enriched_at": "2026-12-22T12:40:05Z",
+      "family": "Coruna/DarkSword",
+      "suggested_tags": [
+        "malware",
+        "c2"
+      ],
+      "summary": "Websites injected with rce_loader.js, an iOS exploit loader referencing Coruna, SilkPath, DarkSword and GhostWave; additional domains and IPs for delivery and C2.",
+      "threat_type": "malware",
+      "tweet_id": "2135343700909735995",
+      "type": "domain",
+      "value": "sqhd1kytsqd32h735vu02.site"
+    },
     "sso.valoreempreendimentos.com.br": {
       "confidence": 0.85,
       "date": "2026-11-26 00:56:23",
@@ -82709,6 +84306,23 @@
       "tweet_id": "2128444642525855838",
       "type": "domain",
       "value": "station.northbridgeads.com"
+    },
+    "stealer.xyz": {
+      "confidence": 0.85,
+      "date": "2026-12-22 06:24:46",
+      "enriched_at": "2026-12-22T12:40:05Z",
+      "family": "Tarantula Stealer",
+      "suggested_tags": [
+        "stealer",
+        "infostealer",
+        "c2",
+        "malware"
+      ],
+      "summary": "Tarantula Stealer panel/C2 advertising credential theft, session hijacking and AV evasion against Windows users, hosted on an IP and domain.",
+      "threat_type": "c2",
+      "tweet_id": "2135260236223218133",
+      "type": "domain",
+      "value": "stealer.xyz"
     },
     "sterlingarchitecturegroup.cc": {
       "confidence": 0.5,
@@ -83882,6 +85496,21 @@
       "tweet_id": "2127432844347875476",
       "type": "url",
       "value": "https://t2dqni.top/o/ob8hd/oferta/7356287734976512#product"
+    },
+    "t52j093vfcgq3gi4fgi1iu.site": {
+      "confidence": 0.7,
+      "date": "2026-12-22 11:56:25",
+      "enriched_at": "2026-12-22T12:40:05Z",
+      "family": "Coruna/DarkSword",
+      "suggested_tags": [
+        "malware",
+        "c2"
+      ],
+      "summary": "Websites injected with rce_loader.js, an iOS exploit loader referencing Coruna, SilkPath, DarkSword and GhostWave; additional domains and IPs for delivery and C2.",
+      "threat_type": "malware",
+      "tweet_id": "2135343700909735995",
+      "type": "domain",
+      "value": "t52j093vfcgq3gi4fgi1iu.site"
     },
     "taconic.mountmykey.com": {
       "confidence": 0.7,
@@ -85227,22 +86856,6 @@
       "type": "domain",
       "value": "tungstenautomation.mountmykey.com"
     },
-    "tupnlaf.top": {
-      "confidence": 0.75,
-      "date": "2026-11-22 10:04:29",
-      "enriched_at": "2026-11-22T12:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "c2",
-        "apt",
-        "malware"
-      ],
-      "summary": "TA446/Callisto/Star Blizzard November campaign: payload analysis with VHDX ChatGPT speech decoy downloader and .top C2 domains.",
-      "threat_type": "c2",
-      "tweet_id": "2124443893693649156",
-      "type": "domain",
-      "value": "tupnlaf.top"
-    },
     "turfchokehold.info": {
       "confidence": 0.85,
       "date": "2026-12-09 13:10:23",
@@ -86109,6 +87722,23 @@
       "type": "url",
       "value": "https://uvvm.posnutrigo.com/?error=interaction_required&error_description=Session+information+is+not+sufficient+for+single-sign-on.&state=ZGlzY2xvc3VyZXNwZWNpYWxpc3RzQHdpbmRzb3Jtb3J0Z2FnZS5jb20%3d"
     },
+    "v.nginx.at": {
+      "confidence": 0.85,
+      "date": "2026-12-22 09:42:54",
+      "enriched_at": "2026-12-22T12:40:05Z",
+      "family": "NeRAT",
+      "suggested_tags": [
+        "rat",
+        "stealer",
+        "malware",
+        "c2"
+      ],
+      "summary": "Fake Java updater delivering NeRAT, a stealer, clipper and proxy; C2 v.nginx.at.",
+      "threat_type": "malware",
+      "tweet_id": "2135310100177059885",
+      "type": "domain",
+      "value": "v.nginx.at"
+    },
     "v1.grting.sbs": {
       "confidence": 0.9,
       "date": "2026-11-27 21:22:17",
@@ -86672,6 +88302,21 @@
       "type": "domain",
       "value": "viasmonline.com"
     },
+    "viccp.top": {
+      "confidence": 0.7,
+      "date": "2026-12-22 11:56:25",
+      "enriched_at": "2026-12-22T12:40:05Z",
+      "family": "Coruna/DarkSword",
+      "suggested_tags": [
+        "malware",
+        "c2"
+      ],
+      "summary": "Websites injected with rce_loader.js, an iOS exploit loader referencing Coruna, SilkPath, DarkSword and GhostWave; additional domains and IPs for delivery and C2.",
+      "threat_type": "malware",
+      "tweet_id": "2135343700909735995",
+      "type": "domain",
+      "value": "viccp.top"
+    },
     "videohostinginsort.net": {
       "confidence": 0.8,
       "date": "2026-11-23 18:28:28",
@@ -87178,6 +88823,21 @@
       "type": "url",
       "value": "http://vycatwuta.eu.cc/d/39414bad7e3b/"
     },
+    "w809.com": {
+      "confidence": 0.7,
+      "date": "2026-12-22 11:56:25",
+      "enriched_at": "2026-12-22T12:40:05Z",
+      "family": "Coruna/DarkSword",
+      "suggested_tags": [
+        "malware",
+        "c2"
+      ],
+      "summary": "Websites injected with rce_loader.js, an iOS exploit loader referencing Coruna, SilkPath, DarkSword and GhostWave; additional domains and IPs for delivery and C2.",
+      "threat_type": "malware",
+      "tweet_id": "2135343700909735995",
+      "type": "domain",
+      "value": "w809.com"
+    },
     "w8xrpmn6teo4.s3.ap-northeast-1.amazonaws.com": {
       "confidence": 0.85,
       "date": "2026-12-06 02:49:00",
@@ -87553,6 +89213,24 @@
       "tweet_id": "2125537479881310614",
       "type": "domain",
       "value": "webrobt.org"
+    },
+    "websalat.top": {
+      "confidence": 0.95,
+      "date": "2026-12-22 11:56:56",
+      "enriched_at": "2026-12-22T12:40:05Z",
+      "family": "SalatStealer",
+      "suggested_tags": [
+        "salatstealer",
+        "stealer",
+        "infostealer",
+        "c2",
+        "malware"
+      ],
+      "summary": "SalatStealer loader (AppHost_r62_a.exe) with sandbox evasion, reflective payload loading from bitmap resources; exfiltrates over HTTPS with DoH fallback to listed C2 domains.",
+      "threat_type": "malware",
+      "tweet_id": "2135343830060970232",
+      "type": "domain",
+      "value": "websalat.top"
     },
     "webshell.lol": {
       "confidence": 0.6,
@@ -88329,6 +90007,24 @@
       "type": "domain",
       "value": "wpsw666a.com"
     },
+    "wrat.in": {
+      "confidence": 0.95,
+      "date": "2026-12-22 11:56:56",
+      "enriched_at": "2026-12-22T12:40:05Z",
+      "family": "SalatStealer",
+      "suggested_tags": [
+        "salatstealer",
+        "stealer",
+        "infostealer",
+        "c2",
+        "malware"
+      ],
+      "summary": "SalatStealer loader (AppHost_r62_a.exe) with sandbox evasion, reflective payload loading from bitmap resources; exfiltrates over HTTPS with DoH fallback to listed C2 domains.",
+      "threat_type": "malware",
+      "tweet_id": "2135343830060970232",
+      "type": "domain",
+      "value": "wrat.in"
+    },
     "wrfregergerg.com": {
       "confidence": 0.7,
       "date": "2026-11-23 20:19:28",
@@ -88343,6 +90039,42 @@
       "tweet_id": "2124961048944062922",
       "type": "domain",
       "value": "wrfregergerg.com"
+    },
+    "wruser.org": {
+      "confidence": 0.95,
+      "date": "2026-12-22 11:56:56",
+      "enriched_at": "2026-12-22T12:40:05Z",
+      "family": "SalatStealer",
+      "suggested_tags": [
+        "salatstealer",
+        "stealer",
+        "infostealer",
+        "c2",
+        "malware"
+      ],
+      "summary": "SalatStealer loader (AppHost_r62_a.exe) with sandbox evasion, reflective payload loading from bitmap resources; exfiltrates over HTTPS with DoH fallback to listed C2 domains.",
+      "threat_type": "malware",
+      "tweet_id": "2135343830060970232",
+      "type": "domain",
+      "value": "wruser.org"
+    },
+    "wruser.org/sa1at": {
+      "confidence": 0.95,
+      "date": "2026-12-22 11:56:56",
+      "enriched_at": "2026-12-22T12:40:05Z",
+      "family": "SalatStealer",
+      "suggested_tags": [
+        "salatstealer",
+        "stealer",
+        "infostealer",
+        "c2",
+        "malware"
+      ],
+      "summary": "SalatStealer loader (AppHost_r62_a.exe) with sandbox evasion, reflective payload loading from bitmap resources; exfiltrates over HTTPS with DoH fallback to listed C2 domains.",
+      "threat_type": "malware",
+      "tweet_id": "2135343830060970232",
+      "type": "url",
+      "value": "https://wruser.org/sa1at/"
     },
     "ws.evora.lol": {
       "confidence": 0.45,
@@ -88453,6 +90185,21 @@
       "tweet_id": "2124509907508445362",
       "type": "url",
       "value": "https://www.247productions.nl"
+    },
+    "www.360gq.com": {
+      "confidence": 0.7,
+      "date": "2026-12-22 11:56:25",
+      "enriched_at": "2026-12-22T12:40:05Z",
+      "family": "Coruna/DarkSword",
+      "suggested_tags": [
+        "malware",
+        "c2"
+      ],
+      "summary": "Websites injected with rce_loader.js, an iOS exploit loader referencing Coruna, SilkPath, DarkSword and GhostWave; additional domains and IPs for delivery and C2.",
+      "threat_type": "malware",
+      "tweet_id": "2135343700909735995",
+      "type": "url",
+      "value": "http://www.360gq.com"
     },
     "www.3z9oi6ksnc1uifi.icu": {
       "confidence": 0.5,
@@ -88683,6 +90430,21 @@
       "tweet_id": "2126949550309220384",
       "type": "url",
       "value": "https://www.dashboardkraken.com"
+    },
+    "www.diaochaxxxx.top": {
+      "confidence": 0.7,
+      "date": "2026-12-22 11:56:25",
+      "enriched_at": "2026-12-22T12:40:05Z",
+      "family": "Coruna/DarkSword",
+      "suggested_tags": [
+        "malware",
+        "c2"
+      ],
+      "summary": "Websites injected with rce_loader.js, an iOS exploit loader referencing Coruna, SilkPath, DarkSword and GhostWave; additional domains and IPs for delivery and C2.",
+      "threat_type": "malware",
+      "tweet_id": "2135343700909735995",
+      "type": "url",
+      "value": "http://www.diaochaxxxx.top"
     },
     "www.dkgwpqxvfnr.com/upgradeapp/android_92399289.apk": {
       "confidence": 0.75,
@@ -89338,6 +91100,21 @@
       "type": "url",
       "value": "https://www.sso.valoreempreendimentos.com.br/cgi-/laid/blob.html"
     },
+    "www.t52j093vfcgq3gi4fgi1iu.site": {
+      "confidence": 0.7,
+      "date": "2026-12-22 11:56:25",
+      "enriched_at": "2026-12-22T12:40:05Z",
+      "family": "Coruna/DarkSword",
+      "suggested_tags": [
+        "malware",
+        "c2"
+      ],
+      "summary": "Websites injected with rce_loader.js, an iOS exploit loader referencing Coruna, SilkPath, DarkSword and GhostWave; additional domains and IPs for delivery and C2.",
+      "threat_type": "malware",
+      "tweet_id": "2135343700909735995",
+      "type": "url",
+      "value": "http://www.t52j093vfcgq3gi4fgi1iu.site"
+    },
     "www.tuticketmundo.com": {
       "confidence": 0.7,
       "date": "2026-12-21 13:22:35",
@@ -89446,6 +91223,21 @@
       "type": "url",
       "value": "http://www.xycmd.com"
     },
+    "www.ydsysm.com": {
+      "confidence": 0.7,
+      "date": "2026-12-22 11:56:25",
+      "enriched_at": "2026-12-22T12:40:05Z",
+      "family": "Coruna/DarkSword",
+      "suggested_tags": [
+        "malware",
+        "c2"
+      ],
+      "summary": "Websites injected with rce_loader.js, an iOS exploit loader referencing Coruna, SilkPath, DarkSword and GhostWave; additional domains and IPs for delivery and C2.",
+      "threat_type": "malware",
+      "tweet_id": "2135343700909735995",
+      "type": "url",
+      "value": "http://www.ydsysm.com"
+    },
     "wxapi.czh-productions.site": {
       "confidence": 0.2,
       "date": "2026-12-08 11:06:13",
@@ -89552,6 +91344,21 @@
       "tweet_id": "2128000951596572696",
       "type": "url",
       "value": "https://xaeh524vk4253rx27tg4pbok2i0gjbrm.lambda-url.ap-northeast-1.on.aws/mhlw"
+    },
+    "xasmhg.com": {
+      "confidence": 0.8,
+      "date": "2026-12-22 07:20:37",
+      "enriched_at": "2026-12-22T12:40:05Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing",
+        "malware"
+      ],
+      "summary": "Malware-spreading phishing email impersonating SBI Securities, linking to xasmhg.com.",
+      "threat_type": "phishing",
+      "tweet_id": "2135274290870444135",
+      "type": "domain",
+      "value": "xasmhg.com"
     },
     "xauditor.tower369.com": {
       "confidence": 0.6,
@@ -89712,6 +91519,21 @@
       "tweet_id": "2124493110356971520",
       "type": "url",
       "value": "https://xibxw.com/cdswn6QrXM2/FDsCcLLL2qkUSGjaDrT85b9ccd?ptf=ms"
+    },
+    "xifununozerarepine.online": {
+      "confidence": 0.7,
+      "date": "2026-12-22 11:56:25",
+      "enriched_at": "2026-12-22T12:40:05Z",
+      "family": "Coruna/DarkSword",
+      "suggested_tags": [
+        "malware",
+        "c2"
+      ],
+      "summary": "Websites injected with rce_loader.js, an iOS exploit loader referencing Coruna, SilkPath, DarkSword and GhostWave; additional domains and IPs for delivery and C2.",
+      "threat_type": "malware",
+      "tweet_id": "2135343700909735995",
+      "type": "domain",
+      "value": "xifununozerarepine.online"
     },
     "xinshuzx.com": {
       "confidence": 0.4,
@@ -90127,6 +91949,21 @@
       "tweet_id": "2129966419848622499",
       "type": "domain",
       "value": "ydaxk6xkj2nugewtzg3hrrvjr4pjbzmpo3jnqmi5ybfblxyragthrwid.onion"
+    },
+    "ydsysm.com": {
+      "confidence": 0.7,
+      "date": "2026-12-22 11:56:25",
+      "enriched_at": "2026-12-22T12:40:05Z",
+      "family": "Coruna/DarkSword",
+      "suggested_tags": [
+        "malware",
+        "c2"
+      ],
+      "summary": "Websites injected with rce_loader.js, an iOS exploit loader referencing Coruna, SilkPath, DarkSword and GhostWave; additional domains and IPs for delivery and C2.",
+      "threat_type": "malware",
+      "tweet_id": "2135343700909735995",
+      "type": "domain",
+      "value": "ydsysm.com"
     },
     "yfcnamcdu.com": {
       "confidence": 0.9,
@@ -91280,6 +93117,35 @@
       "type": "domain",
       "value": "\u4eba\u4e8b\u7570\u52d5\u306b\u4f34\u3046\u7d66\u4e0e\u8abf\u6574.zip"
     },
+    "\u8acb\u6c42\u660e\u7d30\u66f8.pdf.zip": {
+      "confidence": 0.55,
+      "date": "2026-12-22 07:52:09",
+      "enriched_at": "2026-12-22T12:40:05Z",
+      "family": null,
+      "suggested_tags": [
+        "malware",
+        "phishing"
+      ],
+      "summary": "Japanese malspam with links to several compromised domains delivering a zipped fake invoice PDF.",
+      "threat_type": "malware",
+      "tweet_id": "2135282227860897839",
+      "type": "domain",
+      "value": "\u8acb\u6c42\u660e\u7d30\u66f8.pdf.zip"
+    },
+    "\u8acb\u6c42\u66f8.zip": {
+      "confidence": 0.5,
+      "date": "2026-12-22 07:12:24",
+      "enriched_at": "2026-12-22T12:40:05Z",
+      "family": null,
+      "suggested_tags": [
+        "malware"
+      ],
+      "summary": "Japanese-language lure distributing ZIP files named 'invoice' (\u8acb\u6c42\u66f8) from two domains; the ZIP downloads an IMG disk-image file, likely a malware delivery chain.",
+      "threat_type": "malware",
+      "tweet_id": "2135272225435758861",
+      "type": "domain",
+      "value": "\u8acb\u6c42\u66f8.zip"
+    },
     "\u8acb\u6c42\u66f8\u660e\u7d30\u66f8.pdf.zip": {
       "confidence": 0.65,
       "date": "2026-12-11 06:46:56",
@@ -91295,6 +93161,6 @@
       "value": "\u8acb\u6c42\u66f8\u660e\u7d30\u66f8.pdf.zip"
     }
   },
-  "generated_at": "2026-12-22T06:40:05Z",
+  "generated_at": "2026-12-22T12:40:05Z",
   "window_days": 30
 }
