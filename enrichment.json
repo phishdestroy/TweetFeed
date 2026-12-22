@@ -1,5 +1,5 @@
 {
-  "count": 6269,
+  "count": 6267,
   "dead_tweets": {
     "2124925176165056710": {
       "attempts": 2,
@@ -54,8 +54,12 @@
       "last_attempt": "2026-12-18T06:40:04Z"
     },
     "2135297116461473840": {
+      "attempts": 2,
+      "last_attempt": "2026-12-22T18:40:05Z"
+    },
+    "2135405001342419038": {
       "attempts": 1,
-      "last_attempt": "2026-12-22T12:40:05Z"
+      "last_attempt": "2026-12-22T18:40:05Z"
     }
   },
   "entries": {
@@ -297,6 +301,20 @@
       "tweet_id": "2132633422812106992",
       "type": "sha256",
       "value": "030e9c477dfd2f834e856023af6bd1d7f8485202d1d28fa17ca3ddc3151a9d51"
+    },
+    "03176aae16564e06a4783211c0659f7d6d50280843b86234124e99f96db4271e": {
+      "confidence": 0.6,
+      "date": "2026-12-22 16:29:56",
+      "enriched_at": "2026-12-22T18:40:05Z",
+      "family": null,
+      "suggested_tags": [
+        "malware"
+      ],
+      "summary": "Malicious JavaScript file 'PO-DE2622042342.js' served from kkyc-jp.co, seen from Turkey, with related domains; sample on MalwareBazaar.",
+      "threat_type": "malware",
+      "tweet_id": "2135412534630891682",
+      "type": "sha256",
+      "value": "03176aae16564e06a4783211c0659f7d6d50280843b86234124e99f96db4271e"
     },
     "0319739869e1aadb2d598152a0290215c057c8364257f3a84a42164cf863019f": {
       "confidence": 0.6,
@@ -911,20 +929,20 @@
       "type": "sha256",
       "value": "090d29c92bf45084a85d40b62f08a823c91b470df8d284a5ab16e04be8b5f7d6"
     },
-    "0920be83897c6347fd535691dffd14435b0fbf830e2a35e0d445da9044830d18": {
-      "confidence": 0.7,
-      "date": "2026-11-22 13:10:10",
-      "enriched_at": "2026-11-22T18:40:03Z",
-      "family": null,
+    "09232bec581a48bf77b257f964d1f02526bc731329ddf3280e5484b7f8070c67": {
+      "confidence": 0.75,
+      "date": "2026-12-22 12:30:52",
+      "enriched_at": "2026-12-22T18:40:05Z",
+      "family": "ScreenConnect",
       "suggested_tags": [
         "malware",
-        "c2"
+        "rat"
       ],
-      "summary": "Node.js loader reads its C2 IP from an Ethereum transaction 'to' field (EtherHiding-style) and runs a second stage in node -i.",
+      "summary": "Japanese lure ZIP abusing ScreenConnect, fetching a ClientSetup MSI from 43.198.45.88:8040 with a relay on port 8041.",
       "threat_type": "malware",
-      "tweet_id": "2124490625399529679",
+      "tweet_id": "2135352368460177787",
       "type": "sha256",
-      "value": "0920be83897c6347fd535691dffd14435b0fbf830e2a35e0d445da9044830d18"
+      "value": "09232bec581a48bf77b257f964d1f02526bc731329ddf3280e5484b7f8070c67"
     },
     "0938f00156b8b8a14e4ab76d8873737d1c38d823767c19fb6f2a265050911559": {
       "confidence": 0.8,
@@ -1287,6 +1305,22 @@
       "type": "sha256",
       "value": "0e5d20ae602fbb6785c6e29109952133db729d6e6899ccf603205f89081ea424"
     },
+    "0e6f8c8f4bf281f1e1c93c98f2973ba0": {
+      "confidence": 0.8,
+      "date": "2026-12-22 12:27:13",
+      "enriched_at": "2026-12-22T18:40:05Z",
+      "family": "ValleyRAT",
+      "suggested_tags": [
+        "valleyrat",
+        "rat",
+        "malware"
+      ],
+      "summary": "Japanese malware email with invoice-themed lure and ZIP attachment, communicating with 27.124.12.236:21308, tagged ValleyRAT.",
+      "threat_type": "malware",
+      "tweet_id": "2135351452310929795",
+      "type": "md5",
+      "value": "0e6f8c8f4bf281f1e1c93c98f2973ba0"
+    },
     "0e7a70e2e918ddc0d9137b72d4f459c2": {
       "confidence": 0.3,
       "date": "2026-12-03 07:21:48",
@@ -1449,24 +1483,6 @@
       "type": "domain",
       "value": "0tx.bar"
     },
-    "1.1.1.1/dns-query?name=": {
-      "confidence": 0.95,
-      "date": "2026-12-22 11:56:56",
-      "enriched_at": "2026-12-22T12:40:05Z",
-      "family": "SalatStealer",
-      "suggested_tags": [
-        "salatstealer",
-        "stealer",
-        "infostealer",
-        "c2",
-        "malware"
-      ],
-      "summary": "SalatStealer loader (AppHost_r62_a.exe) with sandbox evasion, reflective payload loading from bitmap resources; exfiltrates over HTTPS with DoH fallback to listed C2 domains.",
-      "threat_type": "malware",
-      "tweet_id": "2135343830060970232",
-      "type": "url",
-      "value": "https://1.1.1.1/dns-query?name="
-    },
     "1.12.226.246": {
       "confidence": 0.2,
       "date": "2026-12-08 11:06:13",
@@ -1544,22 +1560,6 @@
       "tweet_id": "2131802591164342736",
       "type": "sha256",
       "value": "100f84fdb457481dff8a393e974e9991fd683880723b3bf39fe0d6d525fad4f0"
-    },
-    "100kinks.com": {
-      "confidence": 0.85,
-      "date": "2026-11-22 14:26:48",
-      "enriched_at": "2026-12-22T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "clickfix",
-        "fakecaptcha",
-        "malware"
-      ],
-      "summary": "ClickFix campaign with fake Cloudflare verification on likely compromised legitimate sites delivering multi-stage PowerShell loaders and shellcode.",
-      "threat_type": "malware",
-      "tweet_id": "2124509907508445362",
-      "type": "domain",
-      "value": "100kinks.com"
     },
     "101.32.202.214": {
       "confidence": 0.45,
@@ -1971,6 +1971,22 @@
       "type": "url",
       "value": "http://103.114.43.81"
     },
+    "103.115.56.12": {
+      "confidence": 0.85,
+      "date": "2026-12-22 14:48:42",
+      "enriched_at": "2026-12-22T18:40:05Z",
+      "family": "Sliver",
+      "suggested_tags": [
+        "sliver",
+        "c2",
+        "malware"
+      ],
+      "summary": "Sliver C2 server IPs identified via Shodan, with additional indicators in a linked list.",
+      "threat_type": "c2",
+      "tweet_id": "2135387055685251293",
+      "type": "url",
+      "value": "http://103.115.56.12"
+    },
     "103.115.57.99": {
       "confidence": 0.5,
       "date": "2026-11-30 15:51:54",
@@ -2284,6 +2300,34 @@
       "tweet_id": "2133212918724595861",
       "type": "url",
       "value": "http://103.212.187.79"
+    },
+    "103.214.22.55": {
+      "confidence": 0.65,
+      "date": "2026-12-22 14:21:35",
+      "enriched_at": "2026-12-22T18:40:05Z",
+      "family": null,
+      "suggested_tags": [
+        "opendir"
+      ],
+      "summary": "Exposed staging server used for mass exploitation of Vite dev servers, holding targets, exploit scripts, loot and per-batch writeups.",
+      "threat_type": "vulnerability",
+      "tweet_id": "2135140976851361973",
+      "type": "ip",
+      "value": "103.214.22.55"
+    },
+    "103.214.22.55:8899": {
+      "confidence": 0.65,
+      "date": "2026-12-22 14:21:35",
+      "enriched_at": "2026-12-22T18:40:05Z",
+      "family": null,
+      "suggested_tags": [
+        "opendir"
+      ],
+      "summary": "Exposed staging server used for mass exploitation of Vite dev servers, holding targets, exploit scripts, loot and per-batch writeups.",
+      "threat_type": "vulnerability",
+      "tweet_id": "2135140976851361973",
+      "type": "url",
+      "value": "http://103.214.22.55:8899"
     },
     "103.225.84.133": {
       "confidence": 0.6,
@@ -3016,20 +3060,6 @@
       "type": "url",
       "value": "http://104.234.94.198:1144"
     },
-    "104.236.109.154": {
-      "confidence": 0.8,
-      "date": "2026-11-22 17:15:41",
-      "enriched_at": "2026-11-22T18:40:03Z",
-      "family": "Skyforge",
-      "suggested_tags": [
-        "c2"
-      ],
-      "summary": "Skyforge C2 panel hosted on an exposed IP address, reported by a researcher.",
-      "threat_type": "c2",
-      "tweet_id": "2124552409347424381",
-      "type": "ip",
-      "value": "104.236.109.154"
-    },
     "104.238.135.108": {
       "confidence": 0.85,
       "date": "2026-12-07 11:21:02",
@@ -3088,20 +3118,6 @@
       "tweet_id": "2135343700909735995",
       "type": "url",
       "value": "http://104.249.10.123"
-    },
-    "104.249.59.97": {
-      "confidence": 0.8,
-      "date": "2026-11-22 17:16:39",
-      "enriched_at": "2026-11-22T18:40:03Z",
-      "family": "Aethos",
-      "suggested_tags": [
-        "c2"
-      ],
-      "summary": "Aethos crypter C2 panel hosted on an exposed IP on port 8081, reported by a researcher.",
-      "threat_type": "c2",
-      "tweet_id": "2124552652252131375",
-      "type": "ip",
-      "value": "104.249.59.97"
     },
     "104.250.165.180": {
       "confidence": 0.85,
@@ -3701,6 +3717,22 @@
       "type": "url",
       "value": "http://109.176.30.90:8082"
     },
+    "109.177.239.10": {
+      "confidence": 0.85,
+      "date": "2026-12-22 14:48:42",
+      "enriched_at": "2026-12-22T18:40:05Z",
+      "family": "Sliver",
+      "suggested_tags": [
+        "sliver",
+        "c2",
+        "malware"
+      ],
+      "summary": "Sliver C2 server IPs identified via Shodan, with additional indicators in a linked list.",
+      "threat_type": "c2",
+      "tweet_id": "2135387055685251293",
+      "type": "url",
+      "value": "http://109.177.239.10"
+    },
     "109.199.105.207": {
       "confidence": 0.7,
       "date": "2026-12-19 12:00:20",
@@ -3930,102 +3962,6 @@
       "type": "url",
       "value": "http://109.248.163.36"
     },
-    "109.94.209.140": {
-      "confidence": 0.4,
-      "date": "2026-11-22 16:11:35",
-      "enriched_at": "2026-11-22T18:40:03Z",
-      "family": null,
-      "suggested_tags": [],
-      "summary": "31+ IPs host the same Bot Manager web panel for Telegram, Discord, WhatsApp and Viber bots. Malicious use is unconfirmed.",
-      "threat_type": "other",
-      "tweet_id": "2124536280092684671",
-      "type": "url",
-      "value": "http://109.94.209.140"
-    },
-    "109.94.209.146": {
-      "confidence": 0.4,
-      "date": "2026-11-22 16:11:35",
-      "enriched_at": "2026-11-22T18:40:03Z",
-      "family": null,
-      "suggested_tags": [],
-      "summary": "31+ IPs host the same Bot Manager web panel for Telegram, Discord, WhatsApp and Viber bots. Malicious use is unconfirmed.",
-      "threat_type": "other",
-      "tweet_id": "2124536280092684671",
-      "type": "url",
-      "value": "http://109.94.209.146"
-    },
-    "109.94.209.149": {
-      "confidence": 0.4,
-      "date": "2026-11-22 16:11:35",
-      "enriched_at": "2026-11-22T18:40:03Z",
-      "family": null,
-      "suggested_tags": [],
-      "summary": "31+ IPs host the same Bot Manager web panel for Telegram, Discord, WhatsApp and Viber bots. Malicious use is unconfirmed.",
-      "threat_type": "other",
-      "tweet_id": "2124536280092684671",
-      "type": "url",
-      "value": "http://109.94.209.149"
-    },
-    "109.94.209.168": {
-      "confidence": 0.4,
-      "date": "2026-11-22 16:11:35",
-      "enriched_at": "2026-11-22T18:40:03Z",
-      "family": null,
-      "suggested_tags": [],
-      "summary": "31+ IPs host the same Bot Manager web panel for Telegram, Discord, WhatsApp and Viber bots. Malicious use is unconfirmed.",
-      "threat_type": "other",
-      "tweet_id": "2124536280092684671",
-      "type": "url",
-      "value": "http://109.94.209.168"
-    },
-    "109.94.209.185": {
-      "confidence": 0.4,
-      "date": "2026-11-22 16:11:35",
-      "enriched_at": "2026-11-22T18:40:03Z",
-      "family": null,
-      "suggested_tags": [],
-      "summary": "31+ IPs host the same Bot Manager web panel for Telegram, Discord, WhatsApp and Viber bots. Malicious use is unconfirmed.",
-      "threat_type": "other",
-      "tweet_id": "2124536280092684671",
-      "type": "url",
-      "value": "http://109.94.209.185"
-    },
-    "109.94.209.192": {
-      "confidence": 0.4,
-      "date": "2026-11-22 16:11:35",
-      "enriched_at": "2026-11-22T18:40:03Z",
-      "family": null,
-      "suggested_tags": [],
-      "summary": "31+ IPs host the same Bot Manager web panel for Telegram, Discord, WhatsApp and Viber bots. Malicious use is unconfirmed.",
-      "threat_type": "other",
-      "tweet_id": "2124536280092684671",
-      "type": "url",
-      "value": "http://109.94.209.192"
-    },
-    "109.94.209.239": {
-      "confidence": 0.4,
-      "date": "2026-11-22 16:11:35",
-      "enriched_at": "2026-11-22T18:40:03Z",
-      "family": null,
-      "suggested_tags": [],
-      "summary": "31+ IPs host the same Bot Manager web panel for Telegram, Discord, WhatsApp and Viber bots. Malicious use is unconfirmed.",
-      "threat_type": "other",
-      "tweet_id": "2124536280092684671",
-      "type": "url",
-      "value": "http://109.94.209.239"
-    },
-    "109.94.209.49": {
-      "confidence": 0.4,
-      "date": "2026-11-22 16:11:35",
-      "enriched_at": "2026-11-22T18:40:03Z",
-      "family": null,
-      "suggested_tags": [],
-      "summary": "31+ IPs host the same Bot Manager web panel for Telegram, Discord, WhatsApp and Viber bots. Malicious use is unconfirmed.",
-      "threat_type": "other",
-      "tweet_id": "2124536280092684671",
-      "type": "url",
-      "value": "http://109.94.209.49"
-    },
     "10a123755d555076c074a657cf8a588b": {
       "confidence": 0.85,
       "date": "2026-12-10 04:41:11",
@@ -4151,22 +4087,6 @@
       "tweet_id": "2133847503753932867",
       "type": "md5",
       "value": "1119a657b435e3ad0a58fb04512505f9"
-    },
-    "111rvstorage.com": {
-      "confidence": 0.85,
-      "date": "2026-11-22 14:26:48",
-      "enriched_at": "2026-12-22T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "clickfix",
-        "fakecaptcha",
-        "malware"
-      ],
-      "summary": "ClickFix campaign with fake Cloudflare verification on likely compromised legitimate sites delivering multi-stage PowerShell loaders and shellcode.",
-      "threat_type": "malware",
-      "tweet_id": "2124509907508445362",
-      "type": "domain",
-      "value": "111rvstorage.com"
     },
     "112.121.177.220": {
       "confidence": 0.5,
@@ -7427,174 +7347,6 @@
       "type": "ip",
       "value": "149.33.24.135"
     },
-    "149.5.209.108": {
-      "confidence": 0.4,
-      "date": "2026-11-22 16:11:35",
-      "enriched_at": "2026-11-22T18:40:03Z",
-      "family": null,
-      "suggested_tags": [],
-      "summary": "31+ IPs host the same Bot Manager web panel for Telegram, Discord, WhatsApp and Viber bots. Malicious use is unconfirmed.",
-      "threat_type": "other",
-      "tweet_id": "2124536280092684671",
-      "type": "url",
-      "value": "http://149.5.209.108"
-    },
-    "149.5.209.153": {
-      "confidence": 0.4,
-      "date": "2026-11-22 16:11:35",
-      "enriched_at": "2026-11-22T18:40:03Z",
-      "family": null,
-      "suggested_tags": [],
-      "summary": "31+ IPs host the same Bot Manager web panel for Telegram, Discord, WhatsApp and Viber bots. Malicious use is unconfirmed.",
-      "threat_type": "other",
-      "tweet_id": "2124536280092684671",
-      "type": "url",
-      "value": "http://149.5.209.153"
-    },
-    "149.5.209.164": {
-      "confidence": 0.4,
-      "date": "2026-11-22 16:11:35",
-      "enriched_at": "2026-11-22T18:40:03Z",
-      "family": null,
-      "suggested_tags": [],
-      "summary": "31+ IPs host the same Bot Manager web panel for Telegram, Discord, WhatsApp and Viber bots. Malicious use is unconfirmed.",
-      "threat_type": "other",
-      "tweet_id": "2124536280092684671",
-      "type": "url",
-      "value": "http://149.5.209.164"
-    },
-    "149.5.209.211": {
-      "confidence": 0.4,
-      "date": "2026-11-22 16:11:35",
-      "enriched_at": "2026-11-22T18:40:03Z",
-      "family": null,
-      "suggested_tags": [],
-      "summary": "31+ IPs host the same Bot Manager web panel for Telegram, Discord, WhatsApp and Viber bots. Malicious use is unconfirmed.",
-      "threat_type": "other",
-      "tweet_id": "2124536280092684671",
-      "type": "url",
-      "value": "http://149.5.209.211"
-    },
-    "149.5.209.240": {
-      "confidence": 0.4,
-      "date": "2026-11-22 16:11:35",
-      "enriched_at": "2026-11-22T18:40:03Z",
-      "family": null,
-      "suggested_tags": [],
-      "summary": "31+ IPs host the same Bot Manager web panel for Telegram, Discord, WhatsApp and Viber bots. Malicious use is unconfirmed.",
-      "threat_type": "other",
-      "tweet_id": "2124536280092684671",
-      "type": "url",
-      "value": "http://149.5.209.240"
-    },
-    "149.5.209.249": {
-      "confidence": 0.4,
-      "date": "2026-11-22 16:11:35",
-      "enriched_at": "2026-11-22T18:40:03Z",
-      "family": null,
-      "suggested_tags": [],
-      "summary": "31+ IPs host the same Bot Manager web panel for Telegram, Discord, WhatsApp and Viber bots. Malicious use is unconfirmed.",
-      "threat_type": "other",
-      "tweet_id": "2124536280092684671",
-      "type": "url",
-      "value": "http://149.5.209.249"
-    },
-    "149.5.209.28": {
-      "confidence": 0.4,
-      "date": "2026-11-22 16:11:35",
-      "enriched_at": "2026-11-22T18:40:03Z",
-      "family": null,
-      "suggested_tags": [],
-      "summary": "31+ IPs host the same Bot Manager web panel for Telegram, Discord, WhatsApp and Viber bots. Malicious use is unconfirmed.",
-      "threat_type": "other",
-      "tweet_id": "2124536280092684671",
-      "type": "url",
-      "value": "http://149.5.209.28"
-    },
-    "149.5.209.40": {
-      "confidence": 0.4,
-      "date": "2026-11-22 16:11:35",
-      "enriched_at": "2026-11-22T18:40:03Z",
-      "family": null,
-      "suggested_tags": [],
-      "summary": "31+ IPs host the same Bot Manager web panel for Telegram, Discord, WhatsApp and Viber bots. Malicious use is unconfirmed.",
-      "threat_type": "other",
-      "tweet_id": "2124536280092684671",
-      "type": "url",
-      "value": "http://149.5.209.40"
-    },
-    "149.5.209.70": {
-      "confidence": 0.4,
-      "date": "2026-11-22 16:11:35",
-      "enriched_at": "2026-11-22T18:40:03Z",
-      "family": null,
-      "suggested_tags": [],
-      "summary": "31+ IPs host the same Bot Manager web panel for Telegram, Discord, WhatsApp and Viber bots. Malicious use is unconfirmed.",
-      "threat_type": "other",
-      "tweet_id": "2124536280092684671",
-      "type": "url",
-      "value": "http://149.5.209.70"
-    },
-    "149.5.209.75": {
-      "confidence": 0.4,
-      "date": "2026-11-22 16:11:35",
-      "enriched_at": "2026-11-22T18:40:03Z",
-      "family": null,
-      "suggested_tags": [],
-      "summary": "31+ IPs host the same Bot Manager web panel for Telegram, Discord, WhatsApp and Viber bots. Malicious use is unconfirmed.",
-      "threat_type": "other",
-      "tweet_id": "2124536280092684671",
-      "type": "url",
-      "value": "http://149.5.209.75"
-    },
-    "149.5.209.98": {
-      "confidence": 0.4,
-      "date": "2026-11-22 16:11:35",
-      "enriched_at": "2026-11-22T18:40:03Z",
-      "family": null,
-      "suggested_tags": [],
-      "summary": "31+ IPs host the same Bot Manager web panel for Telegram, Discord, WhatsApp and Viber bots. Malicious use is unconfirmed.",
-      "threat_type": "other",
-      "tweet_id": "2124536280092684671",
-      "type": "url",
-      "value": "http://149.5.209.98"
-    },
-    "149.5.210.10": {
-      "confidence": 0.4,
-      "date": "2026-11-22 16:11:35",
-      "enriched_at": "2026-11-22T18:40:03Z",
-      "family": null,
-      "suggested_tags": [],
-      "summary": "31+ IPs host the same Bot Manager web panel for Telegram, Discord, WhatsApp and Viber bots. Malicious use is unconfirmed.",
-      "threat_type": "other",
-      "tweet_id": "2124536280092684671",
-      "type": "url",
-      "value": "http://149.5.210.10"
-    },
-    "149.5.210.11": {
-      "confidence": 0.4,
-      "date": "2026-11-22 16:11:35",
-      "enriched_at": "2026-11-22T18:40:03Z",
-      "family": null,
-      "suggested_tags": [],
-      "summary": "31+ IPs host the same Bot Manager web panel for Telegram, Discord, WhatsApp and Viber bots. Malicious use is unconfirmed.",
-      "threat_type": "other",
-      "tweet_id": "2124536280092684671",
-      "type": "url",
-      "value": "http://149.5.210.11"
-    },
-    "149.5.210.13": {
-      "confidence": 0.4,
-      "date": "2026-11-22 16:11:35",
-      "enriched_at": "2026-11-22T18:40:03Z",
-      "family": null,
-      "suggested_tags": [],
-      "summary": "31+ IPs host the same Bot Manager web panel for Telegram, Discord, WhatsApp and Viber bots. Malicious use is unconfirmed.",
-      "threat_type": "other",
-      "tweet_id": "2124536280092684671",
-      "type": "url",
-      "value": "http://149.5.210.13"
-    },
     "14f58e0e6b16ce71f3f3fd33a99fa10495ca85d63937e7eaa9574dc6164e992e": {
       "confidence": 0.85,
       "date": "2026-12-02 13:45:50",
@@ -7625,18 +7377,6 @@
       "tweet_id": "2128897118563909990",
       "type": "domain",
       "value": "14ok.cn"
-    },
-    "15.206.179.63": {
-      "confidence": 0.85,
-      "date": "2026-11-22 18:15:54",
-      "enriched_at": "2026-11-23T00:40:04Z",
-      "family": null,
-      "suggested_tags": [],
-      "summary": "Exploitation attempts against Langflow /api/v1/validate/code from eight IPs, trying to steal environment variables and AWS ECS credentials; no confirmed theft.",
-      "threat_type": "vulnerability",
-      "tweet_id": "2124567562596000187",
-      "type": "url",
-      "value": "http://15.206.179.63"
     },
     "15.235.227.117": {
       "confidence": 0.8,
@@ -9112,6 +8852,34 @@
       "type": "sha256",
       "value": "15d6587e67c3fadc6d430078f29312fb153346df1d5bf8b6f44b001341891de8"
     },
+    "16.192.192.5": {
+      "confidence": 0.4,
+      "date": "2026-12-22 12:19:33",
+      "enriched_at": "2026-12-22T18:40:05Z",
+      "family": null,
+      "suggested_tags": [
+        "rat"
+      ],
+      "summary": "Exposed Tactical RMM sign-in panel at 16.192.192.5, possibly attacker-operated remote management infrastructure.",
+      "threat_type": "other",
+      "tweet_id": "2135349522884600003",
+      "type": "ip",
+      "value": "16.192.192.5"
+    },
+    "16.192.192.5/login": {
+      "confidence": 0.4,
+      "date": "2026-12-22 12:19:33",
+      "enriched_at": "2026-12-22T18:40:05Z",
+      "family": null,
+      "suggested_tags": [
+        "rat"
+      ],
+      "summary": "Exposed Tactical RMM sign-in panel at 16.192.192.5, possibly attacker-operated remote management infrastructure.",
+      "threat_type": "other",
+      "tweet_id": "2135349522884600003",
+      "type": "url",
+      "value": "http://16.192.192.5/login"
+    },
     "16.192.237.224": {
       "confidence": 0.7,
       "date": "2026-12-10 19:27:45",
@@ -9193,18 +8961,6 @@
       "tweet_id": "2128438533928960363",
       "type": "sha256",
       "value": "1606289ea2ef4c63d318d78fe73fb60ff92ce7c2df87b6667e76a5523c875dcd"
-    },
-    "161.118.172.62": {
-      "confidence": 0.85,
-      "date": "2026-11-22 18:15:54",
-      "enriched_at": "2026-11-23T00:40:04Z",
-      "family": null,
-      "suggested_tags": [],
-      "summary": "Exploitation attempts against Langflow /api/v1/validate/code from eight IPs, trying to steal environment variables and AWS ECS credentials; no confirmed theft.",
-      "threat_type": "vulnerability",
-      "tweet_id": "2124567562596000187",
-      "type": "url",
-      "value": "http://161.118.172.62"
     },
     "161.153.110.200": {
       "confidence": 0.6,
@@ -10984,114 +10740,6 @@
       "type": "url",
       "value": "http://176.116.18.6:7777"
     },
-    "176.118.167.142": {
-      "confidence": 0.4,
-      "date": "2026-11-22 16:11:35",
-      "enriched_at": "2026-11-22T18:40:03Z",
-      "family": null,
-      "suggested_tags": [],
-      "summary": "31+ IPs host the same Bot Manager web panel for Telegram, Discord, WhatsApp and Viber bots. Malicious use is unconfirmed.",
-      "threat_type": "other",
-      "tweet_id": "2124536280092684671",
-      "type": "url",
-      "value": "http://176.118.167.142"
-    },
-    "176.118.167.175": {
-      "confidence": 0.4,
-      "date": "2026-11-22 16:11:35",
-      "enriched_at": "2026-11-22T18:40:03Z",
-      "family": null,
-      "suggested_tags": [],
-      "summary": "31+ IPs host the same Bot Manager web panel for Telegram, Discord, WhatsApp and Viber bots. Malicious use is unconfirmed.",
-      "threat_type": "other",
-      "tweet_id": "2124536280092684671",
-      "type": "url",
-      "value": "http://176.118.167.175"
-    },
-    "176.118.167.180": {
-      "confidence": 0.4,
-      "date": "2026-11-22 16:11:35",
-      "enriched_at": "2026-11-22T18:40:03Z",
-      "family": null,
-      "suggested_tags": [],
-      "summary": "31+ IPs host the same Bot Manager web panel for Telegram, Discord, WhatsApp and Viber bots. Malicious use is unconfirmed.",
-      "threat_type": "other",
-      "tweet_id": "2124536280092684671",
-      "type": "url",
-      "value": "http://176.118.167.180"
-    },
-    "176.118.167.218": {
-      "confidence": 0.4,
-      "date": "2026-11-22 16:11:35",
-      "enriched_at": "2026-11-22T18:40:03Z",
-      "family": null,
-      "suggested_tags": [],
-      "summary": "31+ IPs host the same Bot Manager web panel for Telegram, Discord, WhatsApp and Viber bots. Malicious use is unconfirmed.",
-      "threat_type": "other",
-      "tweet_id": "2124536280092684671",
-      "type": "url",
-      "value": "http://176.118.167.218"
-    },
-    "176.118.167.228": {
-      "confidence": 0.4,
-      "date": "2026-11-22 16:11:35",
-      "enriched_at": "2026-11-22T18:40:03Z",
-      "family": null,
-      "suggested_tags": [],
-      "summary": "31+ IPs host the same Bot Manager web panel for Telegram, Discord, WhatsApp and Viber bots. Malicious use is unconfirmed.",
-      "threat_type": "other",
-      "tweet_id": "2124536280092684671",
-      "type": "url",
-      "value": "http://176.118.167.228"
-    },
-    "176.118.167.28": {
-      "confidence": 0.4,
-      "date": "2026-11-22 16:11:35",
-      "enriched_at": "2026-11-22T18:40:03Z",
-      "family": null,
-      "suggested_tags": [],
-      "summary": "31+ IPs host the same Bot Manager web panel for Telegram, Discord, WhatsApp and Viber bots. Malicious use is unconfirmed.",
-      "threat_type": "other",
-      "tweet_id": "2124536280092684671",
-      "type": "url",
-      "value": "http://176.118.167.28"
-    },
-    "176.118.167.3": {
-      "confidence": 0.4,
-      "date": "2026-11-22 16:11:35",
-      "enriched_at": "2026-11-22T18:40:03Z",
-      "family": null,
-      "suggested_tags": [],
-      "summary": "31+ IPs host the same Bot Manager web panel for Telegram, Discord, WhatsApp and Viber bots. Malicious use is unconfirmed.",
-      "threat_type": "other",
-      "tweet_id": "2124536280092684671",
-      "type": "url",
-      "value": "http://176.118.167.3"
-    },
-    "176.118.167.65": {
-      "confidence": 0.4,
-      "date": "2026-11-22 16:11:35",
-      "enriched_at": "2026-11-22T18:40:03Z",
-      "family": null,
-      "suggested_tags": [],
-      "summary": "31+ IPs host the same Bot Manager web panel for Telegram, Discord, WhatsApp and Viber bots. Malicious use is unconfirmed.",
-      "threat_type": "other",
-      "tweet_id": "2124536280092684671",
-      "type": "url",
-      "value": "http://176.118.167.65"
-    },
-    "176.118.167.95": {
-      "confidence": 0.4,
-      "date": "2026-11-22 16:11:35",
-      "enriched_at": "2026-11-22T18:40:03Z",
-      "family": null,
-      "suggested_tags": [],
-      "summary": "31+ IPs host the same Bot Manager web panel for Telegram, Discord, WhatsApp and Viber bots. Malicious use is unconfirmed.",
-      "threat_type": "other",
-      "tweet_id": "2124536280092684671",
-      "type": "url",
-      "value": "http://176.118.167.95"
-    },
     "176.124.207.202": {
       "confidence": 0.7,
       "date": "2026-12-18 14:02:44",
@@ -12506,6 +12154,22 @@
       "tweet_id": "2134620288910557226",
       "type": "ip",
       "value": "186.241.57.215"
+    },
+    "186.241.74.140": {
+      "confidence": 0.85,
+      "date": "2026-12-22 14:48:42",
+      "enriched_at": "2026-12-22T18:40:05Z",
+      "family": "Sliver",
+      "suggested_tags": [
+        "sliver",
+        "c2",
+        "malware"
+      ],
+      "summary": "Sliver C2 server IPs identified via Shodan, with additional indicators in a linked list.",
+      "threat_type": "c2",
+      "tweet_id": "2135387055685251293",
+      "type": "url",
+      "value": "http://186.241.74.140"
     },
     "186.244.226.18": {
       "confidence": 0.65,
@@ -14403,22 +14067,6 @@
       "type": "url",
       "value": "https://1h70pym3.s3.us-east-1.amazonaws.com/index.html"
     },
-    "1lotterys.net": {
-      "confidence": 0.85,
-      "date": "2026-11-22 14:26:48",
-      "enriched_at": "2026-12-22T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "clickfix",
-        "fakecaptcha",
-        "malware"
-      ],
-      "summary": "ClickFix campaign with fake Cloudflare verification on likely compromised legitimate sites delivering multi-stage PowerShell loaders and shellcode.",
-      "threat_type": "malware",
-      "tweet_id": "2124509907508445362",
-      "type": "domain",
-      "value": "1lotterys.net"
-    },
     "1rpc.io/matic": {
       "confidence": 0.85,
       "date": "2026-12-21 06:40:56",
@@ -14984,6 +14632,22 @@
       "type": "domain",
       "value": "2026-12-22.zip"
     },
+    "2026.12.22.zip": {
+      "confidence": 0.8,
+      "date": "2026-12-22 12:27:13",
+      "enriched_at": "2026-12-22T18:40:05Z",
+      "family": "ValleyRAT",
+      "suggested_tags": [
+        "valleyrat",
+        "rat",
+        "malware"
+      ],
+      "summary": "Japanese malware email with invoice-themed lure and ZIP attachment, communicating with 27.124.12.236:21308, tagged ValleyRAT.",
+      "threat_type": "malware",
+      "tweet_id": "2135351452310929795",
+      "type": "domain",
+      "value": "2026.12.22.zip"
+    },
     "2027-dataleaks.at": {
       "confidence": 0.7,
       "date": "2026-12-06 17:29:46",
@@ -15351,6 +15015,38 @@
       "tweet_id": "2130603650280235174",
       "type": "ip",
       "value": "207.174.214.221"
+    },
+    "207.2.122.86": {
+      "confidence": 0.85,
+      "date": "2026-12-22 15:54:27",
+      "enriched_at": "2026-12-22T18:40:05Z",
+      "family": "DarkSword",
+      "suggested_tags": [
+        "c2",
+        "malware",
+        "cryptoscam"
+      ],
+      "summary": "DarkSword iOS exploitation C2 with landing page and exposed admin panel for wallet extraction, command execution and affiliate management.",
+      "threat_type": "c2",
+      "tweet_id": "2135403605075365909",
+      "type": "url",
+      "value": "http://207.2.122.86"
+    },
+    "207.2.122.86:8443": {
+      "confidence": 0.85,
+      "date": "2026-12-22 15:54:27",
+      "enriched_at": "2026-12-22T18:40:05Z",
+      "family": "DarkSword",
+      "suggested_tags": [
+        "c2",
+        "malware",
+        "cryptoscam"
+      ],
+      "summary": "DarkSword iOS exploitation C2 with landing page and exposed admin panel for wallet extraction, command execution and affiliate management.",
+      "threat_type": "c2",
+      "tweet_id": "2135403605075365909",
+      "type": "url",
+      "value": "https://207.2.122.86:8443"
     },
     "207.241.172.54": {
       "confidence": 0.55,
@@ -16482,6 +16178,22 @@
       "type": "url",
       "value": "http://23.94.252.153"
     },
+    "23.94.36.146": {
+      "confidence": 0.85,
+      "date": "2026-12-22 14:48:42",
+      "enriched_at": "2026-12-22T18:40:05Z",
+      "family": "Sliver",
+      "suggested_tags": [
+        "sliver",
+        "c2",
+        "malware"
+      ],
+      "summary": "Sliver C2 server IPs identified via Shodan, with additional indicators in a linked list.",
+      "threat_type": "c2",
+      "tweet_id": "2135387055685251293",
+      "type": "url",
+      "value": "http://23.94.36.146"
+    },
     "23.95.217.127": {
       "confidence": 0.6,
       "date": "2026-11-30 13:47:20",
@@ -16599,22 +16311,6 @@
       "type": "url",
       "value": "http://24357.6skw.com:24357"
     },
-    "247productions.nl": {
-      "confidence": 0.85,
-      "date": "2026-11-22 14:26:48",
-      "enriched_at": "2026-12-22T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "clickfix",
-        "fakecaptcha",
-        "malware"
-      ],
-      "summary": "ClickFix campaign with fake Cloudflare verification on likely compromised legitimate sites delivering multi-stage PowerShell loaders and shellcode.",
-      "threat_type": "malware",
-      "tweet_id": "2124509907508445362",
-      "type": "domain",
-      "value": "247productions.nl"
-    },
     "2481d52a30729ab545f85c8a40d0c2d4": {
       "confidence": 0.85,
       "date": "2026-11-25 05:53:21",
@@ -16645,6 +16341,20 @@
       "tweet_id": "2133089186441724165",
       "type": "md5",
       "value": "24c0667150ac902e3df93a462fb1a471"
+    },
+    "24f4bc0ac1ca6493102166aa25559abc": {
+      "confidence": 0.55,
+      "date": "2026-12-22 12:19:53",
+      "enriched_at": "2026-12-22T18:40:05Z",
+      "family": null,
+      "suggested_tags": [
+        "malware"
+      ],
+      "summary": "Japanese malware email about electronic invoice issuance with ZIP attachments.",
+      "threat_type": "malware",
+      "tweet_id": "2135349604527042632",
+      "type": "md5",
+      "value": "24f4bc0ac1ca6493102166aa25559abc"
     },
     "24fd79984ddb286154ca98d9f4ff6621592c64115b60660a6d70bc947f413dc4": {
       "confidence": 0.85,
@@ -16879,6 +16589,38 @@
       "type": "ip",
       "value": "27.112.79.97"
     },
+    "27.124.12.236": {
+      "confidence": 0.8,
+      "date": "2026-12-22 12:27:13",
+      "enriched_at": "2026-12-22T18:40:05Z",
+      "family": "ValleyRAT",
+      "suggested_tags": [
+        "valleyrat",
+        "rat",
+        "malware"
+      ],
+      "summary": "Japanese malware email with invoice-themed lure and ZIP attachment, communicating with 27.124.12.236:21308, tagged ValleyRAT.",
+      "threat_type": "malware",
+      "tweet_id": "2135351452310929795",
+      "type": "ip",
+      "value": "27.124.12.236"
+    },
+    "27.124.12.236:21308": {
+      "confidence": 0.8,
+      "date": "2026-12-22 12:27:13",
+      "enriched_at": "2026-12-22T18:40:05Z",
+      "family": "ValleyRAT",
+      "suggested_tags": [
+        "valleyrat",
+        "rat",
+        "malware"
+      ],
+      "summary": "Japanese malware email with invoice-themed lure and ZIP attachment, communicating with 27.124.12.236:21308, tagged ValleyRAT.",
+      "threat_type": "malware",
+      "tweet_id": "2135351452310929795",
+      "type": "url",
+      "value": "http://27.124.12.236:21308"
+    },
     "27.124.4.169": {
       "confidence": 0.55,
       "date": "2026-12-21 16:33:25",
@@ -16979,6 +16721,34 @@
       "tweet_id": "2127430426952089859",
       "type": "url",
       "value": "http://27.124.45.169"
+    },
+    "27.124.46.224": {
+      "confidence": 0.55,
+      "date": "2026-12-22 12:19:55",
+      "enriched_at": "2026-12-22T18:40:05Z",
+      "family": null,
+      "suggested_tags": [
+        "malware"
+      ],
+      "summary": "Additional VSPMsg.dll samples from a Japanese malware campaign communicating with 27.124.46.224:443.",
+      "threat_type": "malware",
+      "tweet_id": "2135349613171494954",
+      "type": "ip",
+      "value": "27.124.46.224"
+    },
+    "27.124.46.224:443": {
+      "confidence": 0.55,
+      "date": "2026-12-22 12:19:55",
+      "enriched_at": "2026-12-22T18:40:05Z",
+      "family": null,
+      "suggested_tags": [
+        "malware"
+      ],
+      "summary": "Additional VSPMsg.dll samples from a Japanese malware campaign communicating with 27.124.46.224:443.",
+      "threat_type": "malware",
+      "tweet_id": "2135349613171494954",
+      "type": "url",
+      "value": "http://27.124.46.224:443"
     },
     "27.124.6.55": {
       "confidence": 0.7,
@@ -17177,23 +16947,6 @@
       "tweet_id": "2132396003924009181",
       "type": "md5",
       "value": "28cc7a702d0775d91473a1f50915313e"
-    },
-    "28f9725fc6a701fc5d3e06c5687c2a842e0cdf79b9b2780fb5a804fc006410e8": {
-      "confidence": 0.8,
-      "date": "2026-11-22 16:52:18",
-      "enriched_at": "2026-12-22T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "clickfix",
-        "infostealer",
-        "stealer",
-        "malware"
-      ],
-      "summary": "Fake GTA VI cloud-streaming client infects Windows with a Rust-based stealer via a ClickFix chain; two related samples referenced.",
-      "threat_type": "malware",
-      "tweet_id": "2124546526764728700",
-      "type": "sha256",
-      "value": "28f9725fc6a701fc5d3e06c5687c2a842e0cdf79b9b2780fb5a804fc006410e8"
     },
     "2915b3f8b703eb744fc54c81f4a9c67f": {
       "confidence": 0.4,
@@ -17560,34 +17313,6 @@
       "type": "sha256",
       "value": "2de1629e7c594eb0c0480bcaf1f629b2c976dfbe571e6f1cc1389cea544aa258"
     },
-    "2e7.420zm3.org": {
-      "confidence": 0.65,
-      "date": "2026-11-22 13:57:17",
-      "enriched_at": "2026-11-22T18:40:03Z",
-      "family": null,
-      "suggested_tags": [
-        "scam"
-      ],
-      "summary": "Fake Rockstar store luring GTA VI fans; the pre-order button runs a TDS redirect chain ending on a Russian cannabis marketplace login page.",
-      "threat_type": "scam",
-      "tweet_id": "2124502482206568726",
-      "type": "domain",
-      "value": "2e7.420zm3.org"
-    },
-    "2e7.420zm3.org/?ref=": {
-      "confidence": 0.65,
-      "date": "2026-11-22 13:57:17",
-      "enriched_at": "2026-11-22T18:40:03Z",
-      "family": null,
-      "suggested_tags": [
-        "scam"
-      ],
-      "summary": "Fake Rockstar store luring GTA VI fans; the pre-order button runs a TDS redirect chain ending on a Russian cannabis marketplace login page.",
-      "threat_type": "scam",
-      "tweet_id": "2124502482206568726",
-      "type": "url",
-      "value": "http://2e7.420zm3.org/?ref="
-    },
     "2ed6af657634ab2ef803aec55a97e324": {
       "confidence": 0.5,
       "date": "2026-12-11 09:11:22",
@@ -17690,6 +17415,21 @@
       "tweet_id": "2129966419848622499",
       "type": "sha256",
       "value": "2f6b1c490a0adddb11bf63724699a0df29cece48e44f66c30b99f0d6396e9f5d"
+    },
+    "2fbbcb6af7b1e735d1650d8e32b4e8c0a77975093fec76661cac11c30c85e470": {
+      "confidence": 0.5,
+      "date": "2026-12-22 16:21:04",
+      "enriched_at": "2026-12-22T18:40:05Z",
+      "family": null,
+      "suggested_tags": [
+        "malware",
+        "rat"
+      ],
+      "summary": "VBS script 'secured_document_access.vbs' related to a Tactical RMM panel, suggesting abuse of remote management tooling.",
+      "threat_type": "malware",
+      "tweet_id": "2135410300857786453",
+      "type": "sha256",
+      "value": "2fbbcb6af7b1e735d1650d8e32b4e8c0a77975093fec76661cac11c30c85e470"
     },
     "2fe1da0f9e6c6b557053e87f49916077e0edb6ab932eb7f98dc7bc948d659db1": {
       "confidence": 0.7,
@@ -18614,20 +18354,6 @@
       "type": "sha256",
       "value": "32df808b6143ee60b12c40815e62679b63ac2040b69cd375975dd94fe60b49dd"
     },
-    "33.3mir3.org": {
-      "confidence": 0.65,
-      "date": "2026-11-22 13:57:17",
-      "enriched_at": "2026-11-22T18:40:03Z",
-      "family": null,
-      "suggested_tags": [
-        "scam"
-      ],
-      "summary": "Fake Rockstar store luring GTA VI fans; the pre-order button runs a TDS redirect chain ending on a Russian cannabis marketplace login page.",
-      "threat_type": "scam",
-      "tweet_id": "2124502482206568726",
-      "type": "domain",
-      "value": "33.3mir3.org"
-    },
     "33152febd3d1a4aad6ea399bcab6be1968f041b87f65ad40b91a41914581ca8a": {
       "confidence": 0.55,
       "date": "2026-12-19 14:09:45",
@@ -19344,22 +19070,6 @@
       "type": "url",
       "value": "http://360bh-microsoft.com/ws"
     },
-    "360careeradvice.com": {
-      "confidence": 0.85,
-      "date": "2026-11-22 14:26:48",
-      "enriched_at": "2026-12-22T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "clickfix",
-        "fakecaptcha",
-        "malware"
-      ],
-      "summary": "ClickFix campaign with fake Cloudflare verification on likely compromised legitimate sites delivering multi-stage PowerShell loaders and shellcode.",
-      "threat_type": "malware",
-      "tweet_id": "2124509907508445362",
-      "type": "domain",
-      "value": "360careeradvice.com"
-    },
     "360gq.com": {
       "confidence": 0.7,
       "date": "2026-12-22 11:56:25",
@@ -19511,22 +19221,6 @@
       "tweet_id": "2132269928204079210",
       "type": "sha256",
       "value": "369de180d290e2f770f95229dcf0b70b3d70a2909867fbdd4c4c86a784d486b5"
-    },
-    "369group.co": {
-      "confidence": 0.85,
-      "date": "2026-11-22 14:26:48",
-      "enriched_at": "2026-12-22T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "clickfix",
-        "fakecaptcha",
-        "malware"
-      ],
-      "summary": "ClickFix campaign with fake Cloudflare verification on likely compromised legitimate sites delivering multi-stage PowerShell loaders and shellcode.",
-      "threat_type": "malware",
-      "tweet_id": "2124509907508445362",
-      "type": "domain",
-      "value": "369group.co"
     },
     "36e04e10b4667e59b0a3a25147b032dc038c5a9971a7df88be80f8882e30dd87": {
       "confidence": 0.7,
@@ -20879,22 +20573,6 @@
       "type": "domain",
       "value": "3okx.cn"
     },
-    "3segundos.com.br": {
-      "confidence": 0.85,
-      "date": "2026-11-22 14:26:48",
-      "enriched_at": "2026-12-22T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "clickfix",
-        "fakecaptcha",
-        "malware"
-      ],
-      "summary": "ClickFix campaign with fake Cloudflare verification on likely compromised legitimate sites delivering multi-stage PowerShell loaders and shellcode.",
-      "threat_type": "malware",
-      "tweet_id": "2124509907508445362",
-      "type": "domain",
-      "value": "3segundos.com.br"
-    },
     "3z4.xyz": {
       "confidence": 0.6,
       "date": "2026-12-01 11:35:30",
@@ -21377,36 +21055,6 @@
       "tweet_id": "2132665886863462472",
       "type": "ip",
       "value": "43.133.175.134"
-    },
-    "43.135.148.43": {
-      "confidence": 0.6,
-      "date": "2026-11-22 13:30:08",
-      "enriched_at": "2026-11-22T18:40:03Z",
-      "family": null,
-      "suggested_tags": [
-        "opendir",
-        "sliver"
-      ],
-      "summary": "Exposed HTTP directory with Python probing scripts, Sliver-related folders, JNDI tooling and HTTP/DNS callback infrastructure aimed at a university portal.",
-      "threat_type": "other",
-      "tweet_id": "2124495647944376454",
-      "type": "ip",
-      "value": "43.135.148.43"
-    },
-    "43.135.148.43:18080": {
-      "confidence": 0.6,
-      "date": "2026-11-22 13:30:08",
-      "enriched_at": "2026-11-22T18:40:03Z",
-      "family": null,
-      "suggested_tags": [
-        "opendir",
-        "sliver"
-      ],
-      "summary": "Exposed HTTP directory with Python probing scripts, Sliver-related folders, JNDI tooling and HTTP/DNS callback infrastructure aimed at a university portal.",
-      "threat_type": "other",
-      "tweet_id": "2124495647944376454",
-      "type": "url",
-      "value": "http://43.135.148.43:18080"
     },
     "43.135.15.21": {
       "confidence": 0.45,
@@ -22677,18 +22325,6 @@
       "tweet_id": "2128918796228309493",
       "type": "url",
       "value": "http://45.149.153.5"
-    },
-    "45.150.10.89": {
-      "confidence": 0.85,
-      "date": "2026-11-22 18:15:54",
-      "enriched_at": "2026-11-23T00:40:04Z",
-      "family": null,
-      "suggested_tags": [],
-      "summary": "Exploitation attempts against Langflow /api/v1/validate/code from eight IPs, trying to steal environment variables and AWS ECS credentials; no confirmed theft.",
-      "threat_type": "vulnerability",
-      "tweet_id": "2124567562596000187",
-      "type": "url",
-      "value": "http://45.150.10.89"
     },
     "45.152.149.8": {
       "confidence": 0.7,
@@ -23967,23 +23603,6 @@
       "type": "sha256",
       "value": "478ed7c1f029f317a6859f8b4fab54fc50a9cc72f5e55d772c27da26b1f1868f"
     },
-    "47bf36bcbb91fe8b103f574bb9b05eecdf2386b962df1a3291a0ccb7f69f66ba": {
-      "confidence": 0.8,
-      "date": "2026-11-22 16:52:18",
-      "enriched_at": "2026-12-22T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "clickfix",
-        "infostealer",
-        "stealer",
-        "malware"
-      ],
-      "summary": "Fake GTA VI cloud-streaming client infects Windows with a Rust-based stealer via a ClickFix chain; two related samples referenced.",
-      "threat_type": "malware",
-      "tweet_id": "2124546526764728700",
-      "type": "sha256",
-      "value": "47bf36bcbb91fe8b103f574bb9b05eecdf2386b962df1a3291a0ccb7f69f66ba"
-    },
     "47compliance.org": {
       "confidence": 0.35,
       "date": "2026-12-17 15:57:57",
@@ -24393,6 +24012,20 @@
       "type": "sha256",
       "value": "4ccfbf4c9f6f8513acbf959cd729bb67e105ca4b61f2657a8ad093426287187e"
     },
+    "4cf0337b2f57ed1f6790dc67202710fd": {
+      "confidence": 0.5,
+      "date": "2026-12-22 12:19:54",
+      "enriched_at": "2026-12-22T18:40:05Z",
+      "family": null,
+      "suggested_tags": [
+        "malware"
+      ],
+      "summary": "VSPMsg.dll samples from a Japanese malware email campaign.",
+      "threat_type": "malware",
+      "tweet_id": "2135349611019846047",
+      "type": "md5",
+      "value": "4cf0337b2f57ed1f6790dc67202710fd"
+    },
     "4cffb5068950840571d20f1d6c24eb4b6b122cf8e471a961f5498eba2bd6f95c": {
       "confidence": 0.85,
       "date": "2026-12-05 09:47:00",
@@ -24456,6 +24089,21 @@
       "tweet_id": "2129150538088337415",
       "type": "sha256",
       "value": "4d2e880dfca581b31e5ac0b1f6c39b8369d8b2ccab0756c61b00658d24668ea2"
+    },
+    "4d327b00a375acb864bd5bbb3c86d571339c944839cca525e0e35f989769d115": {
+      "confidence": 0.75,
+      "date": "2026-12-22 15:31:30",
+      "enriched_at": "2026-12-22T18:40:05Z",
+      "family": "Khepri",
+      "suggested_tags": [
+        "malware",
+        "c2"
+      ],
+      "summary": "IOC list for a macOS malware chain using lookalike termius.net domain, a LaunchDaemon persistence and a Khepri C2 beacon.",
+      "threat_type": "malware",
+      "tweet_id": "2135397826238550522",
+      "type": "sha256",
+      "value": "4d327b00a375acb864bd5bbb3c86d571339c944839cca525e0e35f989769d115"
     },
     "4d4687aa80e0b8e0976ae8a5b62b4f5ab6e7f7305229f4e5e6f4266162a184f5": {
       "confidence": 0.85,
@@ -25860,6 +25508,20 @@
       "type": "sha256",
       "value": "58d15352e7bb0844d52cd32104e9e542e63280747bccc5416df5433de58f3463"
     },
+    "58d57e8558e37d1cc4fa96973dbbe5a5": {
+      "confidence": 0.5,
+      "date": "2026-12-22 12:19:53",
+      "enriched_at": "2026-12-22T18:40:05Z",
+      "family": null,
+      "suggested_tags": [
+        "malware"
+      ],
+      "summary": "Further ZIP attachment hashes and an ISO download from a Japanese invoice-themed malware email campaign.",
+      "threat_type": "malware",
+      "tweet_id": "2135349607043645586",
+      "type": "md5",
+      "value": "58d57e8558e37d1cc4fa96973dbbe5a5"
+    },
     "58d6fec4ba24c32d38c9a0c7c39df3cb0e91f500b323e841121d703c7b718681": {
       "confidence": 0.4,
       "date": "2026-12-04 11:38:33",
@@ -25976,6 +25638,20 @@
       "tweet_id": "2128816277573472431",
       "type": "sha256",
       "value": "597ed061ac707ed539f7a30d5edca5149bfe50f4dcb736e34fec29e4f139f702"
+    },
+    "597fd54280935c564362a5a6903759b41e99e1f75386be2fab9941ffbf28700a": {
+      "confidence": 0.5,
+      "date": "2026-12-22 12:27:14",
+      "enriched_at": "2026-12-22T18:40:05Z",
+      "family": null,
+      "suggested_tags": [
+        "malware"
+      ],
+      "summary": "Executable and a malicious HPSupportAssistant DLL sideloading sample from a Japanese malware email campaign.",
+      "threat_type": "malware",
+      "tweet_id": "2135351455020433630",
+      "type": "sha256",
+      "value": "597fd54280935c564362a5a6903759b41e99e1f75386be2fab9941ffbf28700a"
     },
     "599593cc7e19578a7ef601b5d3ed018e55441d7da444cfc1b7dafa140ec15c17": {
       "confidence": 0.75,
@@ -26127,23 +25803,6 @@
       "tweet_id": "2132548605332586726",
       "type": "sha256",
       "value": "5aaec53db59897d84e55e4ba85545e57afaf8e5809ba8d8d782e9949b9641e42"
-    },
-    "5adde641ee0afab2f89eb04337085b4089685d90990f4d489ba317162b9245de": {
-      "confidence": 0.85,
-      "date": "2026-11-22 13:17:58",
-      "enriched_at": "2026-12-22T06:40:05Z",
-      "family": "Remcos",
-      "suggested_tags": [
-        "remcos",
-        "remcosrat",
-        "rat",
-        "malware"
-      ],
-      "summary": "Fresh Remcos RAT malicious .xls document sample reported from abuse.ch.",
-      "threat_type": "malware",
-      "tweet_id": "2124492587663011910",
-      "type": "sha256",
-      "value": "5adde641ee0afab2f89eb04337085b4089685d90990f4d489ba317162b9245de"
     },
     "5b162de9a52e08ced040535209d051e7": {
       "confidence": 0.55,
@@ -26417,6 +26076,21 @@
       "type": "sha256",
       "value": "5e9894d2ee0407df3c5488a3928e5ded7525491691cbbb51b4e8849387c4c901"
     },
+    "5ea45fbae783a6c4b59a447943b0070f6b07cbcd377de4ffa9255712066bcb90": {
+      "confidence": 0.75,
+      "date": "2026-12-22 15:31:30",
+      "enriched_at": "2026-12-22T18:40:05Z",
+      "family": "Khepri",
+      "suggested_tags": [
+        "malware",
+        "c2"
+      ],
+      "summary": "IOC list for a macOS malware chain using lookalike termius.net domain, a LaunchDaemon persistence and a Khepri C2 beacon.",
+      "threat_type": "malware",
+      "tweet_id": "2135397826238550522",
+      "type": "sha256",
+      "value": "5ea45fbae783a6c4b59a447943b0070f6b07cbcd377de4ffa9255712066bcb90"
+    },
     "5efba4af3f204c996105a6ac9c4f6bb3b25726f215946db3b201c6daf256154d": {
       "confidence": 0.5,
       "date": "2026-12-06 17:16:37",
@@ -26462,6 +26136,21 @@
       "tweet_id": "2132397023748059472",
       "type": "sha256",
       "value": "5f0d90f60cdbb92f1564851096c7a319018b7f62541e9da00bf377052033c665"
+    },
+    "5f4df02d5f7a5a58b80d20cc4bb113a68bac28a1e6cea9dc368557b6c3b21309": {
+      "confidence": 0.75,
+      "date": "2026-12-22 15:31:30",
+      "enriched_at": "2026-12-22T18:40:05Z",
+      "family": "Khepri",
+      "suggested_tags": [
+        "malware",
+        "c2"
+      ],
+      "summary": "IOC list for a macOS malware chain using lookalike termius.net domain, a LaunchDaemon persistence and a Khepri C2 beacon.",
+      "threat_type": "malware",
+      "tweet_id": "2135397826238550522",
+      "type": "sha256",
+      "value": "5f4df02d5f7a5a58b80d20cc4bb113a68bac28a1e6cea9dc368557b6c3b21309"
     },
     "5o5o.info": {
       "confidence": 0.4,
@@ -26563,6 +26252,21 @@
       "type": "md5",
       "value": "603a3dfa921d1c6e585e9a435c823884"
     },
+    "6055ef4fe91462602f9ba812586867ae5bfdbdd7814bace2a15bb096836876ef": {
+      "confidence": 0.75,
+      "date": "2026-12-22 15:31:30",
+      "enriched_at": "2026-12-22T18:40:05Z",
+      "family": "Khepri",
+      "suggested_tags": [
+        "malware",
+        "c2"
+      ],
+      "summary": "IOC list for a macOS malware chain using lookalike termius.net domain, a LaunchDaemon persistence and a Khepri C2 beacon.",
+      "threat_type": "malware",
+      "tweet_id": "2135397826238550522",
+      "type": "sha256",
+      "value": "6055ef4fe91462602f9ba812586867ae5bfdbdd7814bace2a15bb096836876ef"
+    },
     "6072d01b020a0af45d4f0c0c16a2a33bcbd61e9fd1b0d9df748228992ad84bdd": {
       "confidence": 0.85,
       "date": "2026-12-12 15:47:01",
@@ -26609,6 +26313,20 @@
       "tweet_id": "2130245097354612907",
       "type": "md5",
       "value": "6094465034874ba396e87c692907122c"
+    },
+    "60b6edfa810a916fdb3f2c9f3578c1c1": {
+      "confidence": 0.5,
+      "date": "2026-12-22 12:27:14",
+      "enriched_at": "2026-12-22T18:40:05Z",
+      "family": null,
+      "suggested_tags": [
+        "malware"
+      ],
+      "summary": "Executable and a malicious HPSupportAssistant DLL sideloading sample from a Japanese malware email campaign.",
+      "threat_type": "malware",
+      "tweet_id": "2135351455020433630",
+      "type": "md5",
+      "value": "60b6edfa810a916fdb3f2c9f3578c1c1"
     },
     "60c2a0af9e6ba1dc817a2fa3e6b4c74319bdc309582dad4709945cf47ac68601": {
       "confidence": 0.7,
@@ -26682,6 +26400,18 @@
       "tweet_id": "2125474393015099644",
       "type": "url",
       "value": "https://611xzdda.cyou/COnsjasd/"
+    },
+    "61748e3a4cd1e40d0e20a5cddcc4159d023b9eca0d4a7f3a146bb4c60f1ac868": {
+      "confidence": 0.35,
+      "date": "2026-12-22 13:00:06",
+      "enriched_at": "2026-12-22T18:40:05Z",
+      "family": null,
+      "suggested_tags": [],
+      "summary": "Script related to IIS exploitation, whose comments describe its purpose; single SHA256 provided.",
+      "threat_type": "vulnerability",
+      "tweet_id": "2135359724472217647",
+      "type": "sha256",
+      "value": "61748e3a4cd1e40d0e20a5cddcc4159d023b9eca0d4a7f3a146bb4c60f1ac868"
     },
     "617xbdex-kaiyun.cyou": {
       "confidence": 0.9,
@@ -30017,6 +29747,22 @@
       "type": "sha256",
       "value": "77cf93a664941199adc06f39316cb83a9b53652bed162a85fa5014dc8dbd4add"
     },
+    "77f8d8550bafb7fd1bbe2d8c4ebcff8c": {
+      "confidence": 0.8,
+      "date": "2026-12-22 12:52:49",
+      "enriched_at": "2026-12-22T18:40:05Z",
+      "family": "DarkSword",
+      "suggested_tags": [
+        "malware",
+        "c2",
+        "infostealer"
+      ],
+      "summary": "winoo.lol hosts a hidden, device-selective iOS delivery chain (Coruna/DarkSword) with keychain and photo collection and a configured C2.",
+      "threat_type": "malware",
+      "tweet_id": "2135299443159113802",
+      "type": "md5",
+      "value": "77f8d8550bafb7fd1bbe2d8c4ebcff8c"
+    },
     "78.154.103.33": {
       "confidence": 0.85,
       "date": "2026-12-20 15:22:29",
@@ -30516,21 +30262,6 @@
       "type": "md5",
       "value": "7ce5a50e4cfe053d494758cc2cb72911"
     },
-    "7d21007262261255d26e0f0a1d17181d1ec6b3cefc4731405a8f045ab7cd8f55": {
-      "confidence": 0.75,
-      "date": "2026-11-22 17:11:36",
-      "enriched_at": "2026-11-22T18:40:03Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing",
-        "malware"
-      ],
-      "summary": "Chile Poder Judicial impersonation campaign: ZIP to VBS to SCT chain that profiles the host, checks for VMs and gates a third-stage download.",
-      "threat_type": "malware",
-      "tweet_id": "2124551383105851626",
-      "type": "sha256",
-      "value": "7d21007262261255d26e0f0a1d17181d1ec6b3cefc4731405a8f045ab7cd8f55"
-    },
     "7d8dd571d0d1bd0461bb1071b62f5e8505987f6f287e1b2bcac2cfc9e61f0d05": {
       "confidence": 0.75,
       "date": "2026-12-21 10:24:11",
@@ -30991,24 +30722,6 @@
       "tweet_id": "2125579874718908568",
       "type": "ip",
       "value": "8.222.148.117"
-    },
-    "8.8.8.8/resolve?name=": {
-      "confidence": 0.95,
-      "date": "2026-12-22 11:56:56",
-      "enriched_at": "2026-12-22T12:40:05Z",
-      "family": "SalatStealer",
-      "suggested_tags": [
-        "salatstealer",
-        "stealer",
-        "infostealer",
-        "c2",
-        "malware"
-      ],
-      "summary": "SalatStealer loader (AppHost_r62_a.exe) with sandbox evasion, reflective payload loading from bitmap resources; exfiltrates over HTTPS with DoH fallback to listed C2 domains.",
-      "threat_type": "malware",
-      "tweet_id": "2135343830060970232",
-      "type": "url",
-      "value": "https://8.8.8.8/resolve?name="
     },
     "80.253.249.165": {
       "confidence": 0.9,
@@ -32287,6 +32000,21 @@
       "type": "sha256",
       "value": "8524fbc0d73e711e69d60c64f1f1b7bef35c986705880643dd4d5e17779e586d"
     },
+    "8556cbf5f8a334edb4fa53f40c1dfc8e6509ad3490796b510005111113c8f731": {
+      "confidence": 0.75,
+      "date": "2026-12-22 15:31:30",
+      "enriched_at": "2026-12-22T18:40:05Z",
+      "family": "Khepri",
+      "suggested_tags": [
+        "malware",
+        "c2"
+      ],
+      "summary": "IOC list for a macOS malware chain using lookalike termius.net domain, a LaunchDaemon persistence and a Khepri C2 beacon.",
+      "threat_type": "malware",
+      "tweet_id": "2135397826238550522",
+      "type": "sha256",
+      "value": "8556cbf5f8a334edb4fa53f40c1dfc8e6509ad3490796b510005111113c8f731"
+    },
     "85979cd81142f80f8f84a12160e192760916ea3eaebee104be3db85e189c52e3": {
       "confidence": 0.9,
       "date": "2026-11-27 16:04:35",
@@ -33144,6 +32872,20 @@
       "type": "sha256",
       "value": "8bba7660d83498620180f3db3812b1e1797ec0bca09c1de554f2d55c58e2fe10"
     },
+    "8bf84434fb25078851ab93d7337c2f68998a69324837b5548b2d2cae45236922": {
+      "confidence": 0.55,
+      "date": "2026-12-22 16:25:26",
+      "enriched_at": "2026-12-22T18:40:05Z",
+      "family": null,
+      "suggested_tags": [
+        "malware"
+      ],
+      "summary": "Malicious JAR 'UZProAudit_076_XeBEhr.jar' seen from Uzbekistan, linked to the domain my-uz-soliq.com impersonating a tax-themed service.",
+      "threat_type": "malware",
+      "tweet_id": "2135411398406513118",
+      "type": "sha256",
+      "value": "8bf84434fb25078851ab93d7337c2f68998a69324837b5548b2d2cae45236922"
+    },
     "8c172c421129bda890b504e89d1bb72af477be9896b22a576920c050442b4a04": {
       "confidence": 0.85,
       "date": "2026-11-27 11:33:16",
@@ -33265,6 +33007,20 @@
       "tweet_id": "2128433124573081634",
       "type": "md5",
       "value": "8d0884146416cfc82b5a110c74a34ea5"
+    },
+    "8d7ffe94386f039eae3b19323f78a978": {
+      "confidence": 0.55,
+      "date": "2026-12-22 12:19:53",
+      "enriched_at": "2026-12-22T18:40:05Z",
+      "family": null,
+      "suggested_tags": [
+        "malware"
+      ],
+      "summary": "Japanese malware email about electronic invoice issuance with ZIP attachments.",
+      "threat_type": "malware",
+      "tweet_id": "2135349604527042632",
+      "type": "md5",
+      "value": "8d7ffe94386f039eae3b19323f78a978"
     },
     "8d8175e122afcfbc307dcbb66e7a66b9dff3a8cfda58f7a13b943b6afe5d0db5": {
       "confidence": 0.75,
@@ -34478,18 +34234,6 @@
       "type": "url",
       "value": "http://94.143.231.7"
     },
-    "94.156.179.85": {
-      "confidence": 0.85,
-      "date": "2026-11-22 18:15:54",
-      "enriched_at": "2026-11-23T00:40:04Z",
-      "family": null,
-      "suggested_tags": [],
-      "summary": "Exploitation attempts against Langflow /api/v1/validate/code from eight IPs, trying to steal environment variables and AWS ECS credentials; no confirmed theft.",
-      "threat_type": "vulnerability",
-      "tweet_id": "2124567562596000187",
-      "type": "url",
-      "value": "http://94.156.179.85"
-    },
     "94.183.176.100": {
       "confidence": 0.6,
       "date": "2026-12-21 11:57:55",
@@ -34554,20 +34298,6 @@
       "type": "url",
       "value": "http://94.183.186.243:8888"
     },
-    "94.20.94.173": {
-      "confidence": 0.85,
-      "date": "2026-11-22 13:00:57",
-      "enriched_at": "2026-11-22T18:40:03Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Alibaba-themed phishing page hosted on an Azerbaijani host (Delta Telecom, AS215148).",
-      "threat_type": "phishing",
-      "tweet_id": "2124488304439533862",
-      "type": "ip",
-      "value": "94.20.94.173"
-    },
     "94.249.228.212": {
       "confidence": 0.4,
       "date": "2026-12-02 11:54:16",
@@ -34630,21 +34360,6 @@
       "tweet_id": "2121600367184187557",
       "type": "ip",
       "value": "94.72.107.12"
-    },
-    "9455fbe4b234a8371241e2f4ff04e0b6378a6a12076b5376432827d690445bb5": {
-      "confidence": 0.75,
-      "date": "2026-11-22 17:11:36",
-      "enriched_at": "2026-11-22T18:40:03Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing",
-        "malware"
-      ],
-      "summary": "Chile Poder Judicial impersonation campaign: ZIP to VBS to SCT chain that profiles the host, checks for VMs and gates a third-stage download.",
-      "threat_type": "malware",
-      "tweet_id": "2124551383105851626",
-      "type": "sha256",
-      "value": "9455fbe4b234a8371241e2f4ff04e0b6378a6a12076b5376432827d690445bb5"
     },
     "94aaf7ddaf9aa9a33f0b3caaff47cd9f566d408427b2e549c659d6b8ddc74971": {
       "confidence": 0.55,
@@ -34735,21 +34450,6 @@
       "tweet_id": "2125906689559789867",
       "type": "ip",
       "value": "95.135.181.151"
-    },
-    "95.135.181.84": {
-      "confidence": 0.7,
-      "date": "2026-11-22 13:10:10",
-      "enriched_at": "2026-11-22T18:40:03Z",
-      "family": null,
-      "suggested_tags": [
-        "malware",
-        "c2"
-      ],
-      "summary": "Node.js loader reads its C2 IP from an Ethereum transaction 'to' field (EtherHiding-style) and runs a second stage in node -i.",
-      "threat_type": "malware",
-      "tweet_id": "2124490625399529679",
-      "type": "url",
-      "value": "http://95.135.181.84"
     },
     "95.137.189.219": {
       "confidence": 0.8,
@@ -37794,6 +37494,54 @@
       "type": "domain",
       "value": "adidas.mail-verify-center.com"
     },
+    "admin.ayxpg.com": {
+      "confidence": 0.85,
+      "date": "2026-12-22 15:54:27",
+      "enriched_at": "2026-12-22T18:40:05Z",
+      "family": "DarkSword",
+      "suggested_tags": [
+        "c2",
+        "malware",
+        "cryptoscam"
+      ],
+      "summary": "DarkSword iOS exploitation C2 with landing page and exposed admin panel for wallet extraction, command execution and affiliate management.",
+      "threat_type": "c2",
+      "tweet_id": "2135403605075365909",
+      "type": "domain",
+      "value": "admin.ayxpg.com"
+    },
+    "admin.ayxpg.com/rce_loader.js": {
+      "confidence": 0.85,
+      "date": "2026-12-22 15:54:27",
+      "enriched_at": "2026-12-22T18:40:05Z",
+      "family": "DarkSword",
+      "suggested_tags": [
+        "c2",
+        "malware",
+        "cryptoscam"
+      ],
+      "summary": "DarkSword iOS exploitation C2 with landing page and exposed admin panel for wallet extraction, command execution and affiliate management.",
+      "threat_type": "c2",
+      "tweet_id": "2135403605075365909",
+      "type": "url",
+      "value": "https://admin.ayxpg.com/rce_loader.js"
+    },
+    "admin.ayxpg.com:8443": {
+      "confidence": 0.85,
+      "date": "2026-12-22 15:54:27",
+      "enriched_at": "2026-12-22T18:40:05Z",
+      "family": "DarkSword",
+      "suggested_tags": [
+        "c2",
+        "malware",
+        "cryptoscam"
+      ],
+      "summary": "DarkSword iOS exploitation C2 with landing page and exposed admin panel for wallet extraction, command execution and affiliate management.",
+      "threat_type": "c2",
+      "tweet_id": "2135403605075365909",
+      "type": "url",
+      "value": "https://admin.ayxpg.com:8443"
+    },
     "admin.baijia.party": {
       "confidence": 0.6,
       "date": "2026-12-21 10:57:49",
@@ -38020,6 +37768,38 @@
       "type": "url",
       "value": "https://aeon.dawtwlb.cn/pki6ykdj09"
     },
+    "aesc.org": {
+      "confidence": 0.85,
+      "date": "2026-12-22 13:30:37",
+      "enriched_at": "2026-12-22T18:40:05Z",
+      "family": null,
+      "suggested_tags": [
+        "clickfix",
+        "fakecaptcha",
+        "malware"
+      ],
+      "summary": "Domains redirecting to aesc.org were switched to cloudstile.to, a fake Cloudflare security check ClickFix lure.",
+      "threat_type": "malware",
+      "tweet_id": "2135366467382042753",
+      "type": "domain",
+      "value": "aesc.org"
+    },
+    "aesctalent.co": {
+      "confidence": 0.85,
+      "date": "2026-12-22 13:30:37",
+      "enriched_at": "2026-12-22T18:40:05Z",
+      "family": null,
+      "suggested_tags": [
+        "clickfix",
+        "fakecaptcha",
+        "malware"
+      ],
+      "summary": "Domains redirecting to aesc.org were switched to cloudstile.to, a fake Cloudflare security check ClickFix lure.",
+      "threat_type": "malware",
+      "tweet_id": "2135366467382042753",
+      "type": "domain",
+      "value": "aesctalent.co"
+    },
     "af55600c4a62b6366670e34d1e2b9a8af478f70f4d2626331138de34d9e94e73": {
       "confidence": 0.9,
       "date": "2026-12-19 10:11:34",
@@ -38192,6 +37972,20 @@
       "tweet_id": "2131265826867351663",
       "type": "domain",
       "value": "agoda.mail-verify-center.com"
+    },
+    "agznlsyqig44nihyodfjay3fnk33ktjduynv2kwcbsm5nbyarc42q4ad.onion": {
+      "confidence": 0.8,
+      "date": "2026-11-23 00:47:01",
+      "enriched_at": "2026-12-22T18:40:05Z",
+      "family": "GptLocker",
+      "suggested_tags": [
+        "ransomware"
+      ],
+      "summary": "GptLocker ransomware Tor onion site.",
+      "threat_type": "ransomware",
+      "tweet_id": "2124665991724486760",
+      "type": "domain",
+      "value": "agznlsyqig44nihyodfjay3fnk33ktjduynv2kwcbsm5nbyarc42q4ad.onion"
     },
     "ahcztfsy.com": {
       "confidence": 0.8,
@@ -41546,6 +41340,20 @@
       "type": "url",
       "value": "https://asajg.com/gateway/vVGRyw"
     },
+    "aschei-international-th.co": {
+      "confidence": 0.6,
+      "date": "2026-12-22 16:29:56",
+      "enriched_at": "2026-12-22T18:40:05Z",
+      "family": null,
+      "suggested_tags": [
+        "malware"
+      ],
+      "summary": "Malicious JavaScript file 'PO-DE2622042342.js' served from kkyc-jp.co, seen from Turkey, with related domains; sample on MalwareBazaar.",
+      "threat_type": "malware",
+      "tweet_id": "2135412534630891682",
+      "type": "domain",
+      "value": "aschei-international-th.co"
+    },
     "asda.mail-verify-center.com": {
       "confidence": 0.85,
       "date": "2026-12-11 05:52:24",
@@ -42880,6 +42688,23 @@
       "type": "sha256",
       "value": "b5c0345aa6b0413dd004b9adf77452344b97c46e723bc5bf6c57d472cbf910c1"
     },
+    "b5ido-8qg3j96fsd1.lol": {
+      "confidence": 0.8,
+      "date": "2026-12-22 16:46:56",
+      "enriched_at": "2026-12-22T18:40:05Z",
+      "family": "DarkSword",
+      "suggested_tags": [
+        "malware",
+        "c2",
+        "cryptoscam",
+        "infostealer"
+      ],
+      "summary": "Compromised French and other websites injected with an iOS exploit loader (Coruna/DarkSword) enabling keychain theft, crypto wallet theft and WhatsApp scams.",
+      "threat_type": "malware",
+      "tweet_id": "2135416809092247629",
+      "type": "domain",
+      "value": "b5ido-8qg3j96fsd1.lol"
+    },
     "b627b5bbae3ea6e10ad2917721444e230fc719192209c34545fcf41e78b7b62a": {
       "confidence": 0.7,
       "date": "2026-12-13 01:22:20",
@@ -43194,21 +43019,6 @@
       "tweet_id": "2127105128247201874",
       "type": "sha256",
       "value": "ba0ba022e5110d37ddb1d5916e78d073f7be726b0974bffe7e5b08f7ac991f30"
-    },
-    "ba31a732d7a0facacd3993d042558383c81824a49f547da1b8e31ae0853c84fe": {
-      "confidence": 0.75,
-      "date": "2026-11-22 17:11:36",
-      "enriched_at": "2026-11-22T18:40:03Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing",
-        "malware"
-      ],
-      "summary": "Chile Poder Judicial impersonation campaign: ZIP to VBS to SCT chain that profiles the host, checks for VMs and gates a third-stage download.",
-      "threat_type": "malware",
-      "tweet_id": "2124551383105851626",
-      "type": "sha256",
-      "value": "ba31a732d7a0facacd3993d042558383c81824a49f547da1b8e31ae0853c84fe"
     },
     "ba4fa7516e320dff17678e8a98ef4079": {
       "confidence": 0.9,
@@ -44016,6 +43826,20 @@
       "tweet_id": "2125774510758543550",
       "type": "sha256",
       "value": "bfbb45bcca95d637c8f2e235636333e5063fb4dc8066d05adc87fa4ed5b2cb73"
+    },
+    "bfc2a43780723d36a7cb4b2a08d09a03": {
+      "confidence": 0.5,
+      "date": "2026-12-22 12:19:54",
+      "enriched_at": "2026-12-22T18:40:05Z",
+      "family": null,
+      "suggested_tags": [
+        "malware"
+      ],
+      "summary": "VSPMsg.dll samples from a Japanese malware email campaign.",
+      "threat_type": "malware",
+      "tweet_id": "2135349611019846047",
+      "type": "md5",
+      "value": "bfc2a43780723d36a7cb4b2a08d09a03"
     },
     "bfc69179a8b163d459398a1a4421bc51bacd3cef6d0bc6b5a50101e82760e27a": {
       "confidence": 0.5,
@@ -45772,6 +45596,23 @@
       "type": "domain",
       "value": "c.0tx.bar"
     },
+    "c.0tx.bar/coruna/launch.html?c=ag00042": {
+      "confidence": 0.8,
+      "date": "2026-12-22 16:46:56",
+      "enriched_at": "2026-12-22T18:40:05Z",
+      "family": "DarkSword",
+      "suggested_tags": [
+        "malware",
+        "c2",
+        "cryptoscam",
+        "infostealer"
+      ],
+      "summary": "Compromised French and other websites injected with an iOS exploit loader (Coruna/DarkSword) enabling keychain theft, crypto wallet theft and WhatsApp scams.",
+      "threat_type": "malware",
+      "tweet_id": "2135416809092247629",
+      "type": "url",
+      "value": "http://c.0tx.bar/coruna/launch.html?c=AG00042"
+    },
     "c01075dd2f5e339bd80a9cc7f0b1c197": {
       "confidence": 0.5,
       "date": "2026-12-22 10:59:54",
@@ -46443,6 +46284,20 @@
       "type": "sha256",
       "value": "c74c01ad56962380ea7f68453fd42abef6478fe219b0ce1c1fe2317f709b30bf"
     },
+    "c78dd97540bd0f9b4fc6564ca1d2f729": {
+      "confidence": 0.55,
+      "date": "2026-12-22 12:19:55",
+      "enriched_at": "2026-12-22T18:40:05Z",
+      "family": null,
+      "suggested_tags": [
+        "malware"
+      ],
+      "summary": "Additional VSPMsg.dll samples from a Japanese malware campaign communicating with 27.124.46.224:443.",
+      "threat_type": "malware",
+      "tweet_id": "2135349613171494954",
+      "type": "md5",
+      "value": "c78dd97540bd0f9b4fc6564ca1d2f729"
+    },
     "c7c67ef29dba7b827cfa77c513def2a4": {
       "confidence": 0.9,
       "date": "2026-12-16 02:55:29",
@@ -46659,6 +46514,23 @@
       "type": "sha256",
       "value": "ca8a3d195c809adf865d8fcf11e670cbfd50ddfaca6174f553d089b27acca4fa"
     },
+    "cabinet-comptable-egin.fr": {
+      "confidence": 0.8,
+      "date": "2026-12-22 16:46:56",
+      "enriched_at": "2026-12-22T18:40:05Z",
+      "family": "DarkSword",
+      "suggested_tags": [
+        "malware",
+        "c2",
+        "cryptoscam",
+        "infostealer"
+      ],
+      "summary": "Compromised French and other websites injected with an iOS exploit loader (Coruna/DarkSword) enabling keychain theft, crypto wallet theft and WhatsApp scams.",
+      "threat_type": "malware",
+      "tweet_id": "2135416809092247629",
+      "type": "domain",
+      "value": "cabinet-comptable-egin.fr"
+    },
     "cabinet-substitute-moves-ringtones.trycloudflare.com": {
       "confidence": 0.6,
       "date": "2026-11-30 22:41:35",
@@ -46724,6 +46596,40 @@
       "type": "domain",
       "value": "call.eu.com"
     },
+    "camas-logiciels.fr": {
+      "confidence": 0.8,
+      "date": "2026-12-22 16:46:56",
+      "enriched_at": "2026-12-22T18:40:05Z",
+      "family": "DarkSword",
+      "suggested_tags": [
+        "malware",
+        "c2",
+        "cryptoscam",
+        "infostealer"
+      ],
+      "summary": "Compromised French and other websites injected with an iOS exploit loader (Coruna/DarkSword) enabling keychain theft, crypto wallet theft and WhatsApp scams.",
+      "threat_type": "malware",
+      "tweet_id": "2135416809092247629",
+      "type": "domain",
+      "value": "camas-logiciels.fr"
+    },
+    "camas.fr": {
+      "confidence": 0.8,
+      "date": "2026-12-22 16:46:56",
+      "enriched_at": "2026-12-22T18:40:05Z",
+      "family": "DarkSword",
+      "suggested_tags": [
+        "malware",
+        "c2",
+        "cryptoscam",
+        "infostealer"
+      ],
+      "summary": "Compromised French and other websites injected with an iOS exploit loader (Coruna/DarkSword) enabling keychain theft, crypto wallet theft and WhatsApp scams.",
+      "threat_type": "malware",
+      "tweet_id": "2135416809092247629",
+      "type": "domain",
+      "value": "camas.fr"
+    },
     "campaignbuildery.com": {
       "confidence": 0.85,
       "date": "2026-12-06 02:45:08",
@@ -46787,6 +46693,23 @@
       "tweet_id": "2134397813295309074",
       "type": "domain",
       "value": "camper.com"
+    },
+    "campingenfrance.fr": {
+      "confidence": 0.8,
+      "date": "2026-12-22 16:46:56",
+      "enriched_at": "2026-12-22T18:40:05Z",
+      "family": "DarkSword",
+      "suggested_tags": [
+        "malware",
+        "c2",
+        "cryptoscam",
+        "infostealer"
+      ],
+      "summary": "Compromised French and other websites injected with an iOS exploit loader (Coruna/DarkSword) enabling keychain theft, crypto wallet theft and WhatsApp scams.",
+      "threat_type": "malware",
+      "tweet_id": "2135416809092247629",
+      "type": "domain",
+      "value": "campingenfrance.fr"
     },
     "canadapost.mail-verify-center.com": {
       "confidence": 0.85,
@@ -47909,6 +47832,23 @@
       "type": "domain",
       "value": "checkoutopenaibase.com"
     },
+    "chefnicolasserra.fr": {
+      "confidence": 0.8,
+      "date": "2026-12-22 16:46:56",
+      "enriched_at": "2026-12-22T18:40:05Z",
+      "family": "DarkSword",
+      "suggested_tags": [
+        "malware",
+        "c2",
+        "cryptoscam",
+        "infostealer"
+      ],
+      "summary": "Compromised French and other websites injected with an iOS exploit loader (Coruna/DarkSword) enabling keychain theft, crypto wallet theft and WhatsApp scams.",
+      "threat_type": "malware",
+      "tweet_id": "2135416809092247629",
+      "type": "domain",
+      "value": "chefnicolasserra.fr"
+    },
     "chidianfan.si": {
       "confidence": 0.9,
       "date": "2026-12-08 13:57:08",
@@ -48645,6 +48585,22 @@
       "type": "domain",
       "value": "cloudconnect.ink"
     },
+    "cloudstile.to": {
+      "confidence": 0.85,
+      "date": "2026-12-22 13:30:37",
+      "enriched_at": "2026-12-22T18:40:05Z",
+      "family": null,
+      "suggested_tags": [
+        "clickfix",
+        "fakecaptcha",
+        "malware"
+      ],
+      "summary": "Domains redirecting to aesc.org were switched to cloudstile.to, a fake Cloudflare security check ClickFix lure.",
+      "threat_type": "malware",
+      "tweet_id": "2135366467382042753",
+      "type": "domain",
+      "value": "cloudstile.to"
+    },
     "cloudtahoe.cloud": {
       "confidence": 0.8,
       "date": "2026-12-14 04:35:53",
@@ -49015,6 +48971,21 @@
       "type": "domain",
       "value": "commbank.mail-verify-center.com"
     },
+    "commercialblue.screenconnect.com": {
+      "confidence": 0.75,
+      "date": "2026-12-22 13:00:00",
+      "enriched_at": "2026-12-22T18:40:05Z",
+      "family": "ScreenConnect",
+      "suggested_tags": [
+        "phishing",
+        "rat"
+      ],
+      "summary": "Canadian tax-themed lure that installs ScreenConnect and Basic-RMM remote tools via a ScreenConnect relay domain.",
+      "threat_type": "malware",
+      "tweet_id": "2135359700363260358",
+      "type": "domain",
+      "value": "commercialblue.screenconnect.com"
+    },
     "concentra.mountmykey.com": {
       "confidence": 0.7,
       "date": "2026-12-03 08:16:46",
@@ -49089,23 +49060,6 @@
       "tweet_id": "2132757337022607774",
       "type": "domain",
       "value": "connecthelpdesksupport.com"
-    },
-    "connectsup2.click": {
-      "confidence": 0.75,
-      "date": "2026-11-22 14:08:58",
-      "enriched_at": "2026-11-22T18:40:03Z",
-      "family": "ErrTraffic",
-      "suggested_tags": [
-        "clickfix",
-        "fakecaptcha",
-        "c2",
-        "malware"
-      ],
-      "summary": "Second C2 domain of the Win+X fake 'Human Verification' kit (ErrTraffic/Exvicy); injected loaders read the overlay host from a Polygon contract.",
-      "threat_type": "c2",
-      "tweet_id": "2124505421520203916",
-      "type": "domain",
-      "value": "connectsup2.click"
     },
     "connerstrong.mountmykey.com": {
       "confidence": 0.7,
@@ -49596,18 +49550,6 @@
       "tweet_id": "2131265826867351663",
       "type": "domain",
       "value": "creditsuisse.mail-verify-center.com"
-    },
-    "crimebay.im": {
-      "confidence": 0.35,
-      "date": "2026-11-22 13:13:32",
-      "enriched_at": "2026-11-22T18:40:03Z",
-      "family": null,
-      "suggested_tags": [],
-      "summary": "Crimebay.im site referenced as a 'Midripper Checker' by researchers; likely a cybercrime checker tool or marketplace.",
-      "threat_type": "other",
-      "tweet_id": "2124491471046767087",
-      "type": "domain",
-      "value": "crimebay.im"
     },
     "cry.lat": {
       "confidence": 0.85,
@@ -50324,6 +50266,20 @@
       "type": "md5",
       "value": "d455b3b0529d73929fb2f2ecd43b4f75"
     },
+    "d4a24d8b1148b722c3d09344b1a1753a": {
+      "confidence": 0.55,
+      "date": "2026-12-22 12:19:55",
+      "enriched_at": "2026-12-22T18:40:05Z",
+      "family": null,
+      "suggested_tags": [
+        "malware"
+      ],
+      "summary": "Additional VSPMsg.dll samples from a Japanese malware campaign communicating with 27.124.46.224:443.",
+      "threat_type": "malware",
+      "tweet_id": "2135349613171494954",
+      "type": "md5",
+      "value": "d4a24d8b1148b722c3d09344b1a1753a"
+    },
     "d4ae974f2a6cea21ef83928a222b97b9": {
       "confidence": 0.6,
       "date": "2026-12-22 11:08:48",
@@ -51025,6 +50981,20 @@
       "tweet_id": "2131366096057848011",
       "type": "domain",
       "value": "dav.shakras.org"
+    },
+    "db3ea0de4550510ff8f90d6f560e4e45": {
+      "confidence": 0.5,
+      "date": "2026-12-22 12:19:53",
+      "enriched_at": "2026-12-22T18:40:05Z",
+      "family": null,
+      "suggested_tags": [
+        "malware"
+      ],
+      "summary": "Further ZIP attachment hashes and an ISO download from a Japanese invoice-themed malware email campaign.",
+      "threat_type": "malware",
+      "tweet_id": "2135349607043645586",
+      "type": "md5",
+      "value": "db3ea0de4550510ff8f90d6f560e4e45"
     },
     "db6dd622e002b36e74aa48f06252df4db952f9de21475541a1bf7bd77ee54546": {
       "confidence": 0.5,
@@ -52617,6 +52587,21 @@
       "tweet_id": "2125988101885493638",
       "type": "domain",
       "value": "dnow.top"
+    },
+    "dns.termius.net": {
+      "confidence": 0.85,
+      "date": "2026-12-22 15:31:28",
+      "enriched_at": "2026-12-22T18:40:05Z",
+      "family": "Khepri",
+      "suggested_tags": [
+        "c2",
+        "malware"
+      ],
+      "summary": "Payload is a Khepri C2 beacon persisted as a root LaunchDaemon com.apple.neoxagent; beacon C2 is dns.termius.net.",
+      "threat_type": "c2",
+      "tweet_id": "2135397819053982182",
+      "type": "domain",
+      "value": "dns.termius.net"
     },
     "doc.pdf-unico.lat": {
       "confidence": 0.9,
@@ -54447,6 +54432,20 @@
       "tweet_id": "2129848744317477314",
       "type": "sha256",
       "value": "ea346466c5f4c364dd86f070ea5e14c67a784ea3cc0a44644f6668826eb7e25d"
+    },
+    "ea61ebd1a5818456518995a31f26a854": {
+      "confidence": 0.5,
+      "date": "2026-12-22 12:27:14",
+      "enriched_at": "2026-12-22T18:40:05Z",
+      "family": null,
+      "suggested_tags": [
+        "malware"
+      ],
+      "summary": "Executable and a malicious HPSupportAssistant DLL sideloading sample from a Japanese malware email campaign.",
+      "threat_type": "malware",
+      "tweet_id": "2135351455020433630",
+      "type": "md5",
+      "value": "ea61ebd1a5818456518995a31f26a854"
     },
     "ea63dbce84c64c4365e77c3de6bb9db9": {
       "confidence": 0.3,
@@ -58514,6 +58513,21 @@
       "type": "domain",
       "value": "ftp.vietnam852.com"
     },
+    "fuchou.app": {
+      "confidence": 0.75,
+      "date": "2026-12-22 15:00:49",
+      "enriched_at": "2026-12-22T18:40:05Z",
+      "family": "SimpleRemoter",
+      "suggested_tags": [
+        "c2",
+        "rat"
+      ],
+      "summary": "C2 endpoints on www.fuchou.app (/v1/gateway/ and /v1/agent/) tied to the SBI-themed SimpleRemoter campaign.",
+      "threat_type": "c2",
+      "tweet_id": "2135390107213668793",
+      "type": "domain",
+      "value": "fuchou.app"
+    },
     "fudcomcheck.art": {
       "confidence": 0.6,
       "date": "2026-11-25 14:49:43",
@@ -59423,6 +59437,21 @@
       "tweet_id": "2106456234207375699",
       "type": "url",
       "value": "https://github.com/dotnet-runtime-libs/vcredist-packages/releases"
+    },
+    "github.com/enidbetsy200058-hash/hyper/releases/download/v1.0.0/hypersbi2.exe": {
+      "confidence": 0.8,
+      "date": "2026-12-22 15:00:49",
+      "enriched_at": "2026-12-22T18:40:05Z",
+      "family": "SimpleRemoter",
+      "suggested_tags": [
+        "malware",
+        "rat"
+      ],
+      "summary": "GitHub-hosted HYPERSBI2.exe delivered by an SBI-themed phishing lure, identified as the SimpleRemoter remote access tool.",
+      "threat_type": "malware",
+      "tweet_id": "2135390105653346699",
+      "type": "url",
+      "value": "https://github.com/enidbetsy200058-hash/hyper/releases/download/v1.0.0/HYPERSBI2.exe"
     },
     "github.com/ihateapples/ariel-stealer": {
       "confidence": 0.85,
@@ -62825,20 +62854,6 @@
       "type": "domain",
       "value": "gskill.com"
     },
-    "gta6-keys-ru.com": {
-      "confidence": 0.65,
-      "date": "2026-11-22 13:57:17",
-      "enriched_at": "2026-11-22T18:40:03Z",
-      "family": null,
-      "suggested_tags": [
-        "scam"
-      ],
-      "summary": "Fake Rockstar store luring GTA VI fans; the pre-order button runs a TDS redirect chain ending on a Russian cannabis marketplace login page.",
-      "threat_type": "scam",
-      "tweet_id": "2124502482206568726",
-      "type": "domain",
-      "value": "gta6-keys-ru.com"
-    },
     "gta6cloud.cc": {
       "confidence": 0.35,
       "date": "2026-11-23 13:41:56",
@@ -62852,23 +62867,6 @@
       "tweet_id": "2124861006157328875",
       "type": "domain",
       "value": "gta6cloud.cc"
-    },
-    "gta6cloud.nexus": {
-      "confidence": 0.85,
-      "date": "2026-11-22 13:59:48",
-      "enriched_at": "2026-12-22T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "clickfix",
-        "infostealer",
-        "stealer",
-        "malware"
-      ],
-      "summary": "Fake GTA 6 cloud gaming site uses ClickFix to deliver a Rust-based infostealer to Windows users, per Bitdefender.",
-      "threat_type": "malware",
-      "tweet_id": "2124503114451685415",
-      "type": "domain",
-      "value": "gta6cloud.nexus"
     },
     "gta6cloudplay.com": {
       "confidence": 0.8,
@@ -65763,6 +65761,23 @@
       "type": "url",
       "value": "http://is.gd/0YuHWH"
     },
+    "isg-hope.fr": {
+      "confidence": 0.8,
+      "date": "2026-12-22 16:46:56",
+      "enriched_at": "2026-12-22T18:40:05Z",
+      "family": "DarkSword",
+      "suggested_tags": [
+        "malware",
+        "c2",
+        "cryptoscam",
+        "infostealer"
+      ],
+      "summary": "Compromised French and other websites injected with an iOS exploit loader (Coruna/DarkSword) enabling keychain theft, crypto wallet theft and WhatsApp scams.",
+      "threat_type": "malware",
+      "tweet_id": "2135416809092247629",
+      "type": "domain",
+      "value": "isg-hope.fr"
+    },
     "issues.fshipment.com": {
       "confidence": 0.45,
       "date": "2026-12-02 12:08:40",
@@ -66780,21 +66795,6 @@
       "type": "url",
       "value": "https://juyuankj99.com/P1.html"
     },
-    "jwxt.nefu.edu.cn": {
-      "confidence": 0.4,
-      "date": "2026-11-22 13:31:19",
-      "enriched_at": "2026-11-22T18:40:03Z",
-      "family": null,
-      "suggested_tags": [
-        "opendir",
-        "sliver"
-      ],
-      "summary": "Domain of a Chinese university academic portal targeted by probing scripts on an exposed directory. The IOC is the victim, not attacker infrastructure.",
-      "threat_type": "other",
-      "tweet_id": "2124495944901132722",
-      "type": "domain",
-      "value": "jwxt.nefu.edu.cn"
-    },
     "jxpz.net": {
       "confidence": 0.7,
       "date": "2026-11-23 20:19:28",
@@ -67355,6 +67355,34 @@
       "tweet_id": "2127855895249899531",
       "type": "domain",
       "value": "kkagag.net"
+    },
+    "kkyc-jp.co": {
+      "confidence": 0.6,
+      "date": "2026-12-22 16:29:56",
+      "enriched_at": "2026-12-22T18:40:05Z",
+      "family": null,
+      "suggested_tags": [
+        "malware"
+      ],
+      "summary": "Malicious JavaScript file 'PO-DE2622042342.js' served from kkyc-jp.co, seen from Turkey, with related domains; sample on MalwareBazaar.",
+      "threat_type": "malware",
+      "tweet_id": "2135412534630891682",
+      "type": "domain",
+      "value": "kkyc-jp.co"
+    },
+    "kkyc-jp.co/fpttlzbb/po-de2622042342.js": {
+      "confidence": 0.6,
+      "date": "2026-12-22 16:29:56",
+      "enriched_at": "2026-12-22T18:40:05Z",
+      "family": null,
+      "suggested_tags": [
+        "malware"
+      ],
+      "summary": "Malicious JavaScript file 'PO-DE2622042342.js' served from kkyc-jp.co, seen from Turkey, with related domains; sample on MalwareBazaar.",
+      "threat_type": "malware",
+      "tweet_id": "2135412534630891682",
+      "type": "url",
+      "value": "http://kkyc-jp.co/FpttLZbB/PO-DE2622042342.js"
     },
     "kland.75511.site": {
       "confidence": 0.7,
@@ -70319,24 +70347,6 @@
       "type": "url",
       "value": "https://manager-eid927479-wordpress-checkrenewal.colosseum-winterberg.de/Woerd/16eaa7a5d10e6b7430a5c2d027a70ad6/cart.html"
     },
-    "manera.vip": {
-      "confidence": 0.9,
-      "date": "2026-11-22 15:17:44",
-      "enriched_at": "2026-12-22T06:40:05Z",
-      "family": "AZORult",
-      "suggested_tags": [
-        "clickfix",
-        "fakecaptcha",
-        "infostealer",
-        "stealer",
-        "c2"
-      ],
-      "summary": "ClickFix fake Cloudflare CAPTCHA at manera.vip delivers an AZORult-labeled .NET infostealer via a PNG-hidden PowerShell script targeting wallets and browsers.",
-      "threat_type": "malware",
-      "tweet_id": "2124522727214317662",
-      "type": "url",
-      "value": "http://manera.vip"
-    },
     "manlivep.org": {
       "confidence": 0.3,
       "date": "2026-12-03 18:05:44",
@@ -71825,6 +71835,22 @@
       "type": "url",
       "value": "https://mncacompany.com/ftx"
     },
+    "mnn63tu50l8kfz4.icu": {
+      "confidence": 0.8,
+      "date": "2026-12-22 12:52:49",
+      "enriched_at": "2026-12-22T18:40:05Z",
+      "family": "DarkSword",
+      "suggested_tags": [
+        "malware",
+        "c2",
+        "infostealer"
+      ],
+      "summary": "winoo.lol hosts a hidden, device-selective iOS delivery chain (Coruna/DarkSword) with keychain and photo collection and a configured C2.",
+      "threat_type": "malware",
+      "tweet_id": "2135299443159113802",
+      "type": "domain",
+      "value": "mnn63tu50l8kfz4.icu"
+    },
     "mobilecare.me": {
       "confidence": 0.7,
       "date": "2026-12-21 16:25:33",
@@ -72230,6 +72256,23 @@
       "tweet_id": "2128573355749957945",
       "type": "domain",
       "value": "mostbet508.fun"
+    },
+    "mouvementfrancelibre.fr": {
+      "confidence": 0.8,
+      "date": "2026-12-22 16:46:56",
+      "enriched_at": "2026-12-22T18:40:05Z",
+      "family": "DarkSword",
+      "suggested_tags": [
+        "malware",
+        "c2",
+        "cryptoscam",
+        "infostealer"
+      ],
+      "summary": "Compromised French and other websites injected with an iOS exploit loader (Coruna/DarkSword) enabling keychain theft, crypto wallet theft and WhatsApp scams.",
+      "threat_type": "malware",
+      "tweet_id": "2135416809092247629",
+      "type": "domain",
+      "value": "mouvementfrancelibre.fr"
     },
     "moyanpro.com": {
       "confidence": 0.85,
@@ -72791,6 +72834,20 @@
       "tweet_id": "2131265826867351663",
       "type": "domain",
       "value": "muun.mail-verify-center.com"
+    },
+    "my-uz-soliq.com": {
+      "confidence": 0.55,
+      "date": "2026-12-22 16:25:26",
+      "enriched_at": "2026-12-22T18:40:05Z",
+      "family": null,
+      "suggested_tags": [
+        "malware"
+      ],
+      "summary": "Malicious JAR 'UZProAudit_076_XeBEhr.jar' seen from Uzbekistan, linked to the domain my-uz-soliq.com impersonating a tax-themed service.",
+      "threat_type": "malware",
+      "tweet_id": "2135411398406513118",
+      "type": "domain",
+      "value": "my-uz-soliq.com"
     },
     "my.1-password.us.com": {
       "confidence": 0.88,
@@ -74225,20 +74282,6 @@
       "type": "domain",
       "value": "njfrnjnruf.top"
     },
-    "nnmo57xxqhah6i2tydttlvjg7azar6ifek3odif2j5672mvhfq7ojnid.onion": {
-      "confidence": 0.55,
-      "date": "2026-11-22 18:28:57",
-      "enriched_at": "2026-11-23T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "ransomware"
-      ],
-      "summary": "Onion leak-site address listed for a newly added group named Noname057, reported as a ransomware group.",
-      "threat_type": "ransomware",
-      "tweet_id": "2124570849860526331",
-      "type": "domain",
-      "value": "nnmo57xxqhah6i2tydttlvjg7azar6ifek3odif2j5672mvhfq7ojnid.onion"
-    },
     "nobrob.xyz": {
       "confidence": 0.85,
       "date": "2026-12-05 09:47:00",
@@ -74638,34 +74681,6 @@
       "tweet_id": "2128890913640309234",
       "type": "domain",
       "value": "ns.parktons.com"
-    },
-    "ns1.az": {
-      "confidence": 0.85,
-      "date": "2026-11-22 13:00:57",
-      "enriched_at": "2026-11-22T18:40:03Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Alibaba-themed phishing page hosted on an Azerbaijani host (Delta Telecom, AS215148).",
-      "threat_type": "phishing",
-      "tweet_id": "2124488304439533862",
-      "type": "domain",
-      "value": "ns1.az"
-    },
-    "ns1.az/c6/alibaba": {
-      "confidence": 0.85,
-      "date": "2026-11-22 13:00:57",
-      "enriched_at": "2026-11-22T18:40:03Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Alibaba-themed phishing page hosted on an Azerbaijani host (Delta Telecom, AS215148).",
-      "threat_type": "phishing",
-      "tweet_id": "2124488304439533862",
-      "type": "url",
-      "value": "http://ns1.az/c6/alibaba/"
     },
     "nsgggg.com": {
       "confidence": 0.85,
@@ -75311,21 +75326,6 @@
       "type": "domain",
       "value": "onpwnepzp6klxlbywsmynyfxsbfnm4jfksrcztni4dbngkzbf2nb3mqd.onion"
     },
-    "oob.jlns.site": {
-      "confidence": 0.6,
-      "date": "2026-11-22 13:30:08",
-      "enriched_at": "2026-11-22T18:40:03Z",
-      "family": null,
-      "suggested_tags": [
-        "opendir",
-        "sliver"
-      ],
-      "summary": "Exposed HTTP directory with Python probing scripts, Sliver-related folders, JNDI tooling and HTTP/DNS callback infrastructure aimed at a university portal.",
-      "threat_type": "other",
-      "tweet_id": "2124495647944376454",
-      "type": "domain",
-      "value": "oob.jlns.site"
-    },
     "ooe.myserver.com.bd": {
       "confidence": 0.95,
       "date": "2026-12-01 16:59:42",
@@ -75778,6 +75778,36 @@
       "type": "url",
       "value": "http://oz-cloud.com/oz-cloud.zip"
     },
+    "pacloudc.cfd": {
+      "confidence": 0.8,
+      "date": "2026-12-22 15:00:49",
+      "enriched_at": "2026-12-22T18:40:05Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing",
+        "malware"
+      ],
+      "summary": "Japanese phishing email impersonating SBI Securities passkey update, redirecting through pacloudc.cfd to a malware download.",
+      "threat_type": "phishing",
+      "tweet_id": "2135390103715590489",
+      "type": "domain",
+      "value": "pacloudc.cfd"
+    },
+    "pacloudc.cfd/review/1txaflzl": {
+      "confidence": 0.8,
+      "date": "2026-12-22 15:00:49",
+      "enriched_at": "2026-12-22T18:40:05Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing",
+        "malware"
+      ],
+      "summary": "Japanese phishing email impersonating SBI Securities passkey update, redirecting through pacloudc.cfd to a malware download.",
+      "threat_type": "phishing",
+      "tweet_id": "2135390103715590489",
+      "type": "url",
+      "value": "https://pacloudc.cfd/review/1tXaFLZl"
+    },
     "padmaelectricals.com": {
       "confidence": 0.85,
       "date": "2026-12-18 04:52:56",
@@ -75901,6 +75931,23 @@
       "tweet_id": "2128403055179956707",
       "type": "domain",
       "value": "papayaglobal.mountmykey.com"
+    },
+    "paradise-automobile.fr": {
+      "confidence": 0.8,
+      "date": "2026-12-22 16:46:56",
+      "enriched_at": "2026-12-22T18:40:05Z",
+      "family": "DarkSword",
+      "suggested_tags": [
+        "malware",
+        "c2",
+        "cryptoscam",
+        "infostealer"
+      ],
+      "summary": "Compromised French and other websites injected with an iOS exploit loader (Coruna/DarkSword) enabling keychain theft, crypto wallet theft and WhatsApp scams.",
+      "threat_type": "malware",
+      "tweet_id": "2135416809092247629",
+      "type": "domain",
+      "value": "paradise-automobile.fr"
     },
     "paramount.centralus.cloudapp.azure.com": {
       "confidence": 0.5,
@@ -76135,34 +76182,6 @@
       "type": "domain",
       "value": "paulhastings.secureappsettings.com"
     },
-    "pay.finaliza-agora.com": {
-      "confidence": 0.7,
-      "date": "2026-11-22 14:04:39",
-      "enriched_at": "2026-11-22T18:40:03Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Phishing URL on a Brazilian-themed payment page, behind Cloudflare, with victim CPF and name in the query string.",
-      "threat_type": "phishing",
-      "tweet_id": "2124504335174578685",
-      "type": "domain",
-      "value": "pay.finaliza-agora.com"
-    },
-    "pay.finaliza-agora.com/obrigado/upsell2/?cpf=02962877176&amp;nome=bruno&amp;utm_source=fb&amp;utm_medium=jv-ln300+darkpost+3+10%257c1202496834435": {
-      "confidence": 0.7,
-      "date": "2026-11-22 14:04:39",
-      "enriched_at": "2026-11-22T18:40:03Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Phishing URL on a Brazilian-themed payment page, behind Cloudflare, with victim CPF and name in the query string.",
-      "threat_type": "phishing",
-      "tweet_id": "2124504335174578685",
-      "type": "url",
-      "value": "https://pay.finaliza-agora.com/obrigado/upsell2/?cpf=02962877176&amp;nome=Bruno&amp;utm_source=FB&amp;utm_medium=JV-LN300+darkpost+3+10%257C1202496834435"
-    },
     "pay.hub.la/rf7auoq3vdmckmnsagnx": {
       "confidence": 0.6,
       "date": "2026-12-16 00:02:37",
@@ -76352,6 +76371,23 @@
       "tweet_id": "2130308869129642478",
       "type": "url",
       "value": "https://pdfscan-hub.icu/?v=557310&k=c8f8475c27c65f844d55ed9df7ce0e42&s=118.64&m=1"
+    },
+    "peinturesprovencales.fr": {
+      "confidence": 0.8,
+      "date": "2026-12-22 16:46:56",
+      "enriched_at": "2026-12-22T18:40:05Z",
+      "family": "DarkSword",
+      "suggested_tags": [
+        "malware",
+        "c2",
+        "cryptoscam",
+        "infostealer"
+      ],
+      "summary": "Compromised French and other websites injected with an iOS exploit loader (Coruna/DarkSword) enabling keychain theft, crypto wallet theft and WhatsApp scams.",
+      "threat_type": "malware",
+      "tweet_id": "2135416809092247629",
+      "type": "domain",
+      "value": "peinturesprovencales.fr"
     },
     "pennmutual.secureappsettings.com": {
       "confidence": 0.75,
@@ -77515,23 +77551,6 @@
       "tweet_id": "2133503257561440421",
       "type": "domain",
       "value": "prims-facturations.com"
-    },
-    "privacy4.dynu.org": {
-      "confidence": 0.8,
-      "date": "2026-11-22 15:05:00",
-      "enriched_at": "2026-11-22T18:40:03Z",
-      "family": "Kimsuky",
-      "suggested_tags": [
-        "kimsuky",
-        "c2",
-        "apt",
-        "malware"
-      ],
-      "summary": "Kimsuky-attributed C2 domain on a Dynu dynamic DNS host, shared as a daily hunting IOC.",
-      "threat_type": "c2",
-      "tweet_id": "2124519522614816863",
-      "type": "domain",
-      "value": "privacy4.dynu.org"
     },
     "privatel11ayer.com": {
       "confidence": 0.75,
@@ -82862,6 +82881,20 @@
       "type": "domain",
       "value": "shinhan.mail-verify-center.com"
     },
+    "shinko-print-th.co": {
+      "confidence": 0.6,
+      "date": "2026-12-22 16:29:56",
+      "enriched_at": "2026-12-22T18:40:05Z",
+      "family": null,
+      "suggested_tags": [
+        "malware"
+      ],
+      "summary": "Malicious JavaScript file 'PO-DE2622042342.js' served from kkyc-jp.co, seen from Turkey, with related domains; sample on MalwareBazaar.",
+      "threat_type": "malware",
+      "tweet_id": "2135412534630891682",
+      "type": "domain",
+      "value": "shinko-print-th.co"
+    },
     "shinyazvxkdfoqmpht7xyqo2xa2vlqzzalkqqmkfq3nsfbinmkukhjad.onion": {
       "confidence": 0.6,
       "date": "2026-11-23 23:43:32",
@@ -85840,6 +85873,23 @@
       "type": "domain",
       "value": "tearn-li.me"
     },
+    "tec75.fr": {
+      "confidence": 0.8,
+      "date": "2026-12-22 16:46:56",
+      "enriched_at": "2026-12-22T18:40:05Z",
+      "family": "DarkSword",
+      "suggested_tags": [
+        "malware",
+        "c2",
+        "cryptoscam",
+        "infostealer"
+      ],
+      "summary": "Compromised French and other websites injected with an iOS exploit loader (Coruna/DarkSword) enabling keychain theft, crypto wallet theft and WhatsApp scams.",
+      "threat_type": "malware",
+      "tweet_id": "2135416809092247629",
+      "type": "domain",
+      "value": "tec75.fr"
+    },
     "tefhvibe.com": {
       "confidence": 0.15,
       "date": "2026-12-04 15:48:51",
@@ -86009,6 +86059,20 @@
       "tweet_id": "2132683745379717611",
       "type": "domain",
       "value": "tenwriter.com"
+    },
+    "termius.net": {
+      "confidence": 0.7,
+      "date": "2026-12-22 15:31:27",
+      "enriched_at": "2026-12-22T18:40:05Z",
+      "family": null,
+      "suggested_tags": [
+        "malware"
+      ],
+      "summary": "Malware downloads encrypted payload bn.log.enc from www.termius.net, a lookalike of the Termius SSH client domain, and decrypts it with a hardcoded key.",
+      "threat_type": "malware",
+      "tweet_id": "2135397816067309569",
+      "type": "domain",
+      "value": "termius.net"
     },
     "terrascend.mountmykey.com": {
       "confidence": 0.7,
@@ -89639,6 +89703,22 @@
       "type": "domain",
       "value": "windtre.supportassistances.com"
     },
+    "winoo.lol": {
+      "confidence": 0.8,
+      "date": "2026-12-22 12:52:49",
+      "enriched_at": "2026-12-22T18:40:05Z",
+      "family": "DarkSword",
+      "suggested_tags": [
+        "malware",
+        "c2",
+        "infostealer"
+      ],
+      "summary": "winoo.lol hosts a hidden, device-selective iOS delivery chain (Coruna/DarkSword) with keychain and photo collection and a configured C2.",
+      "threat_type": "malware",
+      "tweet_id": "2135299443159113802",
+      "type": "domain",
+      "value": "winoo.lol"
+    },
     "winterproof.center": {
       "confidence": 0.4,
       "date": "2026-12-18 11:34:08",
@@ -90154,38 +90234,6 @@
       "type": "domain",
       "value": "wwppodd6688.com"
     },
-    "www.100kinks.com": {
-      "confidence": 0.85,
-      "date": "2026-11-22 14:26:48",
-      "enriched_at": "2026-12-22T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "clickfix",
-        "fakecaptcha",
-        "malware"
-      ],
-      "summary": "ClickFix campaign with fake Cloudflare verification on likely compromised legitimate sites delivering multi-stage PowerShell loaders and shellcode.",
-      "threat_type": "malware",
-      "tweet_id": "2124509907508445362",
-      "type": "url",
-      "value": "https://www.100kinks.com"
-    },
-    "www.247productions.nl": {
-      "confidence": 0.85,
-      "date": "2026-11-22 14:26:48",
-      "enriched_at": "2026-12-22T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "clickfix",
-        "fakecaptcha",
-        "malware"
-      ],
-      "summary": "ClickFix campaign with fake Cloudflare verification on likely compromised legitimate sites delivering multi-stage PowerShell loaders and shellcode.",
-      "threat_type": "malware",
-      "tweet_id": "2124509907508445362",
-      "type": "url",
-      "value": "https://www.247productions.nl"
-    },
     "www.360gq.com": {
       "confidence": 0.7,
       "date": "2026-12-22 11:56:25",
@@ -90390,18 +90438,6 @@
       "tweet_id": "2128393767761973355",
       "type": "url",
       "value": "http://www.coinbaselock.com"
-    },
-    "www.crimebay.im": {
-      "confidence": 0.35,
-      "date": "2026-11-22 13:13:32",
-      "enriched_at": "2026-11-22T18:40:03Z",
-      "family": null,
-      "suggested_tags": [],
-      "summary": "Crimebay.im site referenced as a 'Midripper Checker' by researchers; likely a cybercrime checker tool or marketplace.",
-      "threat_type": "other",
-      "tweet_id": "2124491471046767087",
-      "type": "url",
-      "value": "https://www.crimebay.im"
     },
     "www.daiichilife-group.com": {
       "confidence": 0.85,
@@ -90657,6 +90693,36 @@
       "tweet_id": "2131262929991573955",
       "type": "url",
       "value": "http://www.flowwpipe.com/d6bz"
+    },
+    "www.fuchou.app/v1/agent": {
+      "confidence": 0.75,
+      "date": "2026-12-22 15:00:49",
+      "enriched_at": "2026-12-22T18:40:05Z",
+      "family": "SimpleRemoter",
+      "suggested_tags": [
+        "c2",
+        "rat"
+      ],
+      "summary": "C2 endpoints on www.fuchou.app (/v1/gateway/ and /v1/agent/) tied to the SBI-themed SimpleRemoter campaign.",
+      "threat_type": "c2",
+      "tweet_id": "2135390107213668793",
+      "type": "url",
+      "value": "https://www.fuchou.app/v1/agent/"
+    },
+    "www.fuchou.app/v1/gateway": {
+      "confidence": 0.75,
+      "date": "2026-12-22 15:00:49",
+      "enriched_at": "2026-12-22T18:40:05Z",
+      "family": "SimpleRemoter",
+      "suggested_tags": [
+        "c2",
+        "rat"
+      ],
+      "summary": "C2 endpoints on www.fuchou.app (/v1/gateway/ and /v1/agent/) tied to the SBI-themed SimpleRemoter campaign.",
+      "threat_type": "c2",
+      "tweet_id": "2135390107213668793",
+      "type": "url",
+      "value": "https://www.fuchou.app/v1/gateway/"
     },
     "www.gglchrome.com.cn/chromesetup-bz64.32.zip": {
       "confidence": 0.85,
@@ -91115,6 +91181,50 @@
       "type": "url",
       "value": "http://www.t52j093vfcgq3gi4fgi1iu.site"
     },
+    "www.termius.net": {
+      "confidence": 0.7,
+      "date": "2026-12-22 15:31:27",
+      "enriched_at": "2026-12-22T18:40:05Z",
+      "family": null,
+      "suggested_tags": [
+        "malware"
+      ],
+      "summary": "Malware downloads encrypted payload bn.log.enc from www.termius.net, a lookalike of the Termius SSH client domain, and decrypts it with a hardcoded key.",
+      "threat_type": "malware",
+      "tweet_id": "2135397816067309569",
+      "type": "url",
+      "value": "http://www.termius.net"
+    },
+    "www.termius.net/api/macstep": {
+      "confidence": 0.75,
+      "date": "2026-12-22 15:31:30",
+      "enriched_at": "2026-12-22T18:40:05Z",
+      "family": "Khepri",
+      "suggested_tags": [
+        "malware",
+        "c2"
+      ],
+      "summary": "IOC list for a macOS malware chain using lookalike termius.net domain, a LaunchDaemon persistence and a Khepri C2 beacon.",
+      "threat_type": "malware",
+      "tweet_id": "2135397826238550522",
+      "type": "url",
+      "value": "http://www.termius.net/api/macstep"
+    },
+    "www.termius.net/td/bn.log.enc": {
+      "confidence": 0.75,
+      "date": "2026-12-22 15:31:30",
+      "enriched_at": "2026-12-22T18:40:05Z",
+      "family": "Khepri",
+      "suggested_tags": [
+        "malware",
+        "c2"
+      ],
+      "summary": "IOC list for a macOS malware chain using lookalike termius.net domain, a LaunchDaemon persistence and a Khepri C2 beacon.",
+      "threat_type": "malware",
+      "tweet_id": "2135397826238550522",
+      "type": "url",
+      "value": "http://www.termius.net/td/bn.log.enc"
+    },
     "www.tuticketmundo.com": {
       "confidence": 0.7,
       "date": "2026-12-21 13:22:35",
@@ -91360,6 +91470,21 @@
       "type": "domain",
       "value": "xasmhg.com"
     },
+    "xasmhg.com/#top": {
+      "confidence": 0.8,
+      "date": "2026-12-22 15:00:49",
+      "enriched_at": "2026-12-22T18:40:05Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing",
+        "malware"
+      ],
+      "summary": "Japanese phishing email impersonating SBI Securities passkey update, redirecting through pacloudc.cfd to a malware download.",
+      "threat_type": "phishing",
+      "tweet_id": "2135390103715590489",
+      "type": "url",
+      "value": "https://xasmhg.com/#top"
+    },
     "xauditor.tower369.com": {
       "confidence": 0.6,
       "date": "2026-12-21 10:57:49",
@@ -91491,34 +91616,6 @@
       "tweet_id": "2117998890343436613",
       "type": "url",
       "value": "https://xiaxiazai.hkg.bcebos.com/kekehua/27.124.41.111.bin"
-    },
-    "xibxw.com": {
-      "confidence": 0.85,
-      "date": "2026-11-22 13:20:03",
-      "enriched_at": "2026-11-22T18:40:03Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Fake Cadbury UK phishing page hosted on xibxw.com, scanned with Webamon.",
-      "threat_type": "phishing",
-      "tweet_id": "2124493110356971520",
-      "type": "domain",
-      "value": "xibxw.com"
-    },
-    "xibxw.com/cdswn6qrxm2/fdscclll2qkusgjadrt85b9ccd?ptf=ms": {
-      "confidence": 0.85,
-      "date": "2026-11-22 13:20:03",
-      "enriched_at": "2026-11-22T18:40:03Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Fake Cadbury UK phishing page hosted on xibxw.com, scanned with Webamon.",
-      "threat_type": "phishing",
-      "tweet_id": "2124493110356971520",
-      "type": "url",
-      "value": "https://xibxw.com/cdswn6QrXM2/FDsCcLLL2qkUSGjaDrT85b9ccd?ptf=ms"
     },
     "xifununozerarepine.online": {
       "confidence": 0.7,
@@ -92594,20 +92691,6 @@
       "type": "url",
       "value": "https://ziticawamego.fun/uvyutomw"
     },
-    "zm420.vip": {
-      "confidence": 0.65,
-      "date": "2026-11-22 13:57:17",
-      "enriched_at": "2026-11-22T18:40:03Z",
-      "family": null,
-      "suggested_tags": [
-        "scam"
-      ],
-      "summary": "Fake Rockstar store luring GTA VI fans; the pre-order button runs a TDS redirect chain ending on a Russian cannabis marketplace login page.",
-      "threat_type": "scam",
-      "tweet_id": "2124502482206568726",
-      "type": "domain",
-      "value": "zm420.vip"
-    },
     "zmodrelay.com": {
       "confidence": 0.8,
       "date": "2026-12-05 09:42:53",
@@ -93161,6 +93244,6 @@
       "value": "\u8acb\u6c42\u66f8\u660e\u7d30\u66f8.pdf.zip"
     }
   },
-  "generated_at": "2026-12-22T12:40:05Z",
+  "generated_at": "2026-12-22T18:40:05Z",
   "window_days": 30
 }
