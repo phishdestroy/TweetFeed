@@ -1,7 +1,7 @@
 ; TweetFeed blocklist - Response Policy Zone (BIND/Unbound/PowerDNS Recursor)
 ; Window: 30 days
-; Entries: 2629
-; Updated: 2026-12-22T01:30:31Z
+; Entries: 2630
+; Updated: 2026-12-22T02:45:29Z
 ; Regenerated every 15 min - poll at most every 15 min
 ; Send If-None-Match (ETag) or If-Modified-Since to receive 304 Not Modified
 ; License: CC0
@@ -10,7 +10,7 @@
 ; Community-reported IOCs. Use at your own risk.
 
 $TTL 300
-@ IN SOA localhost. root.localhost. (1797903031 43200 3600 259200 300)
+@ IN SOA localhost. root.localhost. (1797907529 43200 3600 259200 300)
 @ IN NS localhost.
 
 ; == entries ==
@@ -3420,6 +3420,8 @@ neo.hoprly.com CNAME .
 *.neo.hoprly.com CNAME .
 neodumpsters.sfo3.digitaloceanspaces.com CNAME .
 *.neodumpsters.sfo3.digitaloceanspaces.com CNAME .
+net.zongkun.cc CNAME .
+*.net.zongkun.cc CNAME .
 net06.us CNAME .
 *.net06.us CNAME .
 netbank.mail-verify-center.com CNAME .
