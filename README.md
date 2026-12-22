@@ -54,7 +54,7 @@ If you like the project, please consider:
     </thead>
     <tbody>
     <tr>
-        <th colspan=4>2026-12-22 15:00:19 (UTC)</th>
+        <th colspan=4>2026-12-22 15:15:17 (UTC)</th>
     </tr>
     <tr>
             <th>Today</th>
@@ -187,9 +187,9 @@ Full request/response shapes live in the <a href="https://tweetfeed.live/openapi
 
 | Type | Today | Week | Month | Year |
 | :--- | :---: | :---: | :---: | :---: |
-| **:link: URLs** | 111 | 894 | 4106 | 43804 |
-| **:globe_with_meridians: Domains** | 73 | 597 | 2960 | 36870 |
-| **:triangular_flag_on_post: IPs** | 54 | 365 | 1313 | 9253 |
+| **:link: URLs** | 120 | 903 | 4115 | 43813 |
+| **:globe_with_meridians: Domains** | 75 | 599 | 2962 | 36872 |
+| **:triangular_flag_on_post: IPs** | 58 | 369 | 1317 | 9257 |
 | **:1234: SHA256** | 28 | 262 | 1160 | 4620 |
 | **:1234: MD5** | 40 | 94 | 274 | 2216 |
 
@@ -207,7 +207,7 @@ Full request/response shapes live in the <a href="https://tweetfeed.live/openapi
 | **#phishing** | 16 | 444 | 2275 | 31203 |
 | **#Kimsuky** | 0 | 0 | 75 | 13456 |
 | **#DPRK** | 0 | 1 | 9 | 11696 |
-| **#malware** | 16 | 267 | 1390 | 6185 |
+| **#malware** | 24 | 275 | 1398 | 6193 |
 | **#C2** | 6 | 49 | 215 | 2250 |
 | **#scam** | 0 | 0 | 19 | 1881 |
 | **#ClickFix** | 0 | 160 | 317 | 1841 |
@@ -231,14 +231,14 @@ These are the busiest 10 of <!-- TAG_COUNT_START -->95<!-- TAG_COUNT_END --> tag
 | :--- | :---: | :---: |
 | **#1** | [tdatwja](https://x.com/tdatwja) | 105 |
 | **#2** | [Malwarehunterr](https://x.com/Malwarehunterr) | 50 |
-| **#3** | [LandscapeThreat](https://x.com/LandscapeThreat) | 23 |
-| **#4** | [TheM3gatr0n](https://x.com/TheM3gatr0n) | 23 |
-| **#5** | [masaomi346](https://x.com/masaomi346) | 18 |
-| **#6** | [bomccss](https://x.com/bomccss) | 16 |
+| **#3** | [bomccss](https://x.com/bomccss) | 23 |
+| **#4** | [LandscapeThreat](https://x.com/LandscapeThreat) | 23 |
+| **#5** | [TheM3gatr0n](https://x.com/TheM3gatr0n) | 23 |
+| **#6** | [masaomi346](https://x.com/masaomi346) | 18 |
 | **#7** | [sicehice](https://x.com/sicehice) | 14 |
 | **#8** | [Fact_Finder03](https://x.com/Fact_Finder03) | 10 |
 | **#9** | [suyog41](https://x.com/suyog41) | 9 |
-| **#10** | [SquiblydooBlog](https://x.com/SquiblydooBlog) | 6 |
+| **#10** | [orlof_v](https://x.com/orlof_v) | 8 |
 <!-- TOP_REPORTERS_END -->
 
 </div>
