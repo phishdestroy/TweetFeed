@@ -54,7 +54,7 @@ If you like the project, please consider:
     </thead>
     <tbody>
     <tr>
-        <th colspan=4>2026-12-22 10:00:33 (UTC)</th>
+        <th colspan=4>2026-12-22 10:15:30 (UTC)</th>
     </tr>
     <tr>
             <th>Today</th>
@@ -189,7 +189,7 @@ Full request/response shapes live in the <a href="https://tweetfeed.live/openapi
 | :--- | :---: | :---: | :---: | :---: |
 | **:link: URLs** | 37 | 821 | 4033 | 43731 |
 | **:globe_with_meridians: Domains** | 27 | 552 | 2915 | 36825 |
-| **:triangular_flag_on_post: IPs** | 10 | 321 | 1269 | 9209 |
+| **:triangular_flag_on_post: IPs** | 11 | 322 | 1270 | 9210 |
 | **:1234: SHA256** | 15 | 249 | 1147 | 4607 |
 | **:1234: MD5** | 12 | 66 | 246 | 2188 |
 
@@ -204,7 +204,7 @@ Full request/response shapes live in the <a href="https://tweetfeed.live/openapi
 <!-- TAG_TABLE_START -->
 | Tag | Today | Week | Month | Year |
 | :--- | :---: | :---: | :---: | :---: |
-| **#phishing** | 15 | 445 | 2276 | 31204 |
+| **#phishing** | 16 | 446 | 2277 | 31205 |
 | **#Kimsuky** | 0 | 0 | 75 | 13456 |
 | **#DPRK** | 0 | 1 | 9 | 11696 |
 | **#malware** | 16 | 267 | 1390 | 6185 |
@@ -237,8 +237,8 @@ These are the busiest 10 of <!-- TAG_COUNT_START -->95<!-- TAG_COUNT_END --> tag
 | **#6** | [sicehice](https://x.com/sicehice) | 5 |
 | **#7** | [ShanHolo](https://x.com/ShanHolo) | 4 |
 | **#8** | [SquiblydooBlog](https://x.com/SquiblydooBlog) | 3 |
-| **#9** | [volrant136](https://x.com/volrant136) | 2 |
-| **#10** | [TMRansomMon](https://x.com/TMRansomMon) | 2 |
+| **#9** | [PhishStats](https://x.com/PhishStats) | 2 |
+| **#10** | [volrant136](https://x.com/volrant136) | 2 |
 <!-- TOP_REPORTERS_END -->
 
 </div>
