@@ -54,7 +54,7 @@ If you like the project, please consider:
     </thead>
     <tbody>
     <tr>
-        <th colspan=4>2026-12-22 07:15:30 (UTC)</th>
+        <th colspan=4>2026-12-22 07:30:33 (UTC)</th>
     </tr>
     <tr>
             <th>Today</th>
@@ -187,11 +187,11 @@ Full request/response shapes live in the <a href="https://tweetfeed.live/openapi
 
 | Type | Today | Week | Month | Year |
 | :--- | :---: | :---: | :---: | :---: |
-| **:link: URLs** | 11 | 795 | 4007 | 43705 |
-| **:globe_with_meridians: Domains** | 9 | 534 | 2897 | 36807 |
-| **:triangular_flag_on_post: IPs** | 6 | 317 | 1265 | 9205 |
-| **:1234: SHA256** | 4 | 238 | 1136 | 4596 |
-| **:1234: MD5** | 4 | 58 | 238 | 2180 |
+| **:link: URLs** | 15 | 799 | 4011 | 43709 |
+| **:globe_with_meridians: Domains** | 12 | 537 | 2900 | 36810 |
+| **:triangular_flag_on_post: IPs** | 8 | 319 | 1267 | 9207 |
+| **:1234: SHA256** | 7 | 241 | 1139 | 4599 |
+| **:1234: MD5** | 6 | 60 | 240 | 2182 |
 
 </div>
 
@@ -208,7 +208,7 @@ Full request/response shapes live in the <a href="https://tweetfeed.live/openapi
 | **#Kimsuky** | 0 | 0 | 75 | 13456 |
 | **#DPRK** | 0 | 1 | 9 | 11696 |
 | **#malware** | 6 | 257 | 1380 | 6175 |
-| **#C2** | 3 | 46 | 212 | 2247 |
+| **#C2** | 5 | 48 | 214 | 2249 |
 | **#scam** | 0 | 0 | 19 | 1881 |
 | **#ClickFix** | 0 | 160 | 317 | 1841 |
 | **#APT** | 0 | 36 | 99 | 1550 |
@@ -230,12 +230,12 @@ These are the busiest 10 of <!-- TAG_COUNT_START -->95<!-- TAG_COUNT_END --> tag
 | Number | User | IOCs |
 | :--- | :---: | :---: |
 | **#1** | [masaomi346](https://x.com/masaomi346) | 12 |
-| **#2** | [suyog41](https://x.com/suyog41) | 9 |
-| **#3** | [Fact_Finder03](https://x.com/Fact_Finder03) | 6 |
-| **#4** | [sicehice](https://x.com/sicehice) | 5 |
-| **#5** | [PhishStats](https://x.com/PhishStats) | 1 |
-| **#6** | [fofabot](https://x.com/fofabot) | 1 |
-| **#7** | [-](https://x.com/-) | 0 |
+| **#2** | [tdatwja](https://x.com/tdatwja) | 12 |
+| **#3** | [suyog41](https://x.com/suyog41) | 9 |
+| **#4** | [Fact_Finder03](https://x.com/Fact_Finder03) | 8 |
+| **#5** | [sicehice](https://x.com/sicehice) | 5 |
+| **#6** | [PhishStats](https://x.com/PhishStats) | 1 |
+| **#7** | [fofabot](https://x.com/fofabot) | 1 |
 | **#8** | [-](https://x.com/-) | 0 |
 | **#9** | [-](https://x.com/-) | 0 |
 | **#10** | [-](https://x.com/-) | 0 |
