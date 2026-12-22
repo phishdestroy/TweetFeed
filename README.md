@@ -54,7 +54,7 @@ If you like the project, please consider:
     </thead>
     <tbody>
     <tr>
-        <th colspan=4>2026-12-22 21:00:20 (UTC)</th>
+        <th colspan=4>2026-12-22 21:15:17 (UTC)</th>
     </tr>
     <tr>
             <th>Today</th>
@@ -187,10 +187,10 @@ Full request/response shapes live in the <a href="https://tweetfeed.live/openapi
 
 | Type | Today | Week | Month | Year |
 | :--- | :---: | :---: | :---: | :---: |
-| **:link: URLs** | 163 | 946 | 4158 | 43856 |
-| **:globe_with_meridians: Domains** | 107 | 631 | 2994 | 36904 |
+| **:link: URLs** | 171 | 954 | 4166 | 43864 |
+| **:globe_with_meridians: Domains** | 114 | 638 | 3001 | 36911 |
 | **:triangular_flag_on_post: IPs** | 61 | 372 | 1320 | 9260 |
-| **:1234: SHA256** | 39 | 273 | 1171 | 4631 |
+| **:1234: SHA256** | 45 | 279 | 1177 | 4637 |
 | **:1234: MD5** | 40 | 94 | 274 | 2216 |
 
 </div>
@@ -204,7 +204,7 @@ Full request/response shapes live in the <a href="https://tweetfeed.live/openapi
 <!-- TAG_TABLE_START -->
 | Tag | Today | Week | Month | Year |
 | :--- | :---: | :---: | :---: | :---: |
-| **#phishing** | 16 | 444 | 2275 | 31203 |
+| **#phishing** | 33 | 461 | 2292 | 31220 |
 | **#Kimsuky** | 0 | 0 | 75 | 13456 |
 | **#DPRK** | 0 | 1 | 9 | 11696 |
 | **#malware** | 32 | 283 | 1406 | 6201 |
@@ -230,14 +230,14 @@ These are the busiest 10 of <!-- TAG_COUNT_START -->95<!-- TAG_COUNT_END --> tag
 | Number | User | IOCs |
 | :--- | :---: | :---: |
 | **#1** | [tdatwja](https://x.com/tdatwja) | 105 |
-| **#2** | [Malwarehunterr](https://x.com/Malwarehunterr) | 58 |
+| **#2** | [Malwarehunterr](https://x.com/Malwarehunterr) | 75 |
 | **#3** | [Cybeyes](https://x.com/Cybeyes) | 37 |
 | **#4** | [bomccss](https://x.com/bomccss) | 23 |
 | **#5** | [LandscapeThreat](https://x.com/LandscapeThreat) | 23 |
 | **#6** | [TheM3gatr0n](https://x.com/TheM3gatr0n) | 23 |
 | **#7** | [masaomi346](https://x.com/masaomi346) | 18 |
-| **#8** | [sicehice](https://x.com/sicehice) | 14 |
-| **#9** | [smica83](https://x.com/smica83) | 13 |
+| **#8** | [smica83](https://x.com/smica83) | 17 |
+| **#9** | [sicehice](https://x.com/sicehice) | 14 |
 | **#10** | [moonlock_lab](https://x.com/moonlock_lab) | 11 |
 <!-- TOP_REPORTERS_END -->
 
