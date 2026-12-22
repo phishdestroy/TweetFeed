@@ -54,7 +54,7 @@ If you like the project, please consider:
     </thead>
     <tbody>
     <tr>
-        <th colspan=4>2026-12-22 12:00:34 (UTC)</th>
+        <th colspan=4>2026-12-22 12:15:29 (UTC)</th>
     </tr>
     <tr>
             <th>Today</th>
@@ -187,11 +187,11 @@ Full request/response shapes live in the <a href="https://tweetfeed.live/openapi
 
 | Type | Today | Week | Month | Year |
 | :--- | :---: | :---: | :---: | :---: |
-| **:link: URLs** | 55 | 839 | 4051 | 43749 |
-| **:globe_with_meridians: Domains** | 35 | 560 | 2923 | 36833 |
-| **:triangular_flag_on_post: IPs** | 43 | 354 | 1302 | 9242 |
-| **:1234: SHA256** | 21 | 255 | 1153 | 4613 |
-| **:1234: MD5** | 24 | 78 | 258 | 2200 |
+| **:link: URLs** | 96 | 879 | 4091 | 43789 |
+| **:globe_with_meridians: Domains** | 66 | 590 | 2953 | 36863 |
+| **:triangular_flag_on_post: IPs** | 49 | 360 | 1308 | 9248 |
+| **:1234: SHA256** | 24 | 258 | 1156 | 4616 |
+| **:1234: MD5** | 27 | 81 | 261 | 2203 |
 
 </div>
 
@@ -204,7 +204,7 @@ Full request/response shapes live in the <a href="https://tweetfeed.live/openapi
 <!-- TAG_TABLE_START -->
 | Tag | Today | Week | Month | Year |
 | :--- | :---: | :---: | :---: | :---: |
-| **#phishing** | 16 | 446 | 2277 | 31205 |
+| **#phishing** | 16 | 444 | 2275 | 31203 |
 | **#Kimsuky** | 0 | 0 | 75 | 13456 |
 | **#DPRK** | 0 | 1 | 9 | 11696 |
 | **#malware** | 16 | 267 | 1390 | 6185 |
@@ -229,16 +229,16 @@ These are the busiest 10 of <!-- TAG_COUNT_START -->95<!-- TAG_COUNT_END --> tag
 <!-- TOP_REPORTERS_START -->
 | Number | User | IOCs |
 | :--- | :---: | :---: |
-| **#1** | [tdatwja](https://x.com/tdatwja) | 76 |
-| **#2** | [LandscapeThreat](https://x.com/LandscapeThreat) | 23 |
-| **#3** | [masaomi346](https://x.com/masaomi346) | 18 |
-| **#4** | [sicehice](https://x.com/sicehice) | 14 |
-| **#5** | [Fact_Finder03](https://x.com/Fact_Finder03) | 10 |
-| **#6** | [suyog41](https://x.com/suyog41) | 9 |
-| **#7** | [bomccss](https://x.com/bomccss) | 8 |
-| **#8** | [ShanHolo](https://x.com/ShanHolo) | 4 |
-| **#9** | [crocodylii](https://x.com/crocodylii) | 4 |
-| **#10** | [SquiblydooBlog](https://x.com/SquiblydooBlog) | 3 |
+| **#1** | [tdatwja](https://x.com/tdatwja) | 85 |
+| **#2** | [Malwarehunterr](https://x.com/Malwarehunterr) | 50 |
+| **#3** | [TheM3gatr0n](https://x.com/TheM3gatr0n) | 25 |
+| **#4** | [LandscapeThreat](https://x.com/LandscapeThreat) | 23 |
+| **#5** | [masaomi346](https://x.com/masaomi346) | 18 |
+| **#6** | [sicehice](https://x.com/sicehice) | 14 |
+| **#7** | [Fact_Finder03](https://x.com/Fact_Finder03) | 10 |
+| **#8** | [suyog41](https://x.com/suyog41) | 9 |
+| **#9** | [bomccss](https://x.com/bomccss) | 8 |
+| **#10** | [ShanHolo](https://x.com/ShanHolo) | 4 |
 <!-- TOP_REPORTERS_END -->
 
 </div>
