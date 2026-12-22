@@ -54,7 +54,7 @@ If you like the project, please consider:
     </thead>
     <tbody>
     <tr>
-        <th colspan=4>2026-12-22 12:15:29 (UTC)</th>
+        <th colspan=4>2026-12-22 12:30:20 (UTC)</th>
     </tr>
     <tr>
             <th>Today</th>
@@ -187,11 +187,11 @@ Full request/response shapes live in the <a href="https://tweetfeed.live/openapi
 
 | Type | Today | Week | Month | Year |
 | :--- | :---: | :---: | :---: | :---: |
-| **:link: URLs** | 96 | 879 | 4091 | 43789 |
+| **:link: URLs** | 97 | 880 | 4092 | 43790 |
 | **:globe_with_meridians: Domains** | 66 | 590 | 2953 | 36863 |
-| **:triangular_flag_on_post: IPs** | 49 | 360 | 1308 | 9248 |
-| **:1234: SHA256** | 24 | 258 | 1156 | 4616 |
-| **:1234: MD5** | 27 | 81 | 261 | 2203 |
+| **:triangular_flag_on_post: IPs** | 50 | 361 | 1309 | 9249 |
+| **:1234: SHA256** | 25 | 259 | 1157 | 4617 |
+| **:1234: MD5** | 36 | 90 | 270 | 2212 |
 
 </div>
 
@@ -229,7 +229,7 @@ These are the busiest 10 of <!-- TAG_COUNT_START -->95<!-- TAG_COUNT_END --> tag
 <!-- TOP_REPORTERS_START -->
 | Number | User | IOCs |
 | :--- | :---: | :---: |
-| **#1** | [tdatwja](https://x.com/tdatwja) | 85 |
+| **#1** | [tdatwja](https://x.com/tdatwja) | 97 |
 | **#2** | [Malwarehunterr](https://x.com/Malwarehunterr) | 50 |
 | **#3** | [TheM3gatr0n](https://x.com/TheM3gatr0n) | 25 |
 | **#4** | [LandscapeThreat](https://x.com/LandscapeThreat) | 23 |
