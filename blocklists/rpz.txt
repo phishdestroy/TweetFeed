@@ -1,7 +1,7 @@
 ; TweetFeed blocklist - Response Policy Zone (BIND/Unbound/PowerDNS Recursor)
 ; Window: 30 days
-; Entries: 2654
-; Updated: 2026-12-22T11:45:30Z
+; Entries: 2656
+; Updated: 2026-12-22T12:00:33Z
 ; Regenerated every 15 min - poll at most every 15 min
 ; Send If-None-Match (ETag) or If-Modified-Since to receive 304 Not Modified
 ; License: CC0
@@ -10,7 +10,7 @@
 ; Community-reported IOCs. Use at your own risk.
 
 $TTL 300
-@ IN SOA localhost. root.localhost. (1797939930 43200 3600 259200 300)
+@ IN SOA localhost. root.localhost. (1797940833 43200 3600 259200 300)
 @ IN NS localhost.
 
 ; == entries ==
@@ -70,6 +70,8 @@ $TTL 300
 *.1wtz.com CNAME .
 2026-12-20.zip CNAME .
 *.2026-12-20.zip CNAME .
+2026-12-22.zip CNAME .
+*.2026-12-22.zip CNAME .
 2027-dataleaks.at CNAME .
 *.2027-dataleaks.at CNAME .
 222kiwhjr3vwgmbibxqqn5emuy0hfltf.lambda-url.ap-northeast-3.on.aws CNAME .
@@ -3932,6 +3934,8 @@ qdyzkj.com CNAME .
 *.qdyzkj.com CNAME .
 qhzhusu.com CNAME .
 *.qhzhusu.com CNAME .
+qjvuxi.com CNAME .
+*.qjvuxi.com CNAME .
 qomirel.shop CNAME .
 *.qomirel.shop CNAME .
 qrptnfjltch.com CNAME .
