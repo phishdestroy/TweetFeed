@@ -1,5 +1,5 @@
 {
-  "count": 6128,
+  "count": 6142,
   "dead_tweets": {
     "2124925176165056710": {
       "attempts": 2,
@@ -40,6 +40,10 @@
     "2131732605070393659": {
       "attempts": 2,
       "last_attempt": "2026-12-20T12:40:04Z"
+    },
+    "2132447051124474003": {
+      "attempts": 1,
+      "last_attempt": "2026-12-22T06:40:05Z"
     },
     "2133557361860391180": {
       "attempts": 2,
@@ -6661,6 +6665,21 @@
       "type": "sha256",
       "value": "14514ee4be9831c4928a1a9e90a21b150936b9f14b0b16043b156c2dbae20991"
     },
+    "145407c97d8442629aa0a94b3dea0299": {
+      "confidence": 0.8,
+      "date": "2026-12-22 02:26:47",
+      "enriched_at": "2026-12-22T06:40:05Z",
+      "family": "Mirai",
+      "suggested_tags": [
+        "malware",
+        "trojan"
+      ],
+      "summary": "Mirai-style RCE attempt against ZyXEL devices (CVE-2017-18368) via /cgi-bin/ViewLog.asp, fetching a payload from net.zongkun.cc.",
+      "threat_type": "malware",
+      "tweet_id": "2135200345324507209",
+      "type": "md5",
+      "value": "145407c97d8442629aa0a94b3dea0299"
+    },
     "146.103.126.75": {
       "confidence": 0.7,
       "date": "2026-12-20 14:10:00",
@@ -9483,22 +9502,6 @@
       "tweet_id": "2128095400460472552",
       "type": "ip",
       "value": "165.22.247.105"
-    },
-    "165.232.60.112": {
-      "confidence": 0.6,
-      "date": "2026-11-22 06:00:56",
-      "enriched_at": "2026-11-22T06:40:03Z",
-      "family": null,
-      "suggested_tags": [
-        "stealer",
-        "c2",
-        "infostealer"
-      ],
-      "summary": "Stealer C2 panel reported at IP 165.232.60.112 on port 443, flagged by researchers on X.",
-      "threat_type": "c2",
-      "tweet_id": "2124382603914743944",
-      "type": "ip",
-      "value": "165.232.60.112"
     },
     "165.232.60.112:1975/chromelevator.exe": {
       "confidence": 0.5,
@@ -12373,42 +12376,6 @@
       "type": "ip",
       "value": "188.235.71.205"
     },
-    "188.43.14.13": {
-      "confidence": 0.2,
-      "date": "2026-11-22 06:17:42",
-      "enriched_at": "2026-11-22T18:40:03Z",
-      "family": null,
-      "suggested_tags": [],
-      "summary": "Shell grep/sed one-liner for extracting IP and email pairs from CSV files, with several IPs in the pattern; no explicit threat context.",
-      "threat_type": "other",
-      "tweet_id": "2124386821169979400",
-      "type": "ip",
-      "value": "188.43.14.13"
-    },
-    "188.43.33.25": {
-      "confidence": 0.2,
-      "date": "2026-11-22 06:17:42",
-      "enriched_at": "2026-11-22T18:40:03Z",
-      "family": null,
-      "suggested_tags": [],
-      "summary": "Shell grep/sed one-liner for extracting IP and email pairs from CSV files, with several IPs in the pattern; no explicit threat context.",
-      "threat_type": "other",
-      "tweet_id": "2124386821169979400",
-      "type": "ip",
-      "value": "188.43.33.25"
-    },
-    "188.43.33.250": {
-      "confidence": 0.2,
-      "date": "2026-11-22 06:17:42",
-      "enriched_at": "2026-11-22T18:40:03Z",
-      "family": null,
-      "suggested_tags": [],
-      "summary": "Shell grep/sed one-liner for extracting IP and email pairs from CSV files, with several IPs in the pattern; no explicit threat context.",
-      "threat_type": "other",
-      "tweet_id": "2124386821169979400",
-      "type": "ip",
-      "value": "188.43.33.250"
-    },
     "18aa9ed1c28930a013a52ce36a1b0c48057b78b3a2c1c94e7d29b217f7b0492a": {
       "confidence": 0.1,
       "date": "2026-12-09 10:54:33",
@@ -14141,6 +14108,18 @@
       "type": "domain",
       "value": "1wtz.com"
     },
+    "2.1.0.9": {
+      "confidence": 0.8,
+      "date": "2026-12-22 02:36:10",
+      "enriched_at": "2026-12-22T06:40:05Z",
+      "family": null,
+      "suggested_tags": [],
+      "summary": "Mitel MiCollab AWV unauthenticated remote command execution vulnerability under active exploitation; fixed in MiCollab 10.3 HF1.",
+      "threat_type": "vulnerability",
+      "tweet_id": "2135202706818224144",
+      "type": "ip",
+      "value": "2.1.0.9"
+    },
     "2.152.86.245": {
       "confidence": 0.7,
       "date": "2026-12-20 14:10:00",
@@ -15389,6 +15368,20 @@
       "tweet_id": "2134981688308732294",
       "type": "url",
       "value": "http://212.17.237.210:8787/login"
+    },
+    "212.34.149.159": {
+      "confidence": 0.65,
+      "date": "2026-12-21 23:03:11",
+      "enriched_at": "2026-12-22T06:40:05Z",
+      "family": "ARTEX",
+      "suggested_tags": [
+        "c2"
+      ],
+      "summary": "Operator console rebranded as ARTEX/Hounded (ScopeWeaver fingerprint) at hounded.internet-money.xyz, seen on 76 hosts per Censys.",
+      "threat_type": "c2",
+      "tweet_id": "2135149111443927279",
+      "type": "url",
+      "value": "http://212.34.149.159"
     },
     "212.43.147.164": {
       "confidence": 0.8,
@@ -18820,6 +18813,21 @@
       "type": "sha256",
       "value": "35d7c3bb075218dde2b711e84b2a5c5159c75d170b729ad7c48e6c8f454469e9"
     },
+    "36.137.210.40": {
+      "confidence": 0.8,
+      "date": "2026-12-22 02:26:47",
+      "enriched_at": "2026-12-22T06:40:05Z",
+      "family": "Mirai",
+      "suggested_tags": [
+        "malware",
+        "trojan"
+      ],
+      "summary": "Mirai-style RCE attempt against ZyXEL devices (CVE-2017-18368) via /cgi-bin/ViewLog.asp, fetching a payload from net.zongkun.cc.",
+      "threat_type": "malware",
+      "tweet_id": "2135200345324507209",
+      "type": "ip",
+      "value": "36.137.210.40"
+    },
     "36.255.97.206": {
       "confidence": 0.65,
       "date": "2026-12-17 22:30:38",
@@ -21152,6 +21160,20 @@
       "tweet_id": "2127430426952089859",
       "type": "url",
       "value": "http://43.166.239.166"
+    },
+    "43.167.127.153": {
+      "confidence": 0.85,
+      "date": "2026-12-22 02:01:04",
+      "enriched_at": "2026-12-22T06:40:05Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Phishing site midwesttacticale.com hosted on Tencent infrastructure, reported by PhishStats.",
+      "threat_type": "phishing",
+      "tweet_id": "2135193876646510858",
+      "type": "ip",
+      "value": "43.167.127.153"
     },
     "43.167.172.155": {
       "confidence": 0.85,
@@ -24056,21 +24078,6 @@
       "type": "url",
       "value": "http://5.196.80.66:43963/xoew.sh"
     },
-    "5.230.250.203": {
-      "confidence": 0.7,
-      "date": "2026-11-22 06:28:57",
-      "enriched_at": "2026-11-22T12:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "rat",
-        "c2"
-      ],
-      "summary": "Mini RAT dashboard (C2 panel) hosted at an IP address.",
-      "threat_type": "c2",
-      "tweet_id": "2124389653772153025",
-      "type": "ip",
-      "value": "5.230.250.203"
-    },
     "5.230.74.211": {
       "confidence": 0.8,
       "date": "2026-12-21 16:24:27",
@@ -24892,6 +24899,22 @@
       "type": "sha256",
       "value": "573bf31de338a66d4b7891eecfff642b12beba35e515498c84e56428cbc6e79a"
     },
+    "5748077163.shenma.my": {
+      "confidence": 0.6,
+      "date": "2026-12-22 04:42:00",
+      "enriched_at": "2026-12-22T06:40:05Z",
+      "family": "DarkSword",
+      "suggested_tags": [
+        "phishing",
+        "malware",
+        "cryptoscam"
+      ],
+      "summary": "Fake TRONSCAN site tied to an iOS exploit kit (Coruna/DarkSword), with a malicious domain on shenma.my.",
+      "threat_type": "malware",
+      "tweet_id": "2135234375151501579",
+      "type": "domain",
+      "value": "5748077163.shenma.my"
+    },
     "574db2f7eb12a261fa665fcbf90e5cc8de4d2516b766f3fe3e2a835c54755838": {
       "confidence": 0.6,
       "date": "2026-12-11 10:50:20",
@@ -25331,6 +25354,23 @@
       "tweet_id": "2132548605332586726",
       "type": "sha256",
       "value": "5aaec53db59897d84e55e4ba85545e57afaf8e5809ba8d8d782e9949b9641e42"
+    },
+    "5adde641ee0afab2f89eb04337085b4089685d90990f4d489ba317162b9245de": {
+      "confidence": 0.85,
+      "date": "2026-11-22 13:17:58",
+      "enriched_at": "2026-12-22T06:40:05Z",
+      "family": "Remcos",
+      "suggested_tags": [
+        "remcos",
+        "remcosrat",
+        "rat",
+        "malware"
+      ],
+      "summary": "Fresh Remcos RAT malicious .xls document sample reported from abuse.ch.",
+      "threat_type": "malware",
+      "tweet_id": "2124492587663011910",
+      "type": "sha256",
+      "value": "5adde641ee0afab2f89eb04337085b4089685d90990f4d489ba317162b9245de"
     },
     "5b162de9a52e08ced040535209d051e7": {
       "confidence": 0.55,
@@ -26316,20 +26356,6 @@
       "tweet_id": "2134981688308732294",
       "type": "url",
       "value": "http://64.176.57.245:8787/login"
-    },
-    "64.177.61.78": {
-      "confidence": 0.7,
-      "date": "2026-11-22 06:33:54",
-      "enriched_at": "2026-11-22T12:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "c2"
-      ],
-      "summary": "NoTrack C2 harvest dashboard served at c2.melanch0li.com and the related IP address.",
-      "threat_type": "c2",
-      "tweet_id": "2124390899841110360",
-      "type": "ip",
-      "value": "64.177.61.78"
     },
     "64.224.17.231": {
       "confidence": 0.8,
@@ -27711,6 +27737,22 @@
       "tweet_id": "2131525059642896698",
       "type": "sha256",
       "value": "6ac7a8d860a20aaf2edea1d301f63062f2715093404abe6e5a2184c280a0b702"
+    },
+    "6aecce22bd6f5b8e430d06c60002ef04": {
+      "confidence": 0.9,
+      "date": "2026-12-22 03:23:48",
+      "enriched_at": "2026-12-22T06:40:05Z",
+      "family": "Quasar RAT",
+      "suggested_tags": [
+        "rat",
+        "malware",
+        "c2"
+      ],
+      "summary": "Quasar RAT distributed through RAR archives posing as contract and cargo notices; C2 on zsvvverty.store.",
+      "threat_type": "malware",
+      "tweet_id": "2135214694419845599",
+      "type": "md5",
+      "value": "6aecce22bd6f5b8e430d06c60002ef04"
     },
     "6af713846172af820f5133f10c2487743b69a938a8b56ffbfde11e224713e3a7": {
       "confidence": 0.4,
@@ -33753,20 +33795,6 @@
       "type": "url",
       "value": "http://95.133.161.154:7443"
     },
-    "95.133.167.162": {
-      "confidence": 0.7,
-      "date": "2026-11-22 06:36:33",
-      "enriched_at": "2026-11-22T12:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "c2"
-      ],
-      "summary": "Viper C2 panel on port 4001 at an IP address.",
-      "threat_type": "c2",
-      "tweet_id": "2124391568945860880",
-      "type": "ip",
-      "value": "95.133.167.162"
-    },
     "95.135.181.151": {
       "confidence": 0.6,
       "date": "2026-11-26 10:57:06",
@@ -33825,6 +33853,21 @@
       "tweet_id": "2132404474555592714",
       "type": "url",
       "value": "http://95.179.147.135"
+    },
+    "95.179.147.135:8080/cloud/3rd/3rd.dll": {
+      "confidence": 0.85,
+      "date": "2026-12-22 03:30:13",
+      "enriched_at": "2026-12-22T06:40:05Z",
+      "family": "HarborRAT",
+      "suggested_tags": [
+        "rat",
+        "malware"
+      ],
+      "summary": "HarborRAT delivered via a fake JoinToDesk installer zip; it downloads a DLL payload from an IP-hosted server.",
+      "threat_type": "malware",
+      "tweet_id": "2135216310405693657",
+      "type": "url",
+      "value": "http://95.179.147.135:8080/cloud/3rd/3rd.dll"
     },
     "95.181.173.169": {
       "confidence": 0.6,
@@ -35176,6 +35219,22 @@
       "type": "sha256",
       "value": "a030484491ba378c1bcaddb1105e14f58fea0cdb3a857cea8760814d736d8f49"
     },
+    "a08fefd9904422892cb1aad6b47038cc": {
+      "confidence": 0.9,
+      "date": "2026-12-22 03:23:48",
+      "enriched_at": "2026-12-22T06:40:05Z",
+      "family": "Quasar RAT",
+      "suggested_tags": [
+        "rat",
+        "malware",
+        "c2"
+      ],
+      "summary": "Quasar RAT distributed through RAR archives posing as contract and cargo notices; C2 on zsvvverty.store.",
+      "threat_type": "malware",
+      "tweet_id": "2135214694419845599",
+      "type": "md5",
+      "value": "a08fefd9904422892cb1aad6b47038cc"
+    },
     "a0c2a1ba63a94b750b1bc8402f7e0e433b40b3afa52195e4d7f9bbf835ad6824": {
       "confidence": 0.8,
       "date": "2026-12-07 09:42:28",
@@ -35713,6 +35772,21 @@
       "tweet_id": "2133436424082850287",
       "type": "md5",
       "value": "a6daef4e405c885be6cc171bd5273786"
+    },
+    "a769a787bf776b9de4e103134031264e": {
+      "confidence": 0.85,
+      "date": "2026-12-22 03:30:13",
+      "enriched_at": "2026-12-22T06:40:05Z",
+      "family": "HarborRAT",
+      "suggested_tags": [
+        "rat",
+        "malware"
+      ],
+      "summary": "HarborRAT delivered via a fake JoinToDesk installer zip; it downloads a DLL payload from an IP-hosted server.",
+      "threat_type": "malware",
+      "tweet_id": "2135216310405693657",
+      "type": "md5",
+      "value": "a769a787bf776b9de4e103134031264e"
     },
     "a7f02027858161472bd03189db883120022236a4b4fc357f031985c245df8f53": {
       "confidence": 0.1,
@@ -39425,34 +39499,6 @@
       "type": "domain",
       "value": "aporiacpke7wyksh6yzyxbhfvvmy3x46jnbrbgdhh3qidwnrg3kbggad.onion"
     },
-    "app-kleinanzeigen.de": {
-      "confidence": 0.9,
-      "date": "2026-11-22 02:03:52",
-      "enriched_at": "2026-11-22T06:40:03Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Phishing page impersonating Kleinanzeigen login at app-kleinanzeigen.de, hosted on a STRATO IP in Germany.",
-      "threat_type": "phishing",
-      "tweet_id": "2124322942783717418",
-      "type": "domain",
-      "value": "app-kleinanzeigen.de"
-    },
-    "app-kleinanzeigen.de/login.php?state=hv9ixkbkynfzxuzy0vpehxlkcpkxeaj4rijpwgodut": {
-      "confidence": 0.9,
-      "date": "2026-11-22 02:03:52",
-      "enriched_at": "2026-11-22T06:40:03Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Phishing page impersonating Kleinanzeigen login at app-kleinanzeigen.de, hosted on a STRATO IP in Germany.",
-      "threat_type": "phishing",
-      "tweet_id": "2124322942783717418",
-      "type": "url",
-      "value": "https://app-kleinanzeigen.de/login.php?state=HV9IXKbkynFZxuZY0vPEhXLkcPkxeaJ4RIjPwGOduT"
-    },
     "app-okx.net.cn": {
       "confidence": 0.75,
       "date": "2026-12-04 22:17:25",
@@ -41631,6 +41677,22 @@
       "type": "sha256",
       "value": "b469e519ae1091242aaeb9786190fd1b749852e1b1a2e22379d0feccd081d016"
     },
+    "b49f417247ec5d92ab8e21e66a958f76c3707c351e5b7b5081ae9a7f5b7ef36e": {
+      "confidence": 0.8,
+      "date": "2026-12-22 01:11:16",
+      "enriched_at": "2026-12-22T06:40:05Z",
+      "family": null,
+      "suggested_tags": [
+        "android",
+        "malware",
+        "phishing"
+      ],
+      "summary": "Android malware disguised as an Aeon app, distributed via a phishing site at midwesttacticale.com.",
+      "threat_type": "malware",
+      "tweet_id": "2135181342006809068",
+      "type": "sha256",
+      "value": "b49f417247ec5d92ab8e21e66a958f76c3707c351e5b7b5081ae9a7f5b7ef36e"
+    },
     "b4a1adbe5f29b5b99269081b10619fb47fb6d1cf67bf3a11e582c328997c79e9": {
       "confidence": 0.3,
       "date": "2026-12-01 21:53:21",
@@ -42020,6 +42082,22 @@
       "tweet_id": "2131146432128360637",
       "type": "sha256",
       "value": "b8ae9f9c5654bf723e75d6c439317abf57d2a6f79cd55831126e0286cc53142d"
+    },
+    "b8b0854126f2f3d37013e524bf9457820a0be6972f4a570ef9722b59ee3d155b": {
+      "confidence": 0.8,
+      "date": "2026-12-22 01:02:31",
+      "enriched_at": "2026-12-22T06:40:05Z",
+      "family": null,
+      "suggested_tags": [
+        "android",
+        "malware",
+        "phishing"
+      ],
+      "summary": "Android malware disguised as a webcam app, distributed via a phishing site at fentanylfacta.com.",
+      "threat_type": "malware",
+      "tweet_id": "2135179139368050749",
+      "type": "sha256",
+      "value": "b8b0854126f2f3d37013e524bf9457820a0be6972f4a570ef9722b59ee3d155b"
     },
     "b97730ba59b158f400e67050406cb3ea": {
       "confidence": 0.8,
@@ -56161,6 +56239,22 @@
       "type": "domain",
       "value": "feiralargodaordem.com.br"
     },
+    "fentanylfacta.com": {
+      "confidence": 0.8,
+      "date": "2026-12-22 01:02:31",
+      "enriched_at": "2026-12-22T06:40:05Z",
+      "family": null,
+      "suggested_tags": [
+        "android",
+        "malware",
+        "phishing"
+      ],
+      "summary": "Android malware disguised as a webcam app, distributed via a phishing site at fentanylfacta.com.",
+      "threat_type": "malware",
+      "tweet_id": "2135179139368050749",
+      "type": "domain",
+      "value": "fentanylfacta.com"
+    },
     "feylog.com": {
       "confidence": 0.45,
       "date": "2026-12-11 05:40:54",
@@ -63001,6 +63095,20 @@
       "type": "domain",
       "value": "hotels.mail-verify-center.com"
     },
+    "hounded.internet-money.xyz": {
+      "confidence": 0.65,
+      "date": "2026-12-21 23:03:11",
+      "enriched_at": "2026-12-22T06:40:05Z",
+      "family": "ARTEX",
+      "suggested_tags": [
+        "c2"
+      ],
+      "summary": "Operator console rebranded as ARTEX/Hounded (ScopeWeaver fingerprint) at hounded.internet-money.xyz, seen on 76 hosts per Censys.",
+      "threat_type": "c2",
+      "tweet_id": "2135149111443927279",
+      "type": "domain",
+      "value": "hounded.internet-money.xyz"
+    },
     "hsbc.mail-verify-center.com": {
       "confidence": 0.85,
       "date": "2026-12-11 05:52:24",
@@ -68898,6 +69006,24 @@
       "type": "url",
       "value": "https://manager-eid927479-wordpress-checkrenewal.colosseum-winterberg.de/Woerd/16eaa7a5d10e6b7430a5c2d027a70ad6/cart.html"
     },
+    "manera.vip": {
+      "confidence": 0.9,
+      "date": "2026-11-22 15:17:44",
+      "enriched_at": "2026-12-22T06:40:05Z",
+      "family": "AZORult",
+      "suggested_tags": [
+        "clickfix",
+        "fakecaptcha",
+        "infostealer",
+        "stealer",
+        "c2"
+      ],
+      "summary": "ClickFix fake Cloudflare CAPTCHA at manera.vip delivers an AZORult-labeled .NET infostealer via a PNG-hidden PowerShell script targeting wallets and browsers.",
+      "threat_type": "malware",
+      "tweet_id": "2124522727214317662",
+      "type": "url",
+      "value": "http://manera.vip"
+    },
     "manlivep.org": {
       "confidence": 0.3,
       "date": "2026-12-03 18:05:44",
@@ -69994,6 +70120,22 @@
       "tweet_id": "2125137506374943148",
       "type": "domain",
       "value": "microsoftsignin.azurewebsites.net"
+    },
+    "midwesttacticale.com": {
+      "confidence": 0.8,
+      "date": "2026-12-22 01:11:16",
+      "enriched_at": "2026-12-22T06:40:05Z",
+      "family": null,
+      "suggested_tags": [
+        "android",
+        "malware",
+        "phishing"
+      ],
+      "summary": "Android malware disguised as an Aeon app, distributed via a phishing site at midwesttacticale.com.",
+      "threat_type": "malware",
+      "tweet_id": "2135181342006809068",
+      "type": "domain",
+      "value": "midwesttacticale.com"
     },
     "mijn.overheid.berichtenbox.nl.bc1qqxg2n52zmawfxer0sqmlv5wfulcm08r5edqf4u.psrsteels.com": {
       "confidence": 0.9,
@@ -71998,6 +72140,36 @@
       "tweet_id": "2133411383786303748",
       "type": "url",
       "value": "https://neodumpsters.sfo3.digitaloceanspaces.com/ScreenConnect.ClientSetup.msi"
+    },
+    "net.zongkun.cc": {
+      "confidence": 0.8,
+      "date": "2026-12-22 02:26:47",
+      "enriched_at": "2026-12-22T06:40:05Z",
+      "family": "Mirai",
+      "suggested_tags": [
+        "malware",
+        "trojan"
+      ],
+      "summary": "Mirai-style RCE attempt against ZyXEL devices (CVE-2017-18368) via /cgi-bin/ViewLog.asp, fetching a payload from net.zongkun.cc.",
+      "threat_type": "malware",
+      "tweet_id": "2135200345324507209",
+      "type": "domain",
+      "value": "net.zongkun.cc"
+    },
+    "net.zongkun.cc/ax1ftucn5iyx7arj584fo7rkbp8k3b2nvudxeuproreaxe2m0ziuhjdjbbr3bewm": {
+      "confidence": 0.8,
+      "date": "2026-12-22 02:26:47",
+      "enriched_at": "2026-12-22T06:40:05Z",
+      "family": "Mirai",
+      "suggested_tags": [
+        "malware",
+        "trojan"
+      ],
+      "summary": "Mirai-style RCE attempt against ZyXEL devices (CVE-2017-18368) via /cgi-bin/ViewLog.asp, fetching a payload from net.zongkun.cc.",
+      "threat_type": "malware",
+      "tweet_id": "2135200345324507209",
+      "type": "url",
+      "value": "http://net.zongkun.cc/ax1fTUCN5iyx7ARj584fO7RKbp8k3B2nvUDxeUPrOReAxE2m0ziuhjdjBBr3Bewm"
     },
     "net06.us": {
       "confidence": 0.8,
@@ -78378,6 +78550,34 @@
       "type": "url",
       "value": "http://rewardsrebtelpoint.com/e5MzQ7XrLp2VsTkYhJ9B"
     },
+    "rewkzc.com": {
+      "confidence": 0.9,
+      "date": "2026-12-22 05:44:46",
+      "enriched_at": "2026-12-22T06:40:05Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Phishing site impersonating a Pok\u00e9mon card game, hosted at rewkzc.com/login.",
+      "threat_type": "phishing",
+      "tweet_id": "2135250171479130330",
+      "type": "domain",
+      "value": "rewkzc.com"
+    },
+    "rewkzc.com/login": {
+      "confidence": 0.9,
+      "date": "2026-12-22 05:44:46",
+      "enriched_at": "2026-12-22T06:40:05Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Phishing site impersonating a Pok\u00e9mon card game, hosted at rewkzc.com/login.",
+      "threat_type": "phishing",
+      "tweet_id": "2135250171479130330",
+      "type": "url",
+      "value": "https://rewkzc.com/login"
+    },
     "rfdty.j3.ink": {
       "confidence": 0.55,
       "date": "2026-12-05 21:21:57",
@@ -84565,21 +84765,6 @@
       "type": "url",
       "value": "https://tinyurl.com/udm121026"
     },
-    "tlschssl22read.cc": {
-      "confidence": 0.7,
-      "date": "2026-11-22 02:20:50",
-      "enriched_at": "2026-11-22T06:40:03Z",
-      "family": null,
-      "suggested_tags": [
-        "clickfix",
-        "malware"
-      ],
-      "summary": "Compromised site redirecting to ClickFix malicious domain tlschssl22read.cc, used to trick users into running malicious commands.",
-      "threat_type": "malware",
-      "tweet_id": "2124327215550939609",
-      "type": "domain",
-      "value": "tlschssl22read.cc"
-    },
     "tmessages2.firebaseio.com": {
       "confidence": 0.75,
       "date": "2026-12-09 11:43:30",
@@ -84890,6 +85075,22 @@
       "tweet_id": "2132619172920107295",
       "type": "domain",
       "value": "tronecan.io"
+    },
+    "tronsanc.org": {
+      "confidence": 0.6,
+      "date": "2026-12-22 04:42:00",
+      "enriched_at": "2026-12-22T06:40:05Z",
+      "family": "DarkSword",
+      "suggested_tags": [
+        "phishing",
+        "malware",
+        "cryptoscam"
+      ],
+      "summary": "Fake TRONSCAN site tied to an iOS exploit kit (Coruna/DarkSword), with a malicious domain on shenma.my.",
+      "threat_type": "malware",
+      "tweet_id": "2135234375151501579",
+      "type": "domain",
+      "value": "tronsanc.org"
     },
     "truist.mail-verify-center.com": {
       "confidence": 0.85,
@@ -90373,6 +90574,22 @@
       "type": "domain",
       "value": "zdazs.com"
     },
+    "zefqywfresghjkgvgtezsa.abifeedsa.com": {
+      "confidence": 0.9,
+      "date": "2026-12-22 03:23:48",
+      "enriched_at": "2026-12-22T06:40:05Z",
+      "family": "Quasar RAT",
+      "suggested_tags": [
+        "rat",
+        "malware",
+        "c2"
+      ],
+      "summary": "Quasar RAT distributed through RAR archives posing as contract and cargo notices; C2 on zsvvverty.store.",
+      "threat_type": "malware",
+      "tweet_id": "2135214694419845599",
+      "type": "domain",
+      "value": "zefqywfresghjkgvgtezsa.abifeedsa.com"
+    },
     "zeframllc.com": {
       "confidence": 0.2,
       "date": "2026-12-02 03:06:23",
@@ -90827,6 +91044,22 @@
       "type": "url",
       "value": "http://zsvvverty.site:4782"
     },
+    "zsvvverty.store": {
+      "confidence": 0.9,
+      "date": "2026-12-22 03:23:48",
+      "enriched_at": "2026-12-22T06:40:05Z",
+      "family": "Quasar RAT",
+      "suggested_tags": [
+        "rat",
+        "malware",
+        "c2"
+      ],
+      "summary": "Quasar RAT distributed through RAR archives posing as contract and cargo notices; C2 on zsvvverty.store.",
+      "threat_type": "malware",
+      "tweet_id": "2135214694419845599",
+      "type": "domain",
+      "value": "zsvvverty.store"
+    },
     "zu.adsaosjai.cfd": {
       "confidence": 0.8,
       "date": "2026-12-03 14:52:09",
@@ -91062,6 +91295,6 @@
       "value": "\u8acb\u6c42\u66f8\u660e\u7d30\u66f8.pdf.zip"
     }
   },
-  "generated_at": "2026-12-22T00:40:04Z",
+  "generated_at": "2026-12-22T06:40:05Z",
   "window_days": 30
 }
