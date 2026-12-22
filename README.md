@@ -54,7 +54,7 @@ If you like the project, please consider:
     </thead>
     <tbody>
     <tr>
-        <th colspan=4>2026-12-22 16:45:16 (UTC)</th>
+        <th colspan=4>2026-12-22 17:00:21 (UTC)</th>
     </tr>
     <tr>
             <th>Today</th>
@@ -187,8 +187,8 @@ Full request/response shapes live in the <a href="https://tweetfeed.live/openapi
 
 | Type | Today | Week | Month | Year |
 | :--- | :---: | :---: | :---: | :---: |
-| **:link: URLs** | 135 | 918 | 4130 | 43828 |
-| **:globe_with_meridians: Domains** | 83 | 607 | 2970 | 36880 |
+| **:link: URLs** | 154 | 937 | 4149 | 43847 |
+| **:globe_with_meridians: Domains** | 101 | 625 | 2988 | 36898 |
 | **:triangular_flag_on_post: IPs** | 59 | 370 | 1318 | 9258 |
 | **:1234: SHA256** | 36 | 270 | 1168 | 4628 |
 | **:1234: MD5** | 40 | 94 | 274 | 2216 |
@@ -231,14 +231,14 @@ These are the busiest 10 of <!-- TAG_COUNT_START -->95<!-- TAG_COUNT_END --> tag
 | :--- | :---: | :---: |
 | **#1** | [tdatwja](https://x.com/tdatwja) | 105 |
 | **#2** | [Malwarehunterr](https://x.com/Malwarehunterr) | 58 |
-| **#3** | [bomccss](https://x.com/bomccss) | 23 |
-| **#4** | [LandscapeThreat](https://x.com/LandscapeThreat) | 23 |
-| **#5** | [TheM3gatr0n](https://x.com/TheM3gatr0n) | 23 |
-| **#6** | [masaomi346](https://x.com/masaomi346) | 18 |
-| **#7** | [sicehice](https://x.com/sicehice) | 14 |
-| **#8** | [moonlock_lab](https://x.com/moonlock_lab) | 11 |
-| **#9** | [smica83](https://x.com/smica83) | 11 |
-| **#10** | [Fact_Finder03](https://x.com/Fact_Finder03) | 10 |
+| **#3** | [Cybeyes](https://x.com/Cybeyes) | 37 |
+| **#4** | [bomccss](https://x.com/bomccss) | 23 |
+| **#5** | [LandscapeThreat](https://x.com/LandscapeThreat) | 23 |
+| **#6** | [TheM3gatr0n](https://x.com/TheM3gatr0n) | 23 |
+| **#7** | [masaomi346](https://x.com/masaomi346) | 18 |
+| **#8** | [sicehice](https://x.com/sicehice) | 14 |
+| **#9** | [moonlock_lab](https://x.com/moonlock_lab) | 11 |
+| **#10** | [smica83](https://x.com/smica83) | 11 |
 <!-- TOP_REPORTERS_END -->
 
 </div>
