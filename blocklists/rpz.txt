@@ -1,7 +1,7 @@
 ; TweetFeed blocklist - Response Policy Zone (BIND/Unbound/PowerDNS Recursor)
 ; Window: 30 days
-; Entries: 2694
-; Updated: 2026-12-22T15:15:16Z
+; Entries: 2696
+; Updated: 2026-12-22T15:45:15Z
 ; Regenerated every 15 min - poll at most every 15 min
 ; Send If-None-Match (ETag) or If-Modified-Since to receive 304 Not Modified
 ; License: CC0
@@ -10,7 +10,7 @@
 ; Community-reported IOCs. Use at your own risk.
 
 $TTL 300
-@ IN SOA localhost. root.localhost. (1797952516 43200 3600 259200 300)
+@ IN SOA localhost. root.localhost. (1797954315 43200 3600 259200 300)
 @ IN NS localhost.
 
 ; == entries ==
@@ -1486,6 +1486,8 @@ dng.screenconnect.com CNAME .
 *.dng.screenconnect.com CNAME .
 dnow.top CNAME .
 *.dnow.top CNAME .
+dns.termius.net CNAME .
+*.dns.termius.net CNAME .
 doc.pdf-unico.lat CNAME .
 *.doc.pdf-unico.lat CNAME .
 docbolotov.ru CNAME .
@@ -4756,6 +4758,8 @@ tensealservices.com CNAME .
 *.tensealservices.com CNAME .
 tenwriter.com CNAME .
 *.tenwriter.com CNAME .
+termius.net CNAME .
+*.termius.net CNAME .
 terrascend.mountmykey.com CNAME .
 *.terrascend.mountmykey.com CNAME .
 terrastation.mail-verify-center.com CNAME .
