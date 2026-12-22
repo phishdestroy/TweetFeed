@@ -54,7 +54,7 @@ If you like the project, please consider:
     </thead>
     <tbody>
     <tr>
-        <th colspan=4>2026-12-22 04:45:29 (UTC)</th>
+        <th colspan=4>2026-12-22 05:00:31 (UTC)</th>
     </tr>
     <tr>
             <th>Today</th>
@@ -187,8 +187,8 @@ Full request/response shapes live in the <a href="https://tweetfeed.live/openapi
 
 | Type | Today | Week | Month | Year |
 | :--- | :---: | :---: | :---: | :---: |
-| **:link: URLs** | 7 | 791 | 4003 | 43701 |
-| **:globe_with_meridians: Domains** | 5 | 530 | 2893 | 36803 |
+| **:link: URLs** | 9 | 793 | 4005 | 43703 |
+| **:globe_with_meridians: Domains** | 7 | 532 | 2895 | 36805 |
 | **:triangular_flag_on_post: IPs** | 4 | 315 | 1263 | 9203 |
 | **:1234: SHA256** | 2 | 236 | 1134 | 4594 |
 | **:1234: MD5** | 4 | 58 | 238 | 2180 |
@@ -229,8 +229,8 @@ These are the busiest 10 of <!-- TAG_COUNT_START -->95<!-- TAG_COUNT_END --> tag
 <!-- TOP_REPORTERS_START -->
 | Number | User | IOCs |
 | :--- | :---: | :---: |
-| **#1** | [suyog41](https://x.com/suyog41) | 9 |
-| **#2** | [masaomi346](https://x.com/masaomi346) | 6 |
+| **#1** | [masaomi346](https://x.com/masaomi346) | 10 |
+| **#2** | [suyog41](https://x.com/suyog41) | 9 |
 | **#3** | [sicehice](https://x.com/sicehice) | 5 |
 | **#4** | [PhishStats](https://x.com/PhishStats) | 1 |
 | **#5** | [fofabot](https://x.com/fofabot) | 1 |
