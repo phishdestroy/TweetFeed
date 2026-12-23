@@ -1,7 +1,7 @@
 ; TweetFeed blocklist - Response Policy Zone (BIND/Unbound/PowerDNS Recursor)
 ; Window: 30 days
-; Entries: 2731
-; Updated: 2026-12-23T20:30:21Z
+; Entries: 2736
+; Updated: 2026-12-23T21:15:14Z
 ; Regenerated every 15 min - poll at most every 15 min
 ; Send If-None-Match (ETag) or If-Modified-Since to receive 304 Not Modified
 ; License: CC0
@@ -10,7 +10,7 @@
 ; Community-reported IOCs. Use at your own risk.
 
 $TTL 300
-@ IN SOA localhost. root.localhost. (1798057821 43200 3600 259200 300)
+@ IN SOA localhost. root.localhost. (1798060514 43200 3600 259200 300)
 @ IN NS localhost.
 
 ; == entries ==
@@ -282,6 +282,8 @@ admin.ayxpg.com CNAME .
 *.admin.ayxpg.com CNAME .
 admin.baijia.party CNAME .
 *.admin.baijia.party CNAME .
+admin.secportal.cyou CNAME .
+*.admin.secportal.cyou CNAME .
 admins-booking.vercel.app CNAME .
 *.admins-booking.vercel.app CNAME .
 ador.n3ws.net CNAME .
@@ -3754,6 +3756,8 @@ panel.diablo-net.top CNAME .
 *.panel.diablo-net.top CNAME .
 panel.diablonet.space CNAME .
 *.panel.diablonet.space CNAME .
+panel.sourcekit.su CNAME .
+*.panel.sourcekit.su CNAME .
 paofu.one CNAME .
 *.paofu.one CNAME .
 papayaglobal.mountmykey.com CNAME .
@@ -4406,6 +4410,8 @@ seb.mail-verify-center.com CNAME .
 *.seb.mail-verify-center.com CNAME .
 sec.jmjc.com.au CNAME .
 *.sec.jmjc.com.au CNAME .
+secportal.cyou CNAME .
+*.secportal.cyou CNAME .
 sectionpdf.sectornm.net CNAME .
 *.sectionpdf.sectornm.net CNAME .
 sectornm.net CNAME .
@@ -4608,6 +4614,10 @@ sonoraquest.mountmykey.com CNAME .
 *.sonoraquest.mountmykey.com CNAME .
 soterahealth.mountmykey.com CNAME .
 *.soterahealth.mountmykey.com CNAME .
+sourcekit.su CNAME .
+*.sourcekit.su CNAME .
+sourcekit.systems CNAME .
+*.sourcekit.systems CNAME .
 southwest.mail-verify-center.com CNAME .
 *.southwest.mail-verify-center.com CNAME .
 spark-redirector.chicogamafonseca.workers.dev CNAME .

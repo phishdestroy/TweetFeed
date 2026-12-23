@@ -54,7 +54,7 @@ If you like the project, please consider:
     </thead>
     <tbody>
     <tr>
-        <th colspan=4>2026-12-23 21:00:18 (UTC)</th>
+        <th colspan=4>2026-12-23 21:15:15 (UTC)</th>
     </tr>
     <tr>
             <th>Today</th>
@@ -187,10 +187,10 @@ Full request/response shapes live in the <a href="https://tweetfeed.live/openapi
 
 | Type | Today | Week | Month | Year |
 | :--- | :---: | :---: | :---: | :---: |
-| **:link: URLs** | 57 | 933 | 4146 | 43861 |
-| **:globe_with_meridians: Domains** | 38 | 624 | 3002 | 36897 |
-| **:triangular_flag_on_post: IPs** | 26 | 376 | 1294 | 9279 |
-| **:1234: SHA256** | 32 | 297 | 1192 | 4676 |
+| **:link: URLs** | 66 | 942 | 4155 | 43870 |
+| **:globe_with_meridians: Domains** | 43 | 629 | 3007 | 36902 |
+| **:triangular_flag_on_post: IPs** | 27 | 377 | 1295 | 9280 |
+| **:1234: SHA256** | 33 | 298 | 1193 | 4677 |
 | **:1234: MD5** | 1 | 82 | 276 | 2214 |
 
 </div>
@@ -204,7 +204,7 @@ Full request/response shapes live in the <a href="https://tweetfeed.live/openapi
 <!-- TAG_TABLE_START -->
 | Tag | Today | Week | Month | Year |
 | :--- | :---: | :---: | :---: | :---: |
-| **#phishing** | 19 | 421 | 2287 | 31232 |
+| **#phishing** | 34 | 436 | 2302 | 31247 |
 | **#Kimsuky** | 0 | 0 | 73 | 13456 |
 | **#DPRK** | 0 | 1 | 9 | 11696 |
 | **#malware** | 23 | 268 | 1401 | 6225 |
@@ -229,16 +229,16 @@ These are the busiest 10 of <!-- TAG_COUNT_START -->95<!-- TAG_COUNT_END --> tag
 <!-- TOP_REPORTERS_START -->
 | Number | User | IOCs |
 | :--- | :---: | :---: |
-| **#1** | [smica83](https://x.com/smica83) | 26 |
+| **#1** | [smica83](https://x.com/smica83) | 27 |
 | **#2** | [moonlock_lab](https://x.com/moonlock_lab) | 20 |
-| **#3** | [AaronCTI](https://x.com/AaronCTI) | 12 |
-| **#4** | [Jane_0sint](https://x.com/Jane_0sint) | 11 |
-| **#5** | [masaomi346](https://x.com/masaomi346) | 10 |
-| **#6** | [skocherhan](https://x.com/skocherhan) | 8 |
-| **#7** | [joe4security](https://x.com/joe4security) | 7 |
-| **#8** | [orlof_v](https://x.com/orlof_v) | 6 |
-| **#9** | [scanmalware](https://x.com/scanmalware) | 5 |
-| **#10** | [harugasumi](https://x.com/harugasumi) | 5 |
+| **#3** | [Malwarehunterr](https://x.com/Malwarehunterr) | 15 |
+| **#4** | [AaronCTI](https://x.com/AaronCTI) | 12 |
+| **#5** | [Jane_0sint](https://x.com/Jane_0sint) | 11 |
+| **#6** | [masaomi346](https://x.com/masaomi346) | 10 |
+| **#7** | [skocherhan](https://x.com/skocherhan) | 8 |
+| **#8** | [joe4security](https://x.com/joe4security) | 7 |
+| **#9** | [orlof_v](https://x.com/orlof_v) | 6 |
+| **#10** | [scanmalware](https://x.com/scanmalware) | 5 |
 <!-- TOP_REPORTERS_END -->
 
 </div>
