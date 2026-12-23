@@ -1,7 +1,7 @@
 ; TweetFeed blocklist - Response Policy Zone (BIND/Unbound/PowerDNS Recursor)
 ; Window: 30 days
-; Entries: 2714
-; Updated: 2026-12-23T12:15:18Z
+; Entries: 2715
+; Updated: 2026-12-23T13:30:19Z
 ; Regenerated every 15 min - poll at most every 15 min
 ; Send If-None-Match (ETag) or If-Modified-Since to receive 304 Not Modified
 ; License: CC0
@@ -10,7 +10,7 @@
 ; Community-reported IOCs. Use at your own risk.
 
 $TTL 300
-@ IN SOA localhost. root.localhost. (1798028118 43200 3600 259200 300)
+@ IN SOA localhost. root.localhost. (1798032619 43200 3600 259200 300)
 @ IN NS localhost.
 
 ; == entries ==
@@ -3440,6 +3440,8 @@ my-uz-soliq.com CNAME .
 *.my-uz-soliq.com CNAME .
 my.1-password.us.com CNAME .
 *.my.1-password.us.com CNAME .
+my.1password-support.at CNAME .
+*.my.1password-support.at CNAME .
 my.password-support.co CNAME .
 *.my.password-support.co CNAME .
 my.support-zendesk.cc CNAME .
