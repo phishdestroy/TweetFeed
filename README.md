@@ -54,7 +54,7 @@ If you like the project, please consider:
     </thead>
     <tbody>
     <tr>
-        <th colspan=4>2026-12-23 12:15:19 (UTC)</th>
+        <th colspan=4>2026-12-23 12:30:20 (UTC)</th>
     </tr>
     <tr>
             <th>Today</th>
@@ -187,10 +187,10 @@ Full request/response shapes live in the <a href="https://tweetfeed.live/openapi
 
 | Type | Today | Week | Month | Year |
 | :--- | :---: | :---: | :---: | :---: |
-| **:link: URLs** | 18 | 894 | 4107 | 43823 |
-| **:globe_with_meridians: Domains** | 14 | 600 | 2978 | 36874 |
+| **:link: URLs** | 19 | 895 | 4108 | 43824 |
+| **:globe_with_meridians: Domains** | 15 | 601 | 2979 | 36875 |
 | **:triangular_flag_on_post: IPs** | 4 | 354 | 1272 | 9257 |
-| **:1234: SHA256** | 9 | 274 | 1169 | 4653 |
+| **:1234: SHA256** | 13 | 278 | 1173 | 4657 |
 | **:1234: MD5** | 1 | 82 | 276 | 2214 |
 
 </div>
@@ -232,13 +232,13 @@ These are the busiest 10 of <!-- TAG_COUNT_START -->95<!-- TAG_COUNT_END --> tag
 | **#1** | [masaomi346](https://x.com/masaomi346) | 10 |
 | **#2** | [joe4security](https://x.com/joe4security) | 7 |
 | **#3** | [smica83](https://x.com/smica83) | 7 |
-| **#4** | [byrne_emmy12099](https://x.com/byrne_emmy12099) | 4 |
-| **#5** | [PhishStats](https://x.com/PhishStats) | 4 |
-| **#6** | [volrant136](https://x.com/volrant136) | 4 |
-| **#7** | [skocherhan](https://x.com/skocherhan) | 3 |
-| **#8** | [sakaijjang](https://x.com/sakaijjang) | 2 |
-| **#9** | [nextronresearch](https://x.com/nextronresearch) | 2 |
-| **#10** | [malwrhunterteam](https://x.com/malwrhunterteam) | 2 |
+| **#4** | [moonlock_lab](https://x.com/moonlock_lab) | 6 |
+| **#5** | [byrne_emmy12099](https://x.com/byrne_emmy12099) | 4 |
+| **#6** | [PhishStats](https://x.com/PhishStats) | 4 |
+| **#7** | [volrant136](https://x.com/volrant136) | 4 |
+| **#8** | [skocherhan](https://x.com/skocherhan) | 3 |
+| **#9** | [sakaijjang](https://x.com/sakaijjang) | 2 |
+| **#10** | [nextronresearch](https://x.com/nextronresearch) | 2 |
 <!-- TOP_REPORTERS_END -->
 
 </div>
