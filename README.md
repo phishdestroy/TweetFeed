@@ -54,7 +54,7 @@ If you like the project, please consider:
     </thead>
     <tbody>
     <tr>
-        <th colspan=4>2026-12-23 10:45:17 (UTC)</th>
+        <th colspan=4>2026-12-23 11:00:21 (UTC)</th>
     </tr>
     <tr>
             <th>Today</th>
@@ -187,10 +187,10 @@ Full request/response shapes live in the <a href="https://tweetfeed.live/openapi
 
 | Type | Today | Week | Month | Year |
 | :--- | :---: | :---: | :---: | :---: |
-| **:link: URLs** | 11 | 887 | 4100 | 43816 |
-| **:globe_with_meridians: Domains** | 8 | 594 | 2972 | 36868 |
+| **:link: URLs** | 13 | 889 | 4102 | 43818 |
+| **:globe_with_meridians: Domains** | 10 | 596 | 2974 | 36870 |
 | **:triangular_flag_on_post: IPs** | 2 | 352 | 1270 | 9255 |
-| **:1234: SHA256** | 4 | 269 | 1164 | 4648 |
+| **:1234: SHA256** | 8 | 273 | 1168 | 4652 |
 | **:1234: MD5** | 1 | 82 | 276 | 2214 |
 
 </div>
@@ -230,15 +230,15 @@ These are the busiest 10 of <!-- TAG_COUNT_START -->95<!-- TAG_COUNT_END --> tag
 | Number | User | IOCs |
 | :--- | :---: | :---: |
 | **#1** | [masaomi346](https://x.com/masaomi346) | 7 |
-| **#2** | [smica83](https://x.com/smica83) | 6 |
-| **#3** | [PhishStats](https://x.com/PhishStats) | 3 |
-| **#4** | [byrne_emmy12099](https://x.com/byrne_emmy12099) | 2 |
-| **#5** | [sakaijjang](https://x.com/sakaijjang) | 2 |
-| **#6** | [nextronresearch](https://x.com/nextronresearch) | 2 |
-| **#7** | [malwrhunterteam](https://x.com/malwrhunterteam) | 2 |
-| **#8** | [Fact_Finder03](https://x.com/Fact_Finder03) | 1 |
-| **#9** | [skocherhan](https://x.com/skocherhan) | 1 |
-| **#10** | [-](https://x.com/-) | 0 |
+| **#2** | [joe4security](https://x.com/joe4security) | 7 |
+| **#3** | [smica83](https://x.com/smica83) | 7 |
+| **#4** | [PhishStats](https://x.com/PhishStats) | 3 |
+| **#5** | [byrne_emmy12099](https://x.com/byrne_emmy12099) | 2 |
+| **#6** | [sakaijjang](https://x.com/sakaijjang) | 2 |
+| **#7** | [nextronresearch](https://x.com/nextronresearch) | 2 |
+| **#8** | [malwrhunterteam](https://x.com/malwrhunterteam) | 2 |
+| **#9** | [Fact_Finder03](https://x.com/Fact_Finder03) | 1 |
+| **#10** | [skocherhan](https://x.com/skocherhan) | 1 |
 <!-- TOP_REPORTERS_END -->
 
 </div>
