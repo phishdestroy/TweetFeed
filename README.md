@@ -54,7 +54,7 @@ If you like the project, please consider:
     </thead>
     <tbody>
     <tr>
-        <th colspan=4>2026-12-23 05:45:16 (UTC)</th>
+        <th colspan=4>2026-12-23 06:00:21 (UTC)</th>
     </tr>
     <tr>
             <th>Today</th>
@@ -187,8 +187,8 @@ Full request/response shapes live in the <a href="https://tweetfeed.live/openapi
 
 | Type | Today | Week | Month | Year |
 | :--- | :---: | :---: | :---: | :---: |
-| **:link: URLs** | 3 | 879 | 4092 | 43808 |
-| **:globe_with_meridians: Domains** | 3 | 589 | 2967 | 36863 |
+| **:link: URLs** | 4 | 880 | 4093 | 43809 |
+| **:globe_with_meridians: Domains** | 4 | 590 | 2968 | 36864 |
 | **:triangular_flag_on_post: IPs** | 0 | 350 | 1268 | 9253 |
 | **:1234: SHA256** | 1 | 266 | 1161 | 4645 |
 | **:1234: MD5** | 0 | 81 | 275 | 2213 |
@@ -211,7 +211,7 @@ Full request/response shapes live in the <a href="https://tweetfeed.live/openapi
 | **#C2** | 0 | 57 | 213 | 2258 |
 | **#scam** | 0 | 0 | 19 | 1879 |
 | **#ClickFix** | 0 | 160 | 293 | 1841 |
-| **#APT** | 0 | 21 | 101 | 1554 |
+| **#APT** | 2 | 23 | 103 | 1556 |
 | **#opendir** | 0 | 7 | 23 | 682 |
 | **#ransomware** | 0 | 2 | 41 | 674 |
 <!-- TAG_TABLE_END -->
@@ -230,7 +230,7 @@ These are the busiest 10 of <!-- TAG_COUNT_START -->95<!-- TAG_COUNT_END --> tag
 | Number | User | IOCs |
 | :--- | :---: | :---: |
 | **#1** | [masaomi346](https://x.com/masaomi346) | 7 |
-| **#2** | [-](https://x.com/-) | 0 |
+| **#2** | [byrne_emmy12099](https://x.com/byrne_emmy12099) | 2 |
 | **#3** | [-](https://x.com/-) | 0 |
 | **#4** | [-](https://x.com/-) | 0 |
 | **#5** | [-](https://x.com/-) | 0 |
