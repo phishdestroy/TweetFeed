@@ -1,5 +1,5 @@
 {
-  "count": 6267,
+  "count": 6294,
   "dead_tweets": {
     "2124925176165056710": {
       "attempts": 2,
@@ -58,8 +58,12 @@
       "last_attempt": "2026-12-22T18:40:05Z"
     },
     "2135405001342419038": {
+      "attempts": 2,
+      "last_attempt": "2026-12-23T00:40:04Z"
+    },
+    "2135491463458754774": {
       "attempts": 1,
-      "last_attempt": "2026-12-22T18:40:05Z"
+      "last_attempt": "2026-12-23T00:40:04Z"
     }
   },
   "entries": {
@@ -270,6 +274,21 @@
       "tweet_id": "2134091650150621344",
       "type": "sha256",
       "value": "024025bc9af3c85ed3791084780780585d828ad033fe2c38c4a6088ee8a2f034"
+    },
+    "02aadb1769b9fc64fffcd5c068a3bc2f5f331f4e9d4bb412be7065afdc3dda4f": {
+      "confidence": 0.85,
+      "date": "2026-12-22 21:13:53",
+      "enriched_at": "2026-12-23T00:40:04Z",
+      "family": "ScreenConnect",
+      "suggested_tags": [
+        "phishing",
+        "malware"
+      ],
+      "summary": "Six fake-PDF sites deliver ScreenConnect clients and send victim IP/system details to Telegram bots via a lure to install the executable.",
+      "threat_type": "phishing",
+      "tweet_id": "2135483989049872749",
+      "type": "sha256",
+      "value": "02aadb1769b9fc64fffcd5c068a3bc2f5f331f4e9d4bb412be7065afdc3dda4f"
     },
     "02ffab86036c1ba034e8b040f07728a27d2a3e8b554c73f47362a730d8a0cae4": {
       "confidence": 0.9,
@@ -2301,6 +2320,36 @@
       "type": "url",
       "value": "http://103.212.187.79"
     },
+    "103.213.248.46": {
+      "confidence": 0.75,
+      "date": "2026-12-22 20:21:06",
+      "enriched_at": "2026-12-23T00:40:04Z",
+      "family": "NemesIIS",
+      "suggested_tags": [
+        "opendir",
+        "c2"
+      ],
+      "summary": "AI agents exploiting a .NET Framework flaw (NemesIIS); attacker infrastructure includes 103.213.248.46 reverse shell, wiki.awscloud.vip payloads, and web shells.",
+      "threat_type": "vulnerability",
+      "tweet_id": "2135470706330874146",
+      "type": "url",
+      "value": "http://103.213.248.46"
+    },
+    "103.213.248.46:443": {
+      "confidence": 0.75,
+      "date": "2026-12-22 20:21:06",
+      "enriched_at": "2026-12-23T00:40:04Z",
+      "family": "NemesIIS",
+      "suggested_tags": [
+        "opendir",
+        "c2"
+      ],
+      "summary": "AI agents exploiting a .NET Framework flaw (NemesIIS); attacker infrastructure includes 103.213.248.46 reverse shell, wiki.awscloud.vip payloads, and web shells.",
+      "threat_type": "vulnerability",
+      "tweet_id": "2135470706330874146",
+      "type": "url",
+      "value": "http://103.213.248.46:443"
+    },
     "103.214.22.55": {
       "confidence": 0.65,
       "date": "2026-12-22 14:21:35",
@@ -3993,6 +4042,20 @@
       "type": "sha256",
       "value": "10a39f74479358733c65ec9781dbaa54c8912dc9bd5a4ae47353ca3dfec5058e"
     },
+    "10b32fa7093a14044188e0b4ca66f94a7a88b89b9057776af4e3fcacf2a67657": {
+      "confidence": 0.45,
+      "date": "2026-12-22 21:24:48",
+      "enriched_at": "2026-12-23T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware"
+      ],
+      "summary": "MSI 'bilmem.msi' seen from Turkey, fetching a zip from catbox.moe that leads to a second sample.",
+      "threat_type": "malware",
+      "tweet_id": "2135486738684420251",
+      "type": "sha256",
+      "value": "10b32fa7093a14044188e0b4ca66f94a7a88b89b9057776af4e3fcacf2a67657"
+    },
     "10b79e2465288340358413ca8216d4d9d6b2a34d4c416380dbd84a0178aae16a": {
       "confidence": 0.8,
       "date": "2026-12-17 03:58:26",
@@ -4629,6 +4692,20 @@
       "tweet_id": "2134504012426932249",
       "type": "ip",
       "value": "123.58.219.171"
+    },
+    "124.123.44.65": {
+      "confidence": 0.9,
+      "date": "2026-12-22 21:30:18",
+      "enriched_at": "2026-12-23T00:40:04Z",
+      "family": "Mirai",
+      "suggested_tags": [
+        "malware"
+      ],
+      "summary": "RCE attempt against Hikvision cameras (CVE-2021-36260) delivering Mirai via a shell script from 198.144.179.82; source IP 124.123.44.65.",
+      "threat_type": "vulnerability",
+      "tweet_id": "2135488123253477768",
+      "type": "ip",
+      "value": "124.123.44.65"
     },
     "124.153.23.6": {
       "confidence": 0.6,
@@ -6242,21 +6319,6 @@
       "tweet_id": "2127399079294771612",
       "type": "ip",
       "value": "139.59.244.51"
-    },
-    "13c9290d8b55321edc42163a106c575c8949cfadc57a5089a39d966d5cb4e0eb": {
-      "confidence": 0.8,
-      "date": "2026-11-22 19:58:39",
-      "enriched_at": "2026-11-23T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "malware",
-        "phishing"
-      ],
-      "summary": "Fake Chase support chat page delivers SecureLiveChat.vbs, which persists via UserInitMprLogonScript and loads a decoded payload in memory.",
-      "threat_type": "malware",
-      "tweet_id": "2124593422107324508",
-      "type": "sha256",
-      "value": "13c9290d8b55321edc42163a106c575c8949cfadc57a5089a39d966d5cb4e0eb"
     },
     "13d.pw": {
       "confidence": 0.6,
@@ -10222,21 +10284,6 @@
       "type": "url",
       "value": "http://170.231.239.147/login"
     },
-    "170.39.226.219": {
-      "confidence": 0.8,
-      "date": "2026-11-22 22:21:48",
-      "enriched_at": "2026-11-23T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "malware",
-        "c2"
-      ],
-      "summary": "Attackers abused GL.iNet GoodCloud flaw to push malware onto routers and KVMs, with backdoors, reverse shells and a ni.sh installer; C2/staging IPs listed.",
-      "threat_type": "malware",
-      "tweet_id": "2124629447877787928",
-      "type": "url",
-      "value": "http://170.39.226.219"
-    },
     "170.64.135.175": {
       "confidence": 0.4,
       "date": "2026-12-04 14:37:54",
@@ -10903,6 +10950,20 @@
       "tweet_id": "2127949943826731294",
       "type": "url",
       "value": "http://177.221.180.26"
+    },
+    "177.4.12.11": {
+      "confidence": 0.7,
+      "date": "2026-12-22 17:57:57",
+      "enriched_at": "2026-12-23T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware"
+      ],
+      "summary": "In-the-wild exploitation of a MirthConnect RCE to harvest cloud and AI API keys, contacting 177.4.12.11 and the c3pool.org mining domain.",
+      "threat_type": "vulnerability",
+      "tweet_id": "2135434681935872052",
+      "type": "url",
+      "value": "http://177.4.12.11"
     },
     "177.72.162.244": {
       "confidence": 0.5,
@@ -12874,23 +12935,6 @@
       "type": "ip",
       "value": "193.178.159.128"
     },
-    "193.178.159.143": {
-      "confidence": 0.7,
-      "date": "2026-11-22 20:19:43",
-      "enriched_at": "2026-12-13T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "stealer",
-        "infostealer",
-        "c2",
-        "malware"
-      ],
-      "summary": "macOS stealer sample seen from Hungary, reported with a C2 server IP address.",
-      "threat_type": "c2",
-      "tweet_id": "2124598721530704175",
-      "type": "url",
-      "value": "http://193.178.159.143"
-    },
     "193.202.84.2": {
       "confidence": 0.8,
       "date": "2026-12-07 15:49:02",
@@ -13395,6 +13439,34 @@
       "type": "sha256",
       "value": "1971c981544259013941ef7f8e3fc6d382b92c76d152103d8166d62b623da5c0"
     },
+    "198.144.179.82": {
+      "confidence": 0.9,
+      "date": "2026-12-22 21:30:18",
+      "enriched_at": "2026-12-23T00:40:04Z",
+      "family": "Mirai",
+      "suggested_tags": [
+        "malware"
+      ],
+      "summary": "RCE attempt against Hikvision cameras (CVE-2021-36260) delivering Mirai via a shell script from 198.144.179.82; source IP 124.123.44.65.",
+      "threat_type": "vulnerability",
+      "tweet_id": "2135488123253477768",
+      "type": "ip",
+      "value": "198.144.179.82"
+    },
+    "198.144.179.82:80/1.sh": {
+      "confidence": 0.9,
+      "date": "2026-12-22 21:30:18",
+      "enriched_at": "2026-12-23T00:40:04Z",
+      "family": "Mirai",
+      "suggested_tags": [
+        "malware"
+      ],
+      "summary": "RCE attempt against Hikvision cameras (CVE-2021-36260) delivering Mirai via a shell script from 198.144.179.82; source IP 124.123.44.65.",
+      "threat_type": "vulnerability",
+      "tweet_id": "2135488123253477768",
+      "type": "url",
+      "value": "http://198.144.179.82:80/1.sh"
+    },
     "198.2.236.93": {
       "confidence": 0.5,
       "date": "2026-11-30 15:51:54",
@@ -13613,6 +13685,21 @@
       "type": "ip",
       "value": "199.192.27.207"
     },
+    "19a31c88d56fdf7a136222f1577eb0307641af0d9049581e28753678f2498f05": {
+      "confidence": 0.85,
+      "date": "2026-12-22 21:13:53",
+      "enriched_at": "2026-12-23T00:40:04Z",
+      "family": "ScreenConnect",
+      "suggested_tags": [
+        "phishing",
+        "malware"
+      ],
+      "summary": "Six fake-PDF sites deliver ScreenConnect clients and send victim IP/system details to Telegram bots via a lure to install the executable.",
+      "threat_type": "phishing",
+      "tweet_id": "2135483989049872749",
+      "type": "sha256",
+      "value": "19a31c88d56fdf7a136222f1577eb0307641af0d9049581e28753678f2498f05"
+    },
     "19c0589b40664fe441da4b5722847afd5addb5ff17102829e333ccb8ee8365c1": {
       "confidence": 0.5,
       "date": "2026-12-21 20:26:05",
@@ -13701,6 +13788,35 @@
       "tweet_id": "2128616068587364410",
       "type": "sha256",
       "value": "1a87bd5904bf9321c7a8ebe076bf6894decf554c9f31dc83662e49572e9bb6da"
+    },
+    "1ab9040185b068d0eecd75e1110ee593c61fead7e7864fc5db056a144f23edcc": {
+      "confidence": 0.85,
+      "date": "2026-12-22 21:13:53",
+      "enriched_at": "2026-12-23T00:40:04Z",
+      "family": "ScreenConnect",
+      "suggested_tags": [
+        "phishing",
+        "malware"
+      ],
+      "summary": "Six fake-PDF sites deliver ScreenConnect clients and send victim IP/system details to Telegram bots via a lure to install the executable.",
+      "threat_type": "phishing",
+      "tweet_id": "2135483989049872749",
+      "type": "sha256",
+      "value": "1ab9040185b068d0eecd75e1110ee593c61fead7e7864fc5db056a144f23edcc"
+    },
+    "1b33de87b2ee4e2624a980812907c0944316bb21e6f0a815c783f46aaaf62400": {
+      "confidence": 0.45,
+      "date": "2026-12-22 20:45:31",
+      "enriched_at": "2026-12-23T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware"
+      ],
+      "summary": "Related FUD MSI uploaded to MalwareBazaar, sourced from an Azure-hosted domain pradazone-us.northcentralus.cloudapp.azure.com.",
+      "threat_type": "malware",
+      "tweet_id": "2135476851552161878",
+      "type": "sha256",
+      "value": "1b33de87b2ee4e2624a980812907c0944316bb21e6f0a815c783f46aaaf62400"
     },
     "1b5b597fd508b1d4d721dbb1ce4fafabd5541e43ed8fa07188886803b8b0f3c7": {
       "confidence": 0.45,
@@ -15967,21 +16083,6 @@
       "type": "sha256",
       "value": "22c6a4440c764e594863c70b6097ecafd309fbd34fa6a9afd6eb616ea31fb957"
     },
-    "22dea422c8056e58e315f926da1d131619c2638da9a550b31cb1d24242c689e4": {
-      "confidence": 0.85,
-      "date": "2026-11-22 22:41:06",
-      "enriched_at": "2026-11-23T00:40:04Z",
-      "family": "LegionLoader",
-      "suggested_tags": [
-        "clickfix",
-        "malware"
-      ],
-      "summary": "ROMULUS ClickFix intrusion deploying LegionLoader and Warden Loader, per eSentire; multiple domains, an IP and file hashes shared.",
-      "threat_type": "malware",
-      "tweet_id": "2124634303057527050",
-      "type": "sha256",
-      "value": "22dea422c8056e58e315f926da1d131619c2638da9a550b31cb1d24242c689e4"
-    },
     "22ff0a8728ed39aab4303efbdf91f29993356eaf51e1436a52e56c5840fc9e33": {
       "confidence": 0.5,
       "date": "2026-12-07 21:49:44",
@@ -16162,21 +16263,6 @@
       "tweet_id": "2128817874529849648",
       "type": "url",
       "value": "http://23.81.42.159:8041"
-    },
-    "23.94.252.153": {
-      "confidence": 0.85,
-      "date": "2026-11-22 22:41:06",
-      "enriched_at": "2026-11-23T00:40:04Z",
-      "family": "LegionLoader",
-      "suggested_tags": [
-        "clickfix",
-        "malware"
-      ],
-      "summary": "ROMULUS ClickFix intrusion deploying LegionLoader and Warden Loader, per eSentire; multiple domains, an IP and file hashes shared.",
-      "threat_type": "malware",
-      "tweet_id": "2124634303057527050",
-      "type": "url",
-      "value": "http://23.94.252.153"
     },
     "23.94.36.146": {
       "confidence": 0.85,
@@ -17283,21 +17369,6 @@
       "tweet_id": "2126346454771904642",
       "type": "sha256",
       "value": "2d860ff34d4d074002bb963832571ba37a09d30266dca224a6168d729ea9ce42"
-    },
-    "2dc20037fe0ec71307740dee1f58734cdab7ff7bcff3259f862b2d2a6eca2a04": {
-      "confidence": 0.85,
-      "date": "2026-11-22 22:41:06",
-      "enriched_at": "2026-11-23T00:40:04Z",
-      "family": "LegionLoader",
-      "suggested_tags": [
-        "clickfix",
-        "malware"
-      ],
-      "summary": "ROMULUS ClickFix intrusion deploying LegionLoader and Warden Loader, per eSentire; multiple domains, an IP and file hashes shared.",
-      "threat_type": "malware",
-      "tweet_id": "2124634303057527050",
-      "type": "sha256",
-      "value": "2dc20037fe0ec71307740dee1f58734cdab7ff7bcff3259f862b2d2a6eca2a04"
     },
     "2de1629e7c594eb0c0480bcaf1f629b2c976dfbe571e6f1cc1389cea544aa258": {
       "confidence": 0.45,
@@ -19901,21 +19972,6 @@
       "type": "url",
       "value": "http://38.92.47.167"
     },
-    "38e8f4c4432cca420a9a52f8b97fd533736665d51fe06030f40e1bbdf3067643": {
-      "confidence": 0.85,
-      "date": "2026-11-22 22:41:06",
-      "enriched_at": "2026-11-23T00:40:04Z",
-      "family": "LegionLoader",
-      "suggested_tags": [
-        "clickfix",
-        "malware"
-      ],
-      "summary": "ROMULUS ClickFix intrusion deploying LegionLoader and Warden Loader, per eSentire; multiple domains, an IP and file hashes shared.",
-      "threat_type": "malware",
-      "tweet_id": "2124634303057527050",
-      "type": "sha256",
-      "value": "38e8f4c4432cca420a9a52f8b97fd533736665d51fe06030f40e1bbdf3067643"
-    },
     "39.108.226.196": {
       "confidence": 0.9,
       "date": "2026-11-24 13:07:02",
@@ -21908,6 +21964,20 @@
       "tweet_id": "2130161190051709050",
       "type": "md5",
       "value": "4390325a045362802fe2d2a03c76cf71"
+    },
+    "43d211c6e217ae423e6084b2d7ad814717126058a21695bfd80ef55ccbfdec7d": {
+      "confidence": 0.35,
+      "date": "2026-12-22 21:36:24",
+      "enriched_at": "2026-12-23T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware"
+      ],
+      "summary": "Executable 'WindowsSystemService.exe' seen from Turkey and uploaded to MalwareBazaar; no family identified.",
+      "threat_type": "malware",
+      "tweet_id": "2135489656489988570",
+      "type": "sha256",
+      "value": "43d211c6e217ae423e6084b2d7ad814717126058a21695bfd80ef55ccbfdec7d"
     },
     "440b78c2cfaebd8be9308a605b4cf775d28bf8d76e12a9a535a8a8cac7eded20": {
       "confidence": 0.7,
@@ -23934,21 +24004,6 @@
       "tweet_id": "2133852059736977814",
       "type": "sha256",
       "value": "4bec42911b1844c8271c605ab6375ce54514b2d56012b98a6ca3423d6b7a5fc9"
-    },
-    "4c12847c105b764161a7455820bb2da157f3c6b06472c359cda86578d966bbbf": {
-      "confidence": 0.85,
-      "date": "2026-11-22 22:41:06",
-      "enriched_at": "2026-11-23T00:40:04Z",
-      "family": "LegionLoader",
-      "suggested_tags": [
-        "clickfix",
-        "malware"
-      ],
-      "summary": "ROMULUS ClickFix intrusion deploying LegionLoader and Warden Loader, per eSentire; multiple domains, an IP and file hashes shared.",
-      "threat_type": "malware",
-      "tweet_id": "2124634303057527050",
-      "type": "sha256",
-      "value": "4c12847c105b764161a7455820bb2da157f3c6b06472c359cda86578d966bbbf"
     },
     "4c6703c7435759dbe0c889474a5fae4ca86e491ca45887a0dae3fcd4649e79c5": {
       "confidence": 0.8,
@@ -26076,6 +26131,20 @@
       "type": "sha256",
       "value": "5e9894d2ee0407df3c5488a3928e5ded7525491691cbbb51b4e8849387c4c901"
     },
+    "5ea444f1102f6217dad69dd026292f17": {
+      "confidence": 0.9,
+      "date": "2026-12-22 21:30:18",
+      "enriched_at": "2026-12-23T00:40:04Z",
+      "family": "Mirai",
+      "suggested_tags": [
+        "malware"
+      ],
+      "summary": "RCE attempt against Hikvision cameras (CVE-2021-36260) delivering Mirai via a shell script from 198.144.179.82; source IP 124.123.44.65.",
+      "threat_type": "vulnerability",
+      "tweet_id": "2135488123253477768",
+      "type": "md5",
+      "value": "5ea444f1102f6217dad69dd026292f17"
+    },
     "5ea45fbae783a6c4b59a447943b0070f6b07cbcd377de4ffa9255712066bcb90": {
       "confidence": 0.75,
       "date": "2026-12-22 15:31:30",
@@ -27172,21 +27241,6 @@
       "type": "ip",
       "value": "65.0.68.234"
     },
-    "65.20.71.131": {
-      "confidence": 0.8,
-      "date": "2026-11-22 22:21:48",
-      "enriched_at": "2026-11-23T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "malware",
-        "c2"
-      ],
-      "summary": "Attackers abused GL.iNet GoodCloud flaw to push malware onto routers and KVMs, with backdoors, reverse shells and a ni.sh installer; C2/staging IPs listed.",
-      "threat_type": "malware",
-      "tweet_id": "2124629447877787928",
-      "type": "url",
-      "value": "http://65.20.71.131"
-    },
     "6502bf0b73202c633b82513e13fa9654f8c5ac14a3b20aced73aaa437175b653": {
       "confidence": 0.8,
       "date": "2026-12-08 22:00:00",
@@ -27321,21 +27375,6 @@
       "tweet_id": "2124885869207097607",
       "type": "ip",
       "value": "66.179.31.32"
-    },
-    "66.245.219.252": {
-      "confidence": 0.8,
-      "date": "2026-11-22 22:21:48",
-      "enriched_at": "2026-11-23T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "malware",
-        "c2"
-      ],
-      "summary": "Attackers abused GL.iNet GoodCloud flaw to push malware onto routers and KVMs, with backdoors, reverse shells and a ni.sh installer; C2/staging IPs listed.",
-      "threat_type": "malware",
-      "tweet_id": "2124629447877787928",
-      "type": "url",
-      "value": "http://66.245.219.252"
     },
     "66.29.148.82": {
       "confidence": 0.6,
@@ -27489,6 +27528,20 @@
       "tweet_id": "2129572778433200155",
       "type": "sha256",
       "value": "66b0c5435580061ce9668f89013e58d532053b79be401f15db22c2952c04142c"
+    },
+    "66bed729ee9dee7c5a072771baa64ed793c41d20004b0eb891bb512404535521": {
+      "confidence": 0.4,
+      "date": "2026-12-22 21:48:46",
+      "enriched_at": "2026-12-23T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware"
+      ],
+      "summary": "Related FUD Java archive 'Essential-1.14.1.jar' uploaded to MalwareBazaar, tied to a panel titled 'solely' at a .win domain.",
+      "threat_type": "malware",
+      "tweet_id": "2135492768508334290",
+      "type": "sha256",
+      "value": "66bed729ee9dee7c5a072771baa64ed793c41d20004b0eb891bb512404535521"
     },
     "66de7db4265cce20e4dff17c4be4c9aa735f3855f1c29f5462b4bbe6c7269a6f": {
       "confidence": 0.55,
@@ -27978,20 +28031,6 @@
       "tweet_id": "2132764978486661574",
       "type": "url",
       "value": "http://69.48.229.220"
-    },
-    "69.6.249.223": {
-      "confidence": 0.85,
-      "date": "2026-11-22 19:20:24",
-      "enriched_at": "2026-11-23T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Phishing site at sinalizabr.com hosted on Oracle infrastructure in the US.",
-      "threat_type": "phishing",
-      "tweet_id": "2124583796884246650",
-      "type": "ip",
-      "value": "69.6.249.223"
     },
     "69.80.225.96": {
       "confidence": 0.9,
@@ -28679,6 +28718,20 @@
       "type": "sha256",
       "value": "6f91bcd86fe1ff962047e5bebf92aa69b1982b9c8978136261e92b3594731065"
     },
+    "6f958a5c5b12360ed5bca6ec91ea104bc32de147bf56736211f86ccef4d3a776": {
+      "confidence": 0.5,
+      "date": "2026-12-22 21:31:07",
+      "enriched_at": "2026-12-23T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware"
+      ],
+      "summary": "Batch script 'Oral_Health_File_and_Radiograph.bat' seen from UAE downloads further payloads (udm.bat, PD.zip) from GitHub raw URLs.",
+      "threat_type": "malware",
+      "tweet_id": "2135488328937926739",
+      "type": "sha256",
+      "value": "6f958a5c5b12360ed5bca6ec91ea104bc32de147bf56736211f86ccef4d3a776"
+    },
     "6f9be2622281650f9e071831843d7c11dcc6f5cb9de383437c1db878d0614f85": {
       "confidence": 0.5,
       "date": "2026-12-03 15:03:50",
@@ -28737,6 +28790,76 @@
       "tweet_id": "2127921724234846211",
       "type": "sha256",
       "value": "6ffa8cc0f62ac1941a637b62d31f364481eb7f54924c73e1beea09b1ed1cf570"
+    },
+    "6j171.up73181.com": {
+      "confidence": 0.5,
+      "date": "2026-12-22 22:51:44",
+      "enriched_at": "2026-12-23T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware"
+      ],
+      "summary": "Malicious Order_470216.zip hosted on imagekit delivers payloads (.aus, .ddv, .dat) from up73181.com subdomains; sample seen from Spain on MalwareBazaar.",
+      "threat_type": "malware",
+      "tweet_id": "2135508616065040828",
+      "type": "domain",
+      "value": "6j171.up73181.com"
+    },
+    "6j171.up73181.com/2/binderkernel781.aus": {
+      "confidence": 0.5,
+      "date": "2026-12-22 22:51:44",
+      "enriched_at": "2026-12-23T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware"
+      ],
+      "summary": "Malicious Order_470216.zip hosted on imagekit delivers payloads (.aus, .ddv, .dat) from up73181.com subdomains; sample seen from Spain on MalwareBazaar.",
+      "threat_type": "malware",
+      "tweet_id": "2135508616065040828",
+      "type": "url",
+      "value": "https://6j171.up73181.com/2/binderkernel781.aus"
+    },
+    "6j171.up73181.com/2/feederkernel808.ddv": {
+      "confidence": 0.5,
+      "date": "2026-12-22 22:51:44",
+      "enriched_at": "2026-12-23T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware"
+      ],
+      "summary": "Malicious Order_470216.zip hosted on imagekit delivers payloads (.aus, .ddv, .dat) from up73181.com subdomains; sample seen from Spain on MalwareBazaar.",
+      "threat_type": "malware",
+      "tweet_id": "2135508616065040828",
+      "type": "url",
+      "value": "https://6j171.up73181.com/2/feederkernel808.ddv"
+    },
+    "6j213.up73181.com": {
+      "confidence": 0.5,
+      "date": "2026-12-22 22:51:44",
+      "enriched_at": "2026-12-23T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware"
+      ],
+      "summary": "Malicious Order_470216.zip hosted on imagekit delivers payloads (.aus, .ddv, .dat) from up73181.com subdomains; sample seen from Spain on MalwareBazaar.",
+      "threat_type": "malware",
+      "tweet_id": "2135508616065040828",
+      "type": "domain",
+      "value": "6j213.up73181.com"
+    },
+    "6j213.up73181.com/2/82471.dat": {
+      "confidence": 0.5,
+      "date": "2026-12-22 22:51:44",
+      "enriched_at": "2026-12-23T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware"
+      ],
+      "summary": "Malicious Order_470216.zip hosted on imagekit delivers payloads (.aus, .ddv, .dat) from up73181.com subdomains; sample seen from Spain on MalwareBazaar.",
+      "threat_type": "malware",
+      "tweet_id": "2135508616065040828",
+      "type": "url",
+      "value": "https://6j213.up73181.com/2/82471.dat"
     },
     "6nc051221a.co": {
       "confidence": 0.8,
@@ -28921,6 +29044,21 @@
       "tweet_id": "2134391693365633109",
       "type": "sha256",
       "value": "70a4c6365bfa0b97e1353494c3c6e242577ccc55d6f9863dec65580af257c501"
+    },
+    "70ac38eda04e7093b5cf26fd7448af156cdfb53a2929bd5fe7d81e65014ae3df": {
+      "confidence": 0.45,
+      "date": "2026-12-22 21:19:28",
+      "enriched_at": "2026-12-23T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware",
+        "c2"
+      ],
+      "summary": "JS sample seen from Ukraine drops an MSI installer; related to a 'LUNEX' Dashboard/Sign-in panel at jpgviewsgst.com.",
+      "threat_type": "malware",
+      "tweet_id": "2135485394544398784",
+      "type": "sha256",
+      "value": "70ac38eda04e7093b5cf26fd7448af156cdfb53a2929bd5fe7d81e65014ae3df"
     },
     "70af5dcde02a1a364e701e1f24d30f861b244d326c40d9a7c9950e8096316c8b": {
       "confidence": 0.75,
@@ -29946,21 +30084,6 @@
       "type": "sha256",
       "value": "7900ed6785df91c8b644bfda2a36114de15f58ab5b928ce880e6cf7397c093c3"
     },
-    "79094cbf6ee454511610cfe62cc75601fc01c0451ed8211aad54c0e2e6c4ab29": {
-      "confidence": 0.85,
-      "date": "2026-11-22 22:41:06",
-      "enriched_at": "2026-11-23T00:40:04Z",
-      "family": "LegionLoader",
-      "suggested_tags": [
-        "clickfix",
-        "malware"
-      ],
-      "summary": "ROMULUS ClickFix intrusion deploying LegionLoader and Warden Loader, per eSentire; multiple domains, an IP and file hashes shared.",
-      "threat_type": "malware",
-      "tweet_id": "2124634303057527050",
-      "type": "sha256",
-      "value": "79094cbf6ee454511610cfe62cc75601fc01c0451ed8211aad54c0e2e6c4ab29"
-    },
     "79459a688d7f76ffa56109a5b7c5839b344a25456aa3aa4919016844c516fba9": {
       "confidence": 0.85,
       "date": "2026-12-01 04:11:58",
@@ -30261,6 +30384,21 @@
       "tweet_id": "2135329478687801512",
       "type": "md5",
       "value": "7ce5a50e4cfe053d494758cc2cb72911"
+    },
+    "7d21007262261255d26e0f0a1d17181d1ec6b3cefc4731405a8f045ab7cd8f55": {
+      "confidence": 0.75,
+      "date": "2026-11-23 11:05:47",
+      "enriched_at": "2026-12-23T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing",
+        "malware"
+      ],
+      "summary": "Chile campaign impersonating the Judiciary: ZIP to VBS to SCT chain collects host info, checks for VMs, and gates a third-stage download.",
+      "threat_type": "phishing",
+      "tweet_id": "2124821711459586473",
+      "type": "sha256",
+      "value": "7d21007262261255d26e0f0a1d17181d1ec6b3cefc4731405a8f045ab7cd8f55"
     },
     "7d8dd571d0d1bd0461bb1071b62f5e8505987f6f287e1b2bcac2cfc9e61f0d05": {
       "confidence": 0.75,
@@ -32029,6 +32167,21 @@
       "type": "sha256",
       "value": "85979cd81142f80f8f84a12160e192760916ea3eaebee104be3db85e189c52e3"
     },
+    "859a4da7e17dbbc8af98e53ba98281fe3124e89ecd7a6b267f8b0306d74b42d5": {
+      "confidence": 0.45,
+      "date": "2026-12-22 21:19:28",
+      "enriched_at": "2026-12-23T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware",
+        "c2"
+      ],
+      "summary": "JS sample seen from Ukraine drops an MSI installer; related to a 'LUNEX' Dashboard/Sign-in panel at jpgviewsgst.com.",
+      "threat_type": "malware",
+      "tweet_id": "2135485394544398784",
+      "type": "sha256",
+      "value": "859a4da7e17dbbc8af98e53ba98281fe3124e89ecd7a6b267f8b0306d74b42d5"
+    },
     "85b877fd1345835ee274f1d06b1642878ef1e5b3447fba7daa628c20b287fb44": {
       "confidence": 0.35,
       "date": "2026-12-09 13:33:29",
@@ -32355,6 +32508,22 @@
       "type": "ip",
       "value": "88.198.96.92"
     },
+    "883a7166154421ffb264ff987faa31bb62b59b85f6832be0059db499914bfa12": {
+      "confidence": 0.8,
+      "date": "2026-12-22 19:01:52",
+      "enriched_at": "2026-12-23T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "infostealer",
+        "stealer",
+        "malware"
+      ],
+      "summary": "macOS attack chain: AppleScript dropper fetches a Python stealer from abloadies.com, saved to /tmp/.sysd.py.",
+      "threat_type": "malware",
+      "tweet_id": "2135450767133692119",
+      "type": "sha256",
+      "value": "883a7166154421ffb264ff987faa31bb62b59b85f6832be0059db499914bfa12"
+    },
     "8844cc2e2b41c0058504aafaf3382b610d6fa43fab10491f92ba432bc4f30aba": {
       "confidence": 0.7,
       "date": "2026-12-08 07:40:02",
@@ -32676,6 +32845,22 @@
       "type": "domain",
       "value": "89fj.com"
     },
+    "8a1f649dd890ecab359ce98c635b0a16b35bde309b0cd83118b9e2da4668bbef": {
+      "confidence": 0.8,
+      "date": "2026-12-22 19:01:52",
+      "enriched_at": "2026-12-23T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "infostealer",
+        "stealer",
+        "malware"
+      ],
+      "summary": "macOS attack chain: AppleScript dropper fetches a Python stealer from abloadies.com, saved to /tmp/.sysd.py.",
+      "threat_type": "malware",
+      "tweet_id": "2135450767133692119",
+      "type": "sha256",
+      "value": "8a1f649dd890ecab359ce98c635b0a16b35bde309b0cd83118b9e2da4668bbef"
+    },
     "8a7e85ac6f02a2d3cf8a4a0ba83a905c2cec0d2b23c8b4122183fc9b9398c6f6": {
       "confidence": 0.65,
       "date": "2026-11-26 20:26:31",
@@ -32812,21 +32997,6 @@
       "tweet_id": "2132757903098458329",
       "type": "md5",
       "value": "8b891259e350683cc26c8c82bd6f690b"
-    },
-    "8b90a534c103141c76bb9a35bd23b89393b17660801d1316569ed7b98e2c1900": {
-      "confidence": 0.85,
-      "date": "2026-11-22 22:41:06",
-      "enriched_at": "2026-11-23T00:40:04Z",
-      "family": "LegionLoader",
-      "suggested_tags": [
-        "clickfix",
-        "malware"
-      ],
-      "summary": "ROMULUS ClickFix intrusion deploying LegionLoader and Warden Loader, per eSentire; multiple domains, an IP and file hashes shared.",
-      "threat_type": "malware",
-      "tweet_id": "2124634303057527050",
-      "type": "sha256",
-      "value": "8b90a534c103141c76bb9a35bd23b89393b17660801d1316569ed7b98e2c1900"
     },
     "8b93b90baf3612ff3bda26181b73cd126d44ad86dac472ec16122b4a532a8f84": {
       "confidence": 0.3,
@@ -34361,6 +34531,21 @@
       "type": "ip",
       "value": "94.72.107.12"
     },
+    "9455fbe4b234a8371241e2f4ff04e0b6378a6a12076b5376432827d690445bb5": {
+      "confidence": 0.75,
+      "date": "2026-11-23 11:05:47",
+      "enriched_at": "2026-12-23T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing",
+        "malware"
+      ],
+      "summary": "Chile campaign impersonating the Judiciary: ZIP to VBS to SCT chain collects host info, checks for VMs, and gates a third-stage download.",
+      "threat_type": "phishing",
+      "tweet_id": "2124821711459586473",
+      "type": "sha256",
+      "value": "9455fbe4b234a8371241e2f4ff04e0b6378a6a12076b5376432827d690445bb5"
+    },
     "94aaf7ddaf9aa9a33f0b3caaff47cd9f566d408427b2e549c659d6b8ddc74971": {
       "confidence": 0.55,
       "date": "2026-11-23 12:53:21",
@@ -34450,6 +34635,20 @@
       "tweet_id": "2125906689559789867",
       "type": "ip",
       "value": "95.135.181.151"
+    },
+    "95.135.181.84": {
+      "confidence": 0.7,
+      "date": "2026-11-26 10:57:06",
+      "enriched_at": "2026-12-23T00:40:04Z",
+      "family": "PolinRider",
+      "suggested_tags": [
+        "malware"
+      ],
+      "summary": "PolinRider hidden in force-pushed pull requests targeting open-source projects; IOC list includes IP 95.135.181.84.",
+      "threat_type": "malware",
+      "tweet_id": "2125906689559789867",
+      "type": "ip",
+      "value": "95.135.181.84"
     },
     "95.137.189.219": {
       "confidence": 0.8,
@@ -35336,6 +35535,21 @@
       "tweet_id": "2131629015769231664",
       "type": "sha256",
       "value": "9a8e9d587b570d4074f1c8317b163aa8d0c566efd88f294d9d85bc7776352a28"
+    },
+    "9a923afb1c2c75a81df3608df5c7e63a2315b2abe522ab5c4a411a0c4b4adad9": {
+      "confidence": 0.85,
+      "date": "2026-12-22 21:13:53",
+      "enriched_at": "2026-12-23T00:40:04Z",
+      "family": "ScreenConnect",
+      "suggested_tags": [
+        "phishing",
+        "malware"
+      ],
+      "summary": "Six fake-PDF sites deliver ScreenConnect clients and send victim IP/system details to Telegram bots via a lure to install the executable.",
+      "threat_type": "phishing",
+      "tweet_id": "2135483989049872749",
+      "type": "sha256",
+      "value": "9a923afb1c2c75a81df3608df5c7e63a2315b2abe522ab5c4a411a0c4b4adad9"
     },
     "9ab61b55915b02355652e10dd0445702d2f44105cdef5e78bed99ec1b79177bc": {
       "confidence": 0.85,
@@ -36395,22 +36609,6 @@
       "type": "sha256",
       "value": "a62a80d85acb7fad7b3fbc1051babede63abd190e5efd3cd4a5022d262e40659"
     },
-    "a66a1b26e99fa607b2241217c1c8fa43017d58e10f48a1c2a15d60bf34784e62": {
-      "confidence": 0.75,
-      "date": "2026-11-22 20:19:43",
-      "enriched_at": "2026-11-23T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "stealer",
-        "infostealer",
-        "c2"
-      ],
-      "summary": "macOS stealer sample seen from Hungary, reported with a C2 IP address.",
-      "threat_type": "malware",
-      "tweet_id": "2124598721530704175",
-      "type": "sha256",
-      "value": "a66a1b26e99fa607b2241217c1c8fa43017d58e10f48a1c2a15d60bf34784e62"
-    },
     "a69d65015a03d12c92875baf311ff000f7937089aeda55165d17fc1208dacc6b": {
       "confidence": 0.6,
       "date": "2026-12-07 18:29:13",
@@ -37027,6 +37225,38 @@
       "tweet_id": "2134230151843971081",
       "type": "domain",
       "value": "abehraznia.com"
+    },
+    "abloadies.com": {
+      "confidence": 0.8,
+      "date": "2026-12-22 19:01:52",
+      "enriched_at": "2026-12-23T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "infostealer",
+        "stealer",
+        "malware"
+      ],
+      "summary": "macOS attack chain: AppleScript dropper fetches a Python stealer from abloadies.com, saved to /tmp/.sysd.py.",
+      "threat_type": "malware",
+      "tweet_id": "2135450767133692119",
+      "type": "domain",
+      "value": "abloadies.com"
+    },
+    "abloadies.com/n": {
+      "confidence": 0.8,
+      "date": "2026-12-22 19:01:50",
+      "enriched_at": "2026-12-23T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "infostealer",
+        "stealer",
+        "malware"
+      ],
+      "summary": "Compiled AppleScript posing as a 'Musicon' access certificate tricks victims into running it, which downloads a Python stealer from abloadies.com.",
+      "threat_type": "malware",
+      "tweet_id": "2135450758237598176",
+      "type": "url",
+      "value": "http://abloadies.com/n"
     },
     "abod.freeboxos.fr": {
       "confidence": 0.6,
@@ -39634,21 +39864,6 @@
       "type": "domain",
       "value": "aouhewo.cfd"
     },
-    "apapg.com": {
-      "confidence": 0.85,
-      "date": "2026-11-22 22:41:06",
-      "enriched_at": "2026-11-23T00:40:04Z",
-      "family": "LegionLoader",
-      "suggested_tags": [
-        "clickfix",
-        "malware"
-      ],
-      "summary": "ROMULUS ClickFix intrusion deploying LegionLoader and Warden Loader, per eSentire; multiple domains, an IP and file hashes shared.",
-      "threat_type": "malware",
-      "tweet_id": "2124634303057527050",
-      "type": "domain",
-      "value": "apapg.com"
-    },
     "apexrpzz.com": {
       "confidence": 0.55,
       "date": "2026-12-05 21:14:53",
@@ -40125,6 +40340,20 @@
       "tweet_id": "2135136892601393462",
       "type": "url",
       "value": "https://api.telegram.org/bot8964982616:AAFdDNGsdH6-dD5t473iR21B5FkEotwH2Wo/sendMessage"
+    },
+    "api.telegram.org/bot9017977822:aaftbxtzsyjhryoipdywk5zd4hwiyoxhfe4/sendmessage": {
+      "confidence": 0.7,
+      "date": "2026-12-22 21:11:38",
+      "enriched_at": "2026-12-23T00:40:04Z",
+      "family": "ScreenConnect",
+      "suggested_tags": [
+        "malware"
+      ],
+      "summary": "'Docusign.bat' seen from Ukraine uses a Telegram bot API and fetches a ScreenConnect MSI from an r2.dev bucket.",
+      "threat_type": "malware",
+      "tweet_id": "2135483423363870971",
+      "type": "url",
+      "value": "https://api.telegram.org/bot9017977822:AAFTBxTZSyjHRYoIpdYWk5ZD4HWIYOXHFE4/sendMessage"
     },
     "api.telegram.org:443/bot9153299845:aahjlwb_mzs2logiqq-lbosrengrtqdxty0/senddocument": {
       "confidence": 0.6,
@@ -41661,6 +41890,20 @@
       "type": "domain",
       "value": "authmail8781.net"
     },
+    "auto.c3pool.org": {
+      "confidence": 0.7,
+      "date": "2026-12-22 17:57:57",
+      "enriched_at": "2026-12-23T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware"
+      ],
+      "summary": "In-the-wild exploitation of a MirthConnect RCE to harvest cloud and AI API keys, contacting 177.4.12.11 and the c3pool.org mining domain.",
+      "threat_type": "vulnerability",
+      "tweet_id": "2135434681935872052",
+      "type": "domain",
+      "value": "auto.c3pool.org"
+    },
     "autoc.net": {
       "confidence": 0.8,
       "date": "2026-12-10 20:51:49",
@@ -42433,21 +42676,6 @@
       "type": "sha256",
       "value": "b399c44a44157d21359f6f7cb4157a87e38f1325ffdf5f81fe76ba7ebfc2fab6"
     },
-    "b3b75f6802b189de6fdac7d6c786944b95c2f9cf44c74a1f351fd40ac33fd5a2": {
-      "confidence": 0.85,
-      "date": "2026-11-22 22:41:06",
-      "enriched_at": "2026-11-23T00:40:04Z",
-      "family": "LegionLoader",
-      "suggested_tags": [
-        "clickfix",
-        "malware"
-      ],
-      "summary": "ROMULUS ClickFix intrusion deploying LegionLoader and Warden Loader, per eSentire; multiple domains, an IP and file hashes shared.",
-      "threat_type": "malware",
-      "tweet_id": "2124634303057527050",
-      "type": "sha256",
-      "value": "b3b75f6802b189de6fdac7d6c786944b95c2f9cf44c74a1f351fd40ac33fd5a2"
-    },
     "b3b8593b493d0b11d7fd721ad2fc69dfd247aa40e2d0788d69e22422c1815893": {
       "confidence": 0.85,
       "date": "2026-12-05 09:47:00",
@@ -43020,6 +43248,21 @@
       "type": "sha256",
       "value": "ba0ba022e5110d37ddb1d5916e78d073f7be726b0974bffe7e5b08f7ac991f30"
     },
+    "ba31a732d7a0facacd3993d042558383c81824a49f547da1b8e31ae0853c84fe": {
+      "confidence": 0.75,
+      "date": "2026-11-23 11:05:47",
+      "enriched_at": "2026-12-23T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing",
+        "malware"
+      ],
+      "summary": "Chile campaign impersonating the Judiciary: ZIP to VBS to SCT chain collects host info, checks for VMs, and gates a third-stage download.",
+      "threat_type": "phishing",
+      "tweet_id": "2124821711459586473",
+      "type": "sha256",
+      "value": "ba31a732d7a0facacd3993d042558383c81824a49f547da1b8e31ae0853c84fe"
+    },
     "ba4fa7516e320dff17678e8a98ef4079": {
       "confidence": 0.9,
       "date": "2026-12-21 04:35:56",
@@ -43544,20 +43787,6 @@
       "tweet_id": "2132044915026870720",
       "type": "sha256",
       "value": "be2c2fdf2b9e4362233ebb680f90273b7306e60bb3d02f302695e0dadae7b77e"
-    },
-    "be7fd06fa01387c658133773ef7176ad4acf5461ed28ccc6adb6b302b93facaa": {
-      "confidence": 0.6,
-      "date": "2026-11-22 20:56:01",
-      "enriched_at": "2026-11-23T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "malware"
-      ],
-      "summary": "Excel macro dropper (BKV_fizetes_v2_rendezett.xlsm) seen in Hungary fetching payloads from Google Docs and Dropbox URLs, now 404.",
-      "threat_type": "malware",
-      "tweet_id": "2124607857920491921",
-      "type": "sha256",
-      "value": "be7fd06fa01387c658133773ef7176ad4acf5461ed28ccc6adb6b302b93facaa"
     },
     "beeline.mountmykey.com": {
       "confidence": 0.7,
@@ -46054,21 +46283,6 @@
       "type": "sha256",
       "value": "c4d6866c4003b92d4f996178198726ca9e702ecbd2c6ce66ee4ea311ffe336be"
     },
-    "c4e12c7790006bd1585b55e546f3cf68e5c066efc03cf51148d29751a486b1c0": {
-      "confidence": 0.85,
-      "date": "2026-11-22 22:41:06",
-      "enriched_at": "2026-11-23T00:40:04Z",
-      "family": "LegionLoader",
-      "suggested_tags": [
-        "clickfix",
-        "malware"
-      ],
-      "summary": "ROMULUS ClickFix intrusion deploying LegionLoader and Warden Loader, per eSentire; multiple domains, an IP and file hashes shared.",
-      "threat_type": "malware",
-      "tweet_id": "2124634303057527050",
-      "type": "sha256",
-      "value": "c4e12c7790006bd1585b55e546f3cf68e5c066efc03cf51148d29751a486b1c0"
-    },
     "c53ac3ab71a7b5e079d417ad1a6c3cd4": {
       "confidence": 0.65,
       "date": "2026-11-30 07:00:29",
@@ -46513,6 +46727,23 @@
       "tweet_id": "2133877123743973743",
       "type": "sha256",
       "value": "ca8a3d195c809adf865d8fcf11e670cbfd50ddfaca6174f553d089b27acca4fa"
+    },
+    "ca8de5af4a61204c137406a6469f58f929d0c8efacb056fb8fafc7d6ba690d3e": {
+      "confidence": 0.85,
+      "date": "2026-12-22 20:32:57",
+      "enriched_at": "2026-12-23T00:40:04Z",
+      "family": "Remus",
+      "suggested_tags": [
+        "infostealer",
+        "stealer",
+        "c2",
+        "malware"
+      ],
+      "summary": "Remus infostealer with a new obfuscation layer uses fallback C2 domains m1xed.onl, fruit9.wiki, fl4vour.onl; tied to a campaign of malicious AI agent skills.",
+      "threat_type": "malware",
+      "tweet_id": "2135473689432916274",
+      "type": "sha256",
+      "value": "ca8de5af4a61204c137406a6469f58f929d0c8efacb056fb8fafc7d6ba690d3e"
     },
     "cabinet-comptable-egin.fr": {
       "confidence": 0.8,
@@ -47189,6 +47420,20 @@
       "type": "domain",
       "value": "cc-okx.sh.cn"
     },
+    "cc0a1231a42639ad073e5ce2dd17f10d2b7adeb943ea69889cfd386777686468": {
+      "confidence": 0.45,
+      "date": "2026-12-22 21:24:48",
+      "enriched_at": "2026-12-23T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware"
+      ],
+      "summary": "MSI 'bilmem.msi' seen from Turkey, fetching a zip from catbox.moe that leads to a second sample.",
+      "threat_type": "malware",
+      "tweet_id": "2135486738684420251",
+      "type": "sha256",
+      "value": "cc0a1231a42639ad073e5ce2dd17f10d2b7adeb943ea69889cfd386777686468"
+    },
     "cc270e44537019fb3e1c3ec440646c006500f71ee6a5753ba6f1267c0a66ee0f": {
       "confidence": 0.75,
       "date": "2026-12-18 14:46:01",
@@ -47280,6 +47525,20 @@
       "tweet_id": "2128822802962604404",
       "type": "sha256",
       "value": "cd3a45c69c921de52805d2209e95db368da639572ab204657e1a8c63159534a8"
+    },
+    "cd4bc207a904c16b479158e0a451b4da1ecd40efb483d2431bd01527910dabde": {
+      "confidence": 0.7,
+      "date": "2026-12-22 21:11:38",
+      "enriched_at": "2026-12-23T00:40:04Z",
+      "family": "ScreenConnect",
+      "suggested_tags": [
+        "malware"
+      ],
+      "summary": "'Docusign.bat' seen from Ukraine uses a Telegram bot API and fetches a ScreenConnect MSI from an r2.dev bucket.",
+      "threat_type": "malware",
+      "tweet_id": "2135483423363870971",
+      "type": "sha256",
+      "value": "cd4bc207a904c16b479158e0a451b4da1ecd40efb483d2431bd01527910dabde"
     },
     "cd813c8547b6653cb62fedd3375ba38d": {
       "confidence": 0.9,
@@ -47760,21 +48019,6 @@
       "tweet_id": "2128890913640309234",
       "type": "domain",
       "value": "channelpl.com"
-    },
-    "chaseconnectlivesupport.com": {
-      "confidence": 0.8,
-      "date": "2026-11-22 19:58:39",
-      "enriched_at": "2026-11-23T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "malware",
-        "phishing"
-      ],
-      "summary": "Fake Chase support chat page delivers SecureLiveChat.vbs, which persists via UserInitMprLogonScript and loads a decoded payload in memory.",
-      "threat_type": "malware",
-      "tweet_id": "2124593422107324508",
-      "type": "domain",
-      "value": "chaseconnectlivesupport.com"
     },
     "chatgpt-subscription.com": {
       "confidence": 0.9,
@@ -50633,6 +50877,21 @@
       "type": "sha256",
       "value": "d971d5eae6443e601e1d8f3bd1dce8e82e2810ce80c6211f27af95a8b0fd8808"
     },
+    "d9ab68eb8629b7bad9f57aa35a802ae28529d3a7e69a352df65f10776a02e5e6": {
+      "confidence": 0.85,
+      "date": "2026-12-22 21:13:53",
+      "enriched_at": "2026-12-23T00:40:04Z",
+      "family": "ScreenConnect",
+      "suggested_tags": [
+        "phishing",
+        "malware"
+      ],
+      "summary": "Six fake-PDF sites deliver ScreenConnect clients and send victim IP/system details to Telegram bots via a lure to install the executable.",
+      "threat_type": "phishing",
+      "tweet_id": "2135483989049872749",
+      "type": "sha256",
+      "value": "d9ab68eb8629b7bad9f57aa35a802ae28529d3a7e69a352df65f10776a02e5e6"
+    },
     "d9cf0d06765ab371ff88da9f02e1496ac569ad95bfa56a969b04f62cda6ed082": {
       "confidence": 0.8,
       "date": "2026-12-03 03:43:06",
@@ -50695,6 +50954,20 @@
       "tweet_id": "2130611552763998621",
       "type": "sha256",
       "value": "da13d723870f46006f3347aa163bed5216f4e2b308a5cf090f4b8b87b3ce76da"
+    },
+    "da498834dce588c82ab589237c660324a39b0ce93cd39ddc0b216fdeb5d254cf": {
+      "confidence": 0.5,
+      "date": "2026-12-22 22:51:44",
+      "enriched_at": "2026-12-23T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware"
+      ],
+      "summary": "Malicious Order_470216.zip hosted on imagekit delivers payloads (.aus, .ddv, .dat) from up73181.com subdomains; sample seen from Spain on MalwareBazaar.",
+      "threat_type": "malware",
+      "tweet_id": "2135508616065040828",
+      "type": "sha256",
+      "value": "da498834dce588c82ab589237c660324a39b0ce93cd39ddc0b216fdeb5d254cf"
     },
     "daa181f75ed6e0181b90c0660283eeb01a4b18a8aaf3fe98ffbdea484b37fa31": {
       "confidence": 0.55,
@@ -52603,38 +52876,6 @@
       "type": "domain",
       "value": "dns.termius.net"
     },
-    "doc.pdf-unico.lat": {
-      "confidence": 0.9,
-      "date": "2026-11-22 18:40:56",
-      "enriched_at": "2026-11-23T00:40:04Z",
-      "family": "Mispadu",
-      "suggested_tags": [
-        "mispadu",
-        "trojan",
-        "malware"
-      ],
-      "summary": "Mispadu VBS delivered via email link in Chile, posing as a Windows Update helper and using regsvr32 scrobj.dll (Squiblydoo) to run an .sct file.",
-      "threat_type": "malware",
-      "tweet_id": "2124573864802009554",
-      "type": "domain",
-      "value": "doc.pdf-unico.lat"
-    },
-    "doc.pdf-unico.lat/d/abpod6": {
-      "confidence": 0.9,
-      "date": "2026-11-22 18:40:56",
-      "enriched_at": "2026-11-23T00:40:04Z",
-      "family": "Mispadu",
-      "suggested_tags": [
-        "mispadu",
-        "trojan",
-        "malware"
-      ],
-      "summary": "Mispadu VBS delivered via email link in Chile, posing as a Windows Update helper and using regsvr32 scrobj.dll (Squiblydoo) to run an .sct file.",
-      "threat_type": "malware",
-      "tweet_id": "2124573864802009554",
-      "type": "url",
-      "value": "https://doc.pdf-unico.lat/d/abpod6"
-    },
     "docbolotov.ru": {
       "confidence": 0.8,
       "date": "2026-12-07 12:10:25",
@@ -52692,20 +52933,6 @@
       "tweet_id": "2131435925716750718",
       "type": "domain",
       "value": "docs-drive-view.cfd"
-    },
-    "docs.google.com/uc?id=0bxsmxgfpizfsvzuyahfyvkqxefk&export=download": {
-      "confidence": 0.6,
-      "date": "2026-11-22 20:56:01",
-      "enriched_at": "2026-11-23T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "malware"
-      ],
-      "summary": "Excel macro dropper (BKV_fizetes_v2_rendezett.xlsm) seen in Hungary fetching payloads from Google Docs and Dropbox URLs, now 404.",
-      "threat_type": "malware",
-      "tweet_id": "2124607857920491921",
-      "type": "url",
-      "value": "https://docs.google.com/uc?id=0BxsMXGfPIZfSVzUyaHFYVkQxeFk&export=download"
     },
     "docsend.biz": {
       "confidence": 0.8,
@@ -52956,20 +53183,20 @@
       "type": "domain",
       "value": "dollar.mail-verify-center.com"
     },
-    "domae-trs.club": {
+    "doneduodoc.top": {
       "confidence": 0.85,
-      "date": "2026-11-22 22:41:06",
-      "enriched_at": "2026-11-23T00:40:04Z",
-      "family": "LegionLoader",
+      "date": "2026-12-22 21:13:53",
+      "enriched_at": "2026-12-23T00:40:04Z",
+      "family": "ScreenConnect",
       "suggested_tags": [
-        "clickfix",
+        "phishing",
         "malware"
       ],
-      "summary": "ROMULUS ClickFix intrusion deploying LegionLoader and Warden Loader, per eSentire; multiple domains, an IP and file hashes shared.",
-      "threat_type": "malware",
-      "tweet_id": "2124634303057527050",
+      "summary": "Six fake-PDF sites deliver ScreenConnect clients and send victim IP/system details to Telegram bots via a lure to install the executable.",
+      "threat_type": "phishing",
+      "tweet_id": "2135483989049872749",
       "type": "domain",
-      "value": "domae-trs.club"
+      "value": "doneduodoc.top"
     },
     "dontcry.lat": {
       "confidence": 0.85,
@@ -54121,22 +54348,6 @@
       "type": "md5",
       "value": "e62ae3f45e8b4fbba7fae6bddf166833"
     },
-    "e683253477ca1b9b22c285cbc854a50284256b4d246b151e63dc171830bf7192": {
-      "confidence": 0.9,
-      "date": "2026-11-22 18:40:56",
-      "enriched_at": "2026-11-23T00:40:04Z",
-      "family": "Mispadu",
-      "suggested_tags": [
-        "mispadu",
-        "trojan",
-        "malware"
-      ],
-      "summary": "Mispadu VBS delivered via email link in Chile, posing as a Windows Update helper and using regsvr32 scrobj.dll (Squiblydoo) to run an .sct file.",
-      "threat_type": "malware",
-      "tweet_id": "2124573864802009554",
-      "type": "sha256",
-      "value": "e683253477ca1b9b22c285cbc854a50284256b4d246b151e63dc171830bf7192"
-    },
     "e6a8b18e754cb802a7d169abd0b755125f5ef575321fbe110bfe53b9f530f51b": {
       "confidence": 0.9,
       "date": "2026-12-19 10:11:34",
@@ -54693,6 +54904,20 @@
       "tweet_id": "2132610584730628320",
       "type": "domain",
       "value": "ecompartnerstation.info"
+    },
+    "ecrime.ch": {
+      "confidence": 0.6,
+      "date": "2026-12-22 19:46:08",
+      "enriched_at": "2026-12-23T00:40:04Z",
+      "family": "The Gentlemen",
+      "suggested_tags": [
+        "ransomware"
+      ],
+      "summary": "News on The Gentlemen extortion group's claimed Nvidia data leak; Nvidia says most data is from a third-party supplier. References ecrime.ch and ransomware.live.",
+      "threat_type": "ransomware",
+      "tweet_id": "2135461908706677012",
+      "type": "domain",
+      "value": "ecrime.ch"
     },
     "ed1df55bbfb9101b28f8b0e3e3a4bab9ad584fe2e63c75c815d3d2f3307291ca": {
       "confidence": 0.5,
@@ -56010,21 +56235,6 @@
       "type": "sha256",
       "value": "f06a3ae04fe8ee64bcdfd9d1a547800ccf69c9352fb754a3c271767d61831338"
     },
-    "f11f84b200979d6393850b00fac3ec0d8c26dd227611af750be79a0544236bd2": {
-      "confidence": 0.85,
-      "date": "2026-11-22 22:41:06",
-      "enriched_at": "2026-11-23T00:40:04Z",
-      "family": "LegionLoader",
-      "suggested_tags": [
-        "clickfix",
-        "malware"
-      ],
-      "summary": "ROMULUS ClickFix intrusion deploying LegionLoader and Warden Loader, per eSentire; multiple domains, an IP and file hashes shared.",
-      "threat_type": "malware",
-      "tweet_id": "2124634303057527050",
-      "type": "sha256",
-      "value": "f11f84b200979d6393850b00fac3ec0d8c26dd227611af750be79a0544236bd2"
-    },
     "f19b7d233bbca312d480404cf180c09b": {
       "confidence": 0.85,
       "date": "2026-11-30 05:53:14",
@@ -56584,21 +56794,6 @@
       "type": "sha256",
       "value": "f7fa9de62c22134171c2b69982afb01b989cb1f115720996e9940a7f9d938213"
     },
-    "f817a4763ad5469fc436db68ca0fccf337d39fdc30b77341b3600f7f4123fc87": {
-      "confidence": 0.85,
-      "date": "2026-11-22 22:41:06",
-      "enriched_at": "2026-11-23T00:40:04Z",
-      "family": "LegionLoader",
-      "suggested_tags": [
-        "clickfix",
-        "malware"
-      ],
-      "summary": "ROMULUS ClickFix intrusion deploying LegionLoader and Warden Loader, per eSentire; multiple domains, an IP and file hashes shared.",
-      "threat_type": "malware",
-      "tweet_id": "2124634303057527050",
-      "type": "sha256",
-      "value": "f817a4763ad5469fc436db68ca0fccf337d39fdc30b77341b3600f7f4123fc87"
-    },
     "f82cb2be1231d59a8d149236a4f2796e1a194e801e787c453aca38c913f9b399": {
       "confidence": 0.9,
       "date": "2026-12-19 10:11:34",
@@ -56732,6 +56927,22 @@
       "tweet_id": "2134974873915322735",
       "type": "sha256",
       "value": "f9a5ff1ec469926f6f26fad937022db702b28719e78406998250018f9cf4a46c"
+    },
+    "f9b9674d553c399f28abea736468fb960ca1b8328b39a08a001c547f9f8a007d": {
+      "confidence": 0.6,
+      "date": "2026-12-22 22:57:38",
+      "enriched_at": "2026-12-23T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "android",
+        "malware",
+        "phishing"
+      ],
+      "summary": "Android malware disguised as a security camera app, distributed via gamefortresi.com; sample hash shared on VirusTotal.",
+      "threat_type": "malware",
+      "tweet_id": "2135510102472057111",
+      "type": "sha256",
+      "value": "f9b9674d553c399f28abea736468fb960ca1b8328b39a08a001c547f9f8a007d"
     },
     "f9bd5359983d92402be22b42f02908db75e69053a02ca79b6e98b7f7aadad108": {
       "confidence": 0.8,
@@ -57412,21 +57623,6 @@
       "type": "md5",
       "value": "fef862af572cb236359ffa6bbef9bc3d"
     },
-    "feidaindy.com": {
-      "confidence": 0.85,
-      "date": "2026-11-22 22:41:06",
-      "enriched_at": "2026-11-23T00:40:04Z",
-      "family": "LegionLoader",
-      "suggested_tags": [
-        "clickfix",
-        "malware"
-      ],
-      "summary": "ROMULUS ClickFix intrusion deploying LegionLoader and Warden Loader, per eSentire; multiple domains, an IP and file hashes shared.",
-      "threat_type": "malware",
-      "tweet_id": "2124634303057527050",
-      "type": "domain",
-      "value": "feidaindy.com"
-    },
     "feilong365.com": {
       "confidence": 0.85,
       "date": "2026-12-09 06:13:43",
@@ -57801,6 +57997,20 @@
       "type": "url",
       "value": "https://filerelay-cloud.sbs/rmm/?doc=585864&ref=6d8f2676eb51254709521514950555c9.110.221.1"
     },
+    "files.catbox.moe/5nnco0.zip": {
+      "confidence": 0.45,
+      "date": "2026-12-22 21:24:48",
+      "enriched_at": "2026-12-23T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware"
+      ],
+      "summary": "MSI 'bilmem.msi' seen from Turkey, fetching a zip from catbox.moe that leads to a second sample.",
+      "threat_type": "malware",
+      "tweet_id": "2135486738684420251",
+      "type": "url",
+      "value": "https://files.catbox.moe/5nnco0.zip"
+    },
     "files.catbox.moe/lrtf5h.msi": {
       "confidence": 0.6,
       "date": "2026-11-28 12:07:05",
@@ -57948,6 +58158,23 @@
       "tweet_id": "2133543394463146310",
       "type": "domain",
       "value": "findinmg-forthelove-ofcamelot.sfo3.digitaloceanspaces.com"
+    },
+    "fl4vour.onl": {
+      "confidence": 0.85,
+      "date": "2026-12-22 20:32:57",
+      "enriched_at": "2026-12-23T00:40:04Z",
+      "family": "Remus",
+      "suggested_tags": [
+        "infostealer",
+        "stealer",
+        "c2",
+        "malware"
+      ],
+      "summary": "Remus infostealer with a new obfuscation layer uses fallback C2 domains m1xed.onl, fruit9.wiki, fl4vour.onl; tied to a campaign of malicious AI agent skills.",
+      "threat_type": "malware",
+      "tweet_id": "2135473689432916274",
+      "type": "domain",
+      "value": "fl4vour.onl"
     },
     "flair-airlines.com": {
       "confidence": 0.9,
@@ -58419,6 +58646,23 @@
       "type": "domain",
       "value": "frty2re7.diablo-net.top"
     },
+    "fruit9.wiki": {
+      "confidence": 0.85,
+      "date": "2026-12-22 20:32:57",
+      "enriched_at": "2026-12-23T00:40:04Z",
+      "family": "Remus",
+      "suggested_tags": [
+        "infostealer",
+        "stealer",
+        "c2",
+        "malware"
+      ],
+      "summary": "Remus infostealer with a new obfuscation layer uses fallback C2 domains m1xed.onl, fruit9.wiki, fl4vour.onl; tied to a campaign of malicious AI agent skills.",
+      "threat_type": "malware",
+      "tweet_id": "2135473689432916274",
+      "type": "domain",
+      "value": "fruit9.wiki"
+    },
     "frulwqg.cfd": {
       "confidence": 0.9,
       "date": "2026-12-10 04:51:18",
@@ -58708,6 +58952,22 @@
       "tweet_id": "2129150538088337415",
       "type": "domain",
       "value": "gamecopier.cc"
+    },
+    "gamefortresi.com": {
+      "confidence": 0.6,
+      "date": "2026-12-22 22:57:38",
+      "enriched_at": "2026-12-23T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "android",
+        "malware",
+        "phishing"
+      ],
+      "summary": "Android malware disguised as a security camera app, distributed via gamefortresi.com; sample hash shared on VirusTotal.",
+      "threat_type": "malware",
+      "tweet_id": "2135510102472057111",
+      "type": "domain",
+      "value": "gamefortresi.com"
     },
     "gamesec.live": {
       "confidence": 0.85,
@@ -59002,21 +59262,6 @@
       "tweet_id": "2131265826867351663",
       "type": "domain",
       "value": "gemini.mail-verify-center.com"
-    },
-    "gemscocl.com": {
-      "confidence": 0.85,
-      "date": "2026-11-22 22:41:06",
-      "enriched_at": "2026-11-23T00:40:04Z",
-      "family": "LegionLoader",
-      "suggested_tags": [
-        "clickfix",
-        "malware"
-      ],
-      "summary": "ROMULUS ClickFix intrusion deploying LegionLoader and Warden Loader, per eSentire; multiple domains, an IP and file hashes shared.",
-      "threat_type": "malware",
-      "tweet_id": "2124634303057527050",
-      "type": "domain",
-      "value": "gemscocl.com"
     },
     "generalatlantic.mountmykey.com": {
       "confidence": 0.7,
@@ -59503,6 +59748,34 @@
       "tweet_id": "2131129785472704991",
       "type": "url",
       "value": "http://github.com/kaskitdriod/CS/releases/download/1.1/CoinSpot_TaxFile-Docusign.bat"
+    },
+    "github.com/m1-ud1210/1/raw/main/udm.bat": {
+      "confidence": 0.5,
+      "date": "2026-12-22 21:31:07",
+      "enriched_at": "2026-12-23T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware"
+      ],
+      "summary": "Batch script 'Oral_Health_File_and_Radiograph.bat' seen from UAE downloads further payloads (udm.bat, PD.zip) from GitHub raw URLs.",
+      "threat_type": "malware",
+      "tweet_id": "2135488328937926739",
+      "type": "url",
+      "value": "https://github.com/m1-ud1210/1/raw/main/udm.bat"
+    },
+    "github.com/pd26-hub/dm/raw/main/pd.zip": {
+      "confidence": 0.5,
+      "date": "2026-12-22 21:31:07",
+      "enriched_at": "2026-12-23T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware"
+      ],
+      "summary": "Batch script 'Oral_Health_File_and_Radiograph.bat' seen from UAE downloads further payloads (udm.bat, PD.zip) from GitHub raw URLs.",
+      "threat_type": "malware",
+      "tweet_id": "2135488328937926739",
+      "type": "url",
+      "value": "https://github.com/pd26-hub/dm/raw/main/PD.zip"
     },
     "github.com/phantom-c2": {
       "confidence": 0.7,
@@ -62868,6 +63141,20 @@
       "type": "domain",
       "value": "gta6cloud.cc"
     },
+    "gta6cloud.nexus": {
+      "confidence": 0.7,
+      "date": "2026-12-05 09:42:53",
+      "enriched_at": "2026-12-23T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware"
+      ],
+      "summary": "Fake GTA VI malware campaign still active, with numerous lure domains, IPs, and install/bootstrap URLs including gta6cloud.nexus.",
+      "threat_type": "malware",
+      "tweet_id": "2129149500031705431",
+      "type": "domain",
+      "value": "gta6cloud.nexus"
+    },
     "gta6cloudplay.com": {
       "confidence": 0.8,
       "date": "2026-12-05 09:42:53",
@@ -63828,21 +64115,6 @@
       "tweet_id": "2133327651943415884",
       "type": "domain",
       "value": "hesenexinvest.com"
-    },
-    "hflubfg.com": {
-      "confidence": 0.85,
-      "date": "2026-11-22 22:41:06",
-      "enriched_at": "2026-11-23T00:40:04Z",
-      "family": "LegionLoader",
-      "suggested_tags": [
-        "clickfix",
-        "malware"
-      ],
-      "summary": "ROMULUS ClickFix intrusion deploying LegionLoader and Warden Loader, per eSentire; multiple domains, an IP and file hashes shared.",
-      "threat_type": "malware",
-      "tweet_id": "2124634303057527050",
-      "type": "domain",
-      "value": "hflubfg.com"
     },
     "hgnklghtu.top": {
       "confidence": 0.85,
@@ -65016,6 +65288,20 @@
       "type": "url",
       "value": "http://ihunong.com/ads.js"
     },
+    "ik.imagekit.io/im04utkw7/ikea_server/amazon/order_470216.zip?ik-attachment=true": {
+      "confidence": 0.5,
+      "date": "2026-12-22 22:51:44",
+      "enriched_at": "2026-12-23T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware"
+      ],
+      "summary": "Malicious Order_470216.zip hosted on imagekit delivers payloads (.aus, .ddv, .dat) from up73181.com subdomains; sample seen from Spain on MalwareBazaar.",
+      "threat_type": "malware",
+      "tweet_id": "2135508616065040828",
+      "type": "url",
+      "value": "https://ik.imagekit.io/im04utkw7/IKEA_Server/amazon/Order_470216.zip?ik-attachment=true"
+    },
     "ik.imagekit.io/r6ufojjbo/ikea_wishlist_sku_259387.xlsx.zip": {
       "confidence": 0.5,
       "date": "2026-12-03 11:15:36",
@@ -65879,6 +66165,20 @@
       "type": "url",
       "value": "https://iudfhjiortjhiurjtshjiortsjh0ipoerwjf.com:8443"
     },
+    "iwantesluts.win": {
+      "confidence": 0.35,
+      "date": "2026-12-22 21:35:31",
+      "enriched_at": "2026-12-23T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "c2"
+      ],
+      "summary": "Web panel titled 'solely' hosted on iwantesluts.win, associated with a related malware sample.",
+      "threat_type": "other",
+      "tweet_id": "2135489436398026962",
+      "type": "domain",
+      "value": "iwantesluts.win"
+    },
     "j7track.xyz": {
       "confidence": 0.6,
       "date": "2026-12-15 10:28:11",
@@ -66421,6 +66721,34 @@
       "tweet_id": "2127327904740590077",
       "type": "domain",
       "value": "jp.videoyyy.com"
+    },
+    "jpgviewsgst.com": {
+      "confidence": 0.35,
+      "date": "2026-12-22 21:11:50",
+      "enriched_at": "2026-12-23T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "c2"
+      ],
+      "summary": "Web panel titled 'Dashboard'/'Sign in' labeled 'LUNEX' at jpgviewsgst.com/login, linked to a related malware sample.",
+      "threat_type": "other",
+      "tweet_id": "2135483476770251137",
+      "type": "domain",
+      "value": "jpgviewsgst.com"
+    },
+    "jpgviewsgst.com/login": {
+      "confidence": 0.35,
+      "date": "2026-12-22 21:11:50",
+      "enriched_at": "2026-12-23T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "c2"
+      ],
+      "summary": "Web panel titled 'Dashboard'/'Sign in' labeled 'LUNEX' at jpgviewsgst.com/login, linked to a related malware sample.",
+      "threat_type": "other",
+      "tweet_id": "2135483476770251137",
+      "type": "url",
+      "value": "https://jpgviewsgst.com/login"
     },
     "jpjp.gwingspassaic.com": {
       "confidence": 0.75,
@@ -69967,6 +70295,23 @@
       "tweet_id": "2124780390099591647",
       "type": "domain",
       "value": "m.makrobet548.com"
+    },
+    "m1xed.onl": {
+      "confidence": 0.85,
+      "date": "2026-12-22 20:32:57",
+      "enriched_at": "2026-12-23T00:40:04Z",
+      "family": "Remus",
+      "suggested_tags": [
+        "infostealer",
+        "stealer",
+        "c2",
+        "malware"
+      ],
+      "summary": "Remus infostealer with a new obfuscation layer uses fallback C2 domains m1xed.onl, fruit9.wiki, fl4vour.onl; tied to a campaign of malicious AI agent skills.",
+      "threat_type": "malware",
+      "tweet_id": "2135473689432916274",
+      "type": "domain",
+      "value": "m1xed.onl"
     },
     "m9878464-sedgwick-shared-document-review-sign.live-document-m75483261.workers.dev": {
       "confidence": 0.9,
@@ -74051,21 +74396,6 @@
       "type": "domain",
       "value": "ni.mountmykey.com"
     },
-    "ni.sh": {
-      "confidence": 0.8,
-      "date": "2026-11-22 22:21:48",
-      "enriched_at": "2026-11-23T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "malware",
-        "c2"
-      ],
-      "summary": "Attackers abused GL.iNet GoodCloud flaw to push malware onto routers and KVMs, with backdoors, reverse shells and a ni.sh installer; C2/staging IPs listed.",
-      "threat_type": "malware",
-      "tweet_id": "2124629447877787928",
-      "type": "domain",
-      "value": "ni.sh"
-    },
     "nice.mountmykey.com": {
       "confidence": 0.7,
       "date": "2026-12-03 08:16:46",
@@ -74681,21 +75011,6 @@
       "tweet_id": "2128890913640309234",
       "type": "domain",
       "value": "ns.parktons.com"
-    },
-    "nsgggg.com": {
-      "confidence": 0.85,
-      "date": "2026-11-22 22:41:06",
-      "enriched_at": "2026-11-23T00:40:04Z",
-      "family": "LegionLoader",
-      "suggested_tags": [
-        "clickfix",
-        "malware"
-      ],
-      "summary": "ROMULUS ClickFix intrusion deploying LegionLoader and Warden Loader, per eSentire; multiple domains, an IP and file hashes shared.",
-      "threat_type": "malware",
-      "tweet_id": "2124634303057527050",
-      "type": "domain",
-      "value": "nsgggg.com"
     },
     "nta.mail-verify-center.com": {
       "confidence": 0.85,
@@ -75520,6 +75835,21 @@
       "tweet_id": "2125598211804971026",
       "type": "domain",
       "value": "osiris3cis6yty3tv3itsqw5ks6ovhqursfezkogmtian47synembtad.onion"
+    },
+    "osmalldocu.top": {
+      "confidence": 0.85,
+      "date": "2026-12-22 21:13:53",
+      "enriched_at": "2026-12-23T00:40:04Z",
+      "family": "ScreenConnect",
+      "suggested_tags": [
+        "phishing",
+        "malware"
+      ],
+      "summary": "Six fake-PDF sites deliver ScreenConnect clients and send victim IP/system details to Telegram bots via a lure to install the executable.",
+      "threat_type": "phishing",
+      "tweet_id": "2135483989049872749",
+      "type": "domain",
+      "value": "osmalldocu.top"
     },
     "otto.mail-verify-center.com": {
       "confidence": 0.85,
@@ -76878,6 +77208,21 @@
       "type": "domain",
       "value": "pncpinaclehelpdesk.com"
     },
+    "pointreader-pdf.online": {
+      "confidence": 0.85,
+      "date": "2026-12-22 21:13:53",
+      "enriched_at": "2026-12-23T00:40:04Z",
+      "family": "ScreenConnect",
+      "suggested_tags": [
+        "phishing",
+        "malware"
+      ],
+      "summary": "Six fake-PDF sites deliver ScreenConnect clients and send victim IP/system details to Telegram bots via a lure to install the executable.",
+      "threat_type": "phishing",
+      "tweet_id": "2135483989049872749",
+      "type": "domain",
+      "value": "pointreader-pdf.online"
+    },
     "pokerdom515.fun": {
       "confidence": 0.8,
       "date": "2026-12-03 19:33:29",
@@ -77240,6 +77585,34 @@
       "tweet_id": "2127809878920220954",
       "type": "domain",
       "value": "pp.andreeamunteanu.com"
+    },
+    "pradazone-us.northcentralus.cloudapp.azure.com": {
+      "confidence": 0.4,
+      "date": "2026-12-22 20:21:27",
+      "enriched_at": "2026-12-23T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware"
+      ],
+      "summary": "Azure-hosted domain pradazone-us.northcentralus.cloudapp.azure.com flagged as a FUD malware delivery host.",
+      "threat_type": "malware",
+      "tweet_id": "2135470797515038755",
+      "type": "domain",
+      "value": "pradazone-us.northcentralus.cloudapp.azure.com"
+    },
+    "pradazone-us.northcentralus.cloudapp.azure.com/files/prdfo25k": {
+      "confidence": 0.45,
+      "date": "2026-12-22 20:45:31",
+      "enriched_at": "2026-12-23T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware"
+      ],
+      "summary": "Related FUD MSI uploaded to MalwareBazaar, sourced from an Azure-hosted domain pradazone-us.northcentralus.cloudapp.azure.com.",
+      "threat_type": "malware",
+      "tweet_id": "2135476851552161878",
+      "type": "url",
+      "value": "https://pradazone-us.northcentralus.cloudapp.azure.com/files/prdFO25k"
     },
     "prakashjadhav7473.duckdns.org": {
       "confidence": 0.65,
@@ -78047,6 +78420,34 @@
       "type": "url",
       "value": "https://pub-7cbef238df104d05b99f75e357cec794.r2.dev/ME/ScreenConnect.ClientSetup%20(28).msi"
     },
+    "pub-b81e92de7da34b9481a54a85d25b70d2.r2.dev": {
+      "confidence": 0.7,
+      "date": "2026-12-22 21:11:38",
+      "enriched_at": "2026-12-23T00:40:04Z",
+      "family": "ScreenConnect",
+      "suggested_tags": [
+        "malware"
+      ],
+      "summary": "'Docusign.bat' seen from Ukraine uses a Telegram bot API and fetches a ScreenConnect MSI from an r2.dev bucket.",
+      "threat_type": "malware",
+      "tweet_id": "2135483423363870971",
+      "type": "domain",
+      "value": "pub-b81e92de7da34b9481a54a85d25b70d2.r2.dev"
+    },
+    "pub-b81e92de7da34b9481a54a85d25b70d2.r2.dev/ojim/screenconnect.clientsetup.msi": {
+      "confidence": 0.7,
+      "date": "2026-12-22 21:11:38",
+      "enriched_at": "2026-12-23T00:40:04Z",
+      "family": "ScreenConnect",
+      "suggested_tags": [
+        "malware"
+      ],
+      "summary": "'Docusign.bat' seen from Ukraine uses a Telegram bot API and fetches a ScreenConnect MSI from an r2.dev bucket.",
+      "threat_type": "malware",
+      "tweet_id": "2135483423363870971",
+      "type": "url",
+      "value": "https://pub-b81e92de7da34b9481a54a85d25b70d2.r2.dev/ojim/ScreenConnect.ClientSetup.msi"
+    },
     "pub-cb179cd018c041348be41cd19c82bf40.r2.dev": {
       "confidence": 0.8,
       "date": "2026-11-30 09:04:30",
@@ -78834,6 +79235,20 @@
       "tweet_id": "2125920699428532467",
       "type": "domain",
       "value": "randomrandomicanseeyou.com"
+    },
+    "ransomware.live": {
+      "confidence": 0.6,
+      "date": "2026-12-22 19:46:08",
+      "enriched_at": "2026-12-23T00:40:04Z",
+      "family": "The Gentlemen",
+      "suggested_tags": [
+        "ransomware"
+      ],
+      "summary": "News on The Gentlemen extortion group's claimed Nvidia data leak; Nvidia says most data is from a third-party supplier. References ecrime.ch and ransomware.live.",
+      "threat_type": "ransomware",
+      "tweet_id": "2135461908706677012",
+      "type": "domain",
+      "value": "ransomware.live"
     },
     "rapiditltd.com": {
       "confidence": 0.85,
@@ -79641,21 +80056,6 @@
       "tweet_id": "2135146254942486738",
       "type": "domain",
       "value": "redirect-ee-com.ccwu.cc"
-    },
-    "redjaxfire.com": {
-      "confidence": 0.8,
-      "date": "2026-11-22 22:41:06",
-      "enriched_at": "2026-11-30T06:40:06Z",
-      "family": "LegionLoader",
-      "suggested_tags": [
-        "clickfix",
-        "malware"
-      ],
-      "summary": "ROMULUS ClickFix intrusion deploying LegionLoader and Warden Loader, per eSentire, with domains, an IP and file hashes.",
-      "threat_type": "malware",
-      "tweet_id": "2124634303057527050",
-      "type": "domain",
-      "value": "redjaxfire.com"
     },
     "redwire3iwww5itwrmuvwk7z4udog7nxcvmbididr4pulqup3uzea6id.onion": {
       "confidence": 0.9,
@@ -80722,21 +81122,6 @@
       "tweet_id": "2130161190051709050",
       "type": "domain",
       "value": "rustadmin.czh-productions.site"
-    },
-    "ruthaiv.com": {
-      "confidence": 0.85,
-      "date": "2026-11-22 22:41:06",
-      "enriched_at": "2026-11-23T00:40:04Z",
-      "family": "LegionLoader",
-      "suggested_tags": [
-        "clickfix",
-        "malware"
-      ],
-      "summary": "ROMULUS ClickFix intrusion deploying LegionLoader and Warden Loader, per eSentire; multiple domains, an IP and file hashes shared.",
-      "threat_type": "malware",
-      "tweet_id": "2124634303057527050",
-      "type": "domain",
-      "value": "ruthaiv.com"
     },
     "ryanair.mail-verify-center.com": {
       "confidence": 0.85,
@@ -83202,20 +83587,6 @@
       "type": "domain",
       "value": "silverbullet.icu"
     },
-    "sinalizabr.com": {
-      "confidence": 0.85,
-      "date": "2026-11-22 19:20:24",
-      "enriched_at": "2026-11-23T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Phishing site at sinalizabr.com hosted on Oracle infrastructure in the US.",
-      "threat_type": "phishing",
-      "tweet_id": "2124583796884246650",
-      "type": "domain",
-      "value": "sinalizabr.com"
-    },
     "singin-gogin.duckdns.org": {
       "confidence": 0.93,
       "date": "2026-12-20 15:18:39",
@@ -85164,6 +85535,21 @@
       "tweet_id": "2128032175211581485",
       "type": "domain",
       "value": "supports.mobassistance.com"
+    },
+    "suvcceepdffiles.cfd": {
+      "confidence": 0.85,
+      "date": "2026-12-22 21:13:53",
+      "enriched_at": "2026-12-23T00:40:04Z",
+      "family": "ScreenConnect",
+      "suggested_tags": [
+        "phishing",
+        "malware"
+      ],
+      "summary": "Six fake-PDF sites deliver ScreenConnect clients and send victim IP/system details to Telegram bots via a lure to install the executable.",
+      "threat_type": "phishing",
+      "tweet_id": "2135483989049872749",
+      "type": "domain",
+      "value": "suvcceepdffiles.cfd"
     },
     "swatantradisha.com": {
       "confidence": 0.9,
@@ -88697,6 +89083,21 @@
       "type": "domain",
       "value": "vitalvitamins.com.br"
     },
+    "viverpddf.cfd": {
+      "confidence": 0.85,
+      "date": "2026-12-22 21:13:53",
+      "enriched_at": "2026-12-23T00:40:04Z",
+      "family": "ScreenConnect",
+      "suggested_tags": [
+        "phishing",
+        "malware"
+      ],
+      "summary": "Six fake-PDF sites deliver ScreenConnect clients and send victim IP/system details to Telegram bots via a lure to install the executable.",
+      "threat_type": "phishing",
+      "tweet_id": "2135483989049872749",
+      "type": "domain",
+      "value": "viverpddf.cfd"
+    },
     "vkywndhumm.al0yoga.com": {
       "confidence": 0.9,
       "date": "2026-12-17 12:42:39",
@@ -88728,6 +89129,21 @@
       "tweet_id": "2134230151843971081",
       "type": "domain",
       "value": "vma75-ckyvdz1.rotexweer-riseup-net-5-ffe3-eb2923.workers.dev"
+    },
+    "vnwcou4.top": {
+      "confidence": 0.85,
+      "date": "2026-12-22 21:13:53",
+      "enriched_at": "2026-12-23T00:40:04Z",
+      "family": "ScreenConnect",
+      "suggested_tags": [
+        "phishing",
+        "malware"
+      ],
+      "summary": "Six fake-PDF sites deliver ScreenConnect clients and send victim IP/system details to Telegram bots via a lure to install the executable.",
+      "threat_type": "phishing",
+      "tweet_id": "2135483989049872749",
+      "type": "domain",
+      "value": "vnwcou4.top"
     },
     "vodafone.supportassistances.com": {
       "confidence": 0.8,
@@ -89121,20 +89537,6 @@
       "tweet_id": "2133888541038109161",
       "type": "domain",
       "value": "weaveportlabs.com"
-    },
-    "web-exodea-io.pineapple.page": {
-      "confidence": 0.85,
-      "date": "2026-11-22 20:03:39",
-      "enriched_at": "2026-11-23T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Phishing site at web-exodea-io.pineapple.page hosted on Amazon infrastructure in the US.",
-      "threat_type": "phishing",
-      "tweet_id": "2124594678594949480",
-      "type": "domain",
-      "value": "web-exodea-io.pineapple.page"
     },
     "web-okx.com": {
       "confidence": 0.75,
@@ -89671,6 +90073,21 @@
       "tweet_id": "2132385888793424135",
       "type": "domain",
       "value": "whydoesnteverybodyliketechno.com"
+    },
+    "wiki.awscloud.vip": {
+      "confidence": 0.75,
+      "date": "2026-12-22 20:21:06",
+      "enriched_at": "2026-12-23T00:40:04Z",
+      "family": "NemesIIS",
+      "suggested_tags": [
+        "opendir",
+        "c2"
+      ],
+      "summary": "AI agents exploiting a .NET Framework flaw (NemesIIS); attacker infrastructure includes 103.213.248.46 reverse shell, wiki.awscloud.vip payloads, and web shells.",
+      "threat_type": "vulnerability",
+      "tweet_id": "2135470706330874146",
+      "type": "domain",
+      "value": "wiki.awscloud.vip"
     },
     "willywonkaschocolatefactory.top": {
       "confidence": 0.55,
@@ -90511,20 +90928,6 @@
       "tweet_id": "2131262929991573955",
       "type": "url",
       "value": "http://www.driftcrowd.com/k30y"
-    },
-    "www.dropbox.com/s/zhp1b06imehwylq/synaptics.rar?dl=1": {
-      "confidence": 0.6,
-      "date": "2026-11-22 20:56:01",
-      "enriched_at": "2026-11-23T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "malware"
-      ],
-      "summary": "Excel macro dropper (BKV_fizetes_v2_rendezett.xlsm) seen in Hungary fetching payloads from Google Docs and Dropbox URLs, now 404.",
-      "threat_type": "malware",
-      "tweet_id": "2124607857920491921",
-      "type": "url",
-      "value": "https://www.dropbox.com/s/zhp1b06imehwylq/Synaptics.rar?dl=1"
     },
     "www.dropbox.com/scl/fi/1rbfzumgbzhv3ffnxiesh/a_1796053256_7870.exe?rlkey=u3r2y7d93f6clxvtun3u4bn50&dl=1": {
       "confidence": 0.5,
@@ -91822,6 +92225,21 @@
       "type": "domain",
       "value": "xncdvoghw.wuaze.com"
     },
+    "xncdvoghwing.mygamesonline.org": {
+      "confidence": 0.45,
+      "date": "2026-12-22 22:34:56",
+      "enriched_at": "2026-12-23T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "apt",
+        "malware"
+      ],
+      "summary": "Suspicious Korean-language LNK lure posing as an electronic tax payment notice, linked to a domain; tagged as APT activity.",
+      "threat_type": "malware",
+      "tweet_id": "2135504387695075660",
+      "type": "domain",
+      "value": "xncdvoghwing.mygamesonline.org"
+    },
     "xnldjhsiyn.rf.gd": {
       "confidence": 0.6,
       "date": "2026-12-08 21:58:03",
@@ -92244,21 +92662,6 @@
       "type": "url",
       "value": "https://yqjwpsxgijy25jsg6h7trxuacm0pycwx.lambda-url.ap-northeast-1.on.aws/kenpo"
     },
-    "yugernaut.com": {
-      "confidence": 0.85,
-      "date": "2026-11-22 22:41:06",
-      "enriched_at": "2026-11-23T00:40:04Z",
-      "family": "LegionLoader",
-      "suggested_tags": [
-        "clickfix",
-        "malware"
-      ],
-      "summary": "ROMULUS ClickFix intrusion deploying LegionLoader and Warden Loader, per eSentire; multiple domains, an IP and file hashes shared.",
-      "threat_type": "malware",
-      "tweet_id": "2124634303057527050",
-      "type": "domain",
-      "value": "yugernaut.com"
-    },
     "yuhbvfd.eu.cc": {
       "confidence": 0.75,
       "date": "2026-12-12 09:22:12",
@@ -92617,21 +93020,6 @@
       "tweet_id": "2131265826867351663",
       "type": "domain",
       "value": "zerion.mail-verify-center.com"
-    },
-    "zgrongbo.com": {
-      "confidence": 0.85,
-      "date": "2026-11-22 22:41:06",
-      "enriched_at": "2026-11-23T00:40:04Z",
-      "family": "LegionLoader",
-      "suggested_tags": [
-        "clickfix",
-        "malware"
-      ],
-      "summary": "ROMULUS ClickFix intrusion deploying LegionLoader and Warden Loader, per eSentire; multiple domains, an IP and file hashes shared.",
-      "threat_type": "malware",
-      "tweet_id": "2124634303057527050",
-      "type": "domain",
-      "value": "zgrongbo.com"
     },
     "zhz-binance.com.cn": {
       "confidence": 0.75,
@@ -93244,6 +93632,6 @@
       "value": "\u8acb\u6c42\u66f8\u660e\u7d30\u66f8.pdf.zip"
     }
   },
-  "generated_at": "2026-12-22T18:40:05Z",
+  "generated_at": "2026-12-23T00:40:04Z",
   "window_days": 30
 }
