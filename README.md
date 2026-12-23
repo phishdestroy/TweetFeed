@@ -54,7 +54,7 @@ If you like the project, please consider:
     </thead>
     <tbody>
     <tr>
-        <th colspan=4>2026-12-23 12:30:20 (UTC)</th>
+        <th colspan=4>2026-12-23 12:45:20 (UTC)</th>
     </tr>
     <tr>
             <th>Today</th>
@@ -189,7 +189,7 @@ Full request/response shapes live in the <a href="https://tweetfeed.live/openapi
 | :--- | :---: | :---: | :---: | :---: |
 | **:link: URLs** | 19 | 895 | 4108 | 43824 |
 | **:globe_with_meridians: Domains** | 15 | 601 | 2979 | 36875 |
-| **:triangular_flag_on_post: IPs** | 4 | 354 | 1272 | 9257 |
+| **:triangular_flag_on_post: IPs** | 9 | 359 | 1277 | 9262 |
 | **:1234: SHA256** | 13 | 278 | 1173 | 4657 |
 | **:1234: MD5** | 1 | 82 | 276 | 2214 |
 
@@ -208,7 +208,7 @@ Full request/response shapes live in the <a href="https://tweetfeed.live/openapi
 | **#Kimsuky** | 0 | 0 | 73 | 13456 |
 | **#DPRK** | 0 | 1 | 9 | 11696 |
 | **#malware** | 6 | 251 | 1384 | 6208 |
-| **#C2** | 1 | 58 | 214 | 2259 |
+| **#C2** | 2 | 59 | 215 | 2260 |
 | **#scam** | 0 | 0 | 19 | 1879 |
 | **#ClickFix** | 0 | 160 | 293 | 1841 |
 | **#APT** | 4 | 25 | 105 | 1558 |
@@ -236,9 +236,9 @@ These are the busiest 10 of <!-- TAG_COUNT_START -->95<!-- TAG_COUNT_END --> tag
 | **#5** | [byrne_emmy12099](https://x.com/byrne_emmy12099) | 4 |
 | **#6** | [PhishStats](https://x.com/PhishStats) | 4 |
 | **#7** | [volrant136](https://x.com/volrant136) | 4 |
-| **#8** | [skocherhan](https://x.com/skocherhan) | 3 |
-| **#9** | [sakaijjang](https://x.com/sakaijjang) | 2 |
-| **#10** | [nextronresearch](https://x.com/nextronresearch) | 2 |
+| **#8** | [SquiblydooBlog](https://x.com/SquiblydooBlog) | 4 |
+| **#9** | [skocherhan](https://x.com/skocherhan) | 3 |
+| **#10** | [Fact_Finder03](https://x.com/Fact_Finder03) | 2 |
 <!-- TOP_REPORTERS_END -->
 
 </div>
