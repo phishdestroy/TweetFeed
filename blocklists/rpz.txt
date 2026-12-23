@@ -1,7 +1,7 @@
 ; TweetFeed blocklist - Response Policy Zone (BIND/Unbound/PowerDNS Recursor)
 ; Window: 30 days
-; Entries: 2737
-; Updated: 2026-12-23T21:45:15Z
+; Entries: 2738
+; Updated: 2026-12-23T22:45:16Z
 ; Regenerated every 15 min - poll at most every 15 min
 ; Send If-None-Match (ETag) or If-Modified-Since to receive 304 Not Modified
 ; License: CC0
@@ -10,7 +10,7 @@
 ; Community-reported IOCs. Use at your own risk.
 
 $TTL 300
-@ IN SOA localhost. root.localhost. (1798062315 43200 3600 259200 300)
+@ IN SOA localhost. root.localhost. (1798065916 43200 3600 259200 300)
 @ IN NS localhost.
 
 ; == entries ==
@@ -478,6 +478,8 @@ amherst.mountmykey.com CNAME .
 *.amherst.mountmykey.com CNAME .
 amhhubweta.com CNAME .
 *.amhhubweta.com CNAME .
+ammitrdsqwbiql5ac2gcvgfrliwnt5tvdlorymzhiumdhspdlkm2bgyd.onion CNAME .
+*.ammitrdsqwbiql5ac2gcvgfrliwnt5tvdlorymzhiumdhspdlkm2bgyd.onion CNAME .
 amriglobal.mountmykey.com CNAME .
 *.amriglobal.mountmykey.com CNAME .
 anakpan.tech CNAME .
