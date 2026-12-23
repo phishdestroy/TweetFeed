@@ -54,7 +54,7 @@ If you like the project, please consider:
     </thead>
     <tbody>
     <tr>
-        <th colspan=4>2026-12-23 16:15:16 (UTC)</th>
+        <th colspan=4>2026-12-23 16:30:20 (UTC)</th>
     </tr>
     <tr>
             <th>Today</th>
@@ -187,10 +187,10 @@ Full request/response shapes live in the <a href="https://tweetfeed.live/openapi
 
 | Type | Today | Week | Month | Year |
 | :--- | :---: | :---: | :---: | :---: |
-| **:link: URLs** | 33 | 909 | 4122 | 43838 |
-| **:globe_with_meridians: Domains** | 23 | 609 | 2987 | 36883 |
-| **:triangular_flag_on_post: IPs** | 18 | 368 | 1286 | 9271 |
-| **:1234: SHA256** | 17 | 282 | 1177 | 4661 |
+| **:link: URLs** | 44 | 920 | 4133 | 43849 |
+| **:globe_with_meridians: Domains** | 29 | 615 | 2993 | 36889 |
+| **:triangular_flag_on_post: IPs** | 22 | 372 | 1290 | 9275 |
+| **:1234: SHA256** | 22 | 287 | 1182 | 4666 |
 | **:1234: MD5** | 1 | 82 | 276 | 2214 |
 
 </div>
@@ -229,16 +229,16 @@ These are the busiest 10 of <!-- TAG_COUNT_START -->95<!-- TAG_COUNT_END --> tag
 <!-- TOP_REPORTERS_START -->
 | Number | User | IOCs |
 | :--- | :---: | :---: |
-| **#1** | [Jane_0sint](https://x.com/Jane_0sint) | 11 |
-| **#2** | [masaomi346](https://x.com/masaomi346) | 10 |
-| **#3** | [joe4security](https://x.com/joe4security) | 7 |
-| **#4** | [smica83](https://x.com/smica83) | 7 |
-| **#5** | [skocherhan](https://x.com/skocherhan) | 6 |
-| **#6** | [moonlock_lab](https://x.com/moonlock_lab) | 6 |
-| **#7** | [orlof_v](https://x.com/orlof_v) | 6 |
-| **#8** | [byrne_emmy12099](https://x.com/byrne_emmy12099) | 4 |
-| **#9** | [PhishStats](https://x.com/PhishStats) | 4 |
-| **#10** | [volrant136](https://x.com/volrant136) | 4 |
+| **#1** | [moonlock_lab](https://x.com/moonlock_lab) | 20 |
+| **#2** | [AaronCTI](https://x.com/AaronCTI) | 12 |
+| **#3** | [Jane_0sint](https://x.com/Jane_0sint) | 11 |
+| **#4** | [masaomi346](https://x.com/masaomi346) | 10 |
+| **#5** | [joe4security](https://x.com/joe4security) | 7 |
+| **#6** | [smica83](https://x.com/smica83) | 7 |
+| **#7** | [skocherhan](https://x.com/skocherhan) | 6 |
+| **#8** | [orlof_v](https://x.com/orlof_v) | 6 |
+| **#9** | [byrne_emmy12099](https://x.com/byrne_emmy12099) | 4 |
+| **#10** | [PhishStats](https://x.com/PhishStats) | 4 |
 <!-- TOP_REPORTERS_END -->
 
 </div>
