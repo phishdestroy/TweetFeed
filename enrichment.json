@@ -1,5 +1,5 @@
 {
-  "count": 6287,
+  "count": 6300,
   "dead_tweets": {
     "2124925176165056710": {
       "attempts": 2,
@@ -60,6 +60,10 @@
     "2135405001342419038": {
       "attempts": 2,
       "last_attempt": "2026-12-23T00:40:04Z"
+    },
+    "2135730950080201173": {
+      "attempts": 1,
+      "last_attempt": "2026-12-23T18:40:05Z"
     }
   },
   "entries": {
@@ -255,6 +259,21 @@
       "type": "sha256",
       "value": "0206fbbecf98e725ecc56ce6d49dbad1ace86a1bff2406422cf26384777e86be"
     },
+    "02345cc4fc210cb8d2b238b4562f8360fe746f6f17fc87ba727f3f1086965d90": {
+      "confidence": 0.55,
+      "date": "2026-12-23 16:25:32",
+      "enriched_at": "2026-12-23T18:40:05Z",
+      "family": null,
+      "suggested_tags": [
+        "malware",
+        "c2"
+      ],
+      "summary": "Multi-stage Linux/Node.js attack chain using a git hook, task.sh downloader, loader and next-stage payloads, with C2 and staging servers.",
+      "threat_type": "malware",
+      "tweet_id": "2135773813740540258",
+      "type": "sha256",
+      "value": "02345cc4fc210cb8d2b238b4562f8360fe746f6f17fc87ba727f3f1086965d90"
+    },
     "024025bc9af3c85ed3791084780780585d828ad033fe2c38c4a6088ee8a2f034": {
       "confidence": 0.8,
       "date": "2026-12-19 01:01:13",
@@ -285,6 +304,21 @@
       "tweet_id": "2135483989049872749",
       "type": "sha256",
       "value": "02aadb1769b9fc64fffcd5c068a3bc2f5f331f4e9d4bb412be7065afdc3dda4f"
+    },
+    "02ba5abc8d22a32266612f3cb57b7089a03c19f72080b4ca5a148b3de08a7b10": {
+      "confidence": 0.55,
+      "date": "2026-12-23 12:14:32",
+      "enriched_at": "2026-12-23T18:40:05Z",
+      "family": null,
+      "suggested_tags": [
+        "malware",
+        "c2"
+      ],
+      "summary": "macOS-style agent masquerading as screensharing, with C2 beaconing, Polygon Amoy contract-based discovery and several versioned samples.",
+      "threat_type": "malware",
+      "tweet_id": "2135710645144150242",
+      "type": "sha256",
+      "value": "02ba5abc8d22a32266612f3cb57b7089a03c19f72080b4ca5a148b3de08a7b10"
     },
     "02ffab86036c1ba034e8b040f07728a27d2a3e8b554c73f47362a730d8a0cae4": {
       "confidence": 0.9,
@@ -989,6 +1023,20 @@
       "tweet_id": "2130205748688810080",
       "type": "sha256",
       "value": "0948a3b9bd381078b9564ce9b278a22b2df4b9b918940224d99b08e31164fe11"
+    },
+    "094b799a3161dfb537a10077236bc8139aceef60324ccf5921fe0f3de38df1ed": {
+      "confidence": 0.5,
+      "date": "2026-12-23 17:44:24",
+      "enriched_at": "2026-12-23T18:40:05Z",
+      "family": null,
+      "suggested_tags": [
+        "malware"
+      ],
+      "summary": "Malicious VHDX disk image 'Invoice-271.vhdx' seen from Ireland, sampled on MalwareBazaar.",
+      "threat_type": "malware",
+      "tweet_id": "2135793660864483451",
+      "type": "sha256",
+      "value": "094b799a3161dfb537a10077236bc8139aceef60324ccf5921fe0f3de38df1ed"
     },
     "09a0a4256980457c23663278b40e4c51": {
       "confidence": 0.8,
@@ -1724,6 +1772,22 @@
       "tweet_id": "2130426963361702270",
       "type": "url",
       "value": "http://102.135.110.59"
+    },
+    "102.203.117.216": {
+      "confidence": 0.85,
+      "date": "2026-12-23 14:48:48",
+      "enriched_at": "2026-12-23T18:40:05Z",
+      "family": "Sliver",
+      "suggested_tags": [
+        "sliver",
+        "c2",
+        "malware"
+      ],
+      "summary": "Sliver C2 servers identified via Shodan, with high confidence; several IPs listed.",
+      "threat_type": "c2",
+      "tweet_id": "2135749471581679877",
+      "type": "url",
+      "value": "http://102.203.117.216"
     },
     "102.220.161.226": {
       "confidence": 0.8,
@@ -2903,22 +2967,6 @@
       "type": "url",
       "value": "http://104.233.217.108"
     },
-    "104.233.231.144": {
-      "confidence": 0.85,
-      "date": "2026-11-23 14:51:09",
-      "enriched_at": "2026-11-23T18:40:04Z",
-      "family": "Sliver",
-      "suggested_tags": [
-        "sliver",
-        "c2",
-        "malware"
-      ],
-      "summary": "Sliver C2 server IPs identified via Shodan, with a larger list published on GitHub.",
-      "threat_type": "c2",
-      "tweet_id": "2124878425018319062",
-      "type": "url",
-      "value": "http://104.233.231.144"
-    },
     "104.234.194.106": {
       "confidence": 0.75,
       "date": "2026-12-04 22:17:25",
@@ -3118,54 +3166,6 @@
       "type": "url",
       "value": "http://104.255.152.211"
     },
-    "104.255.152.97": {
-      "confidence": 0.85,
-      "date": "2026-11-23 14:51:09",
-      "enriched_at": "2026-11-23T18:40:04Z",
-      "family": "Sliver",
-      "suggested_tags": [
-        "sliver",
-        "c2",
-        "malware"
-      ],
-      "summary": "Sliver C2 server IPs identified via Shodan, with a larger list published on GitHub.",
-      "threat_type": "c2",
-      "tweet_id": "2124878425018319062",
-      "type": "url",
-      "value": "http://104.255.152.97"
-    },
-    "104.255.153.126": {
-      "confidence": 0.85,
-      "date": "2026-11-23 14:51:09",
-      "enriched_at": "2026-11-23T18:40:04Z",
-      "family": "Sliver",
-      "suggested_tags": [
-        "sliver",
-        "c2",
-        "malware"
-      ],
-      "summary": "Sliver C2 server IPs identified via Shodan, with a larger list published on GitHub.",
-      "threat_type": "c2",
-      "tweet_id": "2124878425018319062",
-      "type": "url",
-      "value": "http://104.255.153.126"
-    },
-    "104.255.153.217": {
-      "confidence": 0.85,
-      "date": "2026-11-23 14:51:09",
-      "enriched_at": "2026-11-23T18:40:04Z",
-      "family": "Sliver",
-      "suggested_tags": [
-        "sliver",
-        "c2",
-        "malware"
-      ],
-      "summary": "Sliver C2 server IPs identified via Shodan, with a larger list published on GitHub.",
-      "threat_type": "c2",
-      "tweet_id": "2124878425018319062",
-      "type": "url",
-      "value": "http://104.255.153.217"
-    },
     "104.37.184.195": {
       "confidence": 0.7,
       "date": "2026-12-01 15:59:07",
@@ -3180,6 +3180,22 @@
       "tweet_id": "2127794632884973968",
       "type": "url",
       "value": "http://104.37.184.195"
+    },
+    "10518a61f1231a962b9904baf3fa03d65aa20867dfc3381b44e1bc5a0eb50866": {
+      "confidence": 0.9,
+      "date": "2026-12-23 12:48:10",
+      "enriched_at": "2026-12-23T18:40:05Z",
+      "family": "PlugX",
+      "suggested_tags": [
+        "plugx",
+        "malware",
+        "rat"
+      ],
+      "summary": "IIJ analysis of a PlugX variant (SOGU.SEC) on a Japanese user's system, able to spread through RDP drive redirection.",
+      "threat_type": "malware",
+      "tweet_id": "2135719111447515547",
+      "type": "sha256",
+      "value": "10518a61f1231a962b9904baf3fa03d65aa20867dfc3381b44e1bc5a0eb50866"
     },
     "106.52.100.178": {
       "confidence": 0.9,
@@ -5215,6 +5231,22 @@
       "type": "ip",
       "value": "130.94.35.151"
     },
+    "132.243.168.75": {
+      "confidence": 0.85,
+      "date": "2026-12-23 14:48:48",
+      "enriched_at": "2026-12-23T18:40:05Z",
+      "family": "Sliver",
+      "suggested_tags": [
+        "sliver",
+        "c2",
+        "malware"
+      ],
+      "summary": "Sliver C2 servers identified via Shodan, with high confidence; several IPs listed.",
+      "threat_type": "c2",
+      "tweet_id": "2135749471581679877",
+      "type": "url",
+      "value": "http://132.243.168.75"
+    },
     "132.243.175.146": {
       "confidence": 0.55,
       "date": "2026-12-10 23:22:58",
@@ -6252,6 +6284,21 @@
       "type": "ip",
       "value": "141.11.120.86"
     },
+    "141.11.164.161": {
+      "confidence": 0.75,
+      "date": "2026-12-23 12:34:24",
+      "enriched_at": "2026-12-23T18:40:05Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing",
+        "c2"
+      ],
+      "summary": "Ongoing phishing campaign targeting Ukraine with a macro loader and C2 using fake Fortigate TLS certificates.",
+      "threat_type": "phishing",
+      "tweet_id": "2135715646130254188",
+      "type": "ip",
+      "value": "141.11.164.161"
+    },
     "141.11.243.237": {
       "confidence": 0.9,
       "date": "2026-12-16 14:49:27",
@@ -6733,6 +6780,21 @@
       "tweet_id": "2134652541187023293",
       "type": "url",
       "value": "http://146.103.126.75:8000"
+    },
+    "146.103.57.122": {
+      "confidence": 0.55,
+      "date": "2026-12-23 16:25:32",
+      "enriched_at": "2026-12-23T18:40:05Z",
+      "family": null,
+      "suggested_tags": [
+        "malware",
+        "c2"
+      ],
+      "summary": "Multi-stage Linux/Node.js attack chain using a git hook, task.sh downloader, loader and next-stage payloads, with C2 and staging servers.",
+      "threat_type": "malware",
+      "tweet_id": "2135773813740540258",
+      "type": "url",
+      "value": "http://146.103.57.122"
     },
     "146.190.126.167": {
       "confidence": 0.7,
@@ -7312,6 +7374,42 @@
       "tweet_id": "2127430426952089859",
       "type": "url",
       "value": "http://150.158.93.134"
+    },
+    "150.241.203.68": {
+      "confidence": 0.85,
+      "date": "2026-12-23 13:12:53",
+      "enriched_at": "2026-12-23T18:40:05Z",
+      "family": "Nodster",
+      "suggested_tags": [
+        "stealer",
+        "infostealer",
+        "malware",
+        "c2",
+        "netsupportrat"
+      ],
+      "summary": "Nodster 1.5.18 stealer with remote control, blockchain-based C2 discovery, cleartext HTTP C2, and a NetSupport RAT module.",
+      "threat_type": "malware",
+      "tweet_id": "2135725330140745864",
+      "type": "ip",
+      "value": "150.241.203.68"
+    },
+    "150.241.203.68:7200": {
+      "confidence": 0.85,
+      "date": "2026-12-23 13:12:53",
+      "enriched_at": "2026-12-23T18:40:05Z",
+      "family": "Nodster",
+      "suggested_tags": [
+        "stealer",
+        "infostealer",
+        "malware",
+        "c2",
+        "netsupportrat"
+      ],
+      "summary": "Nodster 1.5.18 stealer with remote control, blockchain-based C2 discovery, cleartext HTTP C2, and a NetSupport RAT module.",
+      "threat_type": "malware",
+      "tweet_id": "2135725330140745864",
+      "type": "url",
+      "value": "http://150.241.203.68:7200"
     },
     "150.40.117.48": {
       "confidence": 0.6,
@@ -7916,6 +8014,22 @@
       "type": "ip",
       "value": "154.26.139.29"
     },
+    "154.3.34.178": {
+      "confidence": 0.85,
+      "date": "2026-12-23 14:48:48",
+      "enriched_at": "2026-12-23T18:40:05Z",
+      "family": "Sliver",
+      "suggested_tags": [
+        "sliver",
+        "c2",
+        "malware"
+      ],
+      "summary": "Sliver C2 servers identified via Shodan, with high confidence; several IPs listed.",
+      "threat_type": "c2",
+      "tweet_id": "2135749471581679877",
+      "type": "url",
+      "value": "http://154.3.34.178"
+    },
     "154.53.74.130": {
       "confidence": 0.8,
       "date": "2026-11-24 22:06:58",
@@ -8355,6 +8469,36 @@
       "tweet_id": "2130769862204989813",
       "type": "url",
       "value": "http://156.249.226.45"
+    },
+    "156.251.16.220": {
+      "confidence": 0.6,
+      "date": "2026-12-23 17:54:26",
+      "enriched_at": "2026-12-23T18:40:05Z",
+      "family": null,
+      "suggested_tags": [
+        "malware",
+        "c2"
+      ],
+      "summary": "Malicious ISO file 'CatatPengeluaran-20261222.iso' sampled on MalwareBazaar, with a C2 at 156.251.16.220:2222.",
+      "threat_type": "malware",
+      "tweet_id": "2135796187227623492",
+      "type": "ip",
+      "value": "156.251.16.220"
+    },
+    "156.251.16.220:2222": {
+      "confidence": 0.6,
+      "date": "2026-12-23 17:54:26",
+      "enriched_at": "2026-12-23T18:40:05Z",
+      "family": null,
+      "suggested_tags": [
+        "malware",
+        "c2"
+      ],
+      "summary": "Malicious ISO file 'CatatPengeluaran-20261222.iso' sampled on MalwareBazaar, with a C2 at 156.251.16.220:2222.",
+      "threat_type": "malware",
+      "tweet_id": "2135796187227623492",
+      "type": "url",
+      "value": "http://156.251.16.220:2222"
     },
     "157.22.126.128": {
       "confidence": 0.4,
@@ -10979,18 +11123,6 @@
       "type": "sha256",
       "value": "17e273d297bea5776c1588ce20ecb300bc76c7ab7a76133bbd172a6058631e95"
     },
-    "18.130.47.116": {
-      "confidence": 0.85,
-      "date": "2026-11-23 15:20:44",
-      "enriched_at": "2026-11-23T18:40:04Z",
-      "family": null,
-      "suggested_tags": [],
-      "summary": "Cisco Expressway unauthenticated root RCE via hardcoded Erlang node credentials, reported exploited in the wild; two IPs listed as related indicators.",
-      "threat_type": "vulnerability",
-      "tweet_id": "2124885869207097607",
-      "type": "ip",
-      "value": "18.130.47.116"
-    },
     "18.163.97.136": {
       "confidence": 0.7,
       "date": "2026-12-16 02:50:43",
@@ -12233,6 +12365,21 @@
       "type": "ip",
       "value": "188.235.71.205"
     },
+    "189.127.165.24": {
+      "confidence": 0.65,
+      "date": "2026-12-23 12:23:55",
+      "enriched_at": "2026-12-23T18:40:05Z",
+      "family": "PIX Hook",
+      "suggested_tags": [
+        "c2",
+        "android"
+      ],
+      "summary": "PIX Hook C2 panel at an IP on port 8081.",
+      "threat_type": "c2",
+      "tweet_id": "2135713006726300104",
+      "type": "ip",
+      "value": "189.127.165.24"
+    },
     "18aa9ed1c28930a013a52ce36a1b0c48057b78b3a2c1c94e7d29b217f7b0492a": {
       "confidence": 0.1,
       "date": "2026-12-09 10:54:33",
@@ -12306,21 +12453,6 @@
       "tweet_id": "2134731054736969932",
       "type": "ip",
       "value": "191.234.192.224"
-    },
-    "191.252.210.66": {
-      "confidence": 0.6,
-      "date": "2026-11-23 12:49:12",
-      "enriched_at": "2026-11-23T18:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "c2",
-        "malware"
-      ],
-      "summary": "Malicious JAR 'HostCompat-VPS189.jar' seen from Brazil with an associated C2 IP.",
-      "threat_type": "c2",
-      "tweet_id": "2124847736843390982",
-      "type": "url",
-      "value": "http://191.252.210.66"
     },
     "191.44.37.115": {
       "confidence": 0.8,
@@ -12399,6 +12531,21 @@
       "tweet_id": "2134981688308732294",
       "type": "url",
       "value": "http://192.140.186.248/login"
+    },
+    "192.142.18.170": {
+      "confidence": 0.75,
+      "date": "2026-12-23 12:34:24",
+      "enriched_at": "2026-12-23T18:40:05Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing",
+        "c2"
+      ],
+      "summary": "Ongoing phishing campaign targeting Ukraine with a macro loader and C2 using fake Fortigate TLS certificates.",
+      "threat_type": "phishing",
+      "tweet_id": "2135715646130254188",
+      "type": "ip",
+      "value": "192.142.18.170"
     },
     "192.142.18.71": {
       "confidence": 0.7,
@@ -12724,6 +12871,20 @@
       "tweet_id": "2128439519116476817",
       "type": "ip",
       "value": "193.178.159.128"
+    },
+    "193.187.132.109": {
+      "confidence": 0.6,
+      "date": "2026-12-23 17:56:33",
+      "enriched_at": "2026-12-23T18:40:05Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Infrastructure reportedly targeting small Czech companies and hosting and sending phishing emails; IPs linked to an ANY.RUN analysis.",
+      "threat_type": "phishing",
+      "tweet_id": "2135529949239124339",
+      "type": "ip",
+      "value": "193.187.132.109"
     },
     "193.202.84.2": {
       "confidence": 0.8,
@@ -13092,20 +13253,6 @@
       "tweet_id": "2129339632412504518",
       "type": "url",
       "value": "http://195.20.115.93"
-    },
-    "195.242.118.87": {
-      "confidence": 0.9,
-      "date": "2026-11-23 14:01:57",
-      "enriched_at": "2026-11-23T18:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Phishing page impersonating DKB bank login, hosted on a compromised-looking .ru domain behind ProHoster.",
-      "threat_type": "phishing",
-      "tweet_id": "2124866043759767727",
-      "type": "ip",
-      "value": "195.242.118.87"
     },
     "195.58.146.233": {
       "confidence": 0.85,
@@ -14413,6 +14560,20 @@
       "type": "sha256",
       "value": "2019b7f65bd2d8398c60027cd3681df99a0e3d102c7eefe7451eaf1ae54c3a63"
     },
+    "202.10.44.102": {
+      "confidence": 0.6,
+      "date": "2026-12-23 13:57:43",
+      "enriched_at": "2026-12-23T18:40:05Z",
+      "family": null,
+      "suggested_tags": [
+        "c2"
+      ],
+      "summary": "IP address flagged as a C2 panel by community researchers.",
+      "threat_type": "c2",
+      "tweet_id": "2135736612499992700",
+      "type": "ip",
+      "value": "202.10.44.102"
+    },
     "202.162.101.218": {
       "confidence": 0.85,
       "date": "2026-12-19 17:44:04",
@@ -15618,20 +15779,6 @@
       "type": "url",
       "value": "http://217.217.85.157:65000"
     },
-    "217.60.102.123": {
-      "confidence": 0.8,
-      "date": "2026-11-23 18:28:28",
-      "enriched_at": "2026-11-24T00:40:04Z",
-      "family": "OXLoader",
-      "suggested_tags": [
-        "malware"
-      ],
-      "summary": "OXLoader abuses DLL hijacking to distribute various malware families; Malwarebytes report with IPs, hashes, domains and ZIP download URLs.",
-      "threat_type": "malware",
-      "tweet_id": "2124933114551996445",
-      "type": "url",
-      "value": "http://217.60.102.123"
-    },
     "217.60.78.130": {
       "confidence": 0.7,
       "date": "2026-12-19 22:49:54",
@@ -16736,20 +16883,6 @@
       "tweet_id": "2134230151843971081",
       "type": "sha256",
       "value": "2787e250b2effe9e936d3229cfbcc0ecfed160c74447abe7325c652c404f0fdf"
-    },
-    "27b3fd4a4ac2c2f62f7b175ca904c8f7": {
-      "confidence": 0.8,
-      "date": "2026-11-23 18:28:28",
-      "enriched_at": "2026-11-24T00:40:04Z",
-      "family": "OXLoader",
-      "suggested_tags": [
-        "malware"
-      ],
-      "summary": "OXLoader abuses DLL hijacking to distribute various malware families; Malwarebytes report with IPs, hashes, domains and ZIP download URLs.",
-      "threat_type": "malware",
-      "tweet_id": "2124933114551996445",
-      "type": "md5",
-      "value": "27b3fd4a4ac2c2f62f7b175ca904c8f7"
     },
     "27c7240698f909cee1be878ccb62ad8ce6f1f526ba092ab906e9eff31b0f36ca": {
       "confidence": 0.7,
@@ -19155,21 +19288,6 @@
       "tweet_id": "2125579874718908568",
       "type": "ip",
       "value": "37.77.150.119"
-    },
-    "3731e2537e3527d8ba68b98c0dbca68d6f684053a288136f41ab4f6dc100b171": {
-      "confidence": 0.6,
-      "date": "2026-11-23 12:49:12",
-      "enriched_at": "2026-11-23T18:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "c2",
-        "malware"
-      ],
-      "summary": "Malicious JAR 'HostCompat-VPS189.jar' seen from Brazil with an associated C2 IP.",
-      "threat_type": "c2",
-      "tweet_id": "2124847736843390982",
-      "type": "sha256",
-      "value": "3731e2537e3527d8ba68b98c0dbca68d6f684053a288136f41ab4f6dc100b171"
     },
     "37539c4bd9a656b12c766ff36f8e4f63bb3b7ba96baba7ee2adda2ac248da13f": {
       "confidence": 0.4,
@@ -22772,6 +22890,22 @@
       "type": "url",
       "value": "http://45.66.150.24:8041"
     },
+    "45.76.199.23": {
+      "confidence": 0.9,
+      "date": "2026-12-23 12:48:10",
+      "enriched_at": "2026-12-23T18:40:05Z",
+      "family": "PlugX",
+      "suggested_tags": [
+        "plugx",
+        "malware",
+        "rat"
+      ],
+      "summary": "IIJ analysis of a PlugX variant (SOGU.SEC) on a Japanese user's system, able to spread through RDP drive redirection.",
+      "threat_type": "malware",
+      "tweet_id": "2135719111447515547",
+      "type": "ip",
+      "value": "45.76.199.23"
+    },
     "45.76.225.196": {
       "confidence": 0.4,
       "date": "2026-11-25 13:18:28",
@@ -23643,20 +23777,6 @@
       "type": "sha256",
       "value": "496e9428fd21beca6b7208a723999382cb4c745c6ac499b74338aa75a7a82e9b"
     },
-    "49d3d3fcaa10856de8f65240511077030e8c659c4145e5328fd5dd756f7c14b2": {
-      "confidence": 0.4,
-      "date": "2026-11-23 14:25:59",
-      "enriched_at": "2026-11-23T18:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "malware"
-      ],
-      "summary": "Malicious Java archive 'vvo-1.0.jar' sample seen from India and Nepal, shared via MalwareBazaar.",
-      "threat_type": "malware",
-      "tweet_id": "2124872092323602943",
-      "type": "sha256",
-      "value": "49d3d3fcaa10856de8f65240511077030e8c659c4145e5328fd5dd756f7c14b2"
-    },
     "4a333e06572308d40a9cf113c47321efe38ad99141e2e1a4279a46d3a9be3d15": {
       "confidence": 0.9,
       "date": "2026-12-19 10:11:34",
@@ -23997,6 +24117,21 @@
       "tweet_id": "2131279547568156964",
       "type": "sha256",
       "value": "4dc4c0bdce7d711bd4160beebbfe67d64a65a5c083429cb222926d7bd095b353"
+    },
+    "4df288d65bdd3ab7023ea893b1f2dca775d70a1b0f922723d7738c85786baf7f": {
+      "confidence": 0.55,
+      "date": "2026-12-23 16:25:32",
+      "enriched_at": "2026-12-23T18:40:05Z",
+      "family": null,
+      "suggested_tags": [
+        "malware",
+        "c2"
+      ],
+      "summary": "Multi-stage Linux/Node.js attack chain using a git hook, task.sh downloader, loader and next-stage payloads, with C2 and staging servers.",
+      "threat_type": "malware",
+      "tweet_id": "2135773813740540258",
+      "type": "sha256",
+      "value": "4df288d65bdd3ab7023ea893b1f2dca775d70a1b0f922723d7738c85786baf7f"
     },
     "4e5d6663ff04354d9aa2c2bdc5507224": {
       "confidence": 0.2,
@@ -24490,35 +24625,20 @@
       "type": "ip",
       "value": "51.158.203.95"
     },
-    "51.79.181.136": {
-      "confidence": 0.65,
-      "date": "2026-11-23 12:58:15",
-      "enriched_at": "2026-11-23T18:40:04Z",
+    "51.194.112.87": {
+      "confidence": 0.55,
+      "date": "2026-12-23 16:25:32",
+      "enriched_at": "2026-12-23T18:40:05Z",
       "family": null,
       "suggested_tags": [
-        "c2",
-        "malware"
+        "malware",
+        "c2"
       ],
-      "summary": "Malicious zip posing as a Facebook Ads Specialist job, seen from Bangladesh, with TCP C2 on port 56001.",
-      "threat_type": "c2",
-      "tweet_id": "2124850014815928450",
-      "type": "ip",
-      "value": "51.79.181.136"
-    },
-    "51.79.181.136:56001": {
-      "confidence": 0.65,
-      "date": "2026-11-23 12:58:15",
-      "enriched_at": "2026-11-23T18:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "c2",
-        "malware"
-      ],
-      "summary": "Malicious zip posing as a Facebook Ads Specialist job, seen from Bangladesh, with TCP C2 on port 56001.",
-      "threat_type": "c2",
-      "tweet_id": "2124850014815928450",
+      "summary": "Multi-stage Linux/Node.js attack chain using a git hook, task.sh downloader, loader and next-stage payloads, with C2 and staging servers.",
+      "threat_type": "malware",
+      "tweet_id": "2135773813740540258",
       "type": "url",
-      "value": "http://51.79.181.136:56001"
+      "value": "http://51.194.112.87"
     },
     "51.89.164.107": {
       "confidence": 0.7,
@@ -24908,6 +25028,18 @@
       "type": "url",
       "value": "http://54.86.87.30"
     },
+    "540b7b6e921e38378da5f2674e933e8fb3cb45298b3c3a767e6635ca2d3eb0da": {
+      "confidence": 0.2,
+      "date": "2026-12-23 17:29:53",
+      "enriched_at": "2026-12-23T18:40:05Z",
+      "family": null,
+      "suggested_tags": [],
+      "summary": "Bare SHA256 hash shared without context; the author notes it is not related to a vulnerability.",
+      "threat_type": "other",
+      "tweet_id": "2135790008002904415",
+      "type": "sha256",
+      "value": "540b7b6e921e38378da5f2674e933e8fb3cb45298b3c3a767e6635ca2d3eb0da"
+    },
     "5437882d0738bfb5a7272f392b0d3121": {
       "confidence": 0.5,
       "date": "2026-12-17 07:46:25",
@@ -24969,6 +25101,21 @@
       "type": "md5",
       "value": "547f1d276cd76d8cb9c9930a68b73b84"
     },
+    "548006623720031d807d910c1bd66f5062fb0e380ec8c9f73d99047f2d1d5b31": {
+      "confidence": 0.6,
+      "date": "2026-12-23 17:54:26",
+      "enriched_at": "2026-12-23T18:40:05Z",
+      "family": null,
+      "suggested_tags": [
+        "malware",
+        "c2"
+      ],
+      "summary": "Malicious ISO file 'CatatPengeluaran-20261222.iso' sampled on MalwareBazaar, with a C2 at 156.251.16.220:2222.",
+      "threat_type": "malware",
+      "tweet_id": "2135796187227623492",
+      "type": "sha256",
+      "value": "548006623720031d807d910c1bd66f5062fb0e380ec8c9f73d99047f2d1d5b31"
+    },
     "5482e2900ed6337f716c1aa8f7def3651925c400e5a6c3d6b3a0510201d8eec2": {
       "confidence": 0.8,
       "date": "2026-12-04 14:32:27",
@@ -24984,6 +25131,21 @@
       "tweet_id": "2128859986289729902",
       "type": "sha256",
       "value": "5482e2900ed6337f716c1aa8f7def3651925c400e5a6c3d6b3a0510201d8eec2"
+    },
+    "54a710a6079a60f2bc6962166f8e4ac40275e159760133670a5d1dd8ce60fe44": {
+      "confidence": 0.55,
+      "date": "2026-12-23 12:14:32",
+      "enriched_at": "2026-12-23T18:40:05Z",
+      "family": null,
+      "suggested_tags": [
+        "malware",
+        "c2"
+      ],
+      "summary": "macOS-style agent masquerading as screensharing, with C2 beaconing, Polygon Amoy contract-based discovery and several versioned samples.",
+      "threat_type": "malware",
+      "tweet_id": "2135710645144150242",
+      "type": "sha256",
+      "value": "54a710a6079a60f2bc6962166f8e4ac40275e159760133670a5d1dd8ce60fe44"
     },
     "54d767e329ebad041ba307c1c16c7a82852fd6ce62bef4fd44d15bbb828fe8f9": {
       "confidence": 0.9,
@@ -25562,20 +25724,6 @@
       "tweet_id": "2132942658381221896",
       "type": "sha256",
       "value": "59f20e1a424d4f6eaa01fbdffebd8400d7114ee277ae3a4c033e40bf49e531d8"
-    },
-    "5a0b0bae87a464228398696517fcf6f5": {
-      "confidence": 0.8,
-      "date": "2026-11-23 18:28:28",
-      "enriched_at": "2026-11-24T00:40:04Z",
-      "family": "OXLoader",
-      "suggested_tags": [
-        "malware"
-      ],
-      "summary": "OXLoader abuses DLL hijacking to distribute various malware families; Malwarebytes report with IPs, hashes, domains and ZIP download URLs.",
-      "threat_type": "malware",
-      "tweet_id": "2124933114551996445",
-      "type": "md5",
-      "value": "5a0b0bae87a464228398696517fcf6f5"
     },
     "5a4e4103a53dfb1642f1807e787e8a11ec47356eaefd1a30b0e65c7eccfa21f3": {
       "confidence": 0.85,
@@ -26749,6 +26897,51 @@
       "type": "url",
       "value": "http://64.176.57.245:8787/login"
     },
+    "64.205.73.156": {
+      "confidence": 0.55,
+      "date": "2026-12-23 16:25:32",
+      "enriched_at": "2026-12-23T18:40:05Z",
+      "family": null,
+      "suggested_tags": [
+        "malware",
+        "c2"
+      ],
+      "summary": "Multi-stage Linux/Node.js attack chain using a git hook, task.sh downloader, loader and next-stage payloads, with C2 and staging servers.",
+      "threat_type": "malware",
+      "tweet_id": "2135773813740540258",
+      "type": "ip",
+      "value": "64.205.73.156"
+    },
+    "64.205.73.156:1144": {
+      "confidence": 0.55,
+      "date": "2026-12-23 16:25:32",
+      "enriched_at": "2026-12-23T18:40:05Z",
+      "family": null,
+      "suggested_tags": [
+        "malware",
+        "c2"
+      ],
+      "summary": "Multi-stage Linux/Node.js attack chain using a git hook, task.sh downloader, loader and next-stage payloads, with C2 and staging servers.",
+      "threat_type": "malware",
+      "tweet_id": "2135773813740540258",
+      "type": "url",
+      "value": "http://64.205.73.156:1144"
+    },
+    "64.205.73.156:1244": {
+      "confidence": 0.55,
+      "date": "2026-12-23 16:25:32",
+      "enriched_at": "2026-12-23T18:40:05Z",
+      "family": null,
+      "suggested_tags": [
+        "malware",
+        "c2"
+      ],
+      "summary": "Multi-stage Linux/Node.js attack chain using a git hook, task.sh downloader, loader and next-stage payloads, with C2 and staging servers.",
+      "threat_type": "malware",
+      "tweet_id": "2135773813740540258",
+      "type": "url",
+      "value": "http://64.205.73.156:1244"
+    },
     "64.224.17.231": {
       "confidence": 0.8,
       "date": "2026-12-10 20:51:49",
@@ -27184,18 +27377,6 @@
       "type": "ip",
       "value": "66.165.226.43"
     },
-    "66.179.31.32": {
-      "confidence": 0.85,
-      "date": "2026-11-23 15:20:44",
-      "enriched_at": "2026-11-23T18:40:04Z",
-      "family": null,
-      "suggested_tags": [],
-      "summary": "Cisco Expressway unauthenticated root RCE via hardcoded Erlang node credentials, reported exploited in the wild; two IPs listed as related indicators.",
-      "threat_type": "vulnerability",
-      "tweet_id": "2124885869207097607",
-      "type": "ip",
-      "value": "66.179.31.32"
-    },
     "66.29.148.82": {
       "confidence": 0.6,
       "date": "2026-12-15 22:42:08",
@@ -27247,20 +27428,6 @@
       "tweet_id": "2132778646645727579",
       "type": "ip",
       "value": "66.85.46.240"
-    },
-    "662cd55f21ee7fbd9666eebd0a0ec3c83ccdfdb7c913b71bcc7124b0b0125f3e": {
-      "confidence": 0.4,
-      "date": "2026-11-23 12:42:06",
-      "enriched_at": "2026-11-23T18:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "malware"
-      ],
-      "summary": "Malicious JAR file 'prestiege addon x krypton.jar' seen from Germany, shared via MalwareBazaar.",
-      "threat_type": "malware",
-      "tweet_id": "2124845947138064821",
-      "type": "sha256",
-      "value": "662cd55f21ee7fbd9666eebd0a0ec3c83ccdfdb7c913b71bcc7124b0b0125f3e"
     },
     "6630b003766baed1fa86cea880d22e41dc416f63d800de3246941ede2396ad48": {
       "confidence": 0.3,
@@ -27637,6 +27804,34 @@
       "tweet_id": "2132922703938207784",
       "type": "url",
       "value": "http://68.164.180.42"
+    },
+    "68.164.182.108": {
+      "confidence": 0.4,
+      "date": "2026-12-23 12:34:30",
+      "enriched_at": "2026-12-23T18:40:05Z",
+      "family": null,
+      "suggested_tags": [
+        "c2"
+      ],
+      "summary": "Additional IPs found via a Censys certificate fingerprint search linked to a campaign flagged by researchers.",
+      "threat_type": "c2",
+      "tweet_id": "2135715672067887303",
+      "type": "ip",
+      "value": "68.164.182.108"
+    },
+    "68.164.182.111": {
+      "confidence": 0.4,
+      "date": "2026-12-23 12:34:30",
+      "enriched_at": "2026-12-23T18:40:05Z",
+      "family": null,
+      "suggested_tags": [
+        "c2"
+      ],
+      "summary": "Additional IPs found via a Censys certificate fingerprint search linked to a campaign flagged by researchers.",
+      "threat_type": "c2",
+      "tweet_id": "2135715672067887303",
+      "type": "ip",
+      "value": "68.164.182.111"
     },
     "68.166.169.20": {
       "confidence": 0.4,
@@ -28187,21 +28382,6 @@
       "tweet_id": "2132784780106449290",
       "type": "md5",
       "value": "6b45f3429cd277f26976d95a745e8313"
-    },
-    "6b48f46bfc3d8a5e6e1f581e85f6b6bae6d4231acd50c5c9e0c653c8e6e13ead": {
-      "confidence": 0.65,
-      "date": "2026-11-23 12:58:15",
-      "enriched_at": "2026-11-23T18:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "c2",
-        "malware"
-      ],
-      "summary": "Malicious zip posing as a Facebook Ads Specialist job, seen from Bangladesh, with TCP C2 on port 56001.",
-      "threat_type": "c2",
-      "tweet_id": "2124850014815928450",
-      "type": "sha256",
-      "value": "6b48f46bfc3d8a5e6e1f581e85f6b6bae6d4231acd50c5c9e0c653c8e6e13ead"
     },
     "6b6eaa9a1d408ef34dfbad01ec8db734cfc653e9a2b2b978ada929f69665b360": {
       "confidence": 0.4,
@@ -29284,6 +29464,20 @@
       "type": "domain",
       "value": "73hdl2.com"
     },
+    "74.214.172.157": {
+      "confidence": 0.6,
+      "date": "2026-12-23 17:56:33",
+      "enriched_at": "2026-12-23T18:40:05Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Infrastructure reportedly targeting small Czech companies and hosting and sending phishing emails; IPs linked to an ANY.RUN analysis.",
+      "threat_type": "phishing",
+      "tweet_id": "2135529949239124339",
+      "type": "ip",
+      "value": "74.214.172.157"
+    },
     "74.255.67.50": {
       "confidence": 0.5,
       "date": "2026-12-11 05:54:23",
@@ -29386,6 +29580,34 @@
       "tweet_id": "2130166219462635805",
       "type": "sha256",
       "value": "748c350a5346245f8f905843fc16c2284a42e7ad24d45ae96018e2266a238227"
+    },
+    "7497b131c43660cf798ac04e6ba396e2fbf0fecddd542323d6bcf029b6a3590d": {
+      "confidence": 0.5,
+      "date": "2026-12-23 17:50:59",
+      "enriched_at": "2026-12-23T18:40:05Z",
+      "family": null,
+      "suggested_tags": [
+        "malware"
+      ],
+      "summary": "Malicious ISO 'SSA_statment109.iso' on MalwareBazaar contacting a Supabase-hosted domain and helpdeskus01.com.",
+      "threat_type": "malware",
+      "tweet_id": "2135795316091736283",
+      "type": "sha256",
+      "value": "7497b131c43660cf798ac04e6ba396e2fbf0fecddd542323d6bcf029b6a3590d"
+    },
+    "74ff2a3931da7e4c8fb3d74100757acb7534349156d55f96be0d1b4bfff7bcb2": {
+      "confidence": 0.5,
+      "date": "2026-12-23 17:36:23",
+      "enriched_at": "2026-12-23T18:40:05Z",
+      "family": null,
+      "suggested_tags": [
+        "malware"
+      ],
+      "summary": "Malicious VHDX disk image 'Invoice-842.vhdx' seen from Germany, sampled on MalwareBazaar.",
+      "threat_type": "malware",
+      "tweet_id": "2135791643240345649",
+      "type": "sha256",
+      "value": "74ff2a3931da7e4c8fb3d74100757acb7534349156d55f96be0d1b4bfff7bcb2"
     },
     "75038d32f7a4e1db5d5b8099b5f947b4d3f4a9efe3f83c24083a07873aab72f6": {
       "confidence": 0.7,
@@ -29903,6 +30125,21 @@
       "tweet_id": "2129150538088337415",
       "type": "sha256",
       "value": "7900ed6785df91c8b644bfda2a36114de15f58ab5b928ce880e6cf7397c093c3"
+    },
+    "79076f041ab80a21dcd88083a9fc1813a2262e0315297ebbe5aa9a60b21a5cf8": {
+      "confidence": 0.55,
+      "date": "2026-12-23 12:14:32",
+      "enriched_at": "2026-12-23T18:40:05Z",
+      "family": null,
+      "suggested_tags": [
+        "malware",
+        "c2"
+      ],
+      "summary": "macOS-style agent masquerading as screensharing, with C2 beaconing, Polygon Amoy contract-based discovery and several versioned samples.",
+      "threat_type": "malware",
+      "tweet_id": "2135710645144150242",
+      "type": "sha256",
+      "value": "79076f041ab80a21dcd88083a9fc1813a2262e0315297ebbe5aa9a60b21a5cf8"
     },
     "79459a688d7f76ffa56109a5b7c5839b344a25456aa3aa4919016844c516fba9": {
       "confidence": 0.85,
@@ -31371,6 +31608,22 @@
       "type": "sha256",
       "value": "835e644ea7034a7e45db2d8089363b582e49eb99707776e5fc1a920f049b30e2"
     },
+    "83f948f8518671302cea19d345300c5c37ab272ba699eaa5d41318765cde491a": {
+      "confidence": 0.9,
+      "date": "2026-12-23 12:48:10",
+      "enriched_at": "2026-12-23T18:40:05Z",
+      "family": "PlugX",
+      "suggested_tags": [
+        "plugx",
+        "malware",
+        "rat"
+      ],
+      "summary": "IIJ analysis of a PlugX variant (SOGU.SEC) on a Japanese user's system, able to spread through RDP drive redirection.",
+      "threat_type": "malware",
+      "tweet_id": "2135719111447515547",
+      "type": "sha256",
+      "value": "83f948f8518671302cea19d345300c5c37ab272ba699eaa5d41318765cde491a"
+    },
     "84.200.128.122": {
       "confidence": 0.85,
       "date": "2026-11-26 10:10:26",
@@ -31856,6 +32109,42 @@
       "type": "ip",
       "value": "85.208.139.164"
     },
+    "85.208.158.200": {
+      "confidence": 0.85,
+      "date": "2026-12-23 13:12:53",
+      "enriched_at": "2026-12-23T18:40:05Z",
+      "family": "Nodster",
+      "suggested_tags": [
+        "stealer",
+        "infostealer",
+        "malware",
+        "c2",
+        "netsupportrat"
+      ],
+      "summary": "Nodster 1.5.18 stealer with remote control, blockchain-based C2 discovery, cleartext HTTP C2, and a NetSupport RAT module.",
+      "threat_type": "malware",
+      "tweet_id": "2135725330140745864",
+      "type": "ip",
+      "value": "85.208.158.200"
+    },
+    "85.208.158.200:5000": {
+      "confidence": 0.85,
+      "date": "2026-12-23 13:12:53",
+      "enriched_at": "2026-12-23T18:40:05Z",
+      "family": "Nodster",
+      "suggested_tags": [
+        "stealer",
+        "infostealer",
+        "malware",
+        "c2",
+        "netsupportrat"
+      ],
+      "summary": "Nodster 1.5.18 stealer with remote control, blockchain-based C2 discovery, cleartext HTTP C2, and a NetSupport RAT module.",
+      "threat_type": "malware",
+      "tweet_id": "2135725330140745864",
+      "type": "url",
+      "value": "http://85.208.158.200:5000"
+    },
     "85.209.49.57": {
       "confidence": 0.7,
       "date": "2026-12-15 00:26:45",
@@ -31958,6 +32247,22 @@
       "tweet_id": "2131629015769231664",
       "type": "sha256",
       "value": "8524fbc0d73e711e69d60c64f1f1b7bef35c986705880643dd4d5e17779e586d"
+    },
+    "8545f1d0d166c1137a60d52909a93c11ff289b7014aafa4c1bdeaf8605b81a63": {
+      "confidence": 0.9,
+      "date": "2026-12-23 12:48:10",
+      "enriched_at": "2026-12-23T18:40:05Z",
+      "family": "PlugX",
+      "suggested_tags": [
+        "plugx",
+        "malware",
+        "rat"
+      ],
+      "summary": "IIJ analysis of a PlugX variant (SOGU.SEC) on a Japanese user's system, able to spread through RDP drive redirection.",
+      "threat_type": "malware",
+      "tweet_id": "2135719111447515547",
+      "type": "sha256",
+      "value": "8545f1d0d166c1137a60d52909a93c11ff289b7014aafa4c1bdeaf8605b81a63"
     },
     "8556cbf5f8a334edb4fa53f40c1dfc8e6509ad3490796b510005111113c8f731": {
       "confidence": 0.75,
@@ -32848,6 +33153,21 @@
       "type": "sha256",
       "value": "8bba7660d83498620180f3db3812b1e1797ec0bca09c1de554f2d55c58e2fe10"
     },
+    "8bdc7c358e559ca13259ebfd184aaf74300dc2c45007a8c9c8d0ba8c3a2bb50e": {
+      "confidence": 0.55,
+      "date": "2026-12-23 16:25:32",
+      "enriched_at": "2026-12-23T18:40:05Z",
+      "family": null,
+      "suggested_tags": [
+        "malware",
+        "c2"
+      ],
+      "summary": "Multi-stage Linux/Node.js attack chain using a git hook, task.sh downloader, loader and next-stage payloads, with C2 and staging servers.",
+      "threat_type": "malware",
+      "tweet_id": "2135773813740540258",
+      "type": "sha256",
+      "value": "8bdc7c358e559ca13259ebfd184aaf74300dc2c45007a8c9c8d0ba8c3a2bb50e"
+    },
     "8bf84434fb25078851ab93d7337c2f68998a69324837b5548b2d2cae45236922": {
       "confidence": 0.55,
       "date": "2026-12-22 16:25:26",
@@ -33587,20 +33907,6 @@
       "type": "url",
       "value": "http://91.84.122.51"
     },
-    "91.92.243.204": {
-      "confidence": 0.8,
-      "date": "2026-11-23 18:28:28",
-      "enriched_at": "2026-11-24T00:40:04Z",
-      "family": "OXLoader",
-      "suggested_tags": [
-        "malware"
-      ],
-      "summary": "OXLoader abuses DLL hijacking to distribute various malware families; Malwarebytes report with IPs, hashes, domains and ZIP download URLs.",
-      "threat_type": "malware",
-      "tweet_id": "2124933114551996445",
-      "type": "url",
-      "value": "http://91.92.243.204"
-    },
     "91.92.33.5": {
       "confidence": 0.7,
       "date": "2026-12-11 23:09:52",
@@ -34246,34 +34552,6 @@
       "type": "url",
       "value": "http://94.183.177.233"
     },
-    "94.183.186.243": {
-      "confidence": 0.6,
-      "date": "2026-11-23 18:27:41",
-      "enriched_at": "2026-11-24T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "opendir"
-      ],
-      "summary": "Exposed exploitation workspace at 94.183.186[.]243:8888 with multi-CVE tooling, ELF/.so loaders, credential readers, persistence tools, webshells and SEO cloaking code.",
-      "threat_type": "other",
-      "tweet_id": "2124932918824841576",
-      "type": "ip",
-      "value": "94.183.186.243"
-    },
-    "94.183.186.243:8888": {
-      "confidence": 0.6,
-      "date": "2026-11-23 18:27:41",
-      "enriched_at": "2026-11-24T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "opendir"
-      ],
-      "summary": "Exposed exploitation workspace at 94.183.186[.]243:8888 with multi-CVE tooling, ELF/.so loaders, credential readers, persistence tools, webshells and SEO cloaking code.",
-      "threat_type": "other",
-      "tweet_id": "2124932918824841576",
-      "type": "url",
-      "value": "http://94.183.186.243:8888"
-    },
     "94.249.228.212": {
       "confidence": 0.4,
       "date": "2026-12-02 11:54:16",
@@ -34336,21 +34614,6 @@
       "tweet_id": "2121600367184187557",
       "type": "ip",
       "value": "94.72.107.12"
-    },
-    "94aaf7ddaf9aa9a33f0b3caaff47cd9f566d408427b2e549c659d6b8ddc74971": {
-      "confidence": 0.55,
-      "date": "2026-11-23 12:53:21",
-      "enriched_at": "2026-11-23T18:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "malware",
-        "stealer"
-      ],
-      "summary": "Executable masquerading as a PDF invoice (Invoice2024.pdf.exe) seen from Morocco, communicating with Telegram API, likely a stealer.",
-      "threat_type": "malware",
-      "tweet_id": "2124848780197458295",
-      "type": "sha256",
-      "value": "94aaf7ddaf9aa9a33f0b3caaff47cd9f566d408427b2e549c659d6b8ddc74971"
     },
     "94b4d14c10c48311493e13306eb444e3676b5a3e03b0ee063eaea8144257985f": {
       "confidence": 0.4,
@@ -34793,6 +35056,21 @@
       "type": "sha256",
       "value": "95b115038debcff42c6fe6cf1a89e4072b3e03f360ef62460cffcf7f5f4bdda7"
     },
+    "95ba130957b1ca87506898aa7f8d0dd0857df799e1e5b6b522d92dab4b693857": {
+      "confidence": 0.55,
+      "date": "2026-12-23 16:25:32",
+      "enriched_at": "2026-12-23T18:40:05Z",
+      "family": null,
+      "suggested_tags": [
+        "malware",
+        "c2"
+      ],
+      "summary": "Multi-stage Linux/Node.js attack chain using a git hook, task.sh downloader, loader and next-stage payloads, with C2 and staging servers.",
+      "threat_type": "malware",
+      "tweet_id": "2135773813740540258",
+      "type": "sha256",
+      "value": "95ba130957b1ca87506898aa7f8d0dd0857df799e1e5b6b522d92dab4b693857"
+    },
     "95c94db12665a5f8e881b71f3530036fce598165efb0f620c8f58b630b15a83c": {
       "confidence": 0.92,
       "date": "2026-12-17 15:58:47",
@@ -34853,6 +35131,21 @@
       "tweet_id": "2131881902588191205",
       "type": "url",
       "value": "http://96.126.191.254"
+    },
+    "96.62.77.125": {
+      "confidence": 0.55,
+      "date": "2026-12-23 16:25:32",
+      "enriched_at": "2026-12-23T18:40:05Z",
+      "family": null,
+      "suggested_tags": [
+        "malware",
+        "c2"
+      ],
+      "summary": "Multi-stage Linux/Node.js attack chain using a git hook, task.sh downloader, loader and next-stage payloads, with C2 and staging servers.",
+      "threat_type": "malware",
+      "tweet_id": "2135773813740540258",
+      "type": "url",
+      "value": "http://96.62.77.125"
     },
     "961532a6ae4d755f9b85f3f6c9e40cd7bbad55b12326b9b74cb0e93b64c1b084": {
       "confidence": 0.5,
@@ -36066,6 +36359,24 @@
       "type": "md5",
       "value": "a28670f0e89f22b22b3fb6c796e9c9fc"
     },
+    "a2889d489018e361480b1030f6c5991001dc4fc5e168ef306ee79d59c3c5c253": {
+      "confidence": 0.85,
+      "date": "2026-12-23 13:12:53",
+      "enriched_at": "2026-12-23T18:40:05Z",
+      "family": "Nodster",
+      "suggested_tags": [
+        "stealer",
+        "infostealer",
+        "malware",
+        "c2",
+        "netsupportrat"
+      ],
+      "summary": "Nodster 1.5.18 stealer with remote control, blockchain-based C2 discovery, cleartext HTTP C2, and a NetSupport RAT module.",
+      "threat_type": "malware",
+      "tweet_id": "2135725330140745864",
+      "type": "sha256",
+      "value": "a2889d489018e361480b1030f6c5991001dc4fc5e168ef306ee79d59c3c5c253"
+    },
     "a2a16226200528e03c8a466fa867f845": {
       "confidence": 0.55,
       "date": "2026-12-11 08:24:18",
@@ -36200,6 +36511,20 @@
       "tweet_id": "2133925995472203972",
       "type": "sha256",
       "value": "a3530d17a17a9a936a8221e8c7833a888d95df7e27c33f5ba68f3a8723c22066"
+    },
+    "a3693620eaff82ef0b0ada36fb0a54880adeea6af92ed8fff4d7cc073b9051c4": {
+      "confidence": 0.55,
+      "date": "2026-12-23 17:48:01",
+      "enriched_at": "2026-12-23T18:40:05Z",
+      "family": null,
+      "suggested_tags": [
+        "malware"
+      ],
+      "summary": "Malicious ISO file seen from Vietnam, delivered via a Dropbox download link; sample on MalwareBazaar.",
+      "threat_type": "malware",
+      "tweet_id": "2135794571908948477",
+      "type": "sha256",
+      "value": "a3693620eaff82ef0b0ada36fb0a54880adeea6af92ed8fff4d7cc073b9051c4"
     },
     "a371f5a4bbf84c08c30567e2211f4e10fe09127a1f65892545e6df2159e22aa2": {
       "confidence": 0.85,
@@ -36690,20 +37015,6 @@
       "type": "sha256",
       "value": "a98c3d0ac6dbf11fba674158f244515652e4e08c74d5ad5090044bd358767a9b"
     },
-    "a9d620b690f84d552986a4872d57849e": {
-      "confidence": 0.8,
-      "date": "2026-11-23 18:28:28",
-      "enriched_at": "2026-11-24T00:40:04Z",
-      "family": "OXLoader",
-      "suggested_tags": [
-        "malware"
-      ],
-      "summary": "OXLoader abuses DLL hijacking to distribute various malware families; Malwarebytes report with IPs, hashes, domains and ZIP download URLs.",
-      "threat_type": "malware",
-      "tweet_id": "2124933114551996445",
-      "type": "md5",
-      "value": "a9d620b690f84d552986a4872d57849e"
-    },
     "aa2af4a505fa2bf01255a12417967ec5": {
       "confidence": 0.5,
       "date": "2026-12-11 07:48:32",
@@ -37089,20 +37400,6 @@
       "tweet_id": "2133170356269568279",
       "type": "sha256",
       "value": "ac0fae83caf6ed0125afca8fb2ce5984cf2e5c289e6a1e4042cd04a844b0e645"
-    },
-    "ac8547f5af42dc6932367ebcb162fb0e": {
-      "confidence": 0.8,
-      "date": "2026-11-23 18:28:28",
-      "enriched_at": "2026-11-24T00:40:04Z",
-      "family": "OXLoader",
-      "suggested_tags": [
-        "malware"
-      ],
-      "summary": "OXLoader abuses DLL hijacking to distribute various malware families; Malwarebytes report with IPs, hashes, domains and ZIP download URLs.",
-      "threat_type": "malware",
-      "tweet_id": "2124933114551996445",
-      "type": "md5",
-      "value": "ac8547f5af42dc6932367ebcb162fb0e"
     },
     "aca4ef6cddb5da1ae4c6a3f086c062df2b3838a8804b92beadb9a05f3d3f9d07": {
       "confidence": 0.95,
@@ -39460,6 +39757,22 @@
       "type": "domain",
       "value": "analisisgov.com"
     },
+    "analsissecu.com": {
+      "confidence": 0.85,
+      "date": "2026-12-23 13:07:00",
+      "enriched_at": "2026-12-23T18:40:05Z",
+      "family": null,
+      "suggested_tags": [
+        "clickfix",
+        "fakecaptcha",
+        "malware"
+      ],
+      "summary": "Six domains showing a fake verification prompt that tricks visitors into pasting and running a command (ClickFix).",
+      "threat_type": "phishing",
+      "tweet_id": "2135723850021171385",
+      "type": "domain",
+      "value": "analsissecu.com"
+    },
     "android.12ok.cn": {
       "confidence": 0.75,
       "date": "2026-12-04 17:00:00",
@@ -40526,38 +40839,6 @@
       "tweet_id": "2134710759842107402",
       "type": "domain",
       "value": "app.wap-bianance.cn"
-    },
-    "app25006.servicebus.windows.net": {
-      "confidence": 0.75,
-      "date": "2026-11-23 13:00:36",
-      "enriched_at": "2026-11-23T18:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "rat",
-        "malware",
-        "c2"
-      ],
-      "summary": "Fake DBeaver installer using DGA-generated Azure Service Bus relay domains as a RAT command channel.",
-      "threat_type": "malware",
-      "tweet_id": "2124850603515871294",
-      "type": "domain",
-      "value": "app25006.servicebus.windows.net"
-    },
-    "app99940.servicebus.windows.net": {
-      "confidence": 0.75,
-      "date": "2026-11-23 13:00:36",
-      "enriched_at": "2026-11-23T18:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "rat",
-        "malware",
-        "c2"
-      ],
-      "summary": "Fake DBeaver installer using DGA-generated Azure Service Bus relay domains as a RAT command channel.",
-      "threat_type": "malware",
-      "tweet_id": "2124850603515871294",
-      "type": "domain",
-      "value": "app99940.servicebus.windows.net"
     },
     "appave.co": {
       "confidence": 0.6,
@@ -43014,20 +43295,6 @@
       "type": "md5",
       "value": "b924eff6ccdbdc671ca0f44e85fad561"
     },
-    "b97730ba59b158f400e67050406cb3ea": {
-      "confidence": 0.8,
-      "date": "2026-11-23 18:28:28",
-      "enriched_at": "2026-11-24T00:40:04Z",
-      "family": "OXLoader",
-      "suggested_tags": [
-        "malware"
-      ],
-      "summary": "OXLoader abuses DLL hijacking to distribute various malware families; Malwarebytes report with IPs, hashes, domains and ZIP download URLs.",
-      "threat_type": "malware",
-      "tweet_id": "2124933114551996445",
-      "type": "md5",
-      "value": "b97730ba59b158f400e67050406cb3ea"
-    },
     "b99b9f5e05cbd510f443ddda3223f1018747c7716270da559b7fb78cbf9a6460": {
       "confidence": 0.2,
       "date": "2026-12-13 19:53:20",
@@ -44024,20 +44291,6 @@
       "tweet_id": "2130648071637770407",
       "type": "url",
       "value": "https://bikini-lee-adventure-bedroom.trycloudflare.com/api/stage.bin"
-    },
-    "biklonasmain.net": {
-      "confidence": 0.8,
-      "date": "2026-11-23 17:17:05",
-      "enriched_at": "2026-11-23T18:40:04Z",
-      "family": "OXLoader",
-      "suggested_tags": [
-        "malware"
-      ],
-      "summary": "OXLoader malware loader abuses DLL hijacking, using trojanized WindowsCodecs.dll and msvcr100.dll placed alongside genuine executables, per Malwarebytes.",
-      "threat_type": "malware",
-      "tweet_id": "2124915152206057970",
-      "type": "domain",
-      "value": "biklonasmain.net"
     },
     "billieca.com": {
       "confidence": 0.9,
@@ -46245,6 +46498,21 @@
       "tweet_id": "2133847506920616032",
       "type": "md5",
       "value": "c6568434bd3e19546fb9bb37562b2b99"
+    },
+    "c6735ca33dece8d8dc66a3f4d6dd90b60e90dfdc4d5cebcbe5371c8f2b0a5506": {
+      "confidence": 0.55,
+      "date": "2026-12-23 16:25:32",
+      "enriched_at": "2026-12-23T18:40:05Z",
+      "family": null,
+      "suggested_tags": [
+        "malware",
+        "c2"
+      ],
+      "summary": "Multi-stage Linux/Node.js attack chain using a git hook, task.sh downloader, loader and next-stage payloads, with C2 and staging servers.",
+      "threat_type": "malware",
+      "tweet_id": "2135773813740540258",
+      "type": "sha256",
+      "value": "c6735ca33dece8d8dc66a3f4d6dd90b60e90dfdc4d5cebcbe5371c8f2b0a5506"
     },
     "c69da151ca26a18eb53d8da2c47da9ac": {
       "confidence": 0.6,
@@ -49034,20 +49302,6 @@
       "type": "domain",
       "value": "comcast-myxfinity-payments.165-154-235-118.cpanel.site"
     },
-    "comcast.fqtjw.com": {
-      "confidence": 0.9,
-      "date": "2026-11-23 13:01:26",
-      "enriched_at": "2026-11-23T18:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Xfinity (Comcast) credential phishing page on a lookalike subdomain behind Cloudflare.",
-      "threat_type": "phishing",
-      "tweet_id": "2124850812337676334",
-      "type": "domain",
-      "value": "comcast.fqtjw.com"
-    },
     "commbank.mail-verify-center.com": {
       "confidence": 0.85,
       "date": "2026-12-11 05:52:24",
@@ -50345,6 +50599,22 @@
       "tweet_id": "2131295057538060720",
       "type": "md5",
       "value": "d455b3b0529d73929fb2f2ecd43b4f75"
+    },
+    "d475a37862443b74a1d61abb6634c185b6ed67b561b30ba4930c51d6958f63aa": {
+      "confidence": 0.75,
+      "date": "2026-12-23 16:43:04",
+      "enriched_at": "2026-12-23T18:40:05Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing",
+        "android",
+        "malware"
+      ],
+      "summary": "Android malware APK (dai-ichi-life.apk) spread via fraudulent emails impersonating Dai-ichi Life and Kenpo in Japan.",
+      "threat_type": "phishing",
+      "tweet_id": "2135778226685591838",
+      "type": "sha256",
+      "value": "d475a37862443b74a1d61abb6634c185b6ed67b561b30ba4930c51d6958f63aa"
     },
     "d4a24d8b1148b722c3d09344b1a1753a": {
       "confidence": 0.55,
@@ -53209,36 +53479,6 @@
       "type": "domain",
       "value": "downloads-outlook.com"
     },
-    "dp3jryp4.s3.us-east-1.amazonaws.com": {
-      "confidence": 0.9,
-      "date": "2026-11-23 15:53:46",
-      "enriched_at": "2026-11-23T18:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing",
-        "scam"
-      ],
-      "summary": "Japanese e-Tax refund phishing page hosted on an AWS S3 bucket, part of a tech-support scam urging victims to call an international phone number.",
-      "threat_type": "phishing",
-      "tweet_id": "2124894184838721878",
-      "type": "domain",
-      "value": "dp3jryp4.s3.us-east-1.amazonaws.com"
-    },
-    "dp3jryp4.s3.us-east-1.amazonaws.com/index.html": {
-      "confidence": 0.9,
-      "date": "2026-11-23 15:53:46",
-      "enriched_at": "2026-11-23T18:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing",
-        "scam"
-      ],
-      "summary": "Japanese e-Tax refund phishing page hosted on an AWS S3 bucket, part of a tech-support scam urging victims to call an international phone number.",
-      "threat_type": "phishing",
-      "tweet_id": "2124894184838721878",
-      "type": "url",
-      "value": "https://dp3jryp4.s3.us-east-1.amazonaws.com/index.html"
-    },
     "dpr.mountmykey.com": {
       "confidence": 0.7,
       "date": "2026-12-03 08:16:46",
@@ -55410,6 +55650,20 @@
       "type": "url",
       "value": "https://enrolmall.com/code/vhiu/activate"
     },
+    "ensuvfcglbzdbrhzvzyj.supabase.co": {
+      "confidence": 0.5,
+      "date": "2026-12-23 17:50:59",
+      "enriched_at": "2026-12-23T18:40:05Z",
+      "family": null,
+      "suggested_tags": [
+        "malware"
+      ],
+      "summary": "Malicious ISO 'SSA_statment109.iso' on MalwareBazaar contacting a Supabase-hosted domain and helpdeskus01.com.",
+      "threat_type": "malware",
+      "tweet_id": "2135795316091736283",
+      "type": "domain",
+      "value": "ensuvfcglbzdbrhzvzyj.supabase.co"
+    },
     "enverus.mountmykey.com": {
       "confidence": 0.7,
       "date": "2026-12-03 08:16:46",
@@ -56250,6 +56504,21 @@
       "tweet_id": "2129626073394557419",
       "type": "sha256",
       "value": "f406fdb557d12892910b5155a5405f3d30765a7bb98c447aa5ef6d149b675c3f"
+    },
+    "f418ad01da97e252b2494debfae6644f1bd604f2b75976d2a0fc0f5f8719aca8": {
+      "confidence": 0.55,
+      "date": "2026-12-23 12:14:32",
+      "enriched_at": "2026-12-23T18:40:05Z",
+      "family": null,
+      "suggested_tags": [
+        "malware",
+        "c2"
+      ],
+      "summary": "macOS-style agent masquerading as screensharing, with C2 beaconing, Polygon Amoy contract-based discovery and several versioned samples.",
+      "threat_type": "malware",
+      "tweet_id": "2135710645144150242",
+      "type": "sha256",
+      "value": "f418ad01da97e252b2494debfae6644f1bd604f2b75976d2a0fc0f5f8719aca8"
     },
     "f43a033973861609642a92be30de1a7f7b68008f870da36269a70c3dc057fe71": {
       "confidence": 0.8,
@@ -57251,20 +57520,6 @@
       "tweet_id": "2131518290912579863",
       "type": "sha256",
       "value": "fd0402189207424227f810c5b577966cfc9f3978f5efe18131652565f0135728"
-    },
-    "fd1289f98b181c593dc3b43cc7bbcba916ffc5ff6fd97259b4617880154d170f": {
-      "confidence": 0.4,
-      "date": "2026-11-23 13:03:08",
-      "enriched_at": "2026-11-23T18:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "malware"
-      ],
-      "summary": "Malicious RAR archive disguised as a scan document, seen from Russia, shared via MalwareBazaar.",
-      "threat_type": "malware",
-      "tweet_id": "2124851243088597164",
-      "type": "sha256",
-      "value": "fd1289f98b181c593dc3b43cc7bbcba916ffc5ff6fd97259b4617880154d170f"
     },
     "fd38bed9cc33b94052ef15bf4501f81d7012caf2ae7b5d19999101d2302b99b9": {
       "confidence": 0.6,
@@ -62476,6 +62731,24 @@
       "type": "domain",
       "value": "globalcapitali.trade"
     },
+    "glyphsrc.net": {
+      "confidence": 0.85,
+      "date": "2026-12-23 13:12:53",
+      "enriched_at": "2026-12-23T18:40:05Z",
+      "family": "Nodster",
+      "suggested_tags": [
+        "stealer",
+        "infostealer",
+        "malware",
+        "c2",
+        "netsupportrat"
+      ],
+      "summary": "Nodster 1.5.18 stealer with remote control, blockchain-based C2 discovery, cleartext HTTP C2, and a NetSupport RAT module.",
+      "threat_type": "malware",
+      "tweet_id": "2135725330140745864",
+      "type": "domain",
+      "value": "glyphsrc.net"
+    },
     "goandrozidapk.com": {
       "confidence": 0.8,
       "date": "2026-12-19 01:01:13",
@@ -62568,21 +62841,6 @@
       "tweet_id": "2132661805701034296",
       "type": "url",
       "value": "https://gooddaybelt.com/EwIStAekef.name.jp"
-    },
-    "google-917533.com": {
-      "confidence": 0.5,
-      "date": "2026-11-23 12:42:14",
-      "enriched_at": "2026-11-23T18:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "malware",
-        "c2"
-      ],
-      "summary": "Suspicious google-lookalike domain related to a script and payload that collects OS information and beacons to a C2 server.",
-      "threat_type": "malware",
-      "tweet_id": "2124845982403957006",
-      "type": "domain",
-      "value": "google-917533.com"
     },
     "google-account-alerts.com": {
       "confidence": 0.85,
@@ -62961,20 +63219,6 @@
       "type": "domain",
       "value": "gskill.com"
     },
-    "gta6cloud.cc": {
-      "confidence": 0.35,
-      "date": "2026-11-23 13:41:56",
-      "enriched_at": "2026-11-23T18:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "scam"
-      ],
-      "summary": "Suspicious GTA 6 themed domain shared without context, likely a scam or malware lure.",
-      "threat_type": "scam",
-      "tweet_id": "2124861006157328875",
-      "type": "domain",
-      "value": "gta6cloud.cc"
-    },
     "gta6cloud.nexus": {
       "confidence": 0.7,
       "date": "2026-12-05 09:42:53",
@@ -63002,21 +63246,6 @@
       "tweet_id": "2129149500031705431",
       "type": "domain",
       "value": "gta6cloudplay.com"
-    },
-    "gta6giveaway.fun": {
-      "confidence": 0.8,
-      "date": "2026-11-23 18:35:41",
-      "enriched_at": "2026-11-24T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "cryptoscam",
-        "scam"
-      ],
-      "summary": "Six-day-old domain gta6giveaway[.]fun pushes a $GTA6 memecoin giveaway requiring wallet connection and token holding; likely wallet drainer or rug pull.",
-      "threat_type": "cryptoscam",
-      "tweet_id": "2124934929528287398",
-      "type": "domain",
-      "value": "gta6giveaway.fun"
     },
     "gta6sol.xyz": {
       "confidence": 0.8,
@@ -63110,20 +63339,6 @@
       "tweet_id": "2128503204401082665",
       "type": "domain",
       "value": "guemsy2.top"
-    },
-    "guestsisfilesjpmp.com": {
-      "confidence": 0.8,
-      "date": "2026-11-23 17:17:05",
-      "enriched_at": "2026-11-23T18:40:04Z",
-      "family": "OXLoader",
-      "suggested_tags": [
-        "malware"
-      ],
-      "summary": "OXLoader malware loader abuses DLL hijacking, using trojanized WindowsCodecs.dll and msvcr100.dll placed alongside genuine executables, per Malwarebytes.",
-      "threat_type": "malware",
-      "tweet_id": "2124915152206057970",
-      "type": "domain",
-      "value": "guestsisfilesjpmp.com"
     },
     "guidehouse.mountmykey.com": {
       "confidence": 0.7,
@@ -63919,6 +64134,20 @@
       "tweet_id": "2132757337022607774",
       "type": "domain",
       "value": "helpdesksynckey.com"
+    },
+    "helpdeskus01.com": {
+      "confidence": 0.5,
+      "date": "2026-12-23 17:50:59",
+      "enriched_at": "2026-12-23T18:40:05Z",
+      "family": null,
+      "suggested_tags": [
+        "malware"
+      ],
+      "summary": "Malicious ISO 'SSA_statment109.iso' on MalwareBazaar contacting a Supabase-hosted domain and helpdeskus01.com.",
+      "threat_type": "malware",
+      "tweet_id": "2135795316091736283",
+      "type": "domain",
+      "value": "helpdeskus01.com"
     },
     "henryschein-legal.com": {
       "confidence": 0.8,
@@ -67005,6 +67234,22 @@
       "type": "domain",
       "value": "k2i4c4rsphiyz2s2qazgxq3iri0kadak.lambda-url.ap-northeast-1.on.aws"
     },
+    "k2i4c4rsphiyz2s2qazgxq3iri0kadak.lambda-url.ap-northeast-1.on.aws/dai-ichi-life": {
+      "confidence": 0.8,
+      "date": "2026-12-23 16:47:29",
+      "enriched_at": "2026-12-23T18:40:05Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing",
+        "android",
+        "malware"
+      ],
+      "summary": "Japanese phishing impersonating Dai-ichi Life, redirecting to a further site and distributing a malicious Android APK from an AWS Lambda URL.",
+      "threat_type": "phishing",
+      "tweet_id": "2135779338830438457",
+      "type": "url",
+      "value": "https://k2i4c4rsphiyz2s2qazgxq3iri0kadak.lambda-url.ap-northeast-1.on.aws/dai-ichi-life"
+    },
     "k2i4c4rsphiyz2s2qazgxq3iri0kadak.lambda-url.ap-northeast-1.on.aws/gift": {
       "confidence": 0.8,
       "date": "2026-12-21 11:30:50",
@@ -69090,6 +69335,22 @@
       "tweet_id": "2129854333202387163",
       "type": "url",
       "value": "https://linuxpenguinst.com/main.html"
+    },
+    "liquityv2.app": {
+      "confidence": 0.85,
+      "date": "2026-12-23 13:07:00",
+      "enriched_at": "2026-12-23T18:40:05Z",
+      "family": null,
+      "suggested_tags": [
+        "clickfix",
+        "fakecaptcha",
+        "malware"
+      ],
+      "summary": "Six domains showing a fake verification prompt that tricks visitors into pasting and running a command (ClickFix).",
+      "threat_type": "phishing",
+      "tweet_id": "2135723850021171385",
+      "type": "domain",
+      "value": "liquityv2.app"
     },
     "listaib004.ygto.com": {
       "confidence": 0.55,
@@ -73059,6 +73320,20 @@
       "type": "domain",
       "value": "my.1-password.us.com"
     },
+    "my.1password-support.at": {
+      "confidence": 0.8,
+      "date": "2026-12-23 13:10:32",
+      "enriched_at": "2026-12-23T18:40:05Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Phishing domain impersonating 1Password support, using a QR-code authentication polling pattern.",
+      "threat_type": "phishing",
+      "tweet_id": "2135724740597686582",
+      "type": "domain",
+      "value": "my.1password-support.at"
+    },
     "my.password-support.co": {
       "confidence": 0.88,
       "date": "2026-12-03 15:12:40",
@@ -73194,21 +73469,6 @@
       "tweet_id": "2131265826867351663",
       "type": "domain",
       "value": "mygov.mail-verify-center.com"
-    },
-    "mygta6.icu": {
-      "confidence": 0.65,
-      "date": "2026-11-23 14:50:11",
-      "enriched_at": "2026-11-23T18:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "scam",
-        "malware"
-      ],
-      "summary": "Fake GTA 6 key giveaway site abusing WaaSMedicAgent.exe for code injection; related fake Rockstar store redirects via TDS to a cannabis marketplace.",
-      "threat_type": "scam",
-      "tweet_id": "2124878183082139935",
-      "type": "domain",
-      "value": "mygta6.icu"
     },
     "myguardstep.click": {
       "confidence": 0.85,
@@ -75914,34 +76174,6 @@
       "tweet_id": "2127020359631425800",
       "type": "domain",
       "value": "oxygentherap.com"
-    },
-    "oz-cloud.com": {
-      "confidence": 0.8,
-      "date": "2026-11-23 18:28:28",
-      "enriched_at": "2026-11-24T00:40:04Z",
-      "family": "OXLoader",
-      "suggested_tags": [
-        "malware"
-      ],
-      "summary": "OXLoader abuses DLL hijacking to distribute various malware families; Malwarebytes report with IPs, hashes, domains and ZIP download URLs.",
-      "threat_type": "malware",
-      "tweet_id": "2124933114551996445",
-      "type": "domain",
-      "value": "oz-cloud.com"
-    },
-    "oz-cloud.com/oz-cloud.zip": {
-      "confidence": 0.8,
-      "date": "2026-11-23 18:28:28",
-      "enriched_at": "2026-11-24T00:40:04Z",
-      "family": "OXLoader",
-      "suggested_tags": [
-        "malware"
-      ],
-      "summary": "OXLoader abuses DLL hijacking to distribute various malware families; Malwarebytes report with IPs, hashes, domains and ZIP download URLs.",
-      "threat_type": "malware",
-      "tweet_id": "2124933114551996445",
-      "type": "url",
-      "value": "http://oz-cloud.com/oz-cloud.zip"
     },
     "pacloudc.cfd": {
       "confidence": 0.8,
@@ -82341,6 +82573,22 @@
       "type": "domain",
       "value": "securesoftkeys.com"
     },
+    "securitycenter.ink": {
+      "confidence": 0.85,
+      "date": "2026-12-23 13:07:00",
+      "enriched_at": "2026-12-23T18:40:05Z",
+      "family": null,
+      "suggested_tags": [
+        "clickfix",
+        "fakecaptcha",
+        "malware"
+      ],
+      "summary": "Six domains showing a fake verification prompt that tricks visitors into pasting and running a command (ClickFix).",
+      "threat_type": "phishing",
+      "tweet_id": "2135723850021171385",
+      "type": "domain",
+      "value": "securitycenter.ink"
+    },
     "sedwick-docu-file-f627762362.file-shared-document-folder.workers.dev": {
       "confidence": 0.9,
       "date": "2026-11-26 08:34:32",
@@ -83643,6 +83891,24 @@
       "type": "url",
       "value": "https://sksports.pk/join_zoom_interview.bat"
     },
+    "skytiles.net": {
+      "confidence": 0.85,
+      "date": "2026-12-23 13:12:53",
+      "enriched_at": "2026-12-23T18:40:05Z",
+      "family": "Nodster",
+      "suggested_tags": [
+        "stealer",
+        "infostealer",
+        "malware",
+        "c2",
+        "netsupportrat"
+      ],
+      "summary": "Nodster 1.5.18 stealer with remote control, blockchain-based C2 discovery, cleartext HTTP C2, and a NetSupport RAT module.",
+      "threat_type": "malware",
+      "tweet_id": "2135725330140745864",
+      "type": "domain",
+      "value": "skytiles.net"
+    },
     "slankom.com": {
       "confidence": 0.4,
       "date": "2026-12-18 11:34:08",
@@ -83741,34 +84007,6 @@
       "tweet_id": "2125355779805102177",
       "type": "domain",
       "value": "smartbag.ps"
-    },
-    "smartkitcheneg.com": {
-      "confidence": 0.8,
-      "date": "2026-11-23 17:17:05",
-      "enriched_at": "2026-11-23T18:40:04Z",
-      "family": "OXLoader",
-      "suggested_tags": [
-        "malware"
-      ],
-      "summary": "OXLoader malware loader abuses DLL hijacking, using trojanized WindowsCodecs.dll and msvcr100.dll placed alongside genuine executables, per Malwarebytes.",
-      "threat_type": "malware",
-      "tweet_id": "2124915152206057970",
-      "type": "domain",
-      "value": "smartkitcheneg.com"
-    },
-    "smartkitcheneg.com/lskg9021oasigfwqow2.zip": {
-      "confidence": 0.8,
-      "date": "2026-11-23 18:28:28",
-      "enriched_at": "2026-11-24T00:40:04Z",
-      "family": "OXLoader",
-      "suggested_tags": [
-        "malware"
-      ],
-      "summary": "OXLoader abuses DLL hijacking to distribute various malware families; Malwarebytes report with IPs, hashes, domains and ZIP download URLs.",
-      "threat_type": "malware",
-      "tweet_id": "2124933114551996445",
-      "type": "url",
-      "value": "http://smartkitcheneg.com/lskg9021oasIgfwqow2.zip"
     },
     "smbac-japanlogincheck.index0001.wanghengduiyu.com": {
       "confidence": 0.9,
@@ -84841,34 +85079,6 @@
       "type": "url",
       "value": "https://stroke120.com/7yuoZHL9Rs.xhtml"
     },
-    "stroygeotrans.ru": {
-      "confidence": 0.9,
-      "date": "2026-11-23 14:01:57",
-      "enriched_at": "2026-11-23T18:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Phishing page impersonating DKB bank login, hosted on a compromised-looking .ru domain behind ProHoster.",
-      "threat_type": "phishing",
-      "tweet_id": "2124866043759767727",
-      "type": "domain",
-      "value": "stroygeotrans.ru"
-    },
-    "stroygeotrans.ru/de/dkb/login.php": {
-      "confidence": 0.9,
-      "date": "2026-11-23 14:01:57",
-      "enriched_at": "2026-11-23T18:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Phishing page impersonating DKB bank login, hosted on a compromised-looking .ru domain behind ProHoster.",
-      "threat_type": "phishing",
-      "tweet_id": "2124866043759767727",
-      "type": "url",
-      "value": "https://stroygeotrans.ru/de/dkb/login.php"
-    },
     "stryker.mountmykey.com": {
       "confidence": 0.7,
       "date": "2026-12-03 08:16:46",
@@ -85827,23 +86037,6 @@
       "type": "domain",
       "value": "takeovermbi5fpbyxgdda2pj2arpk4al6pw3syrmqs52c2pwtydt37ad.onion"
     },
-    "takeup4.dynuddns.net": {
-      "confidence": 0.7,
-      "date": "2026-11-23 15:06:00",
-      "enriched_at": "2026-11-23T18:40:04Z",
-      "family": "Kimsuky",
-      "suggested_tags": [
-        "kimsuky",
-        "apt",
-        "c2",
-        "malware"
-      ],
-      "summary": "Dynamic DNS domain tagged as Kimsuky APT command-and-control infrastructure.",
-      "threat_type": "c2",
-      "tweet_id": "2124882161019056459",
-      "type": "domain",
-      "value": "takeup4.dynuddns.net"
-    },
     "talentbookingdesk.com": {
       "confidence": 0.8,
       "date": "2026-12-02 14:01:47",
@@ -86481,6 +86674,21 @@
       "type": "url",
       "value": "https://tg.deviceauthorize.com/267ba914ef0cbaf898054f097745b81e"
     },
+    "tgtool.vip": {
+      "confidence": 0.65,
+      "date": "2026-12-23 16:00:52",
+      "enriched_at": "2026-12-23T18:40:05Z",
+      "family": "DarkSword",
+      "suggested_tags": [
+        "cryptoscam",
+        "phishing"
+      ],
+      "summary": "DarkSword/Coruna iPhone exploit kit pages using lures such as a fake iCloud page and TRON energy rental site to steal crypto wallets.",
+      "threat_type": "vulnerability",
+      "tweet_id": "2135767605528985970",
+      "type": "domain",
+      "value": "tgtool.vip"
+    },
     "tgvcsw65243.eu.cc": {
       "confidence": 0.75,
       "date": "2026-12-20 03:30:20",
@@ -86530,21 +86738,6 @@
       "tweet_id": "2125774510758543550",
       "type": "url",
       "value": "http://thecalmdogguide.com/t2rs/"
-    },
-    "thegta6vault.net": {
-      "confidence": 0.6,
-      "date": "2026-11-23 17:10:44",
-      "enriched_at": "2026-11-23T18:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "scam",
-        "phishing"
-      ],
-      "summary": "Newly registered fake GTA 6 site harvesting signups via formsubmit.co; related giveaway lure abuses WaaSMedicAgent.exe to inject hidden code.",
-      "threat_type": "scam",
-      "tweet_id": "2124913552695624173",
-      "type": "domain",
-      "value": "thegta6vault.net"
     },
     "theholidaymarkets.com": {
       "confidence": 0.75,
@@ -88620,20 +88813,6 @@
       "type": "domain",
       "value": "viccp.top"
     },
-    "videohostinginsort.net": {
-      "confidence": 0.8,
-      "date": "2026-11-23 18:28:28",
-      "enriched_at": "2026-11-24T00:40:04Z",
-      "family": "OXLoader",
-      "suggested_tags": [
-        "malware"
-      ],
-      "summary": "OXLoader abuses DLL hijacking to distribute various malware families; Malwarebytes report with IPs, hashes, domains and ZIP download URLs.",
-      "threat_type": "malware",
-      "tweet_id": "2124933114551996445",
-      "type": "domain",
-      "value": "videohostinginsort.net"
-    },
     "videosrentalevent.com": {
       "confidence": 0.6,
       "date": "2026-12-15 18:36:33",
@@ -88648,20 +88827,6 @@
       "tweet_id": "2132907683120353293",
       "type": "domain",
       "value": "videosrentalevent.com"
-    },
-    "videovisitors.com": {
-      "confidence": 0.8,
-      "date": "2026-11-23 18:28:28",
-      "enriched_at": "2026-11-24T00:40:04Z",
-      "family": "OXLoader",
-      "suggested_tags": [
-        "malware"
-      ],
-      "summary": "OXLoader abuses DLL hijacking to distribute various malware families; Malwarebytes report with IPs, hashes, domains and ZIP download URLs.",
-      "threat_type": "malware",
-      "tweet_id": "2124933114551996445",
-      "type": "domain",
-      "value": "videovisitors.com"
     },
     "vidzzzsbmg.starplayland.com": {
       "confidence": 0.9,
@@ -89042,6 +89207,20 @@
       "tweet_id": "2128403055179956707",
       "type": "domain",
       "value": "volt.mountmykey.com"
+    },
+    "vonuti.com": {
+      "confidence": 0.8,
+      "date": "2026-12-23 13:30:20",
+      "enriched_at": "2026-12-23T18:40:05Z",
+      "family": null,
+      "suggested_tags": [
+        "magecart"
+      ],
+      "summary": "Australian retailer Supr\u00e9's checkout is reportedly running a card skimmer, possibly via a supply chain breach; IOC is vonuti.com.",
+      "threat_type": "other",
+      "tweet_id": "2135642930186453064",
+      "type": "domain",
+      "value": "vonuti.com"
     },
     "vpn-magren.digital": {
       "confidence": 0.6,
@@ -90331,20 +90510,6 @@
       "type": "domain",
       "value": "workwithdymension.space"
     },
-    "wovplaying.help": {
-      "confidence": 0.8,
-      "date": "2026-11-23 18:28:28",
-      "enriched_at": "2026-11-24T00:40:04Z",
-      "family": "OXLoader",
-      "suggested_tags": [
-        "malware"
-      ],
-      "summary": "OXLoader abuses DLL hijacking to distribute various malware families; Malwarebytes report with IPs, hashes, domains and ZIP download URLs.",
-      "threat_type": "malware",
-      "tweet_id": "2124933114551996445",
-      "type": "domain",
-      "value": "wovplaying.help"
-    },
     "wowowcow.dns.army": {
       "confidence": 0.6,
       "date": "2026-11-24 13:06:18",
@@ -90877,6 +91042,20 @@
       "tweet_id": "2128505494826332570",
       "type": "url",
       "value": "https://www.dropbox.com/scl/fi/gkoab831v9012n46ye5tp/FunnelBox-API-Integration-WTraffic.pdf?rlkey=gi87aeb3qwohhie9hca2h7kfq&dl=1"
+    },
+    "www.dropbox.com/scl/fi/hc9dy85xljopg5k0cqcjt/thong-tin-sai-sot-ke-khai-thong-tin.iso?rlkey=6n8vlnmp2nxkgl0btvdlla9af&st=olohzjcf&dl=1": {
+      "confidence": 0.55,
+      "date": "2026-12-23 17:48:01",
+      "enriched_at": "2026-12-23T18:40:05Z",
+      "family": null,
+      "suggested_tags": [
+        "malware"
+      ],
+      "summary": "Malicious ISO file seen from Vietnam, delivered via a Dropbox download link; sample on MalwareBazaar.",
+      "threat_type": "malware",
+      "tweet_id": "2135794571908948477",
+      "type": "url",
+      "value": "https://www.dropbox.com/scl/fi/hc9dy85xljopg5k0cqcjt/Thong-tin-sai-sot-ke-khai-thong-tin.iso?rlkey=6n8vlnmp2nxkgl0btvdlla9af&st=olohzjcf&dl=1"
     },
     "www.dropbox.com/scl/fi/lty79d714qjm942f9v6u7/p_1796053256_7870.a3x?rlkey=ewzujcdkilu28w93ntriol0gv&dl=1": {
       "confidence": 0.5,
@@ -91664,6 +91843,21 @@
       "type": "domain",
       "value": "wxapi.czh-productions.site"
     },
+    "wy.rxs8.cn": {
+      "confidence": 0.65,
+      "date": "2026-12-23 16:00:52",
+      "enriched_at": "2026-12-23T18:40:05Z",
+      "family": "DarkSword",
+      "suggested_tags": [
+        "cryptoscam",
+        "phishing"
+      ],
+      "summary": "DarkSword/Coruna iPhone exploit kit pages using lures such as a fake iCloud page and TRON energy rental site to steal crypto wallets.",
+      "threat_type": "vulnerability",
+      "tweet_id": "2135767605528985970",
+      "type": "domain",
+      "value": "wy.rxs8.cn"
+    },
     "wynnresorts.legal": {
       "confidence": 0.8,
       "date": "2026-11-24 20:42:54",
@@ -91798,6 +91992,20 @@
       "tweet_id": "2134966566366380220",
       "type": "domain",
       "value": "xauditor.tower369.com"
+    },
+    "xcorp6y4jbk7jc6gfsczja7m5zts6p5or65davaiqq2rctmxdolzvhqd.onion": {
+      "confidence": 0.8,
+      "date": "2026-12-23 13:56:18",
+      "enriched_at": "2026-12-23T18:40:05Z",
+      "family": "X Corp",
+      "suggested_tags": [
+        "ransomware"
+      ],
+      "summary": "New ransomware group 'X Corp' added, with a Tor onion leak site.",
+      "threat_type": "ransomware",
+      "tweet_id": "2135736257372127454",
+      "type": "domain",
+      "value": "xcorp6y4jbk7jc6gfsczja7m5zts6p5or65davaiqq2rctmxdolzvhqd.onion"
     },
     "xerispharma.mountmykey.com": {
       "confidence": 0.7,
@@ -92428,6 +92636,38 @@
       "tweet_id": "2128019847422591463",
       "type": "url",
       "value": "https://ynlvcj.com/post/licp"
+    },
+    "ynyihexinyong.com": {
+      "confidence": 0.8,
+      "date": "2026-12-23 16:47:29",
+      "enriched_at": "2026-12-23T18:40:05Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing",
+        "android",
+        "malware"
+      ],
+      "summary": "Japanese phishing impersonating Dai-ichi Life, redirecting to a further site and distributing a malicious Android APK from an AWS Lambda URL.",
+      "threat_type": "phishing",
+      "tweet_id": "2135779338830438457",
+      "type": "domain",
+      "value": "ynyihexinyong.com"
+    },
+    "ynyihexinyong.com/qkjl/open.co.jp": {
+      "confidence": 0.8,
+      "date": "2026-12-23 16:47:29",
+      "enriched_at": "2026-12-23T18:40:05Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing",
+        "android",
+        "malware"
+      ],
+      "summary": "Japanese phishing impersonating Dai-ichi Life, redirecting to a further site and distributing a malicious Android APK from an AWS Lambda URL.",
+      "threat_type": "phishing",
+      "tweet_id": "2135779338830438457",
+      "type": "url",
+      "value": "https://ynyihexinyong.com/qkjl/open.co.jp"
     },
     "yonataxi.at": {
       "confidence": 0.85,
@@ -93531,6 +93771,6 @@
       "value": "\u8acb\u6c42\u66f8\u660e\u7d30\u66f8.pdf.zip"
     }
   },
-  "generated_at": "2026-12-23T12:40:05Z",
+  "generated_at": "2026-12-23T18:40:05Z",
   "window_days": 30
 }
