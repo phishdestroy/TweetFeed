@@ -54,7 +54,7 @@ If you like the project, please consider:
     </thead>
     <tbody>
     <tr>
-        <th colspan=4>2026-12-23 18:00:25 (UTC)</th>
+        <th colspan=4>2026-12-23 18:15:23 (UTC)</th>
     </tr>
     <tr>
             <th>Today</th>
@@ -187,10 +187,10 @@ Full request/response shapes live in the <a href="https://tweetfeed.live/openapi
 
 | Type | Today | Week | Month | Year |
 | :--- | :---: | :---: | :---: | :---: |
-| **:link: URLs** | 49 | 925 | 4138 | 43854 |
-| **:globe_with_meridians: Domains** | 31 | 617 | 2995 | 36891 |
+| **:link: URLs** | 53 | 929 | 4142 | 43858 |
+| **:globe_with_meridians: Domains** | 35 | 621 | 2999 | 36895 |
 | **:triangular_flag_on_post: IPs** | 25 | 375 | 1293 | 9278 |
-| **:1234: SHA256** | 27 | 292 | 1187 | 4671 |
+| **:1234: SHA256** | 29 | 294 | 1189 | 4673 |
 | **:1234: MD5** | 1 | 82 | 276 | 2214 |
 
 </div>
@@ -204,7 +204,7 @@ Full request/response shapes live in the <a href="https://tweetfeed.live/openapi
 <!-- TAG_TABLE_START -->
 | Tag | Today | Week | Month | Year |
 | :--- | :---: | :---: | :---: | :---: |
-| **#phishing** | 14 | 416 | 2282 | 31229 |
+| **#phishing** | 19 | 421 | 2287 | 31234 |
 | **#Kimsuky** | 0 | 0 | 73 | 13456 |
 | **#DPRK** | 0 | 1 | 9 | 11696 |
 | **#malware** | 23 | 268 | 1401 | 6225 |
@@ -230,7 +230,7 @@ These are the busiest 10 of <!-- TAG_COUNT_START -->95<!-- TAG_COUNT_END --> tag
 | Number | User | IOCs |
 | :--- | :---: | :---: |
 | **#1** | [moonlock_lab](https://x.com/moonlock_lab) | 20 |
-| **#2** | [smica83](https://x.com/smica83) | 14 |
+| **#2** | [smica83](https://x.com/smica83) | 19 |
 | **#3** | [AaronCTI](https://x.com/AaronCTI) | 12 |
 | **#4** | [Jane_0sint](https://x.com/Jane_0sint) | 11 |
 | **#5** | [masaomi346](https://x.com/masaomi346) | 10 |
@@ -238,7 +238,7 @@ These are the busiest 10 of <!-- TAG_COUNT_START -->95<!-- TAG_COUNT_END --> tag
 | **#7** | [skocherhan](https://x.com/skocherhan) | 6 |
 | **#8** | [orlof_v](https://x.com/orlof_v) | 6 |
 | **#9** | [scanmalware](https://x.com/scanmalware) | 5 |
-| **#10** | [byrne_emmy12099](https://x.com/byrne_emmy12099) | 4 |
+| **#10** | [harugasumi](https://x.com/harugasumi) | 5 |
 <!-- TOP_REPORTERS_END -->
 
 </div>
