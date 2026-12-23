@@ -54,7 +54,7 @@ If you like the project, please consider:
     </thead>
     <tbody>
     <tr>
-        <th colspan=4>2026-12-23 14:45:19 (UTC)</th>
+        <th colspan=4>2026-12-23 15:00:18 (UTC)</th>
     </tr>
     <tr>
             <th>Today</th>
@@ -187,9 +187,9 @@ Full request/response shapes live in the <a href="https://tweetfeed.live/openapi
 
 | Type | Today | Week | Month | Year |
 | :--- | :---: | :---: | :---: | :---: |
-| **:link: URLs** | 29 | 905 | 4118 | 43834 |
+| **:link: URLs** | 32 | 908 | 4121 | 43837 |
 | **:globe_with_meridians: Domains** | 22 | 608 | 2986 | 36882 |
-| **:triangular_flag_on_post: IPs** | 15 | 365 | 1283 | 9268 |
+| **:triangular_flag_on_post: IPs** | 18 | 368 | 1286 | 9271 |
 | **:1234: SHA256** | 17 | 282 | 1177 | 4661 |
 | **:1234: MD5** | 1 | 82 | 276 | 2214 |
 
@@ -207,7 +207,7 @@ Full request/response shapes live in the <a href="https://tweetfeed.live/openapi
 | **#phishing** | 14 | 416 | 2282 | 31229 |
 | **#Kimsuky** | 0 | 0 | 73 | 13456 |
 | **#DPRK** | 0 | 1 | 9 | 11696 |
-| **#malware** | 17 | 262 | 1395 | 6219 |
+| **#malware** | 23 | 268 | 1401 | 6225 |
 | **#C2** | 3 | 60 | 216 | 2261 |
 | **#scam** | 0 | 0 | 19 | 1879 |
 | **#ClickFix** | 0 | 160 | 293 | 1841 |
@@ -235,10 +235,10 @@ These are the busiest 10 of <!-- TAG_COUNT_START -->95<!-- TAG_COUNT_END --> tag
 | **#4** | [smica83](https://x.com/smica83) | 7 |
 | **#5** | [skocherhan](https://x.com/skocherhan) | 6 |
 | **#6** | [moonlock_lab](https://x.com/moonlock_lab) | 6 |
-| **#7** | [byrne_emmy12099](https://x.com/byrne_emmy12099) | 4 |
-| **#8** | [PhishStats](https://x.com/PhishStats) | 4 |
-| **#9** | [volrant136](https://x.com/volrant136) | 4 |
-| **#10** | [SquiblydooBlog](https://x.com/SquiblydooBlog) | 4 |
+| **#7** | [orlof_v](https://x.com/orlof_v) | 6 |
+| **#8** | [byrne_emmy12099](https://x.com/byrne_emmy12099) | 4 |
+| **#9** | [PhishStats](https://x.com/PhishStats) | 4 |
+| **#10** | [volrant136](https://x.com/volrant136) | 4 |
 <!-- TOP_REPORTERS_END -->
 
 </div>
