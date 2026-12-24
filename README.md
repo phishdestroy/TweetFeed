@@ -54,7 +54,7 @@ If you like the project, please consider:
     </thead>
     <tbody>
     <tr>
-        <th colspan=4>2026-12-24 21:45:16 (UTC)</th>
+        <th colspan=4>2026-12-24 22:00:19 (UTC)</th>
     </tr>
     <tr>
             <th>Today</th>
@@ -187,10 +187,10 @@ Full request/response shapes live in the <a href="https://tweetfeed.live/openapi
 
 | Type | Today | Week | Month | Year |
 | :--- | :---: | :---: | :---: | :---: |
-| **:link: URLs** | 186 | 1039 | 4253 | 44031 |
-| **:globe_with_meridians: Domains** | 81 | 646 | 3020 | 36955 |
-| **:triangular_flag_on_post: IPs** | 110 | 461 | 1379 | 9384 |
-| **:1234: SHA256** | 23 | 278 | 1185 | 4699 |
+| **:link: URLs** | 318 | 1171 | 4385 | 44163 |
+| **:globe_with_meridians: Domains** | 210 | 775 | 3149 | 37084 |
+| **:triangular_flag_on_post: IPs** | 114 | 465 | 1383 | 9388 |
+| **:1234: SHA256** | 25 | 280 | 1187 | 4701 |
 | **:1234: MD5** | 5 | 73 | 275 | 2216 |
 
 </div>
@@ -229,16 +229,16 @@ These are the busiest 10 of <!-- TAG_COUNT_START -->95<!-- TAG_COUNT_END --> tag
 <!-- TOP_REPORTERS_START -->
 | Number | User | IOCs |
 | :--- | :---: | :---: |
-| **#1** | [TheM3gatr0n](https://x.com/TheM3gatr0n) | 240 |
-| **#2** | [Cybeyes](https://x.com/Cybeyes) | 29 |
-| **#3** | [salmanvsf](https://x.com/salmanvsf) | 25 |
-| **#4** | [volrant136](https://x.com/volrant136) | 16 |
-| **#5** | [masaomi346](https://x.com/masaomi346) | 15 |
-| **#6** | [smica83](https://x.com/smica83) | 14 |
-| **#7** | [bomccss](https://x.com/bomccss) | 9 |
-| **#8** | [urlyzeio](https://x.com/urlyzeio) | 8 |
-| **#9** | [PhishStats](https://x.com/PhishStats) | 7 |
-| **#10** | [suyog41](https://x.com/suyog41) | 7 |
+| **#1** | [Malwarehunterr](https://x.com/Malwarehunterr) | 262 |
+| **#2** | [TheM3gatr0n](https://x.com/TheM3gatr0n) | 240 |
+| **#3** | [Cybeyes](https://x.com/Cybeyes) | 29 |
+| **#4** | [salmanvsf](https://x.com/salmanvsf) | 25 |
+| **#5** | [smica83](https://x.com/smica83) | 19 |
+| **#6** | [volrant136](https://x.com/volrant136) | 16 |
+| **#7** | [masaomi346](https://x.com/masaomi346) | 15 |
+| **#8** | [bomccss](https://x.com/bomccss) | 9 |
+| **#9** | [urlyzeio](https://x.com/urlyzeio) | 8 |
+| **#10** | [PhishStats](https://x.com/PhishStats) | 7 |
 <!-- TOP_REPORTERS_END -->
 
 </div>
