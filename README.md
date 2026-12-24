@@ -54,7 +54,7 @@ If you like the project, please consider:
     </thead>
     <tbody>
     <tr>
-        <th colspan=4>2026-12-24 09:00:20 (UTC)</th>
+        <th colspan=4>2026-12-24 09:15:17 (UTC)</th>
     </tr>
     <tr>
             <th>Today</th>
@@ -187,11 +187,11 @@ Full request/response shapes live in the <a href="https://tweetfeed.live/openapi
 
 | Type | Today | Week | Month | Year |
 | :--- | :---: | :---: | :---: | :---: |
-| **:link: URLs** | 21 | 874 | 4088 | 43866 |
-| **:globe_with_meridians: Domains** | 17 | 582 | 2956 | 36891 |
+| **:link: URLs** | 28 | 881 | 4095 | 43873 |
+| **:globe_with_meridians: Domains** | 24 | 589 | 2963 | 36898 |
 | **:triangular_flag_on_post: IPs** | 4 | 355 | 1273 | 9278 |
-| **:1234: SHA256** | 10 | 265 | 1172 | 4686 |
-| **:1234: MD5** | 4 | 72 | 274 | 2215 |
+| **:1234: SHA256** | 11 | 266 | 1173 | 4687 |
+| **:1234: MD5** | 5 | 73 | 275 | 2216 |
 
 </div>
 
@@ -207,13 +207,13 @@ Full request/response shapes live in the <a href="https://tweetfeed.live/openapi
 | **#phishing** | 15 | 379 | 2232 | 31244 |
 | **#Kimsuky** | 0 | 0 | 58 | 13456 |
 | **#DPRK** | 0 | 0 | 9 | 11696 |
-| **#malware** | 12 | 257 | 1349 | 6238 |
+| **#malware** | 14 | 259 | 1351 | 6240 |
 | **#C2** | 0 | 60 | 214 | 2261 |
 | **#scam** | 0 | 0 | 19 | 1879 |
 | **#ClickFix** | 0 | 158 | 293 | 1841 |
-| **#APT** | 0 | 25 | 103 | 1556 |
+| **#APT** | 14 | 39 | 117 | 1570 |
 | **#opendir** | 0 | 7 | 23 | 682 |
-| **#ransomware** | 0 | 2 | 41 | 675 |
+| **#ransomware** | 2 | 4 | 43 | 677 |
 <!-- TAG_TABLE_END -->
 
 These are the busiest 10 of <!-- TAG_COUNT_START -->95<!-- TAG_COUNT_END --> tags being matched. Every one of them is queryable through the [API](#gear-programmatic-access) and has its own [RSS feed](https://tweetfeed.live/rss/tag/phishing.xml); the highest-volume ones also get a curated landing page at [tweetfeed.live/tags/](https://tweetfeed.live/tags/).
@@ -230,13 +230,13 @@ These are the busiest 10 of <!-- TAG_COUNT_START -->95<!-- TAG_COUNT_END --> tag
 | Number | User | IOCs |
 | :--- | :---: | :---: |
 | **#1** | [salmanvsf](https://x.com/salmanvsf) | 25 |
-| **#2** | [masaomi346](https://x.com/masaomi346) | 12 |
-| **#3** | [suyog41](https://x.com/suyog41) | 7 |
-| **#4** | [bomccss](https://x.com/bomccss) | 7 |
-| **#5** | [PhishStats](https://x.com/PhishStats) | 3 |
-| **#6** | [MartinBergo](https://x.com/MartinBergo) | 2 |
-| **#7** | [-](https://x.com/-) | 0 |
-| **#8** | [-](https://x.com/-) | 0 |
+| **#2** | [volrant136](https://x.com/volrant136) | 14 |
+| **#3** | [masaomi346](https://x.com/masaomi346) | 12 |
+| **#4** | [suyog41](https://x.com/suyog41) | 7 |
+| **#5** | [bomccss](https://x.com/bomccss) | 7 |
+| **#6** | [PhishStats](https://x.com/PhishStats) | 3 |
+| **#7** | [MartinBergo](https://x.com/MartinBergo) | 2 |
+| **#8** | [RakeshKrish12](https://x.com/RakeshKrish12) | 2 |
 | **#9** | [-](https://x.com/-) | 0 |
 | **#10** | [-](https://x.com/-) | 0 |
 <!-- TOP_REPORTERS_END -->
