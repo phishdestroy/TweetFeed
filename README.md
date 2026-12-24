@@ -54,7 +54,7 @@ If you like the project, please consider:
     </thead>
     <tbody>
     <tr>
-        <th colspan=4>2026-12-24 13:00:18 (UTC)</th>
+        <th colspan=4>2026-12-24 13:15:17 (UTC)</th>
     </tr>
     <tr>
             <th>Today</th>
@@ -187,10 +187,10 @@ Full request/response shapes live in the <a href="https://tweetfeed.live/openapi
 
 | Type | Today | Week | Month | Year |
 | :--- | :---: | :---: | :---: | :---: |
-| **:link: URLs** | 154 | 1007 | 4221 | 43999 |
-| **:globe_with_meridians: Domains** | 57 | 622 | 2996 | 36931 |
+| **:link: URLs** | 155 | 1008 | 4222 | 44000 |
+| **:globe_with_meridians: Domains** | 58 | 623 | 2997 | 36932 |
 | **:triangular_flag_on_post: IPs** | 102 | 453 | 1371 | 9376 |
-| **:1234: SHA256** | 13 | 268 | 1175 | 4689 |
+| **:1234: SHA256** | 14 | 269 | 1176 | 4690 |
 | **:1234: MD5** | 5 | 73 | 275 | 2216 |
 
 </div>
@@ -204,10 +204,10 @@ Full request/response shapes live in the <a href="https://tweetfeed.live/openapi
 <!-- TAG_TABLE_START -->
 | Tag | Today | Week | Month | Year |
 | :--- | :---: | :---: | :---: | :---: |
-| **#phishing** | 17 | 381 | 2234 | 31246 |
+| **#phishing** | 20 | 384 | 2237 | 31249 |
 | **#Kimsuky** | 2 | 2 | 60 | 13458 |
 | **#DPRK** | 0 | 0 | 9 | 11696 |
-| **#malware** | 14 | 259 | 1351 | 6240 |
+| **#malware** | 17 | 262 | 1354 | 6243 |
 | **#C2** | 5 | 65 | 219 | 2266 |
 | **#scam** | 0 | 0 | 19 | 1879 |
 | **#ClickFix** | 0 | 158 | 293 | 1841 |
@@ -231,8 +231,8 @@ These are the busiest 10 of <!-- TAG_COUNT_START -->95<!-- TAG_COUNT_END --> tag
 | :--- | :---: | :---: |
 | **#1** | [TheM3gatr0n](https://x.com/TheM3gatr0n) | 240 |
 | **#2** | [salmanvsf](https://x.com/salmanvsf) | 25 |
-| **#3** | [volrant136](https://x.com/volrant136) | 14 |
-| **#4** | [masaomi346](https://x.com/masaomi346) | 12 |
+| **#3** | [masaomi346](https://x.com/masaomi346) | 15 |
+| **#4** | [volrant136](https://x.com/volrant136) | 14 |
 | **#5** | [bomccss](https://x.com/bomccss) | 9 |
 | **#6** | [suyog41](https://x.com/suyog41) | 7 |
 | **#7** | [PhishStats](https://x.com/PhishStats) | 5 |
