@@ -54,7 +54,7 @@ If you like the project, please consider:
     </thead>
     <tbody>
     <tr>
-        <th colspan=4>2026-12-23 22:45:16 (UTC)</th>
+        <th colspan=4>2026-12-24 13:30:16 (UTC)</th>
     </tr>
     <tr>
             <th>Today</th>
@@ -187,11 +187,11 @@ Full request/response shapes live in the <a href="https://tweetfeed.live/openapi
 
 | Type | Today | Week | Month | Year |
 | :--- | :---: | :---: | :---: | :---: |
-| **:link: URLs** | 68 | 944 | 4157 | 43872 |
-| **:globe_with_meridians: Domains** | 45 | 631 | 3009 | 36904 |
-| **:triangular_flag_on_post: IPs** | 27 | 377 | 1295 | 9280 |
-| **:1234: SHA256** | 34 | 299 | 1194 | 4678 |
-| **:1234: MD5** | 1 | 82 | 276 | 2214 |
+| **:link: URLs** | 155 | 1008 | 4222 | 44000 |
+| **:globe_with_meridians: Domains** | 58 | 623 | 2997 | 36932 |
+| **:triangular_flag_on_post: IPs** | 102 | 453 | 1371 | 9376 |
+| **:1234: SHA256** | 14 | 269 | 1176 | 4690 |
+| **:1234: MD5** | 5 | 73 | 275 | 2216 |
 
 </div>
 
@@ -204,16 +204,16 @@ Full request/response shapes live in the <a href="https://tweetfeed.live/openapi
 <!-- TAG_TABLE_START -->
 | Tag | Today | Week | Month | Year |
 | :--- | :---: | :---: | :---: | :---: |
-| **#phishing** | 34 | 436 | 2302 | 31247 |
-| **#Kimsuky** | 0 | 0 | 73 | 13456 |
-| **#DPRK** | 0 | 1 | 9 | 11696 |
-| **#malware** | 23 | 268 | 1401 | 6225 |
-| **#C2** | 3 | 60 | 216 | 2261 |
+| **#phishing** | 20 | 384 | 2237 | 31249 |
+| **#Kimsuky** | 2 | 2 | 60 | 13458 |
+| **#DPRK** | 0 | 0 | 9 | 11696 |
+| **#malware** | 17 | 262 | 1354 | 6243 |
+| **#C2** | 5 | 65 | 219 | 2266 |
 | **#scam** | 0 | 0 | 19 | 1879 |
-| **#ClickFix** | 0 | 160 | 293 | 1841 |
-| **#APT** | 4 | 25 | 105 | 1558 |
+| **#ClickFix** | 0 | 158 | 293 | 1841 |
+| **#APT** | 14 | 39 | 117 | 1570 |
 | **#opendir** | 0 | 7 | 23 | 682 |
-| **#ransomware** | 2 | 4 | 43 | 676 |
+| **#ransomware** | 2 | 4 | 43 | 677 |
 <!-- TAG_TABLE_END -->
 
 These are the busiest 10 of <!-- TAG_COUNT_START -->95<!-- TAG_COUNT_END --> tags being matched. Every one of them is queryable through the [API](#gear-programmatic-access) and has its own [RSS feed](https://tweetfeed.live/rss/tag/phishing.xml); the highest-volume ones also get a curated landing page at [tweetfeed.live/tags/](https://tweetfeed.live/tags/).
@@ -229,16 +229,16 @@ These are the busiest 10 of <!-- TAG_COUNT_START -->95<!-- TAG_COUNT_END --> tag
 <!-- TOP_REPORTERS_START -->
 | Number | User | IOCs |
 | :--- | :---: | :---: |
-| **#1** | [smica83](https://x.com/smica83) | 28 |
-| **#2** | [moonlock_lab](https://x.com/moonlock_lab) | 20 |
-| **#3** | [Malwarehunterr](https://x.com/Malwarehunterr) | 15 |
-| **#4** | [AaronCTI](https://x.com/AaronCTI) | 12 |
-| **#5** | [Jane_0sint](https://x.com/Jane_0sint) | 11 |
-| **#6** | [masaomi346](https://x.com/masaomi346) | 10 |
-| **#7** | [skocherhan](https://x.com/skocherhan) | 8 |
-| **#8** | [joe4security](https://x.com/joe4security) | 7 |
-| **#9** | [TMRansomMon](https://x.com/TMRansomMon) | 6 |
-| **#10** | [orlof_v](https://x.com/orlof_v) | 6 |
+| **#1** | [TheM3gatr0n](https://x.com/TheM3gatr0n) | 240 |
+| **#2** | [salmanvsf](https://x.com/salmanvsf) | 25 |
+| **#3** | [masaomi346](https://x.com/masaomi346) | 15 |
+| **#4** | [volrant136](https://x.com/volrant136) | 14 |
+| **#5** | [bomccss](https://x.com/bomccss) | 9 |
+| **#6** | [suyog41](https://x.com/suyog41) | 7 |
+| **#7** | [PhishStats](https://x.com/PhishStats) | 5 |
+| **#8** | [Fact_Finder03](https://x.com/Fact_Finder03) | 5 |
+| **#9** | [urlyzeio](https://x.com/urlyzeio) | 4 |
+| **#10** | [MartinBergo](https://x.com/MartinBergo) | 2 |
 <!-- TOP_REPORTERS_END -->
 
 </div>
