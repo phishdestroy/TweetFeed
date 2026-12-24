@@ -54,7 +54,7 @@ If you like the project, please consider:
     </thead>
     <tbody>
     <tr>
-        <th colspan=4>2026-12-24 22:15:17 (UTC)</th>
+        <th colspan=4>2026-12-24 22:30:19 (UTC)</th>
     </tr>
     <tr>
             <th>Today</th>
@@ -187,10 +187,10 @@ Full request/response shapes live in the <a href="https://tweetfeed.live/openapi
 
 | Type | Today | Week | Month | Year |
 | :--- | :---: | :---: | :---: | :---: |
-| **:link: URLs** | 318 | 1171 | 4385 | 44163 |
-| **:globe_with_meridians: Domains** | 210 | 775 | 3149 | 37084 |
-| **:triangular_flag_on_post: IPs** | 115 | 466 | 1384 | 9389 |
-| **:1234: SHA256** | 25 | 280 | 1187 | 4701 |
+| **:link: URLs** | 321 | 1174 | 4388 | 44166 |
+| **:globe_with_meridians: Domains** | 211 | 776 | 3150 | 37085 |
+| **:triangular_flag_on_post: IPs** | 117 | 468 | 1386 | 9391 |
+| **:1234: SHA256** | 27 | 282 | 1189 | 4703 |
 | **:1234: MD5** | 5 | 73 | 275 | 2216 |
 
 </div>
@@ -233,7 +233,7 @@ These are the busiest 10 of <!-- TAG_COUNT_START -->95<!-- TAG_COUNT_END --> tag
 | **#2** | [TheM3gatr0n](https://x.com/TheM3gatr0n) | 240 |
 | **#3** | [Cybeyes](https://x.com/Cybeyes) | 29 |
 | **#4** | [salmanvsf](https://x.com/salmanvsf) | 25 |
-| **#5** | [smica83](https://x.com/smica83) | 19 |
+| **#5** | [smica83](https://x.com/smica83) | 25 |
 | **#6** | [volrant136](https://x.com/volrant136) | 16 |
 | **#7** | [masaomi346](https://x.com/masaomi346) | 15 |
 | **#8** | [bomccss](https://x.com/bomccss) | 9 |
