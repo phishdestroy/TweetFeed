@@ -1,5 +1,5 @@
 {
-  "count": 6282,
+  "count": 6286,
   "dead_tweets": {
     "2124925176165056710": {
       "attempts": 2,
@@ -8,6 +8,10 @@
     "2125172475893817721": {
       "attempts": 2,
       "last_attempt": "2026-12-17T12:40:05Z"
+    },
+    "2125318117907656870": {
+      "attempts": 1,
+      "last_attempt": "2026-12-24T06:40:04Z"
     },
     "2125595504109289512": {
       "attempts": 2,
@@ -364,21 +368,6 @@
       "tweet_id": "2135412534630891682",
       "type": "sha256",
       "value": "03176aae16564e06a4783211c0659f7d6d50280843b86234124e99f96db4271e"
-    },
-    "0319739869e1aadb2d598152a0290215c057c8364257f3a84a42164cf863019f": {
-      "confidence": 0.6,
-      "date": "2026-11-24 01:45:00",
-      "enriched_at": "2026-11-24T06:40:05Z",
-      "family": "ZQAgent",
-      "suggested_tags": [
-        "malware",
-        "c2"
-      ],
-      "summary": "ZQAgent Linux backdoor deployed by ARTEX with persistence; IOCs include a domain, an IP and file hashes.",
-      "threat_type": "malware",
-      "tweet_id": "2125042971183644841",
-      "type": "sha256",
-      "value": "0319739869e1aadb2d598152a0290215c057c8364257f3a84a42164cf863019f"
     },
     "032c9fa46fcd55bfc16e42557176697d": {
       "confidence": 0.5,
@@ -1109,6 +1098,22 @@
       "tweet_id": "2130285270763200742",
       "type": "sha256",
       "value": "0a8a93b6fab493a669fcb2b4a88b47954b1b510ecb14c90e956f8405c1fa8d90"
+    },
+    "0a9346f6e55ebfc7b9a2261871047dad": {
+      "confidence": 0.7,
+      "date": "2026-12-24 03:57:05",
+      "enriched_at": "2026-12-24T06:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "rat",
+        "c2",
+        "malware"
+      ],
+      "summary": "Rust-based remote access trojan sample communicating with C2 at javediqbal788.nayatel.net.",
+      "threat_type": "c2",
+      "tweet_id": "2135947848625819814",
+      "type": "md5",
+      "value": "0a9346f6e55ebfc7b9a2261871047dad"
     },
     "0aae7b23cde71d5e16726ae96ad136ae": {
       "confidence": 0.8,
@@ -5870,6 +5875,18 @@
       "type": "ip",
       "value": "138.2.62.204"
     },
+    "138.226.237.104": {
+      "confidence": 0.5,
+      "date": "2026-12-24 00:01:32",
+      "enriched_at": "2026-12-24T06:40:04Z",
+      "family": null,
+      "suggested_tags": [],
+      "summary": "Two IPs from Russian-linked ASNs (AS219200, AS210328) reported mass-exploiting NemesIIS at high request rates.",
+      "threat_type": "vulnerability",
+      "tweet_id": "2135888571135361157",
+      "type": "ip",
+      "value": "138.226.237.104"
+    },
     "138.226.237.34": {
       "confidence": 0.9,
       "date": "2026-11-25 19:58:35",
@@ -9969,18 +9986,6 @@
       "type": "ip",
       "value": "168.93.198.19"
     },
-    "1688360.cc": {
-      "confidence": 0.6,
-      "date": "2026-11-24 06:39:12",
-      "enriched_at": "2026-12-17T06:40:05Z",
-      "family": "DarkSword",
-      "suggested_tags": [],
-      "summary": "Secondary exploit-staging server used to direct vulnerable iOS devices to Coruna and DarkSword exploit kits, per Zimperium.",
-      "threat_type": "vulnerability",
-      "tweet_id": "2125117011302777282",
-      "type": "domain",
-      "value": "1688360.cc"
-    },
     "169.197.142.15": {
       "confidence": 0.85,
       "date": "2026-12-09 20:42:37",
@@ -11376,6 +11381,18 @@
       "tweet_id": "2134981688308732294",
       "type": "url",
       "value": "http://185.125.50.112:8787/login"
+    },
+    "185.136.15.59": {
+      "confidence": 0.5,
+      "date": "2026-12-24 00:01:32",
+      "enriched_at": "2026-12-24T06:40:04Z",
+      "family": null,
+      "suggested_tags": [],
+      "summary": "Two IPs from Russian-linked ASNs (AS219200, AS210328) reported mass-exploiting NemesIIS at high request rates.",
+      "threat_type": "vulnerability",
+      "tweet_id": "2135888571135361157",
+      "type": "ip",
+      "value": "185.136.15.59"
     },
     "185.165.169.121": {
       "confidence": 0.9,
@@ -13901,6 +13918,22 @@
       "tweet_id": "2126196166362894656",
       "type": "sha256",
       "value": "1c6659044540667baf219c457bc1ad08549c3de70490c45063f7a435c3782842"
+    },
+    "1c99db7d535eebb63f6a7ad3f30ccdab": {
+      "confidence": 0.6,
+      "date": "2026-12-24 05:52:44",
+      "enriched_at": "2026-12-24T06:40:04Z",
+      "family": "Overlan Agent",
+      "suggested_tags": [
+        "malware",
+        "c2",
+        "trojan"
+      ],
+      "summary": "VBS dropper deploys the 'Overlan Agent' WireGuard-based tunneling tool, contacts C2 at margi.com.br and drops a decoy PDF.",
+      "threat_type": "malware",
+      "tweet_id": "2135976951051329869",
+      "type": "md5",
+      "value": "1c99db7d535eebb63f6a7ad3f30ccdab"
     },
     "1ce5778a35996db7a68adf9d4aaaecac0d4a4715d6b624f547e4ce314af559ae": {
       "confidence": 0.65,
@@ -19287,21 +19320,6 @@
       "type": "sha256",
       "value": "36e04e10b4667e59b0a3a25147b032dc038c5a9971a7df88be80f8882e30dd87"
     },
-    "37.122.150.15": {
-      "confidence": 0.6,
-      "date": "2026-11-24 01:45:00",
-      "enriched_at": "2026-11-24T06:40:05Z",
-      "family": "ZQAgent",
-      "suggested_tags": [
-        "malware",
-        "c2"
-      ],
-      "summary": "ZQAgent Linux backdoor deployed by ARTEX with persistence; IOCs include a domain, an IP and file hashes.",
-      "threat_type": "malware",
-      "tweet_id": "2125042971183644841",
-      "type": "url",
-      "value": "http://37.122.150.15"
-    },
     "37.72.140.132": {
       "confidence": 0.85,
       "date": "2026-12-12 16:46:41",
@@ -23512,20 +23530,6 @@
       "type": "ip",
       "value": "47.79.40.236"
     },
-    "47.79.86.8": {
-      "confidence": 0.85,
-      "date": "2026-11-24 04:12:56",
-      "enriched_at": "2026-12-18T12:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Japanese phishing site impersonating Amazon, hosted at c7ee21.fk222[.]site on IP 47.79.86.8.",
-      "threat_type": "phishing",
-      "tweet_id": "2125080200077873363",
-      "type": "url",
-      "value": "http://47.79.86.8"
-    },
     "47.79.89.122": {
       "confidence": 0.4,
       "date": "2026-11-25 13:18:28",
@@ -24670,6 +24674,22 @@
       "type": "sha256",
       "value": "50607e110490edf797760463f5b827cf806582b70a89bf4e2c812e575bd80a8c"
     },
+    "50e91ce637ccf458f163c38cebf7fd026d749d17a3dbeb41ba5c5d7c31d20502": {
+      "confidence": 0.75,
+      "date": "2026-12-24 03:06:27",
+      "enriched_at": "2026-12-24T06:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "android",
+        "phishing",
+        "malware"
+      ],
+      "summary": "Android malware disguised as a Japanese association health insurance (kenpo) app, distributed via a phishing page.",
+      "threat_type": "malware",
+      "tweet_id": "2135935104619036688",
+      "type": "sha256",
+      "value": "50e91ce637ccf458f163c38cebf7fd026d749d17a3dbeb41ba5c5d7c31d20502"
+    },
     "51.158.203.95": {
       "confidence": 0.45,
       "date": "2026-12-09 21:54:42",
@@ -24959,6 +24979,22 @@
       "tweet_id": "2134391693365633109",
       "type": "sha256",
       "value": "52aaca210f04fe41fdf373a16aac8fb21faadaef1547f0b352e100409c36cf0a"
+    },
+    "52ca4ef96939f2fa0622636c9dc7da59f1e78d902d51a5477581e9e1e82c55d4": {
+      "confidence": 0.75,
+      "date": "2026-12-24 00:21:16",
+      "enriched_at": "2026-12-24T06:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "android",
+        "phishing",
+        "malware"
+      ],
+      "summary": "Android malware impersonating ENEOS, distributed through several phishing domains on eu.cc.",
+      "threat_type": "malware",
+      "tweet_id": "2135893537267003411",
+      "type": "sha256",
+      "value": "52ca4ef96939f2fa0622636c9dc7da59f1e78d902d51a5477581e9e1e82c55d4"
     },
     "53003de4121171317f7897bd1c106d4c854b81fe1141772388708c3f0dffa9cd": {
       "confidence": 0.8,
@@ -31507,21 +31543,6 @@
       "type": "ip",
       "value": "82.77.59.42"
     },
-    "8211127a7bc385bc784822d22f69c426": {
-      "confidence": 0.6,
-      "date": "2026-11-24 01:45:00",
-      "enriched_at": "2026-11-24T06:40:05Z",
-      "family": "ZQAgent",
-      "suggested_tags": [
-        "malware",
-        "c2"
-      ],
-      "summary": "ZQAgent Linux backdoor deployed by ARTEX with persistence; IOCs include a domain, an IP and file hashes.",
-      "threat_type": "malware",
-      "tweet_id": "2125042971183644841",
-      "type": "md5",
-      "value": "8211127a7bc385bc784822d22f69c426"
-    },
     "825d7889287b74d44ae7c0c2b600636a5e4ebc16fbe8738be6497e9a9c1a6e40": {
       "confidence": 0.6,
       "date": "2026-12-10 19:39:43",
@@ -35488,21 +35509,6 @@
       "type": "sha256",
       "value": "97630da7a0d17e94ab5db44c1fe6ddd52ac975d8df0d160bfca6102bdb4be265"
     },
-    "97669d76529bc5efd4fa6506de13fb71": {
-      "confidence": 0.6,
-      "date": "2026-11-24 01:45:00",
-      "enriched_at": "2026-11-24T06:40:05Z",
-      "family": "ZQAgent",
-      "suggested_tags": [
-        "malware",
-        "c2"
-      ],
-      "summary": "ZQAgent Linux backdoor deployed by ARTEX with persistence; IOCs include a domain, an IP and file hashes.",
-      "threat_type": "malware",
-      "tweet_id": "2125042971183644841",
-      "type": "md5",
-      "value": "97669d76529bc5efd4fa6506de13fb71"
-    },
     "97e2505c5f665fdc4254df8fb1e33e9a1068c839b30c7a4c2e431a26bc764043": {
       "confidence": 0.5,
       "date": "2026-12-10 20:56:02",
@@ -36797,21 +36803,6 @@
       "tweet_id": "2133185454644298198",
       "type": "sha256",
       "value": "a489dcbcf43c941fe50d2f0de1c59548e0637d9deb5d3b14b3862717587eb3ea"
-    },
-    "a49f43d0ae373cb35df2cb7a5542bc58234764dad15a628d28a5c67fc6834357": {
-      "confidence": 0.6,
-      "date": "2026-11-24 01:45:00",
-      "enriched_at": "2026-11-24T06:40:05Z",
-      "family": "ZQAgent",
-      "suggested_tags": [
-        "malware",
-        "c2"
-      ],
-      "summary": "ZQAgent Linux backdoor deployed by ARTEX with persistence; IOCs include a domain, an IP and file hashes.",
-      "threat_type": "malware",
-      "tweet_id": "2125042971183644841",
-      "type": "sha256",
-      "value": "a49f43d0ae373cb35df2cb7a5542bc58234764dad15a628d28a5c67fc6834357"
     },
     "a4df8a0484e04fe660563b69c93c7f14": {
       "confidence": 0.8,
@@ -42060,6 +42051,21 @@
       "type": "url",
       "value": "https://asrqd.com/fukuoku"
     },
+    "assetmaplewood.com": {
+      "confidence": 0.8,
+      "date": "2026-11-27 16:32:15",
+      "enriched_at": "2026-12-24T06:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing",
+        "booking"
+      ],
+      "summary": "Three Day Blinds-themed booking lure uses unrelated phishing host assetmaplewood.com.",
+      "threat_type": "phishing",
+      "tweet_id": "2126353417992036764",
+      "type": "domain",
+      "value": "assetmaplewood.com"
+    },
     "assurance-career-coordinated-cohen.trycloudflare.com": {
       "confidence": 0.5,
       "date": "2026-12-08 10:47:35",
@@ -44150,20 +44156,6 @@
       "type": "domain",
       "value": "bestbuy.mail-verify-center.com"
     },
-    "bestinsurancevault.com": {
-      "confidence": 0.8,
-      "date": "2026-11-24 02:00:14",
-      "enriched_at": "2026-12-19T12:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Phishing alert: healthcare enrollment lure uses unrelated bestinsurancevault.com.",
-      "threat_type": "phishing",
-      "tweet_id": "2125046804194656750",
-      "type": "domain",
-      "value": "bestinsurancevault.com"
-    },
     "bestnyzonsites.com": {
       "confidence": 0.8,
       "date": "2026-12-17 01:51:45",
@@ -45239,21 +45231,6 @@
       "tweet_id": "2131265826867351663",
       "type": "domain",
       "value": "bloomingdales.mail-verify-center.com"
-    },
-    "bloonspace.com": {
-      "confidence": 0.6,
-      "date": "2026-11-24 01:45:00",
-      "enriched_at": "2026-11-24T06:40:05Z",
-      "family": "ZQAgent",
-      "suggested_tags": [
-        "malware",
-        "c2"
-      ],
-      "summary": "ZQAgent Linux backdoor deployed by ARTEX with persistence; IOCs include a domain, an IP and file hashes.",
-      "threat_type": "malware",
-      "tweet_id": "2125042971183644841",
-      "type": "domain",
-      "value": "bloonspace.com"
     },
     "bloxshade.vip": {
       "confidence": 0.85,
@@ -46549,21 +46526,6 @@
       "type": "sha256",
       "value": "c5cc30c9e8f965cb0be706627912360f6c4253f52d625e27ce97a2a0bc18eac2"
     },
-    "c5d1358ece7dff7834507a29f59fdc35a1a2afa3045ae8d754fb497f6f999296": {
-      "confidence": 0.6,
-      "date": "2026-11-24 01:45:00",
-      "enriched_at": "2026-11-24T06:40:05Z",
-      "family": "ZQAgent",
-      "suggested_tags": [
-        "malware",
-        "c2"
-      ],
-      "summary": "ZQAgent Linux backdoor deployed by ARTEX with persistence; IOCs include a domain, an IP and file hashes.",
-      "threat_type": "malware",
-      "tweet_id": "2125042971183644841",
-      "type": "sha256",
-      "value": "c5d1358ece7dff7834507a29f59fdc35a1a2afa3045ae8d754fb497f6f999296"
-    },
     "c5e85431176b66d05765fde820f751ed": {
       "confidence": 0.75,
       "date": "2026-12-20 12:40:16",
@@ -46762,20 +46724,6 @@
       "tweet_id": "2133033243243126955",
       "type": "md5",
       "value": "c7c67ef29dba7b827cfa77c513def2a4"
-    },
-    "c7ee21.fk222.site": {
-      "confidence": 0.9,
-      "date": "2026-11-24 04:12:56",
-      "enriched_at": "2026-11-24T06:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Amazon-impersonating phishing site targeting Japanese users, hosted on fk222.site; reported via Team NA4Sec.",
-      "threat_type": "phishing",
-      "tweet_id": "2125080200077873363",
-      "type": "domain",
-      "value": "c7ee21.fk222.site"
     },
     "c84401cd9064c580a25b2cbfdc5e0ac5f5fd9a393fbd401399e1eeac62527730": {
       "confidence": 0.85,
@@ -47554,20 +47502,6 @@
       "tweet_id": "2134572255502082475",
       "type": "domain",
       "value": "case.185.230.55.145.nip.io"
-    },
-    "casinowinningendless.info": {
-      "confidence": 0.8,
-      "date": "2026-11-24 01:01:20",
-      "enriched_at": "2026-11-24T06:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Phishing lure about refills treatment using the unrelated domain casinowinningendless.info.",
-      "threat_type": "phishing",
-      "tweet_id": "2125031980702314591",
-      "type": "domain",
-      "value": "casinowinningendless.info"
     },
     "catalystcr.mountmykey.com": {
       "confidence": 0.7,
@@ -52553,6 +52487,38 @@
       "type": "sha256",
       "value": "dfd5cb91d06b9649d4cab500343af80ad1144a9e46641cc406f43dd169003c22"
     },
+    "dfdhas3dasg.eu.cc": {
+      "confidence": 0.75,
+      "date": "2026-12-24 00:21:16",
+      "enriched_at": "2026-12-24T06:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "android",
+        "phishing",
+        "malware"
+      ],
+      "summary": "Android malware impersonating ENEOS, distributed through several phishing domains on eu.cc.",
+      "threat_type": "malware",
+      "tweet_id": "2135893537267003411",
+      "type": "domain",
+      "value": "dfdhas3dasg.eu.cc"
+    },
+    "dfdhas3dasg3.eu.cc": {
+      "confidence": 0.75,
+      "date": "2026-12-24 00:21:16",
+      "enriched_at": "2026-12-24T06:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "android",
+        "phishing",
+        "malware"
+      ],
+      "summary": "Android malware impersonating ENEOS, distributed through several phishing domains on eu.cc.",
+      "threat_type": "malware",
+      "tweet_id": "2135893537267003411",
+      "type": "domain",
+      "value": "dfdhas3dasg3.eu.cc"
+    },
     "dfe4707387b986c2842eb5cdaeb21947": {
       "confidence": 0.5,
       "date": "2026-12-11 07:48:35",
@@ -52578,6 +52544,22 @@
       "tweet_id": "2134983898824331626",
       "type": "sha256",
       "value": "dfeef0c445475680934c8912d8c2877f1671f5c507ffd3d12a44d6bb62b350bd"
+    },
+    "dfghfdagghtgna.eu.cc": {
+      "confidence": 0.75,
+      "date": "2026-12-24 00:21:16",
+      "enriched_at": "2026-12-24T06:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "android",
+        "phishing",
+        "malware"
+      ],
+      "summary": "Android malware impersonating ENEOS, distributed through several phishing domains on eu.cc.",
+      "threat_type": "malware",
+      "tweet_id": "2135893537267003411",
+      "type": "domain",
+      "value": "dfghfdagghtgna.eu.cc"
     },
     "dgfip.mail-verify-center.com": {
       "confidence": 0.85,
@@ -54783,21 +54765,6 @@
       "type": "md5",
       "value": "e958ee5e0b64f96e84097814cd346040"
     },
-    "e9a03f331f3d737a2dcf479a54b94fd7": {
-      "confidence": 0.6,
-      "date": "2026-11-24 01:45:00",
-      "enriched_at": "2026-11-24T06:40:05Z",
-      "family": "ZQAgent",
-      "suggested_tags": [
-        "malware",
-        "c2"
-      ],
-      "summary": "ZQAgent Linux backdoor deployed by ARTEX with persistence; IOCs include a domain, an IP and file hashes.",
-      "threat_type": "malware",
-      "tweet_id": "2125042971183644841",
-      "type": "md5",
-      "value": "e9a03f331f3d737a2dcf479a54b94fd7"
-    },
     "e9daa34a227fda5da11c250796465bb8081f2913fb6ff4c28cfc49992e762da5": {
       "confidence": 0.6,
       "date": "2026-12-02 21:22:52",
@@ -55561,20 +55528,6 @@
       "tweet_id": "2132263089169190968",
       "type": "url",
       "value": "https://elgonwilzliams.com/P1.html"
-    },
-    "elitewealthdaily.com": {
-      "confidence": 0.7,
-      "date": "2026-11-24 02:56:11",
-      "enriched_at": "2026-12-16T12:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Phishing alert about dental and warranty lures using elitewealthdaily.com.",
-      "threat_type": "phishing",
-      "tweet_id": "2125060887052685784",
-      "type": "domain",
-      "value": "elitewealthdaily.com"
     },
     "elloryai.com": {
       "confidence": 0.3,
@@ -57176,6 +57129,22 @@
       "type": "sha256",
       "value": "f9bd5359983d92402be22b42f02908db75e69053a02ca79b6e98b7f7aadad108"
     },
+    "f9ced81f71a12f25042507d2abdb6b55": {
+      "confidence": 0.6,
+      "date": "2026-12-24 05:52:44",
+      "enriched_at": "2026-12-24T06:40:04Z",
+      "family": "Overlan Agent",
+      "suggested_tags": [
+        "malware",
+        "c2",
+        "trojan"
+      ],
+      "summary": "VBS dropper deploys the 'Overlan Agent' WireGuard-based tunneling tool, contacts C2 at margi.com.br and drops a decoy PDF.",
+      "threat_type": "malware",
+      "tweet_id": "2135976951051329869",
+      "type": "md5",
+      "value": "f9ced81f71a12f25042507d2abdb6b55"
+    },
     "fa3094661adf0a527a7cab703797c318d7365c298629f19636cb48811e460576": {
       "confidence": 0.6,
       "date": "2026-11-28 12:07:05",
@@ -57552,22 +57521,6 @@
       "tweet_id": "2126278176229777503",
       "type": "sha256",
       "value": "fc2993e6ad8cd9f82d56d7107018e0a77c90f66d4ba208b15f9fed5cd4609910"
-    },
-    "fc91ae94dc873fb06ec02e6d5081ad05fad9ecad091c32855cfee43e06bc2530": {
-      "confidence": 0.8,
-      "date": "2026-11-24 02:30:18",
-      "enriched_at": "2026-11-24T06:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing",
-        "android",
-        "malware"
-      ],
-      "summary": "Phishing site posing as a Sumitomo Mitsui card delivering an Android malware sample, targeting Japanese users.",
-      "threat_type": "malware",
-      "tweet_id": "2125054372937887790",
-      "type": "sha256",
-      "value": "fc91ae94dc873fb06ec02e6d5081ad05fad9ecad091c32855cfee43e06bc2530"
     },
     "fca7c9b31f5403524ac5283d8293e7bf": {
       "confidence": 0.6,
@@ -66494,6 +66447,22 @@
       "type": "url",
       "value": "https://javalianonimo.online/principal/aNuEntity.php"
     },
+    "javediqbal788.nayatel.net": {
+      "confidence": 0.7,
+      "date": "2026-12-24 03:57:05",
+      "enriched_at": "2026-12-24T06:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "rat",
+        "c2",
+        "malware"
+      ],
+      "summary": "Rust-based remote access trojan sample communicating with C2 at javediqbal788.nayatel.net.",
+      "threat_type": "c2",
+      "tweet_id": "2135947848625819814",
+      "type": "domain",
+      "value": "javediqbal788.nayatel.net"
+    },
     "jazzpharma.mountmykey.com": {
       "confidence": 0.7,
       "date": "2026-12-03 08:16:46",
@@ -67339,6 +67308,18 @@
       "tweet_id": "2127905693919265262",
       "type": "domain",
       "value": "kakao-chat.org"
+    },
+    "kaldagan.ph": {
+      "confidence": 0.4,
+      "date": "2026-12-23 20:25:23",
+      "enriched_at": "2026-12-24T06:40:04Z",
+      "family": null,
+      "suggested_tags": [],
+      "summary": "Researcher shares a waterhole-hunting tool and flags kaldagan.ph and kaldagan.com as waterhole sites not yet taken down.",
+      "threat_type": "other",
+      "tweet_id": "2135834174888288559",
+      "type": "domain",
+      "value": "kaldagan.ph"
     },
     "kamalaskoup.org": {
       "confidence": 0.35,
@@ -68481,22 +68462,6 @@
       "tweet_id": "2125848947570979264",
       "type": "url",
       "value": "https://lareserva.shop/wordpress/method-payment/wordpress-login/"
-    },
-    "lasvegasaces-jp.com": {
-      "confidence": 0.8,
-      "date": "2026-11-24 02:30:18",
-      "enriched_at": "2026-11-24T06:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing",
-        "android",
-        "malware"
-      ],
-      "summary": "Phishing site posing as a Sumitomo Mitsui card delivering an Android malware sample, targeting Japanese users.",
-      "threat_type": "malware",
-      "tweet_id": "2125054372937887790",
-      "type": "domain",
-      "value": "lasvegasaces-jp.com"
     },
     "laswoo.com": {
       "confidence": 0.9,
@@ -69650,6 +69615,20 @@
       "type": "domain",
       "value": "lnternacionalhome.online"
     },
+    "loanfairfield.com": {
+      "confidence": 0.85,
+      "date": "2026-11-24 23:04:15",
+      "enriched_at": "2026-12-24T06:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "MEDVi, Refills, loan and glasses lures use phishing host loanfairfield.com.",
+      "threat_type": "phishing",
+      "tweet_id": "2125364906883223684",
+      "type": "domain",
+      "value": "loanfairfield.com"
+    },
     "localauthoritymethod.com": {
       "confidence": 0.85,
       "date": "2026-12-12 12:01:07",
@@ -70780,6 +70759,22 @@
       "tweet_id": "2128403055179956707",
       "type": "domain",
       "value": "manpower.mountmykey.com"
+    },
+    "margi.com.br": {
+      "confidence": 0.6,
+      "date": "2026-12-24 05:52:44",
+      "enriched_at": "2026-12-24T06:40:04Z",
+      "family": "Overlan Agent",
+      "suggested_tags": [
+        "malware",
+        "c2",
+        "trojan"
+      ],
+      "summary": "VBS dropper deploys the 'Overlan Agent' WireGuard-based tunneling tool, contacts C2 at margi.com.br and drops a decoy PDF.",
+      "threat_type": "malware",
+      "tweet_id": "2135976951051329869",
+      "type": "domain",
+      "value": "margi.com.br"
     },
     "marksandspencer.mail-verify-center.com": {
       "confidence": 0.85,
@@ -74514,6 +74509,22 @@
       "tweet_id": "2133956297796247790",
       "type": "url",
       "value": "https://ninanesrandfar.com/main.html"
+    },
+    "ninanesrandfar.com/p1.html": {
+      "confidence": 0.75,
+      "date": "2026-12-24 03:06:27",
+      "enriched_at": "2026-12-24T06:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "android",
+        "phishing",
+        "malware"
+      ],
+      "summary": "Android malware disguised as a Japanese association health insurance (kenpo) app, distributed via a phishing page.",
+      "threat_type": "malware",
+      "tweet_id": "2135935104619036688",
+      "type": "url",
+      "value": "https://ninanesrandfar.com/P1.html"
     },
     "nintendo-legal.com": {
       "confidence": 0.75,
@@ -82195,6 +82206,22 @@
       "type": "url",
       "value": "https://sdrystly.com/report/zouc"
     },
+    "sdvvfcda3234.eu.cc": {
+      "confidence": 0.75,
+      "date": "2026-12-24 00:21:16",
+      "enriched_at": "2026-12-24T06:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "android",
+        "phishing",
+        "malware"
+      ],
+      "summary": "Android malware impersonating ENEOS, distributed through several phishing domains on eu.cc.",
+      "threat_type": "malware",
+      "tweet_id": "2135893537267003411",
+      "type": "domain",
+      "value": "sdvvfcda3234.eu.cc"
+    },
     "se0yfttvo0.whisperingmeadow.sbs": {
       "confidence": 0.9,
       "date": "2026-11-26 08:34:32",
@@ -83216,6 +83243,42 @@
       "tweet_id": "2135412534630891682",
       "type": "domain",
       "value": "shinko-print-th.co"
+    },
+    "shinyazvxkdfoqmpht7xyqo2xa2vlqzzalkqqmkfq3nsfbinmkukhjad.onion": {
+      "confidence": 0.6,
+      "date": "2026-11-24 09:48:16",
+      "enriched_at": "2026-12-24T06:40:04Z",
+      "family": "ShinyHunters",
+      "suggested_tags": [],
+      "summary": "ShinyHunters-claimed forum account posts PGP-signed statement and new onion leak site; alleges a former associate was arrested and is cooperating with authorities.",
+      "threat_type": "other",
+      "tweet_id": "2125164588811334056",
+      "type": "domain",
+      "value": "shinyazvxkdfoqmpht7xyqo2xa2vlqzzalkqqmkfq3nsfbinmkukhjad.onion"
+    },
+    "shinyazvxkdfoqmpht7xyqo2xa2vlqzzalkqqmkfq3nsfbinmkukhjad.onion/msg1": {
+      "confidence": 0.6,
+      "date": "2026-11-24 09:48:16",
+      "enriched_at": "2026-12-24T06:40:04Z",
+      "family": "ShinyHunters",
+      "suggested_tags": [],
+      "summary": "ShinyHunters-claimed forum account posts PGP-signed statement and new onion leak site; alleges a former associate was arrested and is cooperating with authorities.",
+      "threat_type": "other",
+      "tweet_id": "2125164588811334056",
+      "type": "url",
+      "value": "http://shinyazvxkdfoqmpht7xyqo2xa2vlqzzalkqqmkfq3nsfbinmkukhjad.onion/msg1"
+    },
+    "shinyazvxkdfoqmpht7xyqo2xa2vlqzzalkqqmkfq3nsfbinmkukhjad.onion/msg2": {
+      "confidence": 0.6,
+      "date": "2026-11-24 09:48:16",
+      "enriched_at": "2026-12-24T06:40:04Z",
+      "family": "ShinyHunters",
+      "suggested_tags": [],
+      "summary": "ShinyHunters-claimed forum account posts PGP-signed statement and new onion leak site; alleges a former associate was arrested and is cooperating with authorities.",
+      "threat_type": "other",
+      "tweet_id": "2125164588811334056",
+      "type": "url",
+      "value": "http://shinyazvxkdfoqmpht7xyqo2xa2vlqzzalkqqmkfq3nsfbinmkukhjad.onion/msg2"
     },
     "shoeshowmega.bigbullmarketing.com": {
       "confidence": 0.9,
@@ -88842,6 +88905,22 @@
       "type": "url",
       "value": "https://virtualfasditagent.com/main.html"
     },
+    "virtualfitagent-jp.com": {
+      "confidence": 0.75,
+      "date": "2026-11-25 23:46:17",
+      "enriched_at": "2026-12-24T06:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "android",
+        "phishing",
+        "malware"
+      ],
+      "summary": "Android malware impersonating Daiichi Life (Japan), distributed via phishing domains including virtualfitagent-jp.com.",
+      "threat_type": "malware",
+      "tweet_id": "2125737872963826028",
+      "type": "domain",
+      "value": "virtualfitagent-jp.com"
+    },
     "virtualsheetmusic.com": {
       "confidence": 0.85,
       "date": "2026-12-11 10:43:15",
@@ -89554,18 +89633,6 @@
       "tweet_id": "2135343830060970232",
       "type": "domain",
       "value": "websalat.top"
-    },
-    "webshell.lol": {
-      "confidence": 0.6,
-      "date": "2026-11-24 06:39:12",
-      "enriched_at": "2026-11-24T12:40:04Z",
-      "family": "DarkSword",
-      "suggested_tags": [],
-      "summary": "webshell.lol is a secondary exploit-staging server used by iOS exploit kits Coruna and DarkSword delivered via compromised third-party web services.",
-      "threat_type": "vulnerability",
-      "tweet_id": "2125117011302777282",
-      "type": "domain",
-      "value": "webshell.lol"
     },
     "website.laraservicestt.com": {
       "confidence": 0.85,
@@ -93487,6 +93554,6 @@
       "value": "\u8acb\u6c42\u66f8\u660e\u7d30\u66f8.pdf.zip"
     }
   },
-  "generated_at": "2026-12-24T00:40:04Z",
+  "generated_at": "2026-12-24T06:40:04Z",
   "window_days": 30
 }
