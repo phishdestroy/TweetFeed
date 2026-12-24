@@ -54,7 +54,7 @@ If you like the project, please consider:
     </thead>
     <tbody>
     <tr>
-        <th colspan=4>2026-12-24 11:15:17 (UTC)</th>
+        <th colspan=4>2026-12-24 11:30:21 (UTC)</th>
     </tr>
     <tr>
             <th>Today</th>
@@ -187,9 +187,9 @@ Full request/response shapes live in the <a href="https://tweetfeed.live/openapi
 
 | Type | Today | Week | Month | Year |
 | :--- | :---: | :---: | :---: | :---: |
-| **:link: URLs** | 32 | 885 | 4099 | 43877 |
-| **:globe_with_meridians: Domains** | 28 | 593 | 2967 | 36902 |
-| **:triangular_flag_on_post: IPs** | 9 | 360 | 1278 | 9283 |
+| **:link: URLs** | 154 | 1007 | 4221 | 43999 |
+| **:globe_with_meridians: Domains** | 57 | 622 | 2996 | 36931 |
+| **:triangular_flag_on_post: IPs** | 102 | 453 | 1371 | 9376 |
 | **:1234: SHA256** | 13 | 268 | 1175 | 4689 |
 | **:1234: MD5** | 5 | 73 | 275 | 2216 |
 
@@ -229,16 +229,16 @@ These are the busiest 10 of <!-- TAG_COUNT_START -->95<!-- TAG_COUNT_END --> tag
 <!-- TOP_REPORTERS_START -->
 | Number | User | IOCs |
 | :--- | :---: | :---: |
-| **#1** | [salmanvsf](https://x.com/salmanvsf) | 25 |
-| **#2** | [volrant136](https://x.com/volrant136) | 14 |
-| **#3** | [masaomi346](https://x.com/masaomi346) | 12 |
-| **#4** | [bomccss](https://x.com/bomccss) | 9 |
-| **#5** | [suyog41](https://x.com/suyog41) | 7 |
-| **#6** | [PhishStats](https://x.com/PhishStats) | 5 |
-| **#7** | [Fact_Finder03](https://x.com/Fact_Finder03) | 5 |
-| **#8** | [MartinBergo](https://x.com/MartinBergo) | 2 |
-| **#9** | [RakeshKrish12](https://x.com/RakeshKrish12) | 2 |
-| **#10** | [nasotasy](https://x.com/nasotasy) | 2 |
+| **#1** | [TheM3gatr0n](https://x.com/TheM3gatr0n) | 240 |
+| **#2** | [salmanvsf](https://x.com/salmanvsf) | 25 |
+| **#3** | [volrant136](https://x.com/volrant136) | 14 |
+| **#4** | [masaomi346](https://x.com/masaomi346) | 12 |
+| **#5** | [bomccss](https://x.com/bomccss) | 9 |
+| **#6** | [suyog41](https://x.com/suyog41) | 7 |
+| **#7** | [PhishStats](https://x.com/PhishStats) | 5 |
+| **#8** | [Fact_Finder03](https://x.com/Fact_Finder03) | 5 |
+| **#9** | [urlyzeio](https://x.com/urlyzeio) | 4 |
+| **#10** | [MartinBergo](https://x.com/MartinBergo) | 2 |
 <!-- TOP_REPORTERS_END -->
 
 </div>
