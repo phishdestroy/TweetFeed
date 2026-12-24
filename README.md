@@ -54,7 +54,7 @@ If you like the project, please consider:
     </thead>
     <tbody>
     <tr>
-        <th colspan=4>2026-12-24 11:00:19 (UTC)</th>
+        <th colspan=4>2026-12-24 11:15:17 (UTC)</th>
     </tr>
     <tr>
             <th>Today</th>
@@ -187,10 +187,10 @@ Full request/response shapes live in the <a href="https://tweetfeed.live/openapi
 
 | Type | Today | Week | Month | Year |
 | :--- | :---: | :---: | :---: | :---: |
-| **:link: URLs** | 31 | 884 | 4098 | 43876 |
-| **:globe_with_meridians: Domains** | 27 | 592 | 2966 | 36901 |
-| **:triangular_flag_on_post: IPs** | 7 | 358 | 1276 | 9281 |
-| **:1234: SHA256** | 12 | 267 | 1174 | 4688 |
+| **:link: URLs** | 32 | 885 | 4099 | 43877 |
+| **:globe_with_meridians: Domains** | 28 | 593 | 2967 | 36902 |
+| **:triangular_flag_on_post: IPs** | 9 | 360 | 1278 | 9283 |
+| **:1234: SHA256** | 13 | 268 | 1175 | 4689 |
 | **:1234: MD5** | 5 | 73 | 275 | 2216 |
 
 </div>
@@ -205,10 +205,10 @@ Full request/response shapes live in the <a href="https://tweetfeed.live/openapi
 | Tag | Today | Week | Month | Year |
 | :--- | :---: | :---: | :---: | :---: |
 | **#phishing** | 17 | 381 | 2234 | 31246 |
-| **#Kimsuky** | 0 | 0 | 58 | 13456 |
+| **#Kimsuky** | 2 | 2 | 60 | 13458 |
 | **#DPRK** | 0 | 0 | 9 | 11696 |
 | **#malware** | 14 | 259 | 1351 | 6240 |
-| **#C2** | 2 | 62 | 216 | 2263 |
+| **#C2** | 5 | 65 | 219 | 2266 |
 | **#scam** | 0 | 0 | 19 | 1879 |
 | **#ClickFix** | 0 | 158 | 293 | 1841 |
 | **#APT** | 14 | 39 | 117 | 1570 |
@@ -235,10 +235,10 @@ These are the busiest 10 of <!-- TAG_COUNT_START -->95<!-- TAG_COUNT_END --> tag
 | **#4** | [bomccss](https://x.com/bomccss) | 9 |
 | **#5** | [suyog41](https://x.com/suyog41) | 7 |
 | **#6** | [PhishStats](https://x.com/PhishStats) | 5 |
-| **#7** | [MartinBergo](https://x.com/MartinBergo) | 2 |
-| **#8** | [RakeshKrish12](https://x.com/RakeshKrish12) | 2 |
-| **#9** | [nasotasy](https://x.com/nasotasy) | 2 |
-| **#10** | [DailyDarkWeb](https://x.com/DailyDarkWeb) | 2 |
+| **#7** | [Fact_Finder03](https://x.com/Fact_Finder03) | 5 |
+| **#8** | [MartinBergo](https://x.com/MartinBergo) | 2 |
+| **#9** | [RakeshKrish12](https://x.com/RakeshKrish12) | 2 |
+| **#10** | [nasotasy](https://x.com/nasotasy) | 2 |
 <!-- TOP_REPORTERS_END -->
 
 </div>
