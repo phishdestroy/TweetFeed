@@ -54,7 +54,7 @@ If you like the project, please consider:
     </thead>
     <tbody>
     <tr>
-        <th colspan=4>2026-12-24 16:15:15 (UTC)</th>
+        <th colspan=4>2026-12-24 16:30:18 (UTC)</th>
     </tr>
     <tr>
             <th>Today</th>
@@ -187,9 +187,9 @@ Full request/response shapes live in the <a href="https://tweetfeed.live/openapi
 
 | Type | Today | Week | Month | Year |
 | :--- | :---: | :---: | :---: | :---: |
-| **:link: URLs** | 174 | 1027 | 4241 | 44019 |
+| **:link: URLs** | 175 | 1028 | 4242 | 44020 |
 | **:globe_with_meridians: Domains** | 74 | 639 | 3013 | 36948 |
-| **:triangular_flag_on_post: IPs** | 105 | 456 | 1374 | 9379 |
+| **:triangular_flag_on_post: IPs** | 106 | 457 | 1375 | 9380 |
 | **:1234: SHA256** | 14 | 269 | 1176 | 4690 |
 | **:1234: MD5** | 5 | 73 | 275 | 2216 |
 
@@ -212,7 +212,7 @@ Full request/response shapes live in the <a href="https://tweetfeed.live/openapi
 | **#scam** | 0 | 0 | 19 | 1879 |
 | **#ClickFix** | 0 | 158 | 293 | 1841 |
 | **#APT** | 14 | 39 | 117 | 1570 |
-| **#opendir** | 0 | 7 | 23 | 682 |
+| **#opendir** | 2 | 9 | 25 | 684 |
 | **#ransomware** | 3 | 5 | 44 | 678 |
 <!-- TAG_TABLE_END -->
 
@@ -232,8 +232,8 @@ These are the busiest 10 of <!-- TAG_COUNT_START -->95<!-- TAG_COUNT_END --> tag
 | **#1** | [TheM3gatr0n](https://x.com/TheM3gatr0n) | 240 |
 | **#2** | [Cybeyes](https://x.com/Cybeyes) | 29 |
 | **#3** | [salmanvsf](https://x.com/salmanvsf) | 25 |
-| **#4** | [masaomi346](https://x.com/masaomi346) | 15 |
-| **#5** | [volrant136](https://x.com/volrant136) | 14 |
+| **#4** | [volrant136](https://x.com/volrant136) | 16 |
+| **#5** | [masaomi346](https://x.com/masaomi346) | 15 |
 | **#6** | [bomccss](https://x.com/bomccss) | 9 |
 | **#7** | [suyog41](https://x.com/suyog41) | 7 |
 | **#8** | [orlof_v](https://x.com/orlof_v) | 6 |
