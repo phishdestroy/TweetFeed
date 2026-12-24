@@ -54,7 +54,7 @@ If you like the project, please consider:
     </thead>
     <tbody>
     <tr>
-        <th colspan=4>2026-12-24 15:00:19 (UTC)</th>
+        <th colspan=4>2026-12-24 15:15:16 (UTC)</th>
     </tr>
     <tr>
             <th>Today</th>
@@ -187,9 +187,9 @@ Full request/response shapes live in the <a href="https://tweetfeed.live/openapi
 
 | Type | Today | Week | Month | Year |
 | :--- | :---: | :---: | :---: | :---: |
-| **:link: URLs** | 155 | 1008 | 4222 | 44000 |
-| **:globe_with_meridians: Domains** | 59 | 624 | 2998 | 36933 |
-| **:triangular_flag_on_post: IPs** | 102 | 453 | 1371 | 9376 |
+| **:link: URLs** | 174 | 1027 | 4241 | 44019 |
+| **:globe_with_meridians: Domains** | 74 | 639 | 3013 | 36948 |
+| **:triangular_flag_on_post: IPs** | 105 | 456 | 1374 | 9379 |
 | **:1234: SHA256** | 14 | 269 | 1176 | 4690 |
 | **:1234: MD5** | 5 | 73 | 275 | 2216 |
 
@@ -207,7 +207,7 @@ Full request/response shapes live in the <a href="https://tweetfeed.live/openapi
 | **#phishing** | 20 | 384 | 2237 | 31249 |
 | **#Kimsuky** | 2 | 2 | 60 | 13458 |
 | **#DPRK** | 0 | 0 | 9 | 11696 |
-| **#malware** | 17 | 262 | 1354 | 6243 |
+| **#malware** | 23 | 268 | 1360 | 6249 |
 | **#C2** | 5 | 65 | 219 | 2266 |
 | **#scam** | 0 | 0 | 19 | 1879 |
 | **#ClickFix** | 0 | 158 | 293 | 1841 |
@@ -230,15 +230,15 @@ These are the busiest 10 of <!-- TAG_COUNT_START -->95<!-- TAG_COUNT_END --> tag
 | Number | User | IOCs |
 | :--- | :---: | :---: |
 | **#1** | [TheM3gatr0n](https://x.com/TheM3gatr0n) | 240 |
-| **#2** | [salmanvsf](https://x.com/salmanvsf) | 25 |
-| **#3** | [masaomi346](https://x.com/masaomi346) | 15 |
-| **#4** | [volrant136](https://x.com/volrant136) | 14 |
-| **#5** | [bomccss](https://x.com/bomccss) | 9 |
-| **#6** | [suyog41](https://x.com/suyog41) | 7 |
-| **#7** | [PhishStats](https://x.com/PhishStats) | 5 |
-| **#8** | [Fact_Finder03](https://x.com/Fact_Finder03) | 5 |
-| **#9** | [urlyzeio](https://x.com/urlyzeio) | 4 |
-| **#10** | [MartinBergo](https://x.com/MartinBergo) | 2 |
+| **#2** | [Cybeyes](https://x.com/Cybeyes) | 29 |
+| **#3** | [salmanvsf](https://x.com/salmanvsf) | 25 |
+| **#4** | [masaomi346](https://x.com/masaomi346) | 15 |
+| **#5** | [volrant136](https://x.com/volrant136) | 14 |
+| **#6** | [bomccss](https://x.com/bomccss) | 9 |
+| **#7** | [suyog41](https://x.com/suyog41) | 7 |
+| **#8** | [orlof_v](https://x.com/orlof_v) | 6 |
+| **#9** | [PhishStats](https://x.com/PhishStats) | 5 |
+| **#10** | [Fact_Finder03](https://x.com/Fact_Finder03) | 5 |
 <!-- TOP_REPORTERS_END -->
 
 </div>
