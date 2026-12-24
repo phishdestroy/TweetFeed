@@ -54,7 +54,7 @@ If you like the project, please consider:
     </thead>
     <tbody>
     <tr>
-        <th colspan=4>2026-12-24 07:00:20 (UTC)</th>
+        <th colspan=4>2026-12-24 07:15:16 (UTC)</th>
     </tr>
     <tr>
             <th>Today</th>
@@ -187,10 +187,10 @@ Full request/response shapes live in the <a href="https://tweetfeed.live/openapi
 
 | Type | Today | Week | Month | Year |
 | :--- | :---: | :---: | :---: | :---: |
-| **:link: URLs** | 8 | 861 | 4075 | 43853 |
-| **:globe_with_meridians: Domains** | 8 | 573 | 2947 | 36882 |
-| **:triangular_flag_on_post: IPs** | 3 | 354 | 1272 | 9277 |
-| **:1234: SHA256** | 2 | 257 | 1164 | 4678 |
+| **:link: URLs** | 10 | 863 | 4077 | 43855 |
+| **:globe_with_meridians: Domains** | 9 | 574 | 2948 | 36883 |
+| **:triangular_flag_on_post: IPs** | 4 | 355 | 1273 | 9278 |
+| **:1234: SHA256** | 5 | 260 | 1167 | 4681 |
 | **:1234: MD5** | 3 | 71 | 273 | 2214 |
 
 </div>
@@ -231,9 +231,9 @@ These are the busiest 10 of <!-- TAG_COUNT_START -->95<!-- TAG_COUNT_END --> tag
 | :--- | :---: | :---: |
 | **#1** | [masaomi346](https://x.com/masaomi346) | 12 |
 | **#2** | [suyog41](https://x.com/suyog41) | 7 |
-| **#3** | [PhishStats](https://x.com/PhishStats) | 3 |
-| **#4** | [MartinBergo](https://x.com/MartinBergo) | 2 |
-| **#5** | [-](https://x.com/-) | 0 |
+| **#3** | [bomccss](https://x.com/bomccss) | 7 |
+| **#4** | [PhishStats](https://x.com/PhishStats) | 3 |
+| **#5** | [MartinBergo](https://x.com/MartinBergo) | 2 |
 | **#6** | [-](https://x.com/-) | 0 |
 | **#7** | [-](https://x.com/-) | 0 |
 | **#8** | [-](https://x.com/-) | 0 |
