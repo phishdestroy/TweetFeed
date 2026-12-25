@@ -1,5 +1,5 @@
 {
-  "count": 6594,
+  "count": 6544,
   "dead_tweets": {
     "2124925176165056710": {
       "attempts": 2,
@@ -42,8 +42,12 @@
       "last_attempt": "2026-12-22T12:40:05Z"
     },
     "2133557361860391180": {
+      "attempts": 2,
+      "last_attempt": "2026-12-25T12:40:04Z"
+    },
+    "2133683186605437095": {
       "attempts": 1,
-      "last_attempt": "2026-12-25T06:40:05Z"
+      "last_attempt": "2026-12-25T12:40:04Z"
     },
     "2135297116461473840": {
       "attempts": 2,
@@ -121,20 +125,6 @@
       "tweet_id": "2126016209170878825",
       "type": "sha256",
       "value": "010d16abdf45a544ae192a4eae1c5d11cfa690a827d7e6ba39e457cc774ee26d"
-    },
-    "01154a7727e5ca63054637cf0145aedd60be752288a2af7006bac5a9a8487456": {
-      "confidence": 0.5,
-      "date": "2026-11-25 11:54:20",
-      "enriched_at": "2026-11-25T12:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "malware"
-      ],
-      "summary": "Malicious ISO file 'SOA.iso' submitted to MalwareBazaar from India; family not identified.",
-      "threat_type": "malware",
-      "tweet_id": "2125558703516488112",
-      "type": "sha256",
-      "value": "01154a7727e5ca63054637cf0145aedd60be752288a2af7006bac5a9a8487456"
     },
     "0131d9baa73627cf8956bc7626aff61bdd6e2f46a400a3c68aaa171a69d2ac1a": {
       "confidence": 0.8,
@@ -1035,20 +1025,6 @@
       "type": "sha256",
       "value": "094b799a3161dfb537a10077236bc8139aceef60324ccf5921fe0f3de38df1ed"
     },
-    "09a0a4256980457c23663278b40e4c51": {
-      "confidence": 0.8,
-      "date": "2026-11-25 08:31:09",
-      "enriched_at": "2026-11-25T12:40:04Z",
-      "family": "WinWyvern",
-      "suggested_tags": [
-        "malware"
-      ],
-      "summary": "WinWyvern malware abuses the vulnerable NeacSafe64 driver to target South Korean security software.",
-      "threat_type": "malware",
-      "tweet_id": "2125507572559982835",
-      "type": "md5",
-      "value": "09a0a4256980457c23663278b40e4c51"
-    },
     "09aac3c1a3c252a9f7d6b3053d4ff640": {
       "confidence": 0.35,
       "date": "2026-12-04 09:56:14",
@@ -1556,34 +1532,6 @@
       "tweet_id": "2136057947230712306",
       "type": "url",
       "value": "http://1.14.47.124:8787/login"
-    },
-    "1.159.39.155": {
-      "confidence": 0.7,
-      "date": "2026-11-25 11:44:16",
-      "enriched_at": "2026-11-25T12:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "opendir"
-      ],
-      "summary": "Open directory exposed on an HTTP server at 1.159.39.155:8080.",
-      "threat_type": "other",
-      "tweet_id": "2125556170232656369",
-      "type": "ip",
-      "value": "1.159.39.155"
-    },
-    "1.159.39.155:8080": {
-      "confidence": 0.7,
-      "date": "2026-11-25 11:44:16",
-      "enriched_at": "2026-11-25T12:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "opendir"
-      ],
-      "summary": "Open directory exposed on an HTTP server at 1.159.39.155:8080.",
-      "threat_type": "other",
-      "tweet_id": "2125556170232656369",
-      "type": "url",
-      "value": "http://1.159.39.155:8080"
     },
     "100db7ea9496ae780ce600ee878cc976e6cc952159ded44f1dd2133aad35fdf5": {
       "confidence": 0.9,
@@ -3822,150 +3770,6 @@
       "type": "ip",
       "value": "109.199.115.173"
     },
-    "109.236.82.61": {
-      "confidence": 0.85,
-      "date": "2026-11-25 11:54:13",
-      "enriched_at": "2026-11-25T12:40:04Z",
-      "family": "Tripaul Google AIO Panel",
-      "suggested_tags": [
-        "phishing",
-        "clickfix",
-        "aitm",
-        "c2",
-        "cryptoscam"
-      ],
-      "summary": "Exposed Google AIO phishing-as-a-service panel with credential/session theft, MFA interception, wallet seed scanning and ClickFix integration.",
-      "threat_type": "phishing",
-      "tweet_id": "2125558673992753591",
-      "type": "ip",
-      "value": "109.236.82.61"
-    },
-    "109.236.82.61:3000": {
-      "confidence": 0.85,
-      "date": "2026-11-25 11:54:13",
-      "enriched_at": "2026-11-25T12:40:04Z",
-      "family": "Tripaul Google AIO Panel",
-      "suggested_tags": [
-        "phishing",
-        "clickfix",
-        "aitm",
-        "c2",
-        "cryptoscam"
-      ],
-      "summary": "Exposed Google AIO phishing-as-a-service panel with credential/session theft, MFA interception, wallet seed scanning and ClickFix integration.",
-      "threat_type": "phishing",
-      "tweet_id": "2125558673992753591",
-      "type": "url",
-      "value": "http://109.236.82.61:3000"
-    },
-    "109.236.82.61:3000/api/device/script": {
-      "confidence": 0.85,
-      "date": "2026-11-25 11:54:13",
-      "enriched_at": "2026-11-25T12:40:04Z",
-      "family": "Tripaul Google AIO Panel",
-      "suggested_tags": [
-        "phishing",
-        "clickfix",
-        "aitm",
-        "c2",
-        "cryptoscam"
-      ],
-      "summary": "Exposed Google AIO phishing-as-a-service panel with credential/session theft, MFA interception, wallet seed scanning and ClickFix integration.",
-      "threat_type": "phishing",
-      "tweet_id": "2125558673992753591",
-      "type": "url",
-      "value": "http://109.236.82.61:3000/api/device/script"
-    },
-    "109.236.82.61:3000/capture": {
-      "confidence": 0.85,
-      "date": "2026-11-25 11:54:13",
-      "enriched_at": "2026-11-25T12:40:04Z",
-      "family": "Tripaul Google AIO Panel",
-      "suggested_tags": [
-        "phishing",
-        "clickfix",
-        "aitm",
-        "c2",
-        "cryptoscam"
-      ],
-      "summary": "Exposed Google AIO phishing-as-a-service panel with credential/session theft, MFA interception, wallet seed scanning and ClickFix integration.",
-      "threat_type": "phishing",
-      "tweet_id": "2125558673992753591",
-      "type": "url",
-      "value": "http://109.236.82.61:3000/capture"
-    },
-    "109.236.82.61:3000/capture/ws": {
-      "confidence": 0.85,
-      "date": "2026-11-25 11:54:13",
-      "enriched_at": "2026-11-25T12:40:04Z",
-      "family": "Tripaul Google AIO Panel",
-      "suggested_tags": [
-        "phishing",
-        "clickfix",
-        "aitm",
-        "c2",
-        "cryptoscam"
-      ],
-      "summary": "Exposed Google AIO phishing-as-a-service panel with credential/session theft, MFA interception, wallet seed scanning and ClickFix integration.",
-      "threat_type": "phishing",
-      "tweet_id": "2125558673992753591",
-      "type": "url",
-      "value": "http://109.236.82.61:3000/capture/ws"
-    },
-    "109.236.82.61:3000/g-bridge.js": {
-      "confidence": 0.85,
-      "date": "2026-11-25 11:54:13",
-      "enriched_at": "2026-11-25T12:40:04Z",
-      "family": "Tripaul Google AIO Panel",
-      "suggested_tags": [
-        "phishing",
-        "clickfix",
-        "aitm",
-        "c2",
-        "cryptoscam"
-      ],
-      "summary": "Exposed Google AIO phishing-as-a-service panel with credential/session theft, MFA interception, wallet seed scanning and ClickFix integration.",
-      "threat_type": "phishing",
-      "tweet_id": "2125558673992753591",
-      "type": "url",
-      "value": "http://109.236.82.61:3000/g-bridge.js"
-    },
-    "109.236.82.61:3000/g-pages/signin.html": {
-      "confidence": 0.85,
-      "date": "2026-11-25 11:54:13",
-      "enriched_at": "2026-11-25T12:40:04Z",
-      "family": "Tripaul Google AIO Panel",
-      "suggested_tags": [
-        "phishing",
-        "clickfix",
-        "aitm",
-        "c2",
-        "cryptoscam"
-      ],
-      "summary": "Exposed Google AIO phishing-as-a-service panel with credential/session theft, MFA interception, wallet seed scanning and ClickFix integration.",
-      "threat_type": "phishing",
-      "tweet_id": "2125558673992753591",
-      "type": "url",
-      "value": "http://109.236.82.61:3000/g-pages/signin.html"
-    },
-    "109.236.82.61:3000/ws": {
-      "confidence": 0.85,
-      "date": "2026-11-25 11:54:13",
-      "enriched_at": "2026-11-25T12:40:04Z",
-      "family": "Tripaul Google AIO Panel",
-      "suggested_tags": [
-        "phishing",
-        "clickfix",
-        "aitm",
-        "c2",
-        "cryptoscam"
-      ],
-      "summary": "Exposed Google AIO phishing-as-a-service panel with credential/session theft, MFA interception, wallet seed scanning and ClickFix integration.",
-      "threat_type": "phishing",
-      "tweet_id": "2125558673992753591",
-      "type": "url",
-      "value": "http://109.236.82.61:3000/ws"
-    },
     "109.238.86.166": {
       "confidence": 0.7,
       "date": "2026-12-20 02:21:48",
@@ -5209,6 +5013,22 @@
       "type": "url",
       "value": "http://13.140.43.237:5000"
     },
+    "13.143.165.130": {
+      "confidence": 0.8,
+      "date": "2026-12-25 11:42:56",
+      "enriched_at": "2026-12-25T12:40:04Z",
+      "family": "NASH HVNC",
+      "suggested_tags": [
+        "rat",
+        "c2",
+        "malware"
+      ],
+      "summary": "HVNC RAT dashboard (NASH HVNC) C2 panel hosted on two IPs at port 8080.",
+      "threat_type": "c2",
+      "tweet_id": "2136427468538233263",
+      "type": "ip",
+      "value": "13.143.165.130"
+    },
     "13.143.167.136": {
       "confidence": 0.7,
       "date": "2026-11-30 17:56:26",
@@ -6342,6 +6162,21 @@
       "type": "md5",
       "value": "13709724d0b355d3075088b8206801b5"
     },
+    "138.124.79.202": {
+      "confidence": 0.8,
+      "date": "2026-12-25 06:50:34",
+      "enriched_at": "2026-12-25T12:40:04Z",
+      "family": "Chainbot",
+      "suggested_tags": [
+        "malware",
+        "c2"
+      ],
+      "summary": "Chainbot malware: a downloader and a payload sample, with C2 server at 138.124.79.202.",
+      "threat_type": "malware",
+      "tweet_id": "2136353893047316552",
+      "type": "ip",
+      "value": "138.124.79.202"
+    },
     "138.197.102.93": {
       "confidence": 0.75,
       "date": "2026-12-08 22:15:24",
@@ -6488,18 +6323,6 @@
       "tweet_id": "2134731054736969932",
       "type": "ip",
       "value": "138.255.160.138"
-    },
-    "138.68.251.161": {
-      "confidence": 0.4,
-      "date": "2026-11-25 06:41:56",
-      "enriched_at": "2026-11-25T12:40:04Z",
-      "family": null,
-      "suggested_tags": [],
-      "summary": "IP address associated with the SkibidiMafia dark web forum.",
-      "threat_type": "other",
-      "tweet_id": "2125480085994270905",
-      "type": "ip",
-      "value": "138.68.251.161"
     },
     "138.68.30.40": {
       "confidence": 0.6,
@@ -7983,21 +7806,6 @@
       "type": "domain",
       "value": "14ok.cn"
     },
-    "15.235.227.117": {
-      "confidence": 0.8,
-      "date": "2026-11-25 09:12:01",
-      "enriched_at": "2026-11-25T12:40:04Z",
-      "family": "CLoader",
-      "suggested_tags": [
-        "malware",
-        "c2"
-      ],
-      "summary": "CLoader LuaJIT delivery campaign targeting Thailand, with C2 IPs, domains, a Pastebin URL and file hashes (Seqrite Labs).",
-      "threat_type": "malware",
-      "tweet_id": "2125517856762671267",
-      "type": "ip",
-      "value": "15.235.227.117"
-    },
     "15.235.65.221": {
       "confidence": 0.65,
       "date": "2026-12-17 22:23:50",
@@ -8333,40 +8141,6 @@
       "tweet_id": "2133170356269568279",
       "type": "url",
       "value": "http://152.53.103.59:8443"
-    },
-    "152.70.24.49": {
-      "confidence": 0.8,
-      "date": "2026-11-25 07:36:05",
-      "enriched_at": "2026-11-25T12:40:04Z",
-      "family": "HookBot",
-      "suggested_tags": [
-        "hookbot",
-        "pegasus",
-        "c2",
-        "android"
-      ],
-      "summary": "IP 152.70.24.49:8443 hosts a HookBot C2 panel and was also seen as a Pegasus spyware C2 node.",
-      "threat_type": "c2",
-      "tweet_id": "2125493711291425258",
-      "type": "ip",
-      "value": "152.70.24.49"
-    },
-    "152.70.24.49:8443": {
-      "confidence": 0.8,
-      "date": "2026-11-25 07:36:05",
-      "enriched_at": "2026-11-25T12:40:04Z",
-      "family": "HookBot",
-      "suggested_tags": [
-        "hookbot",
-        "pegasus",
-        "c2",
-        "android"
-      ],
-      "summary": "IP 152.70.24.49:8443 hosts a HookBot C2 panel and was also seen as a Pegasus spyware C2 node.",
-      "threat_type": "c2",
-      "tweet_id": "2125493711291425258",
-      "type": "url",
-      "value": "http://152.70.24.49:8443"
     },
     "153.115.12.6": {
       "confidence": 0.6,
@@ -11666,20 +11440,6 @@
       "type": "ip",
       "value": "173.249.56.73"
     },
-    "174.136.29.217": {
-      "confidence": 0.9,
-      "date": "2026-11-25 10:01:37",
-      "enriched_at": "2026-11-25T12:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Phishing site 1black-bit.exchange hosted on TierPoint infrastructure in the US, reported by PhishStats.",
-      "threat_type": "phishing",
-      "tweet_id": "2125530337161642031",
-      "type": "ip",
-      "value": "174.136.29.217"
-    },
     "174.138.43.79": {
       "confidence": 0.4,
       "date": "2026-12-02 11:54:16",
@@ -14074,21 +13834,6 @@
       "type": "url",
       "value": "http://193.202.84.2"
     },
-    "193.233.217.51": {
-      "confidence": 0.55,
-      "date": "2026-11-25 11:48:09",
-      "enriched_at": "2026-12-25T06:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "malware",
-        "c2"
-      ],
-      "summary": "Malicious Java client sample from France communicating with a reused IP and the domains lunnar.icu and mooner.icu.",
-      "threat_type": "malware",
-      "tweet_id": "2125557147836497961",
-      "type": "url",
-      "value": "http://193.233.217.51"
-    },
     "193.239.166.54": {
       "confidence": 0.5,
       "date": "2026-12-11 05:54:23",
@@ -14860,6 +14605,23 @@
       "type": "sha256",
       "value": "19c0589b40664fe441da4b5722847afd5addb5ff17102829e333ccb8ee8365c1"
     },
+    "19f1110cc1f9eee81dc68ab32d7cf644a9c169394a5bb2e49d999226b7d2e915": {
+      "confidence": 0.85,
+      "date": "2026-12-25 09:03:06",
+      "enriched_at": "2026-12-25T12:40:04Z",
+      "family": "ENES Stealer",
+      "suggested_tags": [
+        "stealer",
+        "infostealer",
+        "c2",
+        "malware"
+      ],
+      "summary": "ENES Stealer C2 panel at 46.45.185.76:8080 with two sample build hashes.",
+      "threat_type": "c2",
+      "tweet_id": "2136387245238362438",
+      "type": "sha256",
+      "value": "19f1110cc1f9eee81dc68ab32d7cf644a9c169394a5bb2e49d999226b7d2e915"
+    },
     "1a02ea79f3e8f881fa9a4064cd1c8a16": {
       "confidence": 0.8,
       "date": "2026-12-18 06:33:59",
@@ -15042,21 +14804,6 @@
       "tweet_id": "2131000939490492731",
       "type": "sha256",
       "value": "1bf57dc5c6b92b62309fac997ef155e2954d08f9ac9f79b863a2eb19217b5288"
-    },
-    "1black-bit.exchange": {
-      "confidence": 0.85,
-      "date": "2026-11-25 07:38:41",
-      "enriched_at": "2026-11-25T12:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing",
-        "cryptoscam"
-      ],
-      "summary": "Suspected crypto phishing targeting Russian speakers, with Winance and BlackBit lookalike sites sharing a Telegram support account.",
-      "threat_type": "cryptoscam",
-      "tweet_id": "2125494368584843649",
-      "type": "domain",
-      "value": "1black-bit.exchange"
     },
     "1c6659044540667baf219c457bc1ad08549c3de70490c45063f7a435c3782842": {
       "confidence": 0.85,
@@ -15348,21 +15095,6 @@
       "tweet_id": "2134901916241170558",
       "type": "url",
       "value": "http://1rpc.io/matic"
-    },
-    "1winance.exchange": {
-      "confidence": 0.85,
-      "date": "2026-11-25 07:38:41",
-      "enriched_at": "2026-11-25T12:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing",
-        "cryptoscam"
-      ],
-      "summary": "Suspected crypto phishing targeting Russian speakers, with Winance and BlackBit lookalike sites sharing a Telegram support account.",
-      "threat_type": "cryptoscam",
-      "tweet_id": "2125494368584843649",
-      "type": "domain",
-      "value": "1winance.exchange"
     },
     "1wmdkd.life": {
       "confidence": 0.85,
@@ -16372,36 +16104,6 @@
       "tweet_id": "2136057947230712306",
       "type": "url",
       "value": "http://206.245.153.143/login"
-    },
-    "206.245.153.229": {
-      "confidence": 0.6,
-      "date": "2026-11-25 10:07:22",
-      "enriched_at": "2026-11-25T12:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "malware",
-        "c2"
-      ],
-      "summary": "JavaScript malware sample from Colombia with a previously undetected C2 at 206.245.153.229:5025 over TCP.",
-      "threat_type": "c2",
-      "tweet_id": "2125531784355979721",
-      "type": "ip",
-      "value": "206.245.153.229"
-    },
-    "206.245.153.229:5025": {
-      "confidence": 0.6,
-      "date": "2026-11-25 10:07:22",
-      "enriched_at": "2026-11-25T12:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "malware",
-        "c2"
-      ],
-      "summary": "JavaScript malware sample from Colombia with a previously undetected C2 at 206.245.153.229:5025 over TCP.",
-      "threat_type": "c2",
-      "tweet_id": "2125531784355979721",
-      "type": "url",
-      "value": "http://206.245.153.229:5025"
     },
     "207.148.122.97": {
       "confidence": 0.85,
@@ -18080,20 +17782,6 @@
       "type": "md5",
       "value": "267ba914ef0cbaf898054f097745b81e"
     },
-    "26cc8475a7abc61feb85688d1336625281d971aafea3497fbcf3246388703cad": {
-      "confidence": 0.5,
-      "date": "2026-11-25 11:48:09",
-      "enriched_at": "2026-11-25T12:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "malware"
-      ],
-      "summary": "Java archive '67_client.jar' submitted to MalwareBazaar from France, with an associated undetected IP and two domains.",
-      "threat_type": "malware",
-      "tweet_id": "2125557147836497961",
-      "type": "sha256",
-      "value": "26cc8475a7abc61feb85688d1336625281d971aafea3497fbcf3246388703cad"
-    },
     "27.112.79.97": {
       "confidence": 0.3,
       "date": "2026-12-20 04:19:48",
@@ -19374,20 +19062,6 @@
       "type": "ip",
       "value": "31.56.120.29"
     },
-    "31.56.19.150": {
-      "confidence": 0.8,
-      "date": "2026-11-25 11:54:13",
-      "enriched_at": "2026-11-25T12:40:04Z",
-      "family": "Tripaul",
-      "suggested_tags": [
-        "c2"
-      ],
-      "summary": "IP identified as hosting a Tripaul C2 panel.",
-      "threat_type": "c2",
-      "tweet_id": "2111467680981246260",
-      "type": "url",
-      "value": "http://31.56.19.150"
-    },
     "31.56.19.42": {
       "confidence": 0.9,
       "date": "2026-11-25 17:09:39",
@@ -19401,21 +19075,6 @@
       "tweet_id": "2125638055679889723",
       "type": "url",
       "value": "http://31.56.19.42"
-    },
-    "31.56.209.48": {
-      "confidence": 0.8,
-      "date": "2026-11-25 09:12:01",
-      "enriched_at": "2026-11-25T12:40:04Z",
-      "family": "CLoader",
-      "suggested_tags": [
-        "malware",
-        "c2"
-      ],
-      "summary": "CLoader LuaJIT delivery campaign targeting Thailand, with C2 IPs, domains, a Pastebin URL and file hashes (Seqrite Labs).",
-      "threat_type": "malware",
-      "tweet_id": "2125517856762671267",
-      "type": "ip",
-      "value": "31.56.209.48"
     },
     "31.56.218.175": {
       "confidence": 0.65,
@@ -20003,21 +19662,6 @@
       "type": "sha256",
       "value": "33152febd3d1a4aad6ea399bcab6be1968f041b87f65ad40b91a41914581ca8a"
     },
-    "33f89e204bed98973a602c99daa92ab1": {
-      "confidence": 0.8,
-      "date": "2026-11-25 09:12:01",
-      "enriched_at": "2026-11-25T12:40:04Z",
-      "family": "CLoader",
-      "suggested_tags": [
-        "malware",
-        "c2"
-      ],
-      "summary": "CLoader LuaJIT delivery campaign targeting Thailand, with C2 IPs, domains, a Pastebin URL and file hashes (Seqrite Labs).",
-      "threat_type": "malware",
-      "tweet_id": "2125517856762671267",
-      "type": "md5",
-      "value": "33f89e204bed98973a602c99daa92ab1"
-    },
     "34.107.120.7": {
       "confidence": 0.4,
       "date": "2026-12-02 11:54:16",
@@ -20525,6 +20169,23 @@
       "tweet_id": "2131133729791762712",
       "type": "sha256",
       "value": "359098c27cbe0c6668065a9400ea1e2681911bc7e077d1972d09c7f21d7eb578"
+    },
+    "35a56a6e0366e6183a40b15fdba4e212cc02924b0a741152db113b6aeb3a63c1": {
+      "confidence": 0.85,
+      "date": "2026-12-25 09:03:06",
+      "enriched_at": "2026-12-25T12:40:04Z",
+      "family": "ENES Stealer",
+      "suggested_tags": [
+        "stealer",
+        "infostealer",
+        "c2",
+        "malware"
+      ],
+      "summary": "ENES Stealer C2 panel at 46.45.185.76:8080 with two sample build hashes.",
+      "threat_type": "c2",
+      "tweet_id": "2136387245238362438",
+      "type": "sha256",
+      "value": "35a56a6e0366e6183a40b15fdba4e212cc02924b0a741152db113b6aeb3a63c1"
     },
     "35c8aa732d19f93f307c7eb454eb7ea0": {
       "confidence": 0.75,
@@ -23524,6 +23185,21 @@
       "type": "ip",
       "value": "43.251.18.20"
     },
+    "431230a422d053b701fb60cb2e5f7e3c": {
+      "confidence": 0.8,
+      "date": "2026-12-25 06:50:34",
+      "enriched_at": "2026-12-25T12:40:04Z",
+      "family": "Chainbot",
+      "suggested_tags": [
+        "malware",
+        "c2"
+      ],
+      "summary": "Chainbot malware: a downloader and a payload sample, with C2 server at 138.124.79.202.",
+      "threat_type": "malware",
+      "tweet_id": "2136353893047316552",
+      "type": "md5",
+      "value": "431230a422d053b701fb60cb2e5f7e3c"
+    },
     "43409ad57ddaf8535f4806243f26b09583bca786d34bfe69e9d5dce31cf6c5f9": {
       "confidence": 0.7,
       "date": "2026-12-09 04:31:16",
@@ -23800,6 +23476,22 @@
       "tweet_id": "2127682144902525234",
       "type": "ip",
       "value": "45.129.84.133"
+    },
+    "45.13.186.99": {
+      "confidence": 0.8,
+      "date": "2026-12-25 11:35:34",
+      "enriched_at": "2026-12-25T12:40:04Z",
+      "family": "CAOS RAT",
+      "suggested_tags": [
+        "rat",
+        "c2",
+        "malware"
+      ],
+      "summary": "CAOS RAT dashboard C2 panel exposed at 45.13.186.99 on port 8089.",
+      "threat_type": "c2",
+      "tweet_id": "2136425618187432338",
+      "type": "ip",
+      "value": "45.13.186.99"
     },
     "45.131.244.7": {
       "confidence": 0.3,
@@ -24677,6 +24369,21 @@
       "type": "url",
       "value": "http://45.86.231.59"
     },
+    "45.86.64.192": {
+      "confidence": 0.65,
+      "date": "2026-12-25 11:40:13",
+      "enriched_at": "2026-12-25T12:40:04Z",
+      "family": "svchost_update",
+      "suggested_tags": [
+        "c2",
+        "malware"
+      ],
+      "summary": "C2 panel associated with 'svchost_update' malware on 45.86.64.192:8080.",
+      "threat_type": "c2",
+      "tweet_id": "2136426784786948280",
+      "type": "ip",
+      "value": "45.86.64.192"
+    },
     "45.87.212.242": {
       "confidence": 0.8,
       "date": "2026-11-25 20:02:31",
@@ -24808,34 +24515,6 @@
       "tweet_id": "2129910498019963330",
       "type": "ip",
       "value": "45.92.1.24"
-    },
-    "45.92.110.53": {
-      "confidence": 0.55,
-      "date": "2026-11-25 07:16:01",
-      "enriched_at": "2026-11-25T12:40:04Z",
-      "family": "BabidiGhost",
-      "suggested_tags": [
-        "apt"
-      ],
-      "summary": "AI-driven data theft campaign attributed to BabidiGhost, with a hosteur.net domain and two IPs.",
-      "threat_type": "malware",
-      "tweet_id": "2125488661399486488",
-      "type": "url",
-      "value": "http://45.92.110.53"
-    },
-    "45.92.111.116": {
-      "confidence": 0.55,
-      "date": "2026-11-25 07:16:01",
-      "enriched_at": "2026-11-25T12:40:04Z",
-      "family": "BabidiGhost",
-      "suggested_tags": [
-        "apt"
-      ],
-      "summary": "AI-driven data theft campaign attributed to BabidiGhost, with a hosteur.net domain and two IPs.",
-      "threat_type": "malware",
-      "tweet_id": "2125488661399486488",
-      "type": "url",
-      "value": "http://45.92.111.116"
     },
     "45213acadd52daa622985bc9ac8bdbacf37163a061cec8399dc4ce1f5fda53cc": {
       "confidence": 0.7,
@@ -25023,6 +24702,23 @@
       "tweet_id": "2134981688308732294",
       "type": "url",
       "value": "http://46.19.143.118/login"
+    },
+    "46.45.185.76": {
+      "confidence": 0.85,
+      "date": "2026-12-25 09:03:06",
+      "enriched_at": "2026-12-25T12:40:04Z",
+      "family": "ENES Stealer",
+      "suggested_tags": [
+        "stealer",
+        "infostealer",
+        "c2",
+        "malware"
+      ],
+      "summary": "ENES Stealer C2 panel at 46.45.185.76:8080 with two sample build hashes.",
+      "threat_type": "c2",
+      "tweet_id": "2136387245238362438",
+      "type": "ip",
+      "value": "46.45.185.76"
     },
     "46.8.8.220": {
       "confidence": 0.6,
@@ -27647,21 +27343,6 @@
       "type": "sha256",
       "value": "5a4e4103a53dfb1642f1807e787e8a11ec47356eaefd1a30b0e65c7eccfa21f3"
     },
-    "5a5d815ea66097c21e8999684cb3dea7fe76caf66117e7aa1589920610c16213": {
-      "confidence": 0.6,
-      "date": "2026-11-25 10:07:22",
-      "enriched_at": "2026-11-25T12:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "malware",
-        "c2"
-      ],
-      "summary": "JavaScript malware sample from Colombia with a previously undetected C2 at 206.245.153.229:5025 over TCP.",
-      "threat_type": "c2",
-      "tweet_id": "2125531784355979721",
-      "type": "sha256",
-      "value": "5a5d815ea66097c21e8999684cb3dea7fe76caf66117e7aa1589920610c16213"
-    },
     "5a8263f8119730544aad16357889be8ee207ec00bb13825fe931ccbf3a79baa4": {
       "confidence": 0.4,
       "date": "2026-11-28 22:13:00",
@@ -27930,20 +27611,6 @@
       "type": "sha256",
       "value": "5d893fb48fa99badfea499cc85394e5eba408f65e200197199d8a7170f9c8165"
     },
-    "5da8a73f76fc7f621c9f77af4512a1f3": {
-      "confidence": 0.8,
-      "date": "2026-11-25 08:31:09",
-      "enriched_at": "2026-11-25T12:40:04Z",
-      "family": "WinWyvern",
-      "suggested_tags": [
-        "malware"
-      ],
-      "summary": "WinWyvern malware abuses the vulnerable NeacSafe64 driver to target South Korean security software.",
-      "threat_type": "malware",
-      "tweet_id": "2125507572559982835",
-      "type": "md5",
-      "value": "5da8a73f76fc7f621c9f77af4512a1f3"
-    },
     "5db23b704265282d2e48e79301548c18e753173ddbe368b8cad360491bc174e8": {
       "confidence": 0.5,
       "date": "2026-12-08 10:53:34",
@@ -28167,6 +27834,21 @@
       "type": "url",
       "value": "http://60.identitygym.com.au/login"
     },
+    "601feb359b69f14505f20bc397f7d376": {
+      "confidence": 0.8,
+      "date": "2026-12-25 06:50:34",
+      "enriched_at": "2026-12-25T12:40:04Z",
+      "family": "Chainbot",
+      "suggested_tags": [
+        "malware",
+        "c2"
+      ],
+      "summary": "Chainbot malware: a downloader and a payload sample, with C2 server at 138.124.79.202.",
+      "threat_type": "malware",
+      "tweet_id": "2136353893047316552",
+      "type": "md5",
+      "value": "601feb359b69f14505f20bc397f7d376"
+    },
     "602f0368ef360ef7dd2575fb1e66369c": {
       "confidence": 0.3,
       "date": "2026-12-03 07:21:48",
@@ -28180,21 +27862,6 @@
       "tweet_id": "2128389219122905161",
       "type": "md5",
       "value": "602f0368ef360ef7dd2575fb1e66369c"
-    },
-    "603a3dfa921d1c6e585e9a435c823884": {
-      "confidence": 0.8,
-      "date": "2026-11-25 09:12:01",
-      "enriched_at": "2026-11-25T12:40:04Z",
-      "family": "CLoader",
-      "suggested_tags": [
-        "malware",
-        "c2"
-      ],
-      "summary": "CLoader LuaJIT delivery campaign targeting Thailand, with C2 IPs, domains, a Pastebin URL and file hashes (Seqrite Labs).",
-      "threat_type": "malware",
-      "tweet_id": "2125517856762671267",
-      "type": "md5",
-      "value": "603a3dfa921d1c6e585e9a435c823884"
     },
     "6055ef4fe91462602f9ba812586867ae5bfdbdd7814bace2a15bb096836876ef": {
       "confidence": 0.75,
@@ -28356,34 +28023,6 @@
       "tweet_id": "2135359724472217647",
       "type": "sha256",
       "value": "61748e3a4cd1e40d0e20a5cddcc4159d023b9eca0d4a7f3a146bb4c60f1ac868"
-    },
-    "617xbdex-kaiyun.cyou": {
-      "confidence": 0.9,
-      "date": "2026-11-25 06:44:37",
-      "enriched_at": "2026-11-25T12:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Japanese phishing page impersonating Saison Card, hosted behind Cloudflare.",
-      "threat_type": "phishing",
-      "tweet_id": "2125480759175889078",
-      "type": "domain",
-      "value": "617xbdex-kaiyun.cyou"
-    },
-    "617xbdex-kaiyun.cyou/consjasd": {
-      "confidence": 0.9,
-      "date": "2026-11-25 06:44:37",
-      "enriched_at": "2026-11-25T12:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Japanese phishing page impersonating Saison Card, hosted behind Cloudflare.",
-      "threat_type": "phishing",
-      "tweet_id": "2125480759175889078",
-      "type": "url",
-      "value": "https://617xbdex-kaiyun.cyou/COnsjasd/"
     },
     "61939047698c1e552aa39472f9e9fb44220bde49f5355501020cccb189a18d4a": {
       "confidence": 0.6,
@@ -28632,20 +28271,6 @@
       "tweet_id": "2136202708704960960",
       "type": "sha256",
       "value": "62a9f237541f37cf58abf97650cd26dbe58f0d3c6800847929d1fe76e0001cae"
-    },
-    "62bdb2cd59af038dcddfc8f24fdd40aa": {
-      "confidence": 0.8,
-      "date": "2026-11-25 08:31:09",
-      "enriched_at": "2026-11-25T12:40:04Z",
-      "family": "WinWyvern",
-      "suggested_tags": [
-        "malware"
-      ],
-      "summary": "WinWyvern malware abuses the vulnerable NeacSafe64 driver to target South Korean security software.",
-      "threat_type": "malware",
-      "tweet_id": "2125507572559982835",
-      "type": "md5",
-      "value": "62bdb2cd59af038dcddfc8f24fdd40aa"
     },
     "62d86cd7e9f9196209ed79ba4403b8f65a4834ab5a06010d6ea33be2f9ebd782": {
       "confidence": 0.9,
@@ -30730,20 +30355,6 @@
       "type": "md5",
       "value": "6efeb1b1532c4e62a3fcca3f840642f2"
     },
-    "6f58f42bcfd03cc945ab9ecc2584acc5d60a88596a02812c5b198884705dd4bc": {
-      "confidence": 0.5,
-      "date": "2026-11-25 08:14:31",
-      "enriched_at": "2026-11-25T12:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "malware"
-      ],
-      "summary": "Executable posing as a tax compliance checklist submitted to MalwareBazaar; family not identified.",
-      "threat_type": "malware",
-      "tweet_id": "2125503383658221750",
-      "type": "sha256",
-      "value": "6f58f42bcfd03cc945ab9ecc2584acc5d60a88596a02812c5b198884705dd4bc"
-    },
     "6f91bcd86fe1ff962047e5bebf92aa69b1982b9c8978136261e92b3594731065": {
       "confidence": 0.8,
       "date": "2026-12-20 14:48:29",
@@ -31858,21 +31469,6 @@
       "tweet_id": "2129150538088337415",
       "type": "sha256",
       "value": "766d775076442ac74ab4f095297c8604fd3313b0c6e2032b410dc07c8859ef5c"
-    },
-    "7675b38aabebc8427171447edd484b5b": {
-      "confidence": 0.8,
-      "date": "2026-11-25 09:12:01",
-      "enriched_at": "2026-11-25T12:40:04Z",
-      "family": "CLoader",
-      "suggested_tags": [
-        "malware",
-        "c2"
-      ],
-      "summary": "CLoader LuaJIT delivery campaign targeting Thailand, with C2 IPs, domains, a Pastebin URL and file hashes (Seqrite Labs).",
-      "threat_type": "malware",
-      "tweet_id": "2125517856762671267",
-      "type": "md5",
-      "value": "7675b38aabebc8427171447edd484b5b"
     },
     "767d05bd4a4e5765e4679fdba1d3272e03c22875ceb3b8884bab84aec565bee0": {
       "confidence": 0.65,
@@ -33629,21 +33225,6 @@
       "type": "ip",
       "value": "82.25.63.166"
     },
-    "82.26.104.192": {
-      "confidence": 0.8,
-      "date": "2026-11-25 09:12:01",
-      "enriched_at": "2026-11-25T12:40:04Z",
-      "family": "CLoader",
-      "suggested_tags": [
-        "malware",
-        "c2"
-      ],
-      "summary": "CLoader LuaJIT delivery campaign targeting Thailand, with C2 IPs, domains, a Pastebin URL and file hashes (Seqrite Labs).",
-      "threat_type": "malware",
-      "tweet_id": "2125517856762671267",
-      "type": "ip",
-      "value": "82.26.104.192"
-    },
     "82.29.131.60": {
       "confidence": 0.4,
       "date": "2026-11-25 13:18:28",
@@ -34090,6 +33671,22 @@
       "tweet_id": "2125894945810567215",
       "type": "url",
       "value": "http://84.200.17.240:8089"
+    },
+    "84.200.193.196": {
+      "confidence": 0.8,
+      "date": "2026-12-25 11:42:56",
+      "enriched_at": "2026-12-25T12:40:04Z",
+      "family": "NASH HVNC",
+      "suggested_tags": [
+        "rat",
+        "c2",
+        "malware"
+      ],
+      "summary": "HVNC RAT dashboard (NASH HVNC) C2 panel hosted on two IPs at port 8080.",
+      "threat_type": "c2",
+      "tweet_id": "2136427468538233263",
+      "type": "ip",
+      "value": "84.200.193.196"
     },
     "84.200.33.163": {
       "confidence": 0.65,
@@ -34745,21 +34342,6 @@
       "tweet_id": "2131629015769231664",
       "type": "sha256",
       "value": "86c594cadd28bae02a1e24e70b1de54e0858cd0cdc6f54047fba80a5924ed60b"
-    },
-    "86c7d9be4b565f4eb73367df883bb9c5": {
-      "confidence": 0.8,
-      "date": "2026-11-25 09:12:01",
-      "enriched_at": "2026-11-25T12:40:04Z",
-      "family": "CLoader",
-      "suggested_tags": [
-        "malware",
-        "c2"
-      ],
-      "summary": "CLoader LuaJIT delivery campaign targeting Thailand, with C2 IPs, domains, a Pastebin URL and file hashes (Seqrite Labs).",
-      "threat_type": "malware",
-      "tweet_id": "2125517856762671267",
-      "type": "md5",
-      "value": "86c7d9be4b565f4eb73367df883bb9c5"
     },
     "87.121.84.11": {
       "confidence": 0.4,
@@ -40037,18 +39619,6 @@
       "type": "domain",
       "value": "accenture.mountmykey.com"
     },
-    "accessnowdoc.sectornm.net": {
-      "confidence": 0.4,
-      "date": "2026-11-25 10:45:41",
-      "enriched_at": "2026-11-25T12:40:04Z",
-      "family": null,
-      "suggested_tags": [],
-      "summary": "Additional lure subdomains on sectornm.net set up Oct 19-22, now removed from DNS, tied to a tracked campaign.",
-      "threat_type": "other",
-      "tweet_id": "2125541425584673043",
-      "type": "domain",
-      "value": "accessnowdoc.sectornm.net"
-    },
     "accordion.mountmykey.com": {
       "confidence": 0.7,
       "date": "2026-12-03 08:16:46",
@@ -42740,20 +42310,6 @@
       "tweet_id": "2129323647701553587",
       "type": "url",
       "value": "https://apexrpzz.com/Tax_05_D35148110.zip"
-    },
-    "api-com.cfd": {
-      "confidence": 0.5,
-      "date": "2026-11-25 09:32:34",
-      "enriched_at": "2026-11-25T12:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "clickfix"
-      ],
-      "summary": "Domain api-com.cfd pivoted to a shared IP with twelve domains matching a ClickFix stage-2 list in ThreatFox; operator link unverified.",
-      "threat_type": "malware",
-      "tweet_id": "2125523026078814493",
-      "type": "domain",
-      "value": "api-com.cfd"
     },
     "api.aavcareer.ink": {
       "confidence": 0.45,
@@ -48585,21 +48141,6 @@
       "type": "domain",
       "value": "broilerberkah.com"
     },
-    "browse-login.info": {
-      "confidence": 0.8,
-      "date": "2026-11-25 12:38:03",
-      "enriched_at": "2026-11-25T18:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "clickfix",
-        "malware"
-      ],
-      "summary": "Compromised site serving a ClickFix lure via malicious domain browse-login.info.",
-      "threat_type": "malware",
-      "tweet_id": "2125569703053774908",
-      "type": "domain",
-      "value": "browse-login.info"
-    },
     "bteyvwhukqa.a.pinggy.link": {
       "confidence": 0.6,
       "date": "2026-12-24 22:23:30",
@@ -49163,21 +48704,6 @@
       "tweet_id": "2127391936428626214",
       "type": "sha256",
       "value": "c35ffe5adba05dfb17a7b969e47d175f66f7550140cc839abb53b34bd40416af"
-    },
-    "c364c0984617d7332b5d83c5cf16b15e": {
-      "confidence": 0.8,
-      "date": "2026-11-25 09:12:01",
-      "enriched_at": "2026-11-25T12:40:04Z",
-      "family": "CLoader",
-      "suggested_tags": [
-        "malware",
-        "c2"
-      ],
-      "summary": "CLoader LuaJIT delivery campaign targeting Thailand, with C2 IPs, domains, a Pastebin URL and file hashes (Seqrite Labs).",
-      "threat_type": "malware",
-      "tweet_id": "2125517856762671267",
-      "type": "md5",
-      "value": "c364c0984617d7332b5d83c5cf16b15e"
     },
     "c3accedce42ecff73c91c00eb15ba10b18c16ec56499b8493397a64e5a50ad22": {
       "confidence": 0.8,
@@ -50891,6 +50417,20 @@
       "type": "md5",
       "value": "cebe8c0579b1365354c4ddaef8f0d5d1"
     },
+    "cedarbrook.space": {
+      "confidence": 0.75,
+      "date": "2026-11-29 01:59:40",
+      "enriched_at": "2026-12-25T12:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Fisher guide lure using phishing domain cedarbrook.space.",
+      "threat_type": "phishing",
+      "tweet_id": "2126858603223220438",
+      "type": "domain",
+      "value": "cedarbrook.space"
+    },
     "cepheid.mountmykey.com": {
       "confidence": 0.7,
       "date": "2026-12-03 08:16:46",
@@ -51742,21 +51282,6 @@
       "type": "domain",
       "value": "client.n-sentry.com"
     },
-    "cloaderx.sytes.net": {
-      "confidence": 0.8,
-      "date": "2026-11-25 09:12:01",
-      "enriched_at": "2026-11-25T12:40:04Z",
-      "family": "CLoader",
-      "suggested_tags": [
-        "malware",
-        "c2"
-      ],
-      "summary": "CLoader LuaJIT delivery campaign targeting Thailand, with C2 IPs, domains, a Pastebin URL and file hashes (Seqrite Labs).",
-      "threat_type": "malware",
-      "tweet_id": "2125517856762671267",
-      "type": "domain",
-      "value": "cloaderx.sytes.net"
-    },
     "cloflare-codes.beer": {
       "confidence": 0.8,
       "date": "2026-12-09 14:00:25",
@@ -51803,20 +51328,6 @@
       "tweet_id": "2130268226974072860",
       "type": "domain",
       "value": "cloud-nsa.centralus.cloudapp.azure.com"
-    },
-    "cloud-z80lft07.hosteur.net": {
-      "confidence": 0.55,
-      "date": "2026-11-25 07:16:01",
-      "enriched_at": "2026-11-25T12:40:04Z",
-      "family": "BabidiGhost",
-      "suggested_tags": [
-        "apt"
-      ],
-      "summary": "AI-driven data theft campaign attributed to BabidiGhost, with a hosteur.net domain and two IPs.",
-      "threat_type": "malware",
-      "tweet_id": "2125488661399486488",
-      "type": "domain",
-      "value": "cloud-z80lft07.hosteur.net"
     },
     "cloud.lyhuyuan.help": {
       "confidence": 0.8,
@@ -54561,20 +54072,6 @@
       "type": "md5",
       "value": "dcb4d00ce8fa4394b1a7650c791f44be"
     },
-    "dcc288fafad0bf3b505c4b44791d423d": {
-      "confidence": 0.8,
-      "date": "2026-11-25 08:31:09",
-      "enriched_at": "2026-11-25T12:40:04Z",
-      "family": "WinWyvern",
-      "suggested_tags": [
-        "malware"
-      ],
-      "summary": "WinWyvern malware abuses the vulnerable NeacSafe64 driver to target South Korean security software.",
-      "threat_type": "malware",
-      "tweet_id": "2125507572559982835",
-      "type": "md5",
-      "value": "dcc288fafad0bf3b505c4b44791d423d"
-    },
     "dce3db144023af36badb3d3f5c2bdc91395e89552e08b54b16a379a1a2116c20": {
       "confidence": 0.8,
       "date": "2026-12-03 19:33:29",
@@ -56695,18 +56192,6 @@
       "type": "url",
       "value": "https://downloading-pdf-file.com/images/rump.jpg"
     },
-    "downloadnow.sectornm.net": {
-      "confidence": 0.4,
-      "date": "2026-11-25 10:45:41",
-      "enriched_at": "2026-11-25T12:40:04Z",
-      "family": null,
-      "suggested_tags": [],
-      "summary": "Additional lure subdomains on sectornm.net set up Oct 19-22, now removed from DNS, tied to a tracked campaign.",
-      "threat_type": "other",
-      "tweet_id": "2125541425584673043",
-      "type": "domain",
-      "value": "downloadnow.sectornm.net"
-    },
     "downloads-outlook.com": {
       "confidence": 0.85,
       "date": "2026-12-16 04:33:54",
@@ -58729,6 +58214,20 @@
       "tweet_id": "2132263089169190968",
       "type": "url",
       "value": "https://elgonwilzliams.com/P1.html"
+    },
+    "elitewealthdaily.com": {
+      "confidence": 0.8,
+      "date": "2026-11-29 03:03:20",
+      "enriched_at": "2026-12-25T12:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Brinks and health-plan lures sharing the phishing domain elitewealthdaily.com.",
+      "threat_type": "phishing",
+      "tweet_id": "2126874625758089408",
+      "type": "domain",
+      "value": "elitewealthdaily.com"
     },
     "elixirfrance.fr": {
       "confidence": 0.8,
@@ -66635,70 +66134,6 @@
       "type": "domain",
       "value": "gta6cloudplay.com"
     },
-    "gta6sol.xyz": {
-      "confidence": 0.8,
-      "date": "2026-11-25 09:55:40",
-      "enriched_at": "2026-11-25T12:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing",
-        "clickfix",
-        "cryptoscam"
-      ],
-      "summary": "GTA VI-themed lookalike domains prompting Windows users to paste PowerShell commands, plus wallet-connect airdrop pages from the same kit.",
-      "threat_type": "cryptoscam",
-      "tweet_id": "2125528840369840305",
-      "type": "domain",
-      "value": "gta6sol.xyz"
-    },
-    "gtavi.global": {
-      "confidence": 0.8,
-      "date": "2026-11-25 09:55:40",
-      "enriched_at": "2026-11-25T12:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing",
-        "clickfix",
-        "cryptoscam"
-      ],
-      "summary": "GTA VI-themed lookalike domains prompting Windows users to paste PowerShell commands, plus wallet-connect airdrop pages from the same kit.",
-      "threat_type": "cryptoscam",
-      "tweet_id": "2125528840369840305",
-      "type": "domain",
-      "value": "gtavi.global"
-    },
-    "gtavi.luxe": {
-      "confidence": 0.8,
-      "date": "2026-11-25 09:55:40",
-      "enriched_at": "2026-11-25T12:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing",
-        "clickfix",
-        "cryptoscam"
-      ],
-      "summary": "GTA VI-themed lookalike domains prompting Windows users to paste PowerShell commands, plus wallet-connect airdrop pages from the same kit.",
-      "threat_type": "cryptoscam",
-      "tweet_id": "2125528840369840305",
-      "type": "domain",
-      "value": "gtavi.luxe"
-    },
-    "gtavi.website": {
-      "confidence": 0.8,
-      "date": "2026-11-25 09:55:40",
-      "enriched_at": "2026-11-25T12:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing",
-        "clickfix",
-        "cryptoscam"
-      ],
-      "summary": "GTA VI-themed lookalike domains prompting Windows users to paste PowerShell commands, plus wallet-connect airdrop pages from the same kit.",
-      "threat_type": "cryptoscam",
-      "tweet_id": "2125528840369840305",
-      "type": "domain",
-      "value": "gtavi.website"
-    },
     "gthost.com": {
       "confidence": 0.4,
       "date": "2026-12-10 03:41:43",
@@ -66770,42 +66205,6 @@
       "tweet_id": "2133442084891664841",
       "type": "url",
       "value": "https://guygufytjgyudtrd564646ghfdfrtsdr.cfolks.pl/wp-conte"
-    },
-    "gwebportal.duckdns.org": {
-      "confidence": 0.85,
-      "date": "2026-11-25 11:54:13",
-      "enriched_at": "2026-11-25T12:40:04Z",
-      "family": "Tripaul Google AIO Panel",
-      "suggested_tags": [
-        "phishing",
-        "clickfix",
-        "aitm",
-        "c2",
-        "cryptoscam"
-      ],
-      "summary": "Exposed Google AIO phishing-as-a-service panel with credential/session theft, MFA interception, wallet seed scanning and ClickFix integration.",
-      "threat_type": "phishing",
-      "tweet_id": "2125558673992753591",
-      "type": "domain",
-      "value": "gwebportal.duckdns.org"
-    },
-    "gwebportal.duckdns.org/g-pages/signin.html": {
-      "confidence": 0.85,
-      "date": "2026-11-25 11:54:13",
-      "enriched_at": "2026-11-25T12:40:04Z",
-      "family": "Tripaul Google AIO Panel",
-      "suggested_tags": [
-        "phishing",
-        "clickfix",
-        "aitm",
-        "c2",
-        "cryptoscam"
-      ],
-      "summary": "Exposed Google AIO phishing-as-a-service panel with credential/session theft, MFA interception, wallet seed scanning and ClickFix integration.",
-      "threat_type": "phishing",
-      "tweet_id": "2125558673992753591",
-      "type": "url",
-      "value": "https://gwebportal.duckdns.org/g-pages/signin.html"
     },
     "gwfl8lu4p9jhw.s3.ap-northeast-1.amazonaws.com": {
       "confidence": 0.8,
@@ -73696,21 +73095,6 @@
       "type": "domain",
       "value": "lunexx.live"
     },
-    "lunnar.icu": {
-      "confidence": 0.55,
-      "date": "2026-11-25 11:48:09",
-      "enriched_at": "2026-12-25T06:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "malware",
-        "c2"
-      ],
-      "summary": "Malicious Java client sample from France communicating with a reused IP and the domains lunnar.icu and mooner.icu.",
-      "threat_type": "malware",
-      "tweet_id": "2125557147836497961",
-      "type": "domain",
-      "value": "lunnar.icu"
-    },
     "lupin.mountmykey.com": {
       "confidence": 0.7,
       "date": "2026-12-03 08:16:46",
@@ -74732,20 +74116,6 @@
       "tweet_id": "2128573355749957945",
       "type": "domain",
       "value": "mellstroy190.fun"
-    },
-    "member157.metaagencypartner.com": {
-      "confidence": 0.9,
-      "date": "2026-11-25 12:01:10",
-      "enriched_at": "2026-11-25T12:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Phishing site hosted on Cloudflare at member157.metaagencypartner.com, reported by PhishStats.",
-      "threat_type": "phishing",
-      "tweet_id": "2125560421243375927",
-      "type": "domain",
-      "value": "member157.metaagencypartner.com"
     },
     "mendix.mountmykey.com": {
       "confidence": 0.7,
@@ -76152,21 +75522,6 @@
       "tweet_id": "2131265826867351663",
       "type": "domain",
       "value": "monzo.mail-verify-center.com"
-    },
-    "mooner.icu": {
-      "confidence": 0.55,
-      "date": "2026-11-25 11:48:09",
-      "enriched_at": "2026-12-25T06:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "malware",
-        "c2"
-      ],
-      "summary": "Malicious Java client sample from France communicating with a reused IP and the domains lunnar.icu and mooner.icu.",
-      "threat_type": "malware",
-      "tweet_id": "2125557147836497961",
-      "type": "domain",
-      "value": "mooner.icu"
     },
     "mops-team.gitbook.io": {
       "confidence": 0.7,
@@ -79103,20 +78458,6 @@
       "type": "domain",
       "value": "olandokiw.com"
     },
-    "ollama-ko.com": {
-      "confidence": 0.8,
-      "date": "2026-11-25 08:31:09",
-      "enriched_at": "2026-11-25T12:40:04Z",
-      "family": "WinWyvern",
-      "suggested_tags": [
-        "malware"
-      ],
-      "summary": "WinWyvern malware abuses the vulnerable NeacSafe64 driver to target South Korean security software.",
-      "threat_type": "malware",
-      "tweet_id": "2125507572559982835",
-      "type": "domain",
-      "value": "ollama-ko.com"
-    },
     "omnicell.mountmykey.com": {
       "confidence": 0.7,
       "date": "2026-12-03 08:16:46",
@@ -79224,18 +78565,6 @@
       "tweet_id": "2127531705556967550",
       "type": "domain",
       "value": "onepagerviewu.com"
-    },
-    "onlinaccess.sectornm.net": {
-      "confidence": 0.4,
-      "date": "2026-11-25 10:45:41",
-      "enriched_at": "2026-11-25T12:40:04Z",
-      "family": null,
-      "suggested_tags": [],
-      "summary": "Additional lure subdomains on sectornm.net set up Oct 19-22, now removed from DNS, tied to a tracked campaign.",
-      "threat_type": "other",
-      "tweet_id": "2125541425584673043",
-      "type": "domain",
-      "value": "onlinaccess.sectornm.net"
     },
     "onlinehelpdeskanz.com": {
       "confidence": 0.85,
@@ -80063,21 +79392,6 @@
       "tweet_id": "2129327096870875491",
       "type": "url",
       "value": "https://paste.c-net.org/PasadenaDeepest"
-    },
-    "pastebin.com/raw/bts1yn4z": {
-      "confidence": 0.8,
-      "date": "2026-11-25 09:12:01",
-      "enriched_at": "2026-11-25T12:40:04Z",
-      "family": "CLoader",
-      "suggested_tags": [
-        "malware",
-        "c2"
-      ],
-      "summary": "CLoader LuaJIT delivery campaign targeting Thailand, with C2 IPs, domains, a Pastebin URL and file hashes (Seqrite Labs).",
-      "threat_type": "malware",
-      "tweet_id": "2125517856762671267",
-      "type": "url",
-      "value": "https://pastebin.com/raw/bts1Yn4Z"
     },
     "patient-recipe-e9ce.wertooo174.workers.dev": {
       "confidence": 0.9,
@@ -85503,18 +84817,6 @@
       "type": "domain",
       "value": "satan5wg5u3vsfq3nwik4veuyilajbmfktc2swtrcouxkfrfu6hqzoid.onion"
     },
-    "satdevinfo.org": {
-      "confidence": 0.35,
-      "date": "2026-11-25 10:30:00",
-      "enriched_at": "2026-11-25T12:40:04Z",
-      "family": null,
-      "suggested_tags": [],
-      "summary": "Two domains, webrobt.org and satdevinfo.org, shared as IOCs from a Chinese-language threat report.",
-      "threat_type": "other",
-      "tweet_id": "2125537479881310614",
-      "type": "domain",
-      "value": "satdevinfo.org"
-    },
     "saturn.mail-verify-center.com": {
       "confidence": 0.85,
       "date": "2026-12-11 05:52:24",
@@ -86043,21 +85345,6 @@
       "tweet_id": "2127864555145490515",
       "type": "domain",
       "value": "secure-link.club"
-    },
-    "secureapi-connect.xyz": {
-      "confidence": 0.8,
-      "date": "2026-11-25 09:12:01",
-      "enriched_at": "2026-11-25T12:40:04Z",
-      "family": "CLoader",
-      "suggested_tags": [
-        "malware",
-        "c2"
-      ],
-      "summary": "CLoader LuaJIT delivery campaign targeting Thailand, with C2 IPs, domains, a Pastebin URL and file hashes (Seqrite Labs).",
-      "threat_type": "malware",
-      "tweet_id": "2125517856762671267",
-      "type": "domain",
-      "value": "secureapi-connect.xyz"
     },
     "secureappsettings.com": {
       "confidence": 0.75,
@@ -87024,6 +86311,20 @@
       "tweet_id": "2131265826867351663",
       "type": "domain",
       "value": "shopify.mail-verify-center.com"
+    },
+    "shoppingculture.info": {
+      "confidence": 0.75,
+      "date": "2026-12-03 00:57:31",
+      "enriched_at": "2026-12-25T12:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Fake AT&T internet offer lure using phishing domain shoppingculture.info.",
+      "threat_type": "phishing",
+      "tweet_id": "2128292511588532579",
+      "type": "domain",
+      "value": "shoppingculture.info"
     },
     "shumaker.secureappsettings.com": {
       "confidence": 0.75,
@@ -89554,21 +88855,6 @@
       "tweet_id": "2129019090715218264",
       "type": "url",
       "value": "https://szzhenhaowei.com/web/mojh.do"
-    },
-    "t.me/blackbit_support_official": {
-      "confidence": 0.85,
-      "date": "2026-11-25 07:38:41",
-      "enriched_at": "2026-11-25T12:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing",
-        "cryptoscam"
-      ],
-      "summary": "Suspected crypto phishing targeting Russian speakers, with Winance and BlackBit lookalike sites sharing a Telegram support account.",
-      "threat_type": "cryptoscam",
-      "tweet_id": "2125494368584843649",
-      "type": "url",
-      "value": "https://t.me/BLACKBIT_support_official"
     },
     "t.me/office_log365_bot": {
       "confidence": 0.8,
@@ -92374,22 +91660,6 @@
       "type": "url",
       "value": "https://ver1fication1trustedwallet4.click/api/v1/fingerprint"
     },
-    "verification.74-cdn.info": {
-      "confidence": 0.8,
-      "date": "2026-11-25 09:55:40",
-      "enriched_at": "2026-11-25T12:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing",
-        "clickfix",
-        "cryptoscam"
-      ],
-      "summary": "GTA VI-themed lookalike domains prompting Windows users to paste PowerShell commands, plus wallet-connect airdrop pages from the same kit.",
-      "threat_type": "cryptoscam",
-      "tweet_id": "2125528840369840305",
-      "type": "domain",
-      "value": "verification.74-cdn.info"
-    },
     "verify.haodajinshu.com": {
       "confidence": 0.85,
       "date": "2026-12-08 06:02:50",
@@ -93457,18 +92727,6 @@
       "tweet_id": "2134924412092899647",
       "type": "domain",
       "value": "webconnectdigital.com.br"
-    },
-    "webrobt.org": {
-      "confidence": 0.35,
-      "date": "2026-11-25 10:30:00",
-      "enriched_at": "2026-11-25T12:40:04Z",
-      "family": null,
-      "suggested_tags": [],
-      "summary": "Two domains, webrobt.org and satdevinfo.org, shared as IOCs from a Chinese-language threat report.",
-      "threat_type": "other",
-      "tweet_id": "2125537479881310614",
-      "type": "domain",
-      "value": "webrobt.org"
     },
     "websalat.top": {
       "confidence": 0.95,
@@ -98186,6 +97444,6 @@
       "value": "\u8acb\u6c42\u66f8\u660e\u7d30\u66f8.pdf.zip"
     }
   },
-  "generated_at": "2026-12-25T06:40:05Z",
+  "generated_at": "2026-12-25T12:40:04Z",
   "window_days": 30
 }
