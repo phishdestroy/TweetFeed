@@ -54,7 +54,7 @@ If you like the project, please consider:
     </thead>
     <tbody>
     <tr>
-        <th colspan=4>2026-12-25 20:15:17 (UTC)</th>
+        <th colspan=4>2026-12-25 20:30:20 (UTC)</th>
     </tr>
     <tr>
             <th>Today</th>
@@ -187,10 +187,10 @@ Full request/response shapes live in the <a href="https://tweetfeed.live/openapi
 
 | Type | Today | Week | Month | Year |
 | :--- | :---: | :---: | :---: | :---: |
-| **:link: URLs** | 37 | 1124 | 4287 | 44121 |
-| **:globe_with_meridians: Domains** | 29 | 744 | 3080 | 37047 |
+| **:link: URLs** | 38 | 1125 | 4288 | 44122 |
+| **:globe_with_meridians: Domains** | 30 | 745 | 3081 | 37048 |
 | **:triangular_flag_on_post: IPs** | 14 | 450 | 1354 | 9394 |
-| **:1234: SHA256** | 6 | 244 | 1162 | 4706 |
+| **:1234: SHA256** | 7 | 245 | 1163 | 4707 |
 | **:1234: MD5** | 3 | 60 | 270 | 2212 |
 
 </div>
@@ -238,7 +238,7 @@ These are the busiest 10 of <!-- TAG_COUNT_START -->95<!-- TAG_COUNT_END --> tag
 | **#7** | [skocherhan](https://x.com/skocherhan) | 4 |
 | **#8** | [l0rdmalware](https://x.com/l0rdmalware) | 4 |
 | **#9** | [suyog41](https://x.com/suyog41) | 3 |
-| **#10** | [sabakan_cat](https://x.com/sabakan_cat) | 2 |
+| **#10** | [smica83](https://x.com/smica83) | 3 |
 <!-- TOP_REPORTERS_END -->
 
 </div>
