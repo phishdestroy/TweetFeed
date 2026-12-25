@@ -54,7 +54,7 @@ If you like the project, please consider:
     </thead>
     <tbody>
     <tr>
-        <th colspan=4>2026-12-25 22:15:15 (UTC)</th>
+        <th colspan=4>2026-12-25 22:30:17 (UTC)</th>
     </tr>
     <tr>
             <th>Today</th>
@@ -187,10 +187,10 @@ Full request/response shapes live in the <a href="https://tweetfeed.live/openapi
 
 | Type | Today | Week | Month | Year |
 | :--- | :---: | :---: | :---: | :---: |
-| **:link: URLs** | 41 | 1128 | 4291 | 44125 |
-| **:globe_with_meridians: Domains** | 30 | 745 | 3081 | 37048 |
+| **:link: URLs** | 43 | 1130 | 4293 | 44127 |
+| **:globe_with_meridians: Domains** | 32 | 747 | 3083 | 37050 |
 | **:triangular_flag_on_post: IPs** | 17 | 453 | 1357 | 9397 |
-| **:1234: SHA256** | 10 | 248 | 1166 | 4710 |
+| **:1234: SHA256** | 11 | 249 | 1167 | 4711 |
 | **:1234: MD5** | 3 | 60 | 270 | 2212 |
 
 </div>
@@ -204,12 +204,12 @@ Full request/response shapes live in the <a href="https://tweetfeed.live/openapi
 <!-- TAG_TABLE_START -->
 | Tag | Today | Week | Month | Year |
 | :--- | :---: | :---: | :---: | :---: |
-| **#phishing** | 11 | 322 | 2195 | 31258 |
+| **#phishing** | 13 | 324 | 2197 | 31260 |
 | **#Kimsuky** | 0 | 2 | 58 | 13458 |
 | **#DPRK** | 0 | 0 | 9 | 11696 |
 | **#malware** | 5 | 247 | 1340 | 6257 |
 | **#C2** | 11 | 75 | 227 | 2252 |
-| **#scam** | 0 | 0 | 19 | 1872 |
+| **#scam** | 2 | 2 | 21 | 1874 |
 | **#ClickFix** | 0 | 156 | 293 | 1841 |
 | **#APT** | 0 | 39 | 115 | 1564 |
 | **#opendir** | 0 | 9 | 25 | 684 |
@@ -234,11 +234,11 @@ These are the busiest 10 of <!-- TAG_COUNT_START -->95<!-- TAG_COUNT_END --> tag
 | **#3** | [masaomi346](https://x.com/masaomi346) | 11 |
 | **#4** | [scanmalware](https://x.com/scanmalware) | 8 |
 | **#5** | [Fact_Finder03](https://x.com/Fact_Finder03) | 7 |
-| **#6** | [sicehice](https://x.com/sicehice) | 6 |
-| **#7** | [raghav127001](https://x.com/raghav127001) | 5 |
-| **#8** | [skocherhan](https://x.com/skocherhan) | 4 |
-| **#9** | [l0rdmalware](https://x.com/l0rdmalware) | 4 |
-| **#10** | [smica83](https://x.com/smica83) | 4 |
+| **#6** | [smica83](https://x.com/smica83) | 7 |
+| **#7** | [skocherhan](https://x.com/skocherhan) | 6 |
+| **#8** | [sicehice](https://x.com/sicehice) | 6 |
+| **#9** | [raghav127001](https://x.com/raghav127001) | 5 |
+| **#10** | [l0rdmalware](https://x.com/l0rdmalware) | 4 |
 <!-- TOP_REPORTERS_END -->
 
 </div>
