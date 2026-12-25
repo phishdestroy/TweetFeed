@@ -54,7 +54,7 @@ If you like the project, please consider:
     </thead>
     <tbody>
     <tr>
-        <th colspan=4>2026-12-25 15:15:15 (UTC)</th>
+        <th colspan=4>2026-12-25 15:30:18 (UTC)</th>
     </tr>
     <tr>
             <th>Today</th>
@@ -187,8 +187,8 @@ Full request/response shapes live in the <a href="https://tweetfeed.live/openapi
 
 | Type | Today | Week | Month | Year |
 | :--- | :---: | :---: | :---: | :---: |
-| **:link: URLs** | 24 | 1111 | 4274 | 44108 |
-| **:globe_with_meridians: Domains** | 18 | 733 | 3069 | 37036 |
+| **:link: URLs** | 26 | 1113 | 4276 | 44110 |
+| **:globe_with_meridians: Domains** | 20 | 735 | 3071 | 37038 |
 | **:triangular_flag_on_post: IPs** | 11 | 447 | 1351 | 9391 |
 | **:1234: SHA256** | 6 | 244 | 1162 | 4706 |
 | **:1234: MD5** | 2 | 59 | 269 | 2211 |
@@ -234,10 +234,10 @@ These are the busiest 10 of <!-- TAG_COUNT_START -->95<!-- TAG_COUNT_END --> tag
 | **#3** | [Fact_Finder03](https://x.com/Fact_Finder03) | 7 |
 | **#4** | [skocherhan](https://x.com/skocherhan) | 4 |
 | **#5** | [l0rdmalware](https://x.com/l0rdmalware) | 4 |
-| **#6** | [suyog41](https://x.com/suyog41) | 3 |
-| **#7** | [sabakan_cat](https://x.com/sabakan_cat) | 2 |
-| **#8** | [PhishStats](https://x.com/PhishStats) | 2 |
-| **#9** | [-](https://x.com/-) | 0 |
+| **#6** | [scanmalware](https://x.com/scanmalware) | 4 |
+| **#7** | [suyog41](https://x.com/suyog41) | 3 |
+| **#8** | [sabakan_cat](https://x.com/sabakan_cat) | 2 |
+| **#9** | [PhishStats](https://x.com/PhishStats) | 2 |
 | **#10** | [-](https://x.com/-) | 0 |
 <!-- TOP_REPORTERS_END -->
 
