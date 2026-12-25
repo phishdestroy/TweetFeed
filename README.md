@@ -54,7 +54,7 @@ If you like the project, please consider:
     </thead>
     <tbody>
     <tr>
-        <th colspan=4>2026-12-25 17:15:16 (UTC)</th>
+        <th colspan=4>2026-12-25 17:30:18 (UTC)</th>
     </tr>
     <tr>
             <th>Today</th>
@@ -187,8 +187,8 @@ Full request/response shapes live in the <a href="https://tweetfeed.live/openapi
 
 | Type | Today | Week | Month | Year |
 | :--- | :---: | :---: | :---: | :---: |
-| **:link: URLs** | 28 | 1115 | 4278 | 44112 |
-| **:globe_with_meridians: Domains** | 22 | 737 | 3073 | 37040 |
+| **:link: URLs** | 34 | 1121 | 4284 | 44118 |
+| **:globe_with_meridians: Domains** | 28 | 743 | 3079 | 37046 |
 | **:triangular_flag_on_post: IPs** | 12 | 448 | 1352 | 9392 |
 | **:1234: SHA256** | 6 | 244 | 1162 | 4706 |
 | **:1234: MD5** | 2 | 59 | 269 | 2211 |
@@ -230,15 +230,15 @@ These are the busiest 10 of <!-- TAG_COUNT_START -->95<!-- TAG_COUNT_END --> tag
 | Number | User | IOCs |
 | :--- | :---: | :---: |
 | **#1** | [bomccss](https://x.com/bomccss) | 28 |
-| **#2** | [masaomi346](https://x.com/masaomi346) | 11 |
-| **#3** | [scanmalware](https://x.com/scanmalware) | 8 |
-| **#4** | [Fact_Finder03](https://x.com/Fact_Finder03) | 7 |
-| **#5** | [skocherhan](https://x.com/skocherhan) | 4 |
-| **#6** | [l0rdmalware](https://x.com/l0rdmalware) | 4 |
-| **#7** | [suyog41](https://x.com/suyog41) | 3 |
-| **#8** | [sabakan_cat](https://x.com/sabakan_cat) | 2 |
-| **#9** | [PhishStats](https://x.com/PhishStats) | 2 |
-| **#10** | [sicehice](https://x.com/sicehice) | 1 |
+| **#2** | [threatcluster](https://x.com/threatcluster) | 12 |
+| **#3** | [masaomi346](https://x.com/masaomi346) | 11 |
+| **#4** | [scanmalware](https://x.com/scanmalware) | 8 |
+| **#5** | [Fact_Finder03](https://x.com/Fact_Finder03) | 7 |
+| **#6** | [skocherhan](https://x.com/skocherhan) | 4 |
+| **#7** | [l0rdmalware](https://x.com/l0rdmalware) | 4 |
+| **#8** | [suyog41](https://x.com/suyog41) | 3 |
+| **#9** | [sabakan_cat](https://x.com/sabakan_cat) | 2 |
+| **#10** | [PhishStats](https://x.com/PhishStats) | 2 |
 <!-- TOP_REPORTERS_END -->
 
 </div>
