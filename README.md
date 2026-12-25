@@ -54,7 +54,7 @@ If you like the project, please consider:
     </thead>
     <tbody>
     <tr>
-        <th colspan=4>2026-12-25 18:45:17 (UTC)</th>
+        <th colspan=4>2026-12-25 19:00:18 (UTC)</th>
     </tr>
     <tr>
             <th>Today</th>
@@ -187,11 +187,11 @@ Full request/response shapes live in the <a href="https://tweetfeed.live/openapi
 
 | Type | Today | Week | Month | Year |
 | :--- | :---: | :---: | :---: | :---: |
-| **:link: URLs** | 35 | 1122 | 4285 | 44119 |
+| **:link: URLs** | 37 | 1124 | 4287 | 44121 |
 | **:globe_with_meridians: Domains** | 29 | 744 | 3080 | 37047 |
-| **:triangular_flag_on_post: IPs** | 12 | 448 | 1352 | 9392 |
+| **:triangular_flag_on_post: IPs** | 14 | 450 | 1354 | 9394 |
 | **:1234: SHA256** | 6 | 244 | 1162 | 4706 |
-| **:1234: MD5** | 2 | 59 | 269 | 2211 |
+| **:1234: MD5** | 3 | 60 | 270 | 2212 |
 
 </div>
 
@@ -234,11 +234,11 @@ These are the busiest 10 of <!-- TAG_COUNT_START -->95<!-- TAG_COUNT_END --> tag
 | **#3** | [masaomi346](https://x.com/masaomi346) | 11 |
 | **#4** | [scanmalware](https://x.com/scanmalware) | 8 |
 | **#5** | [Fact_Finder03](https://x.com/Fact_Finder03) | 7 |
-| **#6** | [skocherhan](https://x.com/skocherhan) | 4 |
-| **#7** | [l0rdmalware](https://x.com/l0rdmalware) | 4 |
-| **#8** | [suyog41](https://x.com/suyog41) | 3 |
-| **#9** | [sabakan_cat](https://x.com/sabakan_cat) | 2 |
-| **#10** | [PhishStats](https://x.com/PhishStats) | 2 |
+| **#6** | [sicehice](https://x.com/sicehice) | 6 |
+| **#7** | [skocherhan](https://x.com/skocherhan) | 4 |
+| **#8** | [l0rdmalware](https://x.com/l0rdmalware) | 4 |
+| **#9** | [suyog41](https://x.com/suyog41) | 3 |
+| **#10** | [sabakan_cat](https://x.com/sabakan_cat) | 2 |
 <!-- TOP_REPORTERS_END -->
 
 </div>
