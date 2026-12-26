@@ -54,7 +54,7 @@ If you like the project, please consider:
     </thead>
     <tbody>
     <tr>
-        <th colspan=4>2026-12-26 21:15:17 (UTC)</th>
+        <th colspan=4>2026-12-26 21:30:17 (UTC)</th>
     </tr>
     <tr>
             <th>Today</th>
@@ -187,10 +187,10 @@ Full request/response shapes live in the <a href="https://tweetfeed.live/openapi
 
 | Type | Today | Week | Month | Year |
 | :--- | :---: | :---: | :---: | :---: |
-| **:link: URLs** | 43 | 1081 | 4211 | 43927 |
-| **:globe_with_meridians: Domains** | 29 | 707 | 3037 | 36901 |
+| **:link: URLs** | 44 | 1082 | 4212 | 43928 |
+| **:globe_with_meridians: Domains** | 30 | 708 | 3038 | 36902 |
 | **:triangular_flag_on_post: IPs** | 10 | 449 | 1253 | 9381 |
-| **:1234: SHA256** | 13 | 212 | 1163 | 4717 |
+| **:1234: SHA256** | 14 | 213 | 1164 | 4718 |
 | **:1234: MD5** | 1 | 60 | 259 | 2204 |
 
 </div>
@@ -230,7 +230,7 @@ These are the busiest 10 of <!-- TAG_COUNT_START -->95<!-- TAG_COUNT_END --> tag
 | Number | User | IOCs |
 | :--- | :---: | :---: |
 | **#1** | [masaomi346](https://x.com/masaomi346) | 31 |
-| **#2** | [smica83](https://x.com/smica83) | 13 |
+| **#2** | [smica83](https://x.com/smica83) | 16 |
 | **#3** | [Malwarehunterr](https://x.com/Malwarehunterr) | 11 |
 | **#4** | [orlof_v](https://x.com/orlof_v) | 8 |
 | **#5** | [byrne_emmy12099](https://x.com/byrne_emmy12099) | 7 |
