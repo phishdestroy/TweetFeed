@@ -1,10 +1,6 @@
 {
-  "count": 6300,
+  "count": 6318,
   "dead_tweets": {
-    "2124925176165056710": {
-      "attempts": 2,
-      "last_attempt": "2026-12-20T00:40:04Z"
-    },
     "2125595504109289512": {
       "attempts": 2,
       "last_attempt": "2026-12-25T00:40:04Z"
@@ -825,6 +821,20 @@
       "type": "sha256",
       "value": "087133144f61bd6b376a2856c2aebba39f4c142759dab801dd2fdd6fe27aaf13"
     },
+    "08892a44e1536b9a094cbaa95c0b6084ee1bca87b561fb9e6c238aa3f7ed2386": {
+      "confidence": 0.5,
+      "date": "2026-12-26 23:01:39",
+      "enriched_at": "2026-12-27T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware"
+      ],
+      "summary": "Malicious zip sample with Russian-language lure seen from Ukraine, associated with IP 185.207.14.33.",
+      "threat_type": "malware",
+      "tweet_id": "2136960661456310453",
+      "type": "sha256",
+      "value": "08892a44e1536b9a094cbaa95c0b6084ee1bca87b561fb9e6c238aa3f7ed2386"
+    },
     "0890a1a643f8eb681dd5a9050eae3c9f230f03abe0866ebddb0e42f08278a3e7": {
       "confidence": 0.5,
       "date": "2026-12-22 10:59:54",
@@ -1001,22 +1011,6 @@
       "type": "sha256",
       "value": "09cc9504f8323fb87c271bebe1f6b3b454635146adcdcbcc8bff30bef29123ef"
     },
-    "0a7a00ec5844cb80ecc6d210d7c0a8c3f44f3a5b138146101b0c534f15d8fabf": {
-      "confidence": 0.85,
-      "date": "2026-11-27 11:33:16",
-      "enriched_at": "2026-11-27T18:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "rat",
-        "malware",
-        "trojan"
-      ],
-      "summary": "Tampered Q-Dir and DesktopOK installers distributed via SoftwareOK's official site, installing a Python-based RAT, per AhnLab ASEC.",
-      "threat_type": "malware",
-      "tweet_id": "2126278176229777503",
-      "type": "sha256",
-      "value": "0a7a00ec5844cb80ecc6d210d7c0a8c3f44f3a5b138146101b0c534f15d8fabf"
-    },
     "0a7e5b83991728cb9d7d54f10a2739ccc4042e985b1b3d71446d1e204448895a": {
       "confidence": 0.9,
       "date": "2026-11-27 16:04:35",
@@ -1092,6 +1086,20 @@
       "tweet_id": "2132719056138731543",
       "type": "md5",
       "value": "0b30307d63485b4f4e8f6afb32f95642"
+    },
+    "0bce48fe58068db48f144067cb24e6cd5a393858d54ea83112ceb4eadd740f02": {
+      "confidence": 0.5,
+      "date": "2026-12-26 21:55:53",
+      "enriched_at": "2026-12-27T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware"
+      ],
+      "summary": "Malicious zip sample seen from Ukraine, related to a campaign delivering a PowerShell script from 5.253.57.231.",
+      "threat_type": "malware",
+      "tweet_id": "2136944110149730517",
+      "type": "sha256",
+      "value": "0bce48fe58068db48f144067cb24e6cd5a393858d54ea83112ceb4eadd740f02"
     },
     "0c1abd84493b0f6b8599c643fdfa448c3f48b50035f2df16e09f4d1f803e39b7": {
       "confidence": 0.9,
@@ -1713,32 +1721,32 @@
       "value": "102.220.161.226"
     },
     "102.220.161.229": {
-      "confidence": 0.55,
-      "date": "2026-11-27 00:45:02",
-      "enriched_at": "2026-11-27T06:40:04Z",
+      "confidence": 0.4,
+      "date": "2026-11-30 07:00:29",
+      "enriched_at": "2026-12-27T12:40:03Z",
       "family": null,
       "suggested_tags": [
         "c2",
         "malware"
       ],
-      "summary": "Malware communication endpoints: a Google Drive download URL used as a payload/config source and a C2 at 102.220.161.229:2404.",
+      "summary": "Malware communicates with Google Drive endpoints and an IP on port 2404; the tweet gives no family or further detail.",
       "threat_type": "c2",
-      "tweet_id": "2126115042823459058",
+      "tweet_id": "2127296693414875640",
       "type": "ip",
       "value": "102.220.161.229"
     },
     "102.220.161.229:2404": {
-      "confidence": 0.55,
-      "date": "2026-11-27 00:45:02",
-      "enriched_at": "2026-11-27T06:40:04Z",
+      "confidence": 0.4,
+      "date": "2026-11-30 07:00:29",
+      "enriched_at": "2026-12-27T12:40:03Z",
       "family": null,
       "suggested_tags": [
         "c2",
         "malware"
       ],
-      "summary": "Malware communication endpoints: a Google Drive download URL used as a payload/config source and a C2 at 102.220.161.229:2404.",
+      "summary": "Malware communicates with Google Drive endpoints and an IP on port 2404; the tweet gives no family or further detail.",
       "threat_type": "c2",
-      "tweet_id": "2126115042823459058",
+      "tweet_id": "2127296693414875640",
       "type": "url",
       "value": "http://102.220.161.229:2404"
     },
@@ -2190,6 +2198,22 @@
       "tweet_id": "2136057947230712306",
       "type": "url",
       "value": "http://103.150.75.220/login"
+    },
+    "103.16.231.43": {
+      "confidence": 0.9,
+      "date": "2026-12-26 18:58:54",
+      "enriched_at": "2026-12-27T00:40:04Z",
+      "family": "Sliver",
+      "suggested_tags": [
+        "sliver",
+        "c2",
+        "malware"
+      ],
+      "summary": "Four IPs identified via Shodan as Sliver C2 servers, reported with high confidence.",
+      "threat_type": "c2",
+      "tweet_id": "2136899573851521073",
+      "type": "url",
+      "value": "http://103.16.231.43"
     },
     "103.162.8.2": {
       "confidence": 0.2,
@@ -3720,6 +3744,22 @@
       "type": "url",
       "value": "http://113.44.201.75"
     },
+    "114.134.185.226": {
+      "confidence": 0.9,
+      "date": "2026-12-26 18:58:54",
+      "enriched_at": "2026-12-27T00:40:04Z",
+      "family": "Sliver",
+      "suggested_tags": [
+        "sliver",
+        "c2",
+        "malware"
+      ],
+      "summary": "Four IPs identified via Shodan as Sliver C2 servers, reported with high confidence.",
+      "threat_type": "c2",
+      "tweet_id": "2136899573851521073",
+      "type": "url",
+      "value": "http://114.134.185.226"
+    },
     "1142fd358615adb1348e912566794ee60f98e00304d4390a9d188d65800fa608": {
       "confidence": 0.7,
       "date": "2026-12-08 07:40:02",
@@ -4919,6 +4959,22 @@
       "type": "url",
       "value": "http://130.210.114.34/login"
     },
+    "130.210.76.93": {
+      "confidence": 0.8,
+      "date": "2026-12-27 05:47:58",
+      "enriched_at": "2026-12-27T06:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "c2",
+        "android",
+        "malware"
+      ],
+      "summary": "Android C2 dashboard panel exposed at 130.210.76.93 on port 8080, reported via abuse.ch community.",
+      "threat_type": "c2",
+      "tweet_id": "2137062916050583681",
+      "type": "ip",
+      "value": "130.210.76.93"
+    },
     "130.61.220.193": {
       "confidence": 0.9,
       "date": "2026-12-13 12:35:12",
@@ -5192,20 +5248,6 @@
       "tweet_id": "2136057947230712306",
       "type": "url",
       "value": "http://134.122.136.169/login"
-    },
-    "134.122.139.114": {
-      "confidence": 0.5,
-      "date": "2026-11-26 22:25:58",
-      "enriched_at": "2026-12-25T06:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "malware"
-      ],
-      "summary": "Malicious zip sample posing as billing statement reconciliation, seen from India, contacting a hardcoded IP.",
-      "threat_type": "malware",
-      "tweet_id": "2126080046423261282",
-      "type": "url",
-      "value": "http://134.122.139.114"
     },
     "134.122.140.63": {
       "confidence": 0.65,
@@ -5633,6 +5675,22 @@
       "tweet_id": "2131768945594302911",
       "type": "url",
       "value": "http://137.220.202.248:8080"
+    },
+    "137.220.205.99": {
+      "confidence": 0.9,
+      "date": "2026-12-26 18:58:54",
+      "enriched_at": "2026-12-27T00:40:04Z",
+      "family": "Sliver",
+      "suggested_tags": [
+        "sliver",
+        "c2",
+        "malware"
+      ],
+      "summary": "Four IPs identified via Shodan as Sliver C2 servers, reported with high confidence.",
+      "threat_type": "c2",
+      "tweet_id": "2136899573851521073",
+      "type": "url",
+      "value": "http://137.220.205.99"
     },
     "137.220.219.142": {
       "confidence": 0.9,
@@ -6161,36 +6219,6 @@
       "tweet_id": "2128787544074568107",
       "type": "url",
       "value": "http://141.11.243.67"
-    },
-    "141.98.10.187": {
-      "confidence": 0.6,
-      "date": "2026-11-26 21:03:14",
-      "enriched_at": "2026-11-27T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "malware",
-        "trojan"
-      ],
-      "summary": "Undetected ARM ELF bot ('svc') with DDoS attack module source path, downloaded from 141.98.10.187; likely botnet malware.",
-      "threat_type": "malware",
-      "tweet_id": "2126059225730179291",
-      "type": "ip",
-      "value": "141.98.10.187"
-    },
-    "141.98.10.187/d296909294db60bd/armv7": {
-      "confidence": 0.6,
-      "date": "2026-11-26 21:03:14",
-      "enriched_at": "2026-11-27T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "malware",
-        "trojan"
-      ],
-      "summary": "Undetected ARM ELF bot ('svc') with DDoS attack module source path, downloaded from 141.98.10.187; likely botnet malware.",
-      "threat_type": "malware",
-      "tweet_id": "2126059225730179291",
-      "type": "url",
-      "value": "http://141.98.10.187/d296909294db60bd/armv7"
     },
     "141ebd7b438fc0d21d92bdb18f21d7e72c4d351165880896a36620b37de37ed1": {
       "confidence": 0.6,
@@ -8060,20 +8088,6 @@
       "type": "url",
       "value": "http://156.238.235.115"
     },
-    "156.239.47.246": {
-      "confidence": 0.7,
-      "date": "2026-11-27 07:08:01",
-      "enriched_at": "2026-11-27T12:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "c2"
-      ],
-      "summary": "IP address 156.239.47.246 reported as a command-and-control panel by a threat hunting community.",
-      "threat_type": "c2",
-      "tweet_id": "2126211423244304503",
-      "type": "ip",
-      "value": "156.239.47.246"
-    },
     "156.240.3.194": {
       "confidence": 0.9,
       "date": "2026-12-10 18:21:16",
@@ -8547,22 +8561,6 @@
       "tweet_id": "2135888669143716023",
       "type": "ip",
       "value": "159.200.216.40"
-    },
-    "159.200.230.198": {
-      "confidence": 0.75,
-      "date": "2026-11-27 00:28:24",
-      "enriched_at": "2026-11-27T06:40:04Z",
-      "family": "WEBSPY RAT",
-      "suggested_tags": [
-        "rat",
-        "c2",
-        "malware"
-      ],
-      "summary": "Exposed WEBSPY RAT 4.6.1 web control panel on a German VPS (159.200.230.198:3001) with open RDP, SMB and MySQL; possibly related to WebRAT/Salat Stealer.",
-      "threat_type": "c2",
-      "tweet_id": "2126110858228928928",
-      "type": "ip",
-      "value": "159.200.230.198"
     },
     "159.223.229.103": {
       "confidence": 0.85,
@@ -9053,21 +9051,6 @@
       "type": "url",
       "value": "http://162.33.178.58:8787/login"
     },
-    "162.35.160.34": {
-      "confidence": 0.8,
-      "date": "2026-11-27 06:44:59",
-      "enriched_at": "2026-11-27T12:40:05Z",
-      "family": "HVNC",
-      "suggested_tags": [
-        "c2",
-        "malware"
-      ],
-      "summary": "Oracle-themed HVNC command-and-control panel at nc.dicksine[.]net on 162.35.160.34, reported by threat hunting community.",
-      "threat_type": "c2",
-      "tweet_id": "2126205630512079038",
-      "type": "ip",
-      "value": "162.35.160.34"
-    },
     "162.35.188.166": {
       "confidence": 0.35,
       "date": "2026-12-04 09:56:14",
@@ -9399,6 +9382,21 @@
       "tweet_id": "2127430426952089859",
       "type": "url",
       "value": "http://165.154.65.156"
+    },
+    "165.173.181.26": {
+      "confidence": 0.9,
+      "date": "2026-12-27 08:27:19",
+      "enriched_at": "2026-12-27T12:40:03Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing",
+        "scam"
+      ],
+      "summary": "Phishing email impersonating OpenAI claims a failed ChatGPT Plus payment and leads to a fake payment portal that harvests card details.",
+      "threat_type": "phishing",
+      "tweet_id": "2137103015735882224",
+      "type": "url",
+      "value": "http://165.173.181.26"
     },
     "165.22.247.105": {
       "confidence": 0.4,
@@ -10514,6 +10512,22 @@
       "type": "url",
       "value": "http://175.107.228.16:60327/Mozi.m"
     },
+    "175396e2f9c77dca243668ac8875ee4412afa240a4e3d082883ab33bacb21632": {
+      "confidence": 0.75,
+      "date": "2026-12-27 03:18:02",
+      "enriched_at": "2026-12-27T06:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "android",
+        "malware",
+        "phishing"
+      ],
+      "summary": "Android malware disguised as a VISA-branded app, distributed through a phishing site at ambiancerealtu.com; sample hash shared on VirusTotal.",
+      "threat_type": "malware",
+      "tweet_id": "2137025182950969345",
+      "type": "sha256",
+      "value": "175396e2f9c77dca243668ac8875ee4412afa240a4e3d082883ab33bacb21632"
+    },
     "176.116.0.172": {
       "confidence": 0.85,
       "date": "2026-12-04 13:28:54",
@@ -10769,6 +10783,23 @@
       "tweet_id": "2135059747745251724",
       "type": "url",
       "value": "http://177.72.162.244:8000"
+    },
+    "177f2acb100d4110e6ac4edb1168c1ce92d0a1d8edbe1cc6cb89f32339e4dd78": {
+      "confidence": 0.85,
+      "date": "2026-12-26 20:30:55",
+      "enriched_at": "2026-12-27T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "android",
+        "rat",
+        "c2",
+        "malware"
+      ],
+      "summary": "Android RAT C2 panel with remote shell, SMS, camera, screen control and APK builder; related domain portalbillingonline.com on the same server.",
+      "threat_type": "c2",
+      "tweet_id": "2136922728901103888",
+      "type": "sha256",
+      "value": "177f2acb100d4110e6ac4edb1168c1ce92d0a1d8edbe1cc6cb89f32339e4dd78"
     },
     "178.128.62.137": {
       "confidence": 0.6,
@@ -11118,34 +11149,6 @@
       "type": "url",
       "value": "http://18.166.211.93:443"
     },
-    "18.195.101.10": {
-      "confidence": 0.4,
-      "date": "2026-11-26 23:21:38",
-      "enriched_at": "2026-11-27T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "c2"
-      ],
-      "summary": "Exposed web panel titled 'amnesia' ('Premium Control Panel') on port 8080, likely a malware control panel.",
-      "threat_type": "c2",
-      "tweet_id": "2126094056279404941",
-      "type": "ip",
-      "value": "18.195.101.10"
-    },
-    "18.195.101.10:8080": {
-      "confidence": 0.4,
-      "date": "2026-11-26 23:21:38",
-      "enriched_at": "2026-11-27T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "c2"
-      ],
-      "summary": "Exposed web panel titled 'amnesia' ('Premium Control Panel') on port 8080, likely a malware control panel.",
-      "threat_type": "c2",
-      "tweet_id": "2126094056279404941",
-      "type": "url",
-      "value": "http://18.195.101.10:8080"
-    },
     "180.235.151.14": {
       "confidence": 0.85,
       "date": "2026-11-30 14:01:31",
@@ -11338,21 +11341,6 @@
       "type": "url",
       "value": "http://185.189.160.75"
     },
-    "185.205.187.108": {
-      "confidence": 0.6,
-      "date": "2026-11-27 05:20:07",
-      "enriched_at": "2026-11-27T06:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "c2",
-        "malware"
-      ],
-      "summary": "Malicious Word document (MilitaryHeritageProposal.doc) with associated C2 server at 185.205.187.108.",
-      "threat_type": "c2",
-      "tweet_id": "2016126098384593287",
-      "type": "ip",
-      "value": "185.205.187.108"
-    },
     "185.207.14.32": {
       "confidence": 0.65,
       "date": "2026-12-26 14:18:10",
@@ -11380,6 +11368,20 @@
       "tweet_id": "2136828922985591185",
       "type": "url",
       "value": "http://185.207.14.32/bnZc3d88/pathogenesiscitizenship.ps1"
+    },
+    "185.207.14.33": {
+      "confidence": 0.5,
+      "date": "2026-12-26 23:01:39",
+      "enriched_at": "2026-12-27T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware"
+      ],
+      "summary": "Malicious zip sample with Russian-language lure seen from Ukraine, associated with IP 185.207.14.33.",
+      "threat_type": "malware",
+      "tweet_id": "2136960661456310453",
+      "type": "url",
+      "value": "http://185.207.14.33"
     },
     "185.207.15.254": {
       "confidence": 0.3,
@@ -11988,21 +11990,6 @@
       "type": "ip",
       "value": "186.64.114.225"
     },
-    "18605be3463079c914ca5e81220d3b9a33a5290e71fb8cd44f93740d089012e5": {
-      "confidence": 0.65,
-      "date": "2026-11-26 20:19:53",
-      "enriched_at": "2026-11-27T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "malware",
-        "c2"
-      ],
-      "summary": "Malware disguised as a GTA6 executable seen from Hong Kong, communicating with undetected C2 IP 42.98.227.153.",
-      "threat_type": "malware",
-      "tweet_id": "2126048315812786564",
-      "type": "sha256",
-      "value": "18605be3463079c914ca5e81220d3b9a33a5290e71fb8cd44f93740d089012e5"
-    },
     "186802.xyz": {
       "confidence": 0.85,
       "date": "2026-12-24 21:46:32",
@@ -12537,21 +12524,6 @@
       "type": "url",
       "value": "http://192.220.50.163:8443/login"
     },
-    "192.229.81.203": {
-      "confidence": 0.65,
-      "date": "2026-11-26 20:26:31",
-      "enriched_at": "2026-11-27T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "malware",
-        "c2"
-      ],
-      "summary": "Fake Google Chrome installer executable with undetected C2 domain www.rbsg9jsad.com and IP 192.229.81.203.",
-      "threat_type": "malware",
-      "tweet_id": "2126049986005643775",
-      "type": "url",
-      "value": "http://192.229.81.203"
-    },
     "192.238.132.77": {
       "confidence": 0.7,
       "date": "2026-12-25 20:58:55",
@@ -12719,6 +12691,22 @@
       "tweet_id": "2135111818792030569",
       "type": "url",
       "value": "http://192.88.180.161:44553/xthv2jmp0bf.exe"
+    },
+    "193.108.56.154": {
+      "confidence": 0.9,
+      "date": "2026-12-26 18:58:54",
+      "enriched_at": "2026-12-27T00:40:04Z",
+      "family": "Sliver",
+      "suggested_tags": [
+        "sliver",
+        "c2",
+        "malware"
+      ],
+      "summary": "Four IPs identified via Shodan as Sliver C2 servers, reported with high confidence.",
+      "threat_type": "c2",
+      "tweet_id": "2136899573851521073",
+      "type": "url",
+      "value": "http://193.108.56.154"
     },
     "193.111.117.36": {
       "confidence": 0.8,
@@ -13681,22 +13669,6 @@
       "type": "sha256",
       "value": "1b5b597fd508b1d4d721dbb1ce4fafabd5541e43ed8fa07188886803b8b0f3c7"
     },
-    "1b7b7947527a05f0fae268b16894440549c2dd512d421a06960e27b5fb1d5fa0": {
-      "confidence": 0.85,
-      "date": "2026-11-27 11:33:16",
-      "enriched_at": "2026-11-27T18:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "rat",
-        "malware",
-        "trojan"
-      ],
-      "summary": "Tampered Q-Dir and DesktopOK installers distributed via SoftwareOK's official site, installing a Python-based RAT, per AhnLab ASEC.",
-      "threat_type": "malware",
-      "tweet_id": "2126278176229777503",
-      "type": "sha256",
-      "value": "1b7b7947527a05f0fae268b16894440549c2dd512d421a06960e27b5fb1d5fa0"
-    },
     "1b931d2007b1df148881dea205079ef4c0eb1c5114bbbe3774cf50a24b4f543b": {
       "confidence": 0.75,
       "date": "2026-12-20 01:36:00",
@@ -13728,22 +13700,6 @@
       "tweet_id": "2131000939490492731",
       "type": "sha256",
       "value": "1bf57dc5c6b92b62309fac997ef155e2954d08f9ac9f79b863a2eb19217b5288"
-    },
-    "1c6659044540667baf219c457bc1ad08549c3de70490c45063f7a435c3782842": {
-      "confidence": 0.85,
-      "date": "2026-11-27 06:07:23",
-      "enriched_at": "2026-11-27T12:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "android",
-        "malware",
-        "phishing"
-      ],
-      "summary": "Android malware disguised as the Virus Buster security app, distributed via kerino[.]vip/p/virusbuster in a phishing campaign targeting Japanese users.",
-      "threat_type": "malware",
-      "tweet_id": "2126196166362894656",
-      "type": "sha256",
-      "value": "1c6659044540667baf219c457bc1ad08549c3de70490c45063f7a435c3782842"
     },
     "1c99db7d535eebb63f6a7ad3f30ccdab": {
       "confidence": 0.6,
@@ -14630,22 +14586,6 @@
       "tweet_id": "2126572256872870374",
       "type": "ip",
       "value": "203.142.206.132"
-    },
-    "203.160.52.65": {
-      "confidence": 0.8,
-      "date": "2026-11-26 21:31:12",
-      "enriched_at": "2026-11-27T00:40:04Z",
-      "family": "Sliver",
-      "suggested_tags": [
-        "sliver",
-        "c2",
-        "malware"
-      ],
-      "summary": "ELF sample 'ldr1' assessed as a Sliver implant, associated with IP 203.160.52.65.",
-      "threat_type": "c2",
-      "tweet_id": "2126066263957066192",
-      "type": "url",
-      "value": "http://203.160.52.65"
     },
     "203.160.54.208": {
       "confidence": 0.5,
@@ -16520,21 +16460,6 @@
       "type": "sha256",
       "value": "25825994db1be5e2459d26a60fb499f47be71a1c07c09944a9cbceaedf32e48d"
     },
-    "25e9295783e94690bd79db00bdcbeb90d7cc29cba048cda27b576b1a54149d1c": {
-      "confidence": 0.6,
-      "date": "2026-11-26 21:03:14",
-      "enriched_at": "2026-11-27T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "malware",
-        "trojan"
-      ],
-      "summary": "Undetected ARM ELF bot ('svc') with DDoS attack module source path, downloaded from 141.98.10.187; likely botnet malware.",
-      "threat_type": "malware",
-      "tweet_id": "2126059225730179291",
-      "type": "sha256",
-      "value": "25e9295783e94690bd79db00bdcbeb90d7cc29cba048cda27b576b1a54149d1c"
-    },
     "263c71f1c8404f7264b6f1c9d15a7607": {
       "confidence": 0.75,
       "date": "2026-12-04 13:57:30",
@@ -18081,6 +18006,20 @@
       "type": "url",
       "value": "http://31.77.149.14:9443/login"
     },
+    "31.77.170.54": {
+      "confidence": 0.55,
+      "date": "2026-12-27 01:00:08",
+      "enriched_at": "2026-12-27T12:40:03Z",
+      "family": "ARTEX",
+      "suggested_tags": [
+        "opendir"
+      ],
+      "summary": "IP linked to an operator-steered ARTEX AI attack swarm, with an 8787/tcp console and an open directory on 8099/tcp.",
+      "threat_type": "other",
+      "tweet_id": "2136990481498161225",
+      "type": "url",
+      "value": "http://31.77.170.54"
+    },
     "31.77.57.112": {
       "confidence": 0.9,
       "date": "2026-12-08 13:57:08",
@@ -18787,18 +18726,18 @@
       "value": "355ca72748e466bbd467081c37502e14"
     },
     "3562ef977fc42465995c9135de2a19138ecceb5388d29a3323e9f37a7c9ae2a0": {
-      "confidence": 0.7,
-      "date": "2026-11-26 23:43:14",
-      "enriched_at": "2026-11-27T00:40:04Z",
+      "confidence": 0.75,
+      "date": "2026-11-27 15:04:27",
+      "enriched_at": "2026-12-27T06:40:04Z",
       "family": null,
       "suggested_tags": [
         "android",
         "malware",
         "phishing"
       ],
-      "summary": "Android malware posing as Dai-ichi Life, distributed via phishing domains bricsdepositoryl.com and manageinvestoro.com.",
+      "summary": "Android malware disguised as a Japanese life insurer app (Dai-ichi Life), distributed via phishing sites bricsdepositoryl.com and manageinvestoro.com.",
       "threat_type": "malware",
-      "tweet_id": "2126099490562314337",
+      "tweet_id": "2126331324487381008",
       "type": "sha256",
       "value": "3562ef977fc42465995c9135de2a19138ecceb5388d29a3323e9f37a7c9ae2a0"
     },
@@ -19869,22 +19808,6 @@
       "type": "url",
       "value": "http://39.107.221.6:2550"
     },
-    "393d2f9f05affa88aaa19f29f041d28fe5c3e1fc2fd84c76d1e2f1aa6da74a83": {
-      "confidence": 0.85,
-      "date": "2026-11-27 11:33:16",
-      "enriched_at": "2026-11-27T18:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "rat",
-        "malware",
-        "trojan"
-      ],
-      "summary": "Tampered Q-Dir and DesktopOK installers distributed via SoftwareOK's official site, installing a Python-based RAT, per AhnLab ASEC.",
-      "threat_type": "malware",
-      "tweet_id": "2126278176229777503",
-      "type": "sha256",
-      "value": "393d2f9f05affa88aaa19f29f041d28fe5c3e1fc2fd84c76d1e2f1aa6da74a83"
-    },
     "3987d2ddbdb15b8294dfc0bc10e89210": {
       "confidence": 0.2,
       "date": "2026-12-08 11:06:13",
@@ -20118,6 +20041,20 @@
       "type": "sha256",
       "value": "3afce1ae01a8b346338fe7348e3f470655ffb9fa833a5977af33aafd27241684"
     },
+    "3amqcwxzy6sys42zh6n6wd2f6mhczphztifv5w6bmbvmpkjm3xv5ccad.onion": {
+      "confidence": 0.9,
+      "date": "2026-12-26 22:13:41",
+      "enriched_at": "2026-12-27T00:40:04Z",
+      "family": "Vantacore",
+      "suggested_tags": [
+        "ransomware"
+      ],
+      "summary": "New ransomware group Vantacore added to leak-site tracking, with its Tor onion site listed.",
+      "threat_type": "ransomware",
+      "tweet_id": "2136948591658758517",
+      "type": "domain",
+      "value": "3amqcwxzy6sys42zh6n6wd2f6mhczphztifv5w6bmbvmpkjm3xv5ccad.onion"
+    },
     "3b0a3313cdc965d36a48021755b19718": {
       "confidence": 0.5,
       "date": "2026-12-22 07:52:09",
@@ -20209,6 +20146,24 @@
       "tweet_id": "2134230151843971081",
       "type": "sha256",
       "value": "3bf12488fe1463be46a9356062ecf855d9fd02f68ef824b1a231d7096008b545"
+    },
+    "3bfcd323921e298ce7d05b771cdbf2b0bedf769f0e02e63ecf80138d53137bba": {
+      "confidence": 0.85,
+      "date": "2026-12-27 11:01:56",
+      "enriched_at": "2026-12-27T12:40:03Z",
+      "family": "HijackLoader",
+      "suggested_tags": [
+        "hijackloader",
+        "malvertising",
+        "rat",
+        "stealer",
+        "c2"
+      ],
+      "summary": "Fake Bluebeam Google ad delivers a trojanized Electron app, then HijackLoader and a RAT/stealer with VNC, SOCKS5 and browser theft; C2 domain rotates every 4 days.",
+      "threat_type": "malware",
+      "tweet_id": "2137141929368281504",
+      "type": "sha256",
+      "value": "3bfcd323921e298ce7d05b771cdbf2b0bedf769f0e02e63ecf80138d53137bba"
     },
     "3c0f4e1a988b8babb96b129c1cedd2d2e8c1ae8c0515dfaa9198753105841ab7": {
       "confidence": 0.85,
@@ -20665,21 +20620,6 @@
       "tweet_id": "2103154156513218829",
       "type": "sha256",
       "value": "40dd141c262e3b700a1b2f5b06899c07f694ac3a65e089bacf7f1972fb3a04f0"
-    },
-    "42.98.227.153": {
-      "confidence": 0.65,
-      "date": "2026-11-26 20:19:53",
-      "enriched_at": "2026-11-27T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "malware",
-        "c2"
-      ],
-      "summary": "Malware disguised as a GTA6 executable seen from Hong Kong, communicating with undetected C2 IP 42.98.227.153.",
-      "threat_type": "malware",
-      "tweet_id": "2126048315812786564",
-      "type": "url",
-      "value": "http://42.98.227.153"
     },
     "421902a709c4d0fb33976c0baa4b64119667a54f29b1849f87794cff40c05774": {
       "confidence": 0.85,
@@ -21798,22 +21738,6 @@
       "type": "sha256",
       "value": "43409ad57ddaf8535f4806243f26b09583bca786d34bfe69e9d5dce31cf6c5f9"
     },
-    "434b67dd403c74752b336fbb4fc94ee3a6fb615168e3fd31baea71d1a356ecd8": {
-      "confidence": 0.85,
-      "date": "2026-11-27 11:33:16",
-      "enriched_at": "2026-11-27T18:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "rat",
-        "malware",
-        "trojan"
-      ],
-      "summary": "Tampered Q-Dir and DesktopOK installers distributed via SoftwareOK's official site, installing a Python-based RAT, per AhnLab ASEC.",
-      "threat_type": "malware",
-      "tweet_id": "2126278176229777503",
-      "type": "sha256",
-      "value": "434b67dd403c74752b336fbb4fc94ee3a6fb615168e3fd31baea71d1a356ecd8"
-    },
     "4390325a045362802fe2d2a03c76cf71": {
       "confidence": 0.2,
       "date": "2026-12-08 11:06:13",
@@ -22199,6 +22123,20 @@
       "tweet_id": "2136056288648081628",
       "type": "ip",
       "value": "45.137.42.98"
+    },
+    "45.137.99.204": {
+      "confidence": 0.6,
+      "date": "2026-12-27 06:15:14",
+      "enriched_at": "2026-12-27T12:40:03Z",
+      "family": null,
+      "suggested_tags": [
+        "c2"
+      ],
+      "summary": "IP and DuckDNS hostname reported as a C2 panel.",
+      "threat_type": "c2",
+      "tweet_id": "2137069777311138006",
+      "type": "ip",
+      "value": "45.137.99.204"
     },
     "45.138.16.96": {
       "confidence": 0.8,
@@ -23441,20 +23379,6 @@
       "type": "url",
       "value": "http://47.252.41.23"
     },
-    "47.74.16.38": {
-      "confidence": 0.85,
-      "date": "2026-11-27 08:00:41",
-      "enriched_at": "2026-11-27T12:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Phishing URL kerino[.]vip/p/virusbuster hosted on Alibaba infrastructure (AS45102), reported by PhishStats; impersonates Virus Buster security app.",
-      "threat_type": "phishing",
-      "tweet_id": "2126224678247350492",
-      "type": "ip",
-      "value": "47.74.16.38"
-    },
     "47.76.174.189": {
       "confidence": 0.6,
       "date": "2026-12-02 21:22:52",
@@ -24252,21 +24176,6 @@
       "type": "url",
       "value": "http://5.181.188.240"
     },
-    "5.181.3.58": {
-      "confidence": 0.8,
-      "date": "2026-11-27 07:07:42",
-      "enriched_at": "2026-11-27T12:40:05Z",
-      "family": "HVNC",
-      "suggested_tags": [
-        "c2",
-        "malware"
-      ],
-      "summary": "HVNC command-and-control panel at runflashpanel[.]xyz hosted on 5.181.3.58, reported by threat hunting community.",
-      "threat_type": "c2",
-      "tweet_id": "2126211344965963910",
-      "type": "ip",
-      "value": "5.181.3.58"
-    },
     "5.188.86.214": {
       "confidence": 0.4,
       "date": "2026-12-09 11:50:53",
@@ -24435,6 +24344,34 @@
       "type": "ip",
       "value": "5.250.253.8"
     },
+    "5.253.57.231": {
+      "confidence": 0.55,
+      "date": "2026-12-26 21:52:30",
+      "enriched_at": "2026-12-27T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware"
+      ],
+      "summary": "Malicious zip with Russian-language lure seen from Ukraine, fetching a PowerShell script from 5.253.57.231.",
+      "threat_type": "malware",
+      "tweet_id": "2136943261189054869",
+      "type": "ip",
+      "value": "5.253.57.231"
+    },
+    "5.253.57.231/krr4g18/cloakroomjelly.ps1": {
+      "confidence": 0.55,
+      "date": "2026-12-26 21:52:30",
+      "enriched_at": "2026-12-27T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware"
+      ],
+      "summary": "Malicious zip with Russian-language lure seen from Ukraine, fetching a PowerShell script from 5.253.57.231.",
+      "threat_type": "malware",
+      "tweet_id": "2136943261189054869",
+      "type": "url",
+      "value": "http://5.253.57.231/krr4g18/cloakroomjelly.ps1"
+    },
     "5.253.86.163": {
       "confidence": 0.3,
       "date": "2026-12-04 19:04:45",
@@ -24542,6 +24479,57 @@
       "tweet_id": "2134040338541023576",
       "type": "sha256",
       "value": "502e2292b2109be045fd23673824ea29e87a9b66f69e42db7f6a0dc60b2dbcc0"
+    },
+    "504e1aea.host.njalla.net": {
+      "confidence": 0.9,
+      "date": "2026-12-26 19:01:45",
+      "enriched_at": "2026-12-27T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "android",
+        "rat",
+        "c2",
+        "malware"
+      ],
+      "summary": "Android RAT distributed as CoreServices.apk posing as File Manager, with WebSocket C2, SMS, camera, screen control and APK builder.",
+      "threat_type": "malware",
+      "tweet_id": "2136900290477740217",
+      "type": "domain",
+      "value": "504e1aea.host.njalla.net"
+    },
+    "504e1aea.host.njalla.net:8080": {
+      "confidence": 0.9,
+      "date": "2026-12-26 19:01:45",
+      "enriched_at": "2026-12-27T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "android",
+        "rat",
+        "c2",
+        "malware"
+      ],
+      "summary": "Android RAT distributed as CoreServices.apk posing as File Manager, with WebSocket C2, SMS, camera, screen control and APK builder.",
+      "threat_type": "malware",
+      "tweet_id": "2136900290477740217",
+      "type": "url",
+      "value": "http://504e1aea.host.njalla.net:8080"
+    },
+    "504e1aea.host.njalla.net:8080/coreservices.apk": {
+      "confidence": 0.9,
+      "date": "2026-12-26 19:01:45",
+      "enriched_at": "2026-12-27T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "android",
+        "rat",
+        "c2",
+        "malware"
+      ],
+      "summary": "Android RAT distributed as CoreServices.apk posing as File Manager, with WebSocket C2, SMS, camera, screen control and APK builder.",
+      "threat_type": "malware",
+      "tweet_id": "2136900290477740217",
+      "type": "url",
+      "value": "http://504e1aea.host.njalla.net:8080/CoreServices.apk"
     },
     "50607e110490edf797760463f5b827cf806582b70a89bf4e2c812e575bd80a8c": {
       "confidence": 0.7,
@@ -25174,22 +25162,6 @@
       "type": "sha256",
       "value": "54d767e329ebad041ba307c1c16c7a82852fd6ce62bef4fd44d15bbb828fe8f9"
     },
-    "551e5744b24019f016f9ee8dd3a2c00429da587b20321abaef55c18c0a655a5d": {
-      "confidence": 0.8,
-      "date": "2026-11-27 11:33:16",
-      "enriched_at": "2026-12-17T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "rat",
-        "trojan",
-        "malware"
-      ],
-      "summary": "Tampered Q-Dir and DesktopOK installers from SoftwareOK's site drop a Python-based RAT, per AhnLab.",
-      "threat_type": "malware",
-      "tweet_id": "2126278176229777503",
-      "type": "sha256",
-      "value": "551e5744b24019f016f9ee8dd3a2c00429da587b20321abaef55c18c0a655a5d"
-    },
     "557f3d9dcea0207bc334935a3d81e5d8": {
       "confidence": 0.85,
       "date": "2026-12-22 11:51:18",
@@ -25584,20 +25556,6 @@
       "type": "sha256",
       "value": "58d6fec4ba24c32d38c9a0c7c39df3cb0e91f500b323e841121d703c7b718681"
     },
-    "58dfaa36cb10c601772bbd09a57eed5836f09b5dc6f71a8bfc6d9e032c2dd3a1": {
-      "confidence": 0.4,
-      "date": "2026-11-26 19:54:02",
-      "enriched_at": "2026-11-27T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "malware"
-      ],
-      "summary": "Executable 'NTrollerV2.exe' seen from the UK that communicates with the Telegram API, likely for exfiltration or C2.",
-      "threat_type": "malware",
-      "tweet_id": "2126041813697860071",
-      "type": "sha256",
-      "value": "58dfaa36cb10c601772bbd09a57eed5836f09b5dc6f71a8bfc6d9e032c2dd3a1"
-    },
     "58ec.cc": {
       "confidence": 0.85,
       "date": "2026-12-24 21:46:32",
@@ -25910,22 +25868,6 @@
       "tweet_id": "2133578968460579131",
       "type": "sha256",
       "value": "5b2b829bc56c128fe6afcefddc949e4fcf9ca8921da364848ffc199968a78b14"
-    },
-    "5b43284e48edee4acbab49bc5a68eb21d3a369a058d859689b6a5dd2042a5e2a": {
-      "confidence": 0.85,
-      "date": "2026-11-27 11:33:16",
-      "enriched_at": "2026-11-27T18:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "rat",
-        "malware",
-        "trojan"
-      ],
-      "summary": "Tampered Q-Dir and DesktopOK installers distributed via SoftwareOK's official site, installing a Python-based RAT, per AhnLab ASEC.",
-      "threat_type": "malware",
-      "tweet_id": "2126278176229777503",
-      "type": "sha256",
-      "value": "5b43284e48edee4acbab49bc5a68eb21d3a369a058d859689b6a5dd2042a5e2a"
     },
     "5b6b7cfe2fcc8500f7985a19307f0c873b1e83dc2e1019d484467e0e090bcace": {
       "confidence": 0.25,
@@ -26447,6 +26389,22 @@
       "type": "ip",
       "value": "61.239.76.226"
     },
+    "614510ac43ac269a3f2e1af49a30699e69915e768e8904ac14c631eab62f5e5e": {
+      "confidence": 0.75,
+      "date": "2026-12-27 03:07:39",
+      "enriched_at": "2026-12-27T06:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "android",
+        "malware",
+        "phishing"
+      ],
+      "summary": "Android malware impersonating the official Takarakuji lottery site, spread via a phishing site; sample hash shared on VirusTotal.",
+      "threat_type": "malware",
+      "tweet_id": "2137022570507722790",
+      "type": "sha256",
+      "value": "614510ac43ac269a3f2e1af49a30699e69915e768e8904ac14c631eab62f5e5e"
+    },
     "61748e3a4cd1e40d0e20a5cddcc4159d023b9eca0d4a7f3a146bb4c60f1ac868": {
       "confidence": 0.35,
       "date": "2026-12-22 13:00:06",
@@ -26472,20 +26430,6 @@
       "tweet_id": "2135676933165756561",
       "type": "sha256",
       "value": "61939047698c1e552aa39472f9e9fb44220bde49f5355501020cccb189a18d4a"
-    },
-    "61f4964b11f94c475fb912eac02b8ceb9fe820c34923ee4e27db7616db09c713": {
-      "confidence": 0.3,
-      "date": "2026-11-26 20:33:05",
-      "enriched_at": "2026-11-27T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "malware"
-      ],
-      "summary": "Suspicious executable 'update.exe' seen from Romania on MalwareBazaar; no family identified.",
-      "threat_type": "malware",
-      "tweet_id": "2126051640222617941",
-      "type": "sha256",
-      "value": "61f4964b11f94c475fb912eac02b8ceb9fe820c34923ee4e27db7616db09c713"
     },
     "62.106.66.44": {
       "confidence": 0.65,
@@ -27468,20 +27412,6 @@
       "type": "sha256",
       "value": "6630b003766baed1fa86cea880d22e41dc416f63d800de3246941ede2396ad48"
     },
-    "667258f4b0feb8a96338bcf84d796b1f672ab6060d9e8cd8ca0954997be54855": {
-      "confidence": 0.4,
-      "date": "2026-11-26 19:31:54",
-      "enriched_at": "2026-11-27T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "malware"
-      ],
-      "summary": "Executable 'svcupdate.exe' seen from Ukraine that communicates with the Telegram API, likely for exfiltration or C2.",
-      "threat_type": "malware",
-      "tweet_id": "2126036242383179941",
-      "type": "sha256",
-      "value": "667258f4b0feb8a96338bcf84d796b1f672ab6060d9e8cd8ca0954997be54855"
-    },
     "669d4c1ca8c889b525f3fe7eefe073b5d64603c7a751f1769539f7bd433054b9": {
       "confidence": 0.85,
       "date": "2026-12-05 09:47:00",
@@ -27498,22 +27428,6 @@
       "tweet_id": "2129150538088337415",
       "type": "sha256",
       "value": "669d4c1ca8c889b525f3fe7eefe073b5d64603c7a751f1769539f7bd433054b9"
-    },
-    "669e6059475fcfc115bc8f49b0d53a8111448491970956763af85c24b576b5e9": {
-      "confidence": 0.8,
-      "date": "2026-11-26 21:31:12",
-      "enriched_at": "2026-11-27T00:40:04Z",
-      "family": "Sliver",
-      "suggested_tags": [
-        "sliver",
-        "c2",
-        "malware"
-      ],
-      "summary": "ELF sample 'ldr1' assessed as a Sliver implant, associated with IP 203.160.52.65.",
-      "threat_type": "c2",
-      "tweet_id": "2126066263957066192",
-      "type": "sha256",
-      "value": "669e6059475fcfc115bc8f49b0d53a8111448491970956763af85c24b576b5e9"
     },
     "66b0c5435580061ce9668f89013e58d532053b79be401f15db22c2952c04142c": {
       "confidence": 0.3,
@@ -27670,22 +27584,6 @@
       "tweet_id": "2133715461418156472",
       "type": "url",
       "value": "https://677767736363webmaillsuppoooortcontrol7474747883823922.s3.eu-central-3.ionoscloud.com/index.html?data=aW9kQHBrb2JwLnBs"
-    },
-    "679729814dc2cc09be8f51cdeee767e67af924acff4790584ac77019a104a143": {
-      "confidence": 0.85,
-      "date": "2026-11-27 11:33:16",
-      "enriched_at": "2026-11-27T18:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "rat",
-        "malware",
-        "trojan"
-      ],
-      "summary": "Tampered Q-Dir and DesktopOK installers distributed via SoftwareOK's official site, installing a Python-based RAT, per AhnLab ASEC.",
-      "threat_type": "malware",
-      "tweet_id": "2126278176229777503",
-      "type": "sha256",
-      "value": "679729814dc2cc09be8f51cdeee767e67af924acff4790584ac77019a104a143"
     },
     "67ba299fcb5920f84e9211f40132d1e43d62608c1d3667c431fdcb017c583520": {
       "confidence": 0.8,
@@ -27875,21 +27773,6 @@
       "type": "url",
       "value": "http://68.168.29.21"
     },
-    "68.178.201.55": {
-      "confidence": 0.6,
-      "date": "2026-11-26 22:00:02",
-      "enriched_at": "2026-11-27T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "malware",
-        "c2"
-      ],
-      "summary": "Brazil-origin malware campaign targeting Argentina using share.google redirects and a multi-stage zip/lnk/PowerShell/mshta/AutoIt chain, with a likely remote-desktop C2.",
-      "threat_type": "malware",
-      "tweet_id": "2126073521902342536",
-      "type": "ip",
-      "value": "68.178.201.55"
-    },
     "68.66.226.89": {
       "confidence": 0.9,
       "date": "2026-12-13 06:01:13",
@@ -27942,22 +27825,6 @@
       "tweet_id": "2132633422812106992",
       "type": "sha256",
       "value": "682fc7554ee24aa375bf3acf358f47dfb81149c291b6c10cdd328153297353ea"
-    },
-    "68360f3a515f024a990b17ba96066b27333fe360a0e3e32b88ded9e4c23e5dd7": {
-      "confidence": 0.85,
-      "date": "2026-11-27 11:33:16",
-      "enriched_at": "2026-11-27T18:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "rat",
-        "malware",
-        "trojan"
-      ],
-      "summary": "Tampered Q-Dir and DesktopOK installers distributed via SoftwareOK's official site, installing a Python-based RAT, per AhnLab ASEC.",
-      "threat_type": "malware",
-      "tweet_id": "2126278176229777503",
-      "type": "sha256",
-      "value": "68360f3a515f024a990b17ba96066b27333fe360a0e3e32b88ded9e4c23e5dd7"
     },
     "68a020b7337a2494e1fdf3b52896935d78ea98b7e6a64ac5da9b48149f1d9aba": {
       "confidence": 0.4,
@@ -29616,22 +29483,6 @@
       "type": "sha256",
       "value": "75038d32f7a4e1db5d5b8099b5f947b4d3f4a9efe3f83c24083a07873aab72f6"
     },
-    "7524fcf3ffc44fc2e9a53af761c2a308edac31d02df3dfb1a4b57504243aec48": {
-      "confidence": 0.85,
-      "date": "2026-11-27 11:33:16",
-      "enriched_at": "2026-11-27T18:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "rat",
-        "malware",
-        "trojan"
-      ],
-      "summary": "Tampered Q-Dir and DesktopOK installers distributed via SoftwareOK's official site, installing a Python-based RAT, per AhnLab ASEC.",
-      "threat_type": "malware",
-      "tweet_id": "2126278176229777503",
-      "type": "sha256",
-      "value": "7524fcf3ffc44fc2e9a53af761c2a308edac31d02df3dfb1a4b57504243aec48"
-    },
     "753167628ed020dc130ef942accfb7c47c8dc381d6e0cccc952d17c8e84fa4ad": {
       "confidence": 0.4,
       "date": "2026-11-30 14:03:08",
@@ -29965,6 +29816,20 @@
       "type": "sha256",
       "value": "77cf93a664941199adc06f39316cb83a9b53652bed162a85fa5014dc8dbd4add"
     },
+    "77f12544dcd4f36f8e0bc9994dabe395f47c44af41ad006412c55eed8ee2fad4": {
+      "confidence": 0.6,
+      "date": "2026-12-26 18:57:01",
+      "enriched_at": "2026-12-27T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware"
+      ],
+      "summary": "FUD MSI installer sksks.msi communicating with three trycloudflare.com tunnel domains.",
+      "threat_type": "malware",
+      "tweet_id": "2136899099681054886",
+      "type": "sha256",
+      "value": "77f12544dcd4f36f8e0bc9994dabe395f47c44af41ad006412c55eed8ee2fad4"
+    },
     "77f8d8550bafb7fd1bbe2d8c4ebcff8c": {
       "confidence": 0.8,
       "date": "2026-12-22 12:52:49",
@@ -30175,6 +30040,20 @@
       "tweet_id": "2129345925151658081",
       "type": "sha256",
       "value": "78907d30aea1130358dfd2b69b8efcbddb1aa2af2c1adc4006e1ab344c6e0b1b"
+    },
+    "78b2449357d7cb0b7b9a1e76df4c2fb2eea37f51f8bf075bb6ec0751bd85e3e4": {
+      "confidence": 0.5,
+      "date": "2026-12-26 23:04:57",
+      "enriched_at": "2026-12-27T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware"
+      ],
+      "summary": "Malicious zip archive with Russian-language lure name submitted to MalwareBazaar, seen from Ukraine.",
+      "threat_type": "malware",
+      "tweet_id": "2136961492763173079",
+      "type": "sha256",
+      "value": "78b2449357d7cb0b7b9a1e76df4c2fb2eea37f51f8bf075bb6ec0751bd85e3e4"
     },
     "78f7995ec30ffa80b5ab8cdca63bd66f59acdcb808fb2ec9713bf5e293843fa7": {
       "confidence": 0.6,
@@ -30452,22 +30331,6 @@
       "tweet_id": "2133316355323801657",
       "type": "sha256",
       "value": "7ae4c66544025fb0a67ed75dc1ae10fb8a4999116c9f23dff46c577eaafae53e"
-    },
-    "7afa1e77c115eaa7798237039fde67c8a69686e7d9a4034a8df54aff2d1a126d": {
-      "confidence": 0.85,
-      "date": "2026-11-27 11:33:16",
-      "enriched_at": "2026-11-27T18:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "rat",
-        "malware",
-        "trojan"
-      ],
-      "summary": "Tampered Q-Dir and DesktopOK installers distributed via SoftwareOK's official site, installing a Python-based RAT, per AhnLab ASEC.",
-      "threat_type": "malware",
-      "tweet_id": "2126278176229777503",
-      "type": "sha256",
-      "value": "7afa1e77c115eaa7798237039fde67c8a69686e7d9a4034a8df54aff2d1a126d"
     },
     "7b0a2b1a8b128c003f64294594da725f": {
       "confidence": 0.5,
@@ -31044,6 +30907,91 @@
       "type": "ip",
       "value": "80.76.49.139"
     },
+    "80.78.26.234": {
+      "confidence": 0.9,
+      "date": "2026-12-26 19:01:45",
+      "enriched_at": "2026-12-27T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "android",
+        "rat",
+        "c2",
+        "malware"
+      ],
+      "summary": "Android RAT distributed as CoreServices.apk posing as File Manager, with WebSocket C2, SMS, camera, screen control and APK builder.",
+      "threat_type": "malware",
+      "tweet_id": "2136900290477740217",
+      "type": "url",
+      "value": "http://80.78.26.234"
+    },
+    "80.78.26.234:8080": {
+      "confidence": 0.9,
+      "date": "2026-12-26 19:01:45",
+      "enriched_at": "2026-12-27T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "android",
+        "rat",
+        "c2",
+        "malware"
+      ],
+      "summary": "Android RAT distributed as CoreServices.apk posing as File Manager, with WebSocket C2, SMS, camera, screen control and APK builder.",
+      "threat_type": "malware",
+      "tweet_id": "2136900290477740217",
+      "type": "url",
+      "value": "http://80.78.26.234:8080"
+    },
+    "80.78.26.234:8080/coreservices.apk": {
+      "confidence": 0.9,
+      "date": "2026-12-26 19:01:45",
+      "enriched_at": "2026-12-27T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "android",
+        "rat",
+        "c2",
+        "malware"
+      ],
+      "summary": "Android RAT distributed as CoreServices.apk posing as File Manager, with WebSocket C2, SMS, camera, screen control and APK builder.",
+      "threat_type": "malware",
+      "tweet_id": "2136900290477740217",
+      "type": "url",
+      "value": "http://80.78.26.234:8080/CoreServices.apk"
+    },
+    "80.78.26.234:8080/ws-device": {
+      "confidence": 0.9,
+      "date": "2026-12-26 19:01:45",
+      "enriched_at": "2026-12-27T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "android",
+        "rat",
+        "c2",
+        "malware"
+      ],
+      "summary": "Android RAT distributed as CoreServices.apk posing as File Manager, with WebSocket C2, SMS, camera, screen control and APK builder.",
+      "threat_type": "malware",
+      "tweet_id": "2136900290477740217",
+      "type": "url",
+      "value": "http://80.78.26.234:8080/ws-device"
+    },
+    "80.78.26.234:8080/ws-panel": {
+      "confidence": 0.9,
+      "date": "2026-12-26 19:01:45",
+      "enriched_at": "2026-12-27T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "android",
+        "rat",
+        "c2",
+        "malware"
+      ],
+      "summary": "Android RAT distributed as CoreServices.apk posing as File Manager, with WebSocket C2, SMS, camera, screen control and APK builder.",
+      "threat_type": "malware",
+      "tweet_id": "2136900290477740217",
+      "type": "url",
+      "value": "http://80.78.26.234:8080/ws-panel"
+    },
     "800d54afc91faa1e577c6cf48b57ff390764397819e11c26e45d05d5fa830269": {
       "confidence": 0.55,
       "date": "2026-12-01 22:53:55",
@@ -31220,21 +31168,6 @@
       "tweet_id": "2126795277038129366",
       "type": "url",
       "value": "http://82.148.238.122"
-    },
-    "82.152.175.202": {
-      "confidence": 0.6,
-      "date": "2026-11-26 22:00:02",
-      "enriched_at": "2026-11-27T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "malware",
-        "c2"
-      ],
-      "summary": "Brazil-origin malware campaign targeting Argentina using share.google redirects and a multi-stage zip/lnk/PowerShell/mshta/AutoIt chain, with a likely remote-desktop C2.",
-      "threat_type": "malware",
-      "tweet_id": "2126073521902342536",
-      "type": "ip",
-      "value": "82.152.175.202"
     },
     "82.153.205.224": {
       "confidence": 0.8,
@@ -31580,6 +31513,20 @@
       "type": "sha256",
       "value": "825d7889287b74d44ae7c0c2b600636a5e4ebc16fbe8738be6497e9a9c1a6e40"
     },
+    "8277ff48e4541d0b93477bfcb7f7d31895e9b7de83c2304a8f7b0efa69199a3e": {
+      "confidence": 0.45,
+      "date": "2026-12-26 21:41:23",
+      "enriched_at": "2026-12-27T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware"
+      ],
+      "summary": "Malicious zip with Korean-language lure name seen from Japan, submitted to MalwareBazaar.",
+      "threat_type": "malware",
+      "tweet_id": "2136940461382107359",
+      "type": "sha256",
+      "value": "8277ff48e4541d0b93477bfcb7f7d31895e9b7de83c2304a8f7b0efa69199a3e"
+    },
     "8278611c63a252c7ec591ce7b7dc12090331a4183063107d10df4e1e2d9f1a7b": {
       "confidence": 0.9,
       "date": "2026-11-27 16:04:35",
@@ -31607,6 +31554,20 @@
       "tweet_id": "2133934521271586972",
       "type": "sha256",
       "value": "8291957fd1f0bc36673305625aada07745fdc7a4bdba516238efed6c09069052"
+    },
+    "82b9f50f6b75acfa3508c1d89c0501142dad00456333e35dff167253294f1eb4": {
+      "confidence": 0.55,
+      "date": "2026-12-26 21:16:37",
+      "enriched_at": "2026-12-27T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware"
+      ],
+      "summary": "Crypto-themed zip lure, 2026-Crypto-Portfolio, fetching a payload text file hosted on a Zendesk attachments URL.",
+      "threat_type": "malware",
+      "tweet_id": "2136934230739534083",
+      "type": "sha256",
+      "value": "82b9f50f6b75acfa3508c1d89c0501142dad00456333e35dff167253294f1eb4"
     },
     "83.136.209.22": {
       "confidence": 0.8,
@@ -32831,6 +32792,23 @@
       "type": "sha256",
       "value": "8914d4c1240cfee0405d77d8714bf7b5c45ddd1ee6f7a39f0158786ec2932cbc"
     },
+    "89204e6f16b97625c774b068e026283283028dcfea0fa31b5c37b52ab5b36a05": {
+      "confidence": 0.9,
+      "date": "2026-12-26 19:01:45",
+      "enriched_at": "2026-12-27T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "android",
+        "rat",
+        "c2",
+        "malware"
+      ],
+      "summary": "Android RAT distributed as CoreServices.apk posing as File Manager, with WebSocket C2, SMS, camera, screen control and APK builder.",
+      "threat_type": "malware",
+      "tweet_id": "2136900290477740217",
+      "type": "sha256",
+      "value": "89204e6f16b97625c774b068e026283283028dcfea0fa31b5c37b52ab5b36a05"
+    },
     "89404c52da7ecb18229bd51fb503fc322936a56c5a46ffab6865c12d29caff90": {
       "confidence": 0.8,
       "date": "2026-12-14 05:35:51",
@@ -32944,36 +32922,19 @@
       "type": "sha256",
       "value": "8a1f649dd890ecab359ce98c635b0a16b35bde309b0cd83118b9e2da4668bbef"
     },
-    "8a7e85ac6f02a2d3cf8a4a0ba83a905c2cec0d2b23c8b4122183fc9b9398c6f6": {
-      "confidence": 0.65,
-      "date": "2026-11-26 20:26:31",
-      "enriched_at": "2026-11-27T00:40:04Z",
+    "8aaa93e0d92dca01e674b95e8cd48d5d85b9fa868d66bc66c62090e354873771": {
+      "confidence": 0.55,
+      "date": "2026-12-26 21:52:30",
+      "enriched_at": "2026-12-27T00:40:04Z",
       "family": null,
       "suggested_tags": [
-        "malware",
-        "c2"
+        "malware"
       ],
-      "summary": "Fake Google Chrome installer executable with undetected C2 domain www.rbsg9jsad.com and IP 192.229.81.203.",
+      "summary": "Malicious zip with Russian-language lure seen from Ukraine, fetching a PowerShell script from 5.253.57.231.",
       "threat_type": "malware",
-      "tweet_id": "2126049986005643775",
+      "tweet_id": "2136943261189054869",
       "type": "sha256",
-      "value": "8a7e85ac6f02a2d3cf8a4a0ba83a905c2cec0d2b23c8b4122183fc9b9398c6f6"
-    },
-    "8ac6901a941788ab9675a9ec9bebdbc00074cb76f19a7d84c2e1b0ddbcee4f48": {
-      "confidence": 0.85,
-      "date": "2026-11-27 11:33:16",
-      "enriched_at": "2026-11-27T18:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "rat",
-        "malware",
-        "trojan"
-      ],
-      "summary": "Tampered Q-Dir and DesktopOK installers distributed via SoftwareOK's official site, installing a Python-based RAT, per AhnLab ASEC.",
-      "threat_type": "malware",
-      "tweet_id": "2126278176229777503",
-      "type": "sha256",
-      "value": "8ac6901a941788ab9675a9ec9bebdbc00074cb76f19a7d84c2e1b0ddbcee4f48"
+      "value": "8aaa93e0d92dca01e674b95e8cd48d5d85b9fa868d66bc66c62090e354873771"
     },
     "8ada5bb4a872a299e258851d1ba1b8606edbdc7bda6945c477a5f3c97225ac16": {
       "confidence": 0.85,
@@ -33122,22 +33083,6 @@
       "tweet_id": "2135411398406513118",
       "type": "sha256",
       "value": "8bf84434fb25078851ab93d7337c2f68998a69324837b5548b2d2cae45236922"
-    },
-    "8c172c421129bda890b504e89d1bb72af477be9896b22a576920c050442b4a04": {
-      "confidence": 0.85,
-      "date": "2026-11-27 11:33:16",
-      "enriched_at": "2026-11-27T18:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "rat",
-        "malware",
-        "trojan"
-      ],
-      "summary": "Tampered Q-Dir and DesktopOK installers distributed via SoftwareOK's official site, installing a Python-based RAT, per AhnLab ASEC.",
-      "threat_type": "malware",
-      "tweet_id": "2126278176229777503",
-      "type": "sha256",
-      "value": "8c172c421129bda890b504e89d1bb72af477be9896b22a576920c050442b4a04"
     },
     "8c3b89469d9d631db265e6a347c9ffa5": {
       "confidence": 0.6,
@@ -33351,21 +33296,6 @@
       "type": "sha256",
       "value": "8f78b24d52a5bc317698ddc9cf23a2bee33b90c7e9e522a3c33145e634684bea"
     },
-    "8f8f055dc2c3e573f31719ff31f7ddc8": {
-      "confidence": 0.6,
-      "date": "2026-11-27 05:20:07",
-      "enriched_at": "2026-11-27T06:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "c2",
-        "malware"
-      ],
-      "summary": "Malicious Word document (MilitaryHeritageProposal.doc) with associated C2 server at 185.205.187.108.",
-      "threat_type": "c2",
-      "tweet_id": "2016126098384593287",
-      "type": "md5",
-      "value": "8f8f055dc2c3e573f31719ff31f7ddc8"
-    },
     "8fab7f738b2491d62b882044e2a1746fc8cdcd9b94cc8231c1bd7b77451efe9b": {
       "confidence": 0.85,
       "date": "2026-12-05 09:47:00",
@@ -33396,22 +33326,6 @@
       "tweet_id": "2128476923386806767",
       "type": "sha256",
       "value": "8fc7dfa6090c65a2f8af84b0c35669428ae700230ab82bd4a889eddbe6dcc6d7"
-    },
-    "8fda1727e8c4406bc14d61fbc64fb4e2e8f9710e61047c67b477741c6cb9bf86": {
-      "confidence": 0.8,
-      "date": "2026-11-27 01:36:42",
-      "enriched_at": "2026-11-27T06:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "android",
-        "phishing",
-        "malware"
-      ],
-      "summary": "Android malware disguised as a Sumitomo Mitsui card app, distributed via phishing site bricsunifiede.com.",
-      "threat_type": "phishing",
-      "tweet_id": "2126128046575178054",
-      "type": "sha256",
-      "value": "8fda1727e8c4406bc14d61fbc64fb4e2e8f9710e61047c67b477741c6cb9bf86"
     },
     "8h7k482tcsooqc8o9hvoy2ye.icu": {
       "confidence": 0.7,
@@ -33730,22 +33644,6 @@
       "tweet_id": "2131279547568156964",
       "type": "md5",
       "value": "90e52ac360d9a56509b0d29534239bac"
-    },
-    "91.108.189.67": {
-      "confidence": 0.5,
-      "date": "2026-11-27 11:07:50",
-      "enriched_at": "2026-11-27T12:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "malware",
-        "infostealer",
-        "stealer"
-      ],
-      "summary": "IOCs from a campaign using domain ld-me[.]cfd and IP 91.108.189[.]67, with implant paths and hidden /tmp files and wallet files, suggesting a macOS/Linux wallet-stealing implant.",
-      "threat_type": "malware",
-      "tweet_id": "2126271776514810130",
-      "type": "url",
-      "value": "http://91.108.189.67"
     },
     "91.204.209.39": {
       "confidence": 0.85,
@@ -34513,6 +34411,24 @@
       "type": "url",
       "value": "http://94.26.3.103:8088"
     },
+    "94.26.90.97": {
+      "confidence": 0.85,
+      "date": "2026-12-27 11:01:56",
+      "enriched_at": "2026-12-27T12:40:03Z",
+      "family": "HijackLoader",
+      "suggested_tags": [
+        "hijackloader",
+        "malvertising",
+        "rat",
+        "stealer",
+        "c2"
+      ],
+      "summary": "Fake Bluebeam Google ad delivers a trojanized Electron app, then HijackLoader and a RAT/stealer with VNC, SOCKS5 and browser theft; C2 domain rotates every 4 days.",
+      "threat_type": "malware",
+      "tweet_id": "2137141929368281504",
+      "type": "url",
+      "value": "http://94.26.90.97"
+    },
     "94.72.107.12": {
       "confidence": 0.7,
       "date": "2026-12-08 13:21:12",
@@ -34852,20 +34768,6 @@
       "tweet_id": "2129344279105753365",
       "type": "sha256",
       "value": "953fcd1096cca277412ccd3cdfd8a13e60c921240b28239e86e4cbe7f5d0f7c9"
-    },
-    "9553ac7415296384f0c2a0effe42f963f95e1d858bd11a23d5359b0dfa6c2dae": {
-      "confidence": 0.4,
-      "date": "2026-11-26 22:25:58",
-      "enriched_at": "2026-11-27T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "malware"
-      ],
-      "summary": "Malicious zip archive about anomalous billing statements seen from India on MalwareBazaar, with an associated IP.",
-      "threat_type": "malware",
-      "tweet_id": "2126080046423261282",
-      "type": "sha256",
-      "value": "9553ac7415296384f0c2a0effe42f963f95e1d858bd11a23d5359b0dfa6c2dae"
     },
     "9578ff6911262aa93ca4041ebe88a98c0e5c7268ca3b1c8ab24dd3e6fa19579c": {
       "confidence": 0.75,
@@ -35447,23 +35349,6 @@
       "tweet_id": "2126816948554264895",
       "type": "sha256",
       "value": "9a18392bd7655b8854bd7e2fae9a2054c5960e796c4b7100e12b616ec34ff7ef"
-    },
-    "9a2db95eefbecfbb86b4307e76ff87e747503c07782dd8db2b0c3efafab1b601": {
-      "confidence": 0.9,
-      "date": "2026-11-27 00:45:01",
-      "enriched_at": "2026-11-27T06:40:04Z",
-      "family": "GuLoader",
-      "suggested_tags": [
-        "guloader",
-        "remcos",
-        "remcosrat",
-        "rat"
-      ],
-      "summary": "Japanese-language mass malspam with a Salary Report RAR containing a VBS that runs GuLoader, which delivers the Remcos RAT.",
-      "threat_type": "malware",
-      "tweet_id": "2126115040554307727",
-      "type": "sha256",
-      "value": "9a2db95eefbecfbb86b4307e76ff87e747503c07782dd8db2b0c3efafab1b601"
     },
     "9a3c5b62df1de6c5345aeb9d6bf8a8e8a8a4f468b8cbd8fad74707a61214417b": {
       "confidence": 0.25,
@@ -37856,21 +37741,20 @@
       "type": "domain",
       "value": "adsaosjai.cfd"
     },
-    "ae44745919f4ef516581ebfaa97a0b4a": {
-      "confidence": 0.85,
-      "date": "2026-11-27 11:33:16",
-      "enriched_at": "2026-11-27T18:40:05Z",
+    "adtargett.com": {
+      "confidence": 0.7,
+      "date": "2026-12-26 22:02:38",
+      "enriched_at": "2026-12-27T00:40:04Z",
       "family": null,
       "suggested_tags": [
-        "rat",
-        "malware",
-        "trojan"
+        "scam",
+        "malvertising"
       ],
-      "summary": "Tampered Q-Dir and DesktopOK installers distributed via SoftwareOK's official site, installing a Python-based RAT, per AhnLab ASEC.",
-      "threat_type": "malware",
-      "tweet_id": "2126278176229777503",
-      "type": "md5",
-      "value": "ae44745919f4ef516581ebfaa97a0b4a"
+      "summary": "Affiliate hijack scripts on seven Brazilian sites redirect taps on phones through affiliate links; script domains indexanetwork.com.br and adtargett.com.",
+      "threat_type": "scam",
+      "tweet_id": "2136945809912447036",
+      "type": "domain",
+      "value": "adtargett.com"
     },
     "ae4f6237001c2390c0452bc738e9a376a64dac2bd68f9e2cc8af4ffe469170b6": {
       "confidence": 0.85,
@@ -38484,22 +38368,6 @@
       "type": "domain",
       "value": "airfrance.mail-verify-center.com"
     },
-    "airporio.xyz": {
-      "confidence": 0.7,
-      "date": "2026-11-26 23:53:43",
-      "enriched_at": "2026-11-27T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "android",
-        "malware",
-        "phishing"
-      ],
-      "summary": "Android malware masquerading as AIRPORIO, distributed via a phishing site at airporio.xyz.",
-      "threat_type": "malware",
-      "tweet_id": "2126102129744212101",
-      "type": "domain",
-      "value": "airporio.xyz"
-    },
     "aistylesdvagent.com": {
       "confidence": 0.5,
       "date": "2026-12-12 06:19:40",
@@ -38870,20 +38738,6 @@
       "type": "domain",
       "value": "allegro.dbbdbdd.sbs"
     },
-    "allegro.jfdaily.sbs": {
-      "confidence": 0.85,
-      "date": "2026-11-27 02:02:42",
-      "enriched_at": "2026-11-27T06:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Phishing site impersonating Allegro hosted at allegro.jfdaily.sbs behind Cloudflare, detected by PhishStats.",
-      "threat_type": "phishing",
-      "tweet_id": "2126134589647458784",
-      "type": "domain",
-      "value": "allegro.jfdaily.sbs"
-    },
     "allegro.kfkfkfk.sbs": {
       "confidence": 0.9,
       "date": "2026-12-16 08:00:59",
@@ -38925,20 +38779,6 @@
       "tweet_id": "2133321684539371742",
       "type": "domain",
       "value": "allegro.ofert89423.sbs"
-    },
-    "allegro.stockstar.sbs": {
-      "confidence": 0.85,
-      "date": "2026-11-27 00:01:36",
-      "enriched_at": "2026-11-27T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Phishing site impersonating Allegro hosted on a .sbs domain behind Cloudflare, reported via PhishStats.",
-      "threat_type": "phishing",
-      "tweet_id": "2126104113968501228",
-      "type": "domain",
-      "value": "allegro.stockstar.sbs"
     },
     "allegro.yuwenmi.sbs": {
       "confidence": 0.9,
@@ -39342,6 +39182,22 @@
       "tweet_id": "2128403055179956707",
       "type": "domain",
       "value": "ambest.mountmykey.com"
+    },
+    "ambiancerealtu.com": {
+      "confidence": 0.75,
+      "date": "2026-12-27 03:18:02",
+      "enriched_at": "2026-12-27T06:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "android",
+        "malware",
+        "phishing"
+      ],
+      "summary": "Android malware disguised as a VISA-branded app, distributed through a phishing site at ambiancerealtu.com; sample hash shared on VirusTotal.",
+      "threat_type": "malware",
+      "tweet_id": "2137025182950969345",
+      "type": "domain",
+      "value": "ambiancerealtu.com"
     },
     "ambinbykiggg.shop": {
       "confidence": 0.85,
@@ -42441,22 +42297,6 @@
       "type": "sha256",
       "value": "b0bba75f0ae52bb7e4da7725bb23d1bdd7d8dce3cc128ddd405121f2e0d5be48"
     },
-    "b0d49061f65e312056163f26e27d0688b8f49ecdc185acdcc49138990154eb4f": {
-      "confidence": 0.7,
-      "date": "2026-11-26 23:53:43",
-      "enriched_at": "2026-11-27T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "android",
-        "malware",
-        "phishing"
-      ],
-      "summary": "Android malware masquerading as AIRPORIO, distributed via a phishing site at airporio.xyz.",
-      "threat_type": "malware",
-      "tweet_id": "2126102129744212101",
-      "type": "sha256",
-      "value": "b0d49061f65e312056163f26e27d0688b8f49ecdc185acdcc49138990154eb4f"
-    },
     "b0dcc12ef110d59a921a9a2e8efe1347493c0582ab785c7dfb5e35da43913995": {
       "confidence": 0.55,
       "date": "2026-12-18 22:34:28",
@@ -42698,22 +42538,6 @@
       "tweet_id": "2129150538088337415",
       "type": "sha256",
       "value": "b3b8593b493d0b11d7fd721ad2fc69dfd247aa40e2d0788d69e22422c1815893"
-    },
-    "b45ba4a1d9a25116b94e95ef48d63fffda7d77bd358d17d74c7575ce39986b84": {
-      "confidence": 0.85,
-      "date": "2026-11-27 11:33:16",
-      "enriched_at": "2026-11-27T18:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "rat",
-        "malware",
-        "trojan"
-      ],
-      "summary": "Tampered Q-Dir and DesktopOK installers distributed via SoftwareOK's official site, installing a Python-based RAT, per AhnLab ASEC.",
-      "threat_type": "malware",
-      "tweet_id": "2126278176229777503",
-      "type": "sha256",
-      "value": "b45ba4a1d9a25116b94e95ef48d63fffda7d77bd358d17d74c7575ce39986b84"
     },
     "b469e519ae1091242aaeb9786190fd1b749852e1b1a2e22379d0feccd081d016": {
       "confidence": 0.85,
@@ -43730,22 +43554,6 @@
       "tweet_id": "2135331713454928242",
       "type": "md5",
       "value": "bda7836d74489d7551de76ae95872161"
-    },
-    "bdbbe28cde3dee061536e524bc2a14316015db0c958cad83023790d32a4f8d99": {
-      "confidence": 0.85,
-      "date": "2026-11-27 11:33:16",
-      "enriched_at": "2026-11-27T18:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "rat",
-        "malware",
-        "trojan"
-      ],
-      "summary": "Tampered Q-Dir and DesktopOK installers distributed via SoftwareOK's official site, installing a Python-based RAT, per AhnLab ASEC.",
-      "threat_type": "malware",
-      "tweet_id": "2126278176229777503",
-      "type": "sha256",
-      "value": "bdbbe28cde3dee061536e524bc2a14316015db0c958cad83023790d32a4f8d99"
     },
     "bdffea99ec357c8830b5d859fb0fa58c": {
       "confidence": 0.9,
@@ -45014,6 +44822,24 @@
       "type": "domain",
       "value": "bloxshade.vip"
     },
+    "bluebeam.us.com": {
+      "confidence": 0.85,
+      "date": "2026-12-27 11:01:56",
+      "enriched_at": "2026-12-27T12:40:03Z",
+      "family": "HijackLoader",
+      "suggested_tags": [
+        "hijackloader",
+        "malvertising",
+        "rat",
+        "stealer",
+        "c2"
+      ],
+      "summary": "Fake Bluebeam Google ad delivers a trojanized Electron app, then HijackLoader and a RAT/stealer with VNC, SOCKS5 and browser theft; C2 domain rotates every 4 days.",
+      "threat_type": "malware",
+      "tweet_id": "2137141929368281504",
+      "type": "domain",
+      "value": "bluebeam.us.com"
+    },
     "blueprism.mountmykey.com": {
       "confidence": 0.7,
       "date": "2026-12-03 08:16:46",
@@ -45358,6 +45184,21 @@
       "type": "domain",
       "value": "botijaeventos.com.br"
     },
+    "bounce-zem.centrallms.com": {
+      "confidence": 0.9,
+      "date": "2026-12-27 08:27:19",
+      "enriched_at": "2026-12-27T12:40:03Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing",
+        "scam"
+      ],
+      "summary": "Phishing email impersonating OpenAI claims a failed ChatGPT Plus payment and leads to a fake payment portal that harvests card details.",
+      "threat_type": "phishing",
+      "tweet_id": "2137103015735882224",
+      "type": "domain",
+      "value": "bounce-zem.centrallms.com"
+    },
     "bpi.mail-verify-center.com": {
       "confidence": 0.85,
       "date": "2026-12-11 05:52:24",
@@ -45436,18 +45277,18 @@
       "value": "breached.st"
     },
     "bricsdepositoryl.com": {
-      "confidence": 0.7,
-      "date": "2026-11-26 23:43:14",
-      "enriched_at": "2026-11-27T00:40:04Z",
+      "confidence": 0.75,
+      "date": "2026-11-27 15:04:27",
+      "enriched_at": "2026-12-27T06:40:04Z",
       "family": null,
       "suggested_tags": [
         "android",
         "malware",
         "phishing"
       ],
-      "summary": "Android malware posing as Dai-ichi Life, distributed via phishing domains bricsdepositoryl.com and manageinvestoro.com.",
+      "summary": "Android malware disguised as a Japanese life insurer app (Dai-ichi Life), distributed via phishing sites bricsdepositoryl.com and manageinvestoro.com.",
       "threat_type": "malware",
-      "tweet_id": "2126099490562314337",
+      "tweet_id": "2126331324487381008",
       "type": "domain",
       "value": "bricsdepositoryl.com"
     },
@@ -45483,22 +45324,6 @@
       "tweet_id": "2128628240571084981",
       "type": "domain",
       "value": "bricsstsarderzs.com"
-    },
-    "bricsunifiede.com": {
-      "confidence": 0.8,
-      "date": "2026-11-27 01:36:42",
-      "enriched_at": "2026-11-27T06:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "android",
-        "phishing",
-        "malware"
-      ],
-      "summary": "Android malware disguised as a Sumitomo Mitsui card app, distributed via phishing site bricsunifiede.com.",
-      "threat_type": "phishing",
-      "tweet_id": "2126128046575178054",
-      "type": "domain",
-      "value": "bricsunifiede.com"
     },
     "bridge-api-production-ykwzd2.laravel.cloud": {
       "confidence": 0.9,
@@ -45918,22 +45743,6 @@
       "type": "sha256",
       "value": "c0d3d3e68b6e2d70f54c45e464577b3bf391459cabbab5c8a6477edbfa221c03"
     },
-    "c12651f2988bb5e05afd1f4b1e6bce618111a4703f1aadc006bfacc6ac7e1d90": {
-      "confidence": 0.85,
-      "date": "2026-11-27 11:33:16",
-      "enriched_at": "2026-11-27T18:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "rat",
-        "malware",
-        "trojan"
-      ],
-      "summary": "Tampered Q-Dir and DesktopOK installers distributed via SoftwareOK's official site, installing a Python-based RAT, per AhnLab ASEC.",
-      "threat_type": "malware",
-      "tweet_id": "2126278176229777503",
-      "type": "sha256",
-      "value": "c12651f2988bb5e05afd1f4b1e6bce618111a4703f1aadc006bfacc6ac7e1d90"
-    },
     "c15812b305bf80e0ecfabb31e77325d77864afcfe545b2ebc5412f3144537158": {
       "confidence": 0.8,
       "date": "2026-12-15 12:53:57",
@@ -46167,22 +45976,6 @@
       "tweet_id": "2126680630171734299",
       "type": "sha256",
       "value": "c3f7c37711a4563a8ebc77e9f4dea100ef849b4050c9460a590dbdbdc6e11e87"
-    },
-    "c41bd9eefd7a63fa329b24144a3483abac012ebc11bd5606b6c8295251d46422": {
-      "confidence": 0.85,
-      "date": "2026-11-27 11:33:16",
-      "enriched_at": "2026-11-27T18:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "rat",
-        "malware",
-        "trojan"
-      ],
-      "summary": "Tampered Q-Dir and DesktopOK installers distributed via SoftwareOK's official site, installing a Python-based RAT, per AhnLab ASEC.",
-      "threat_type": "malware",
-      "tweet_id": "2126278176229777503",
-      "type": "sha256",
-      "value": "c41bd9eefd7a63fa329b24144a3483abac012ebc11bd5606b6c8295251d46422"
     },
     "c443a6c9406abb13406be5618cc7831eaabf2f319beb66fe7de2a296a65f48f5": {
       "confidence": 0.6,
@@ -46723,22 +46516,17 @@
       "type": "domain",
       "value": "cabinet-substitute-moves-ringtones.trycloudflare.com"
     },
-    "calcal.ru": {
-      "confidence": 0.85,
-      "date": "2026-11-27 06:12:28",
-      "enriched_at": "2026-12-26T18:40:04Z",
-      "family": "Enterotoxin",
-      "suggested_tags": [
-        "malware",
-        "infostealer",
-        "stealer",
-        "rat"
-      ],
-      "summary": "npm package clamp4js tied to the Enterotoxin campaign: install-time loader fetches a Windows stealer/RAT that exfiltrates credentials via Telegram.",
-      "threat_type": "malware",
-      "tweet_id": "2126197443985547353",
+    "cache.nikkelauncher.com": {
+      "confidence": 0.5,
+      "date": "2026-12-26 18:22:19",
+      "enriched_at": "2026-12-27T00:40:04Z",
+      "family": null,
+      "suggested_tags": [],
+      "summary": "Newly registered domain nikkelauncher.com contacted by the official NIKKE PC launcher; no malicious behavior observed, but advised to block as a precaution.",
+      "threat_type": "other",
+      "tweet_id": "2136890364669657502",
       "type": "domain",
-      "value": "calcal.ru"
+      "value": "cache.nikkelauncher.com"
     },
     "call-in.co": {
       "confidence": 0.8,
@@ -47151,6 +46939,21 @@
       "type": "domain",
       "value": "cart-registration-payment-1492725479.asarico21.com"
     },
+    "cart-registration-payment-1645396614.asarico21.com": {
+      "confidence": 0.8,
+      "date": "2026-12-27 02:04:02",
+      "enriched_at": "2026-12-27T06:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing",
+        "scam"
+      ],
+      "summary": "Phishing sites impersonating a Japanese service, hosted on multiple cart-registration-payment subdomains of asarico21.com.",
+      "threat_type": "phishing",
+      "tweet_id": "2137006563156181321",
+      "type": "domain",
+      "value": "cart-registration-payment-1645396614.asarico21.com"
+    },
     "cart-registration-payment-4466147350.asarico21.com": {
       "confidence": 0.85,
       "date": "2026-12-23 23:38:14",
@@ -47221,6 +47024,36 @@
       "type": "domain",
       "value": "cart-registration-payment-6793916890.asarico21.com"
     },
+    "cart-registration-payment-7123009692.asarico21.com": {
+      "confidence": 0.8,
+      "date": "2026-12-27 02:04:02",
+      "enriched_at": "2026-12-27T06:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing",
+        "scam"
+      ],
+      "summary": "Phishing sites impersonating a Japanese service, hosted on multiple cart-registration-payment subdomains of asarico21.com.",
+      "threat_type": "phishing",
+      "tweet_id": "2137006563156181321",
+      "type": "domain",
+      "value": "cart-registration-payment-7123009692.asarico21.com"
+    },
+    "cart-registration-payment-7324872436.asarico21.com": {
+      "confidence": 0.8,
+      "date": "2026-12-27 02:04:02",
+      "enriched_at": "2026-12-27T06:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing",
+        "scam"
+      ],
+      "summary": "Phishing sites impersonating a Japanese service, hosted on multiple cart-registration-payment subdomains of asarico21.com.",
+      "threat_type": "phishing",
+      "tweet_id": "2137006563156181321",
+      "type": "domain",
+      "value": "cart-registration-payment-7324872436.asarico21.com"
+    },
     "casdqadca.ccwu.cc": {
       "confidence": 0.85,
       "date": "2026-12-16 05:32:20",
@@ -47268,6 +47101,20 @@
       "tweet_id": "2134572255502082475",
       "type": "domain",
       "value": "case.185.230.55.145.nip.io"
+    },
+    "cassol.com.br": {
+      "confidence": 0.8,
+      "date": "2026-12-26 22:02:37",
+      "enriched_at": "2026-12-27T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "magecart"
+      ],
+      "summary": "Live card skimmer on five Latin American shops, loaded via GTM and sending full card details to a Google Apps Script.",
+      "threat_type": "other",
+      "tweet_id": "2136945808050114776",
+      "type": "domain",
+      "value": "cassol.com.br"
     },
     "catalystcr.mountmykey.com": {
       "confidence": 0.7,
@@ -47485,6 +47332,20 @@
       "tweet_id": "2131265826867351663",
       "type": "domain",
       "value": "ccb.mail-verify-center.com"
+    },
+    "ccbjodhpur.bank.in": {
+      "confidence": 0.85,
+      "date": "2026-12-26 23:22:32",
+      "enriched_at": "2026-12-27T00:40:04Z",
+      "family": "DarkSword",
+      "suggested_tags": [
+        "malware"
+      ],
+      "summary": "DarkSword iOS exploit iframe injected into an Indian cooperative bank website, loading rce_loader.js from g1ha.lol only for iOS devices (WebKit RCE, PAC bypass).",
+      "threat_type": "malware",
+      "tweet_id": "2136965916630102092",
+      "type": "domain",
+      "value": "ccbjodhpur.bank.in"
     },
     "cctv-update.top": {
       "confidence": 0.55,
@@ -47822,6 +47683,22 @@
       "type": "sha256",
       "value": "ce4682fadbc2ba03debcb34adc37fbb9a1625e0f88251a1ba413103456468717"
     },
+    "ce4acee6666745fc1029ca0acb79842dff9bfa5dbcc6714d5c06b5006c2a9195": {
+      "confidence": 0.75,
+      "date": "2026-12-27 03:32:19",
+      "enriched_at": "2026-12-27T06:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "android",
+        "malware",
+        "phishing"
+      ],
+      "summary": "Android malware disguised as a cinema app, distributed via a phishing site at yoicinema.shop; a sample hash was shared on VirusTotal.",
+      "threat_type": "malware",
+      "tweet_id": "2137028778560020928",
+      "type": "sha256",
+      "value": "ce4acee6666745fc1029ca0acb79842dff9bfa5dbcc6714d5c06b5006c2a9195"
+    },
     "cebe8c0579b1365354c4ddaef8f0d5d1": {
       "confidence": 0.7,
       "date": "2026-12-21 06:37:21",
@@ -47850,6 +47727,21 @@
       "tweet_id": "2126858603223220438",
       "type": "domain",
       "value": "cedarbrook.space"
+    },
+    "centrallms.com": {
+      "confidence": 0.9,
+      "date": "2026-12-27 08:27:19",
+      "enriched_at": "2026-12-27T12:40:03Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing",
+        "scam"
+      ],
+      "summary": "Phishing email impersonating OpenAI claims a failed ChatGPT Plus payment and leads to a fake payment portal that harvests card details.",
+      "threat_type": "phishing",
+      "tweet_id": "2137103015735882224",
+      "type": "domain",
+      "value": "centrallms.com"
     },
     "cepheid.mountmykey.com": {
       "confidence": 0.7,
@@ -47939,22 +47831,6 @@
       "tweet_id": "2128549823955570734",
       "type": "sha256",
       "value": "cf6e06631cba0e605866af05381626dcbc8aa4335bfae1aea695da58017a28de"
-    },
-    "cf9e2433540d0b8ae8c9f4c9d5f11770343d413c1cfb201c5edae7155f88585a": {
-      "confidence": 0.85,
-      "date": "2026-11-27 11:33:16",
-      "enriched_at": "2026-11-27T18:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "rat",
-        "malware",
-        "trojan"
-      ],
-      "summary": "Tampered Q-Dir and DesktopOK installers distributed via SoftwareOK's official site, installing a Python-based RAT, per AhnLab ASEC.",
-      "threat_type": "malware",
-      "tweet_id": "2126278176229777503",
-      "type": "sha256",
-      "value": "cf9e2433540d0b8ae8c9f4c9d5f11770343d413c1cfb201c5edae7155f88585a"
     },
     "cfca4bc12c6a24c98da72fb565ba0fc4": {
       "confidence": 0.5,
@@ -49464,36 +49340,6 @@
       "type": "domain",
       "value": "cookmedical.mountmykey.com"
     },
-    "copperlark.cyou": {
-      "confidence": 0.55,
-      "date": "2026-11-26 20:01:07",
-      "enriched_at": "2026-11-27T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "malware",
-        "rat"
-      ],
-      "summary": "Zip sample delivering an HVNC remote-access executable from copperlark.cyou.",
-      "threat_type": "malware",
-      "tweet_id": "2126043593122918779",
-      "type": "domain",
-      "value": "copperlark.cyou"
-    },
-    "copperlark.cyou/download/hvnc-hq.exe?s=2560e8219851aadbdd52c3d2bd307aca&aid=c08a4920&v=dn3ho4kheq40": {
-      "confidence": 0.55,
-      "date": "2026-11-26 20:01:07",
-      "enriched_at": "2026-11-27T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "malware",
-        "rat"
-      ],
-      "summary": "Zip sample delivering an HVNC remote-access executable from copperlark.cyou.",
-      "threat_type": "malware",
-      "tweet_id": "2126043593122918779",
-      "type": "url",
-      "value": "http://copperlark.cyou/download/hvnc-hq.exe?s=2560e8219851aadbdd52c3d2bd307aca&aid=c08a4920&v=dn3ho4kheq40"
-    },
     "corporateairp.com": {
       "confidence": 0.8,
       "date": "2026-12-02 02:01:42",
@@ -49788,6 +49634,21 @@
       "tweet_id": "2131265826867351663",
       "type": "domain",
       "value": "creditsuisse.mail-verify-center.com"
+    },
+    "crocs.com.br": {
+      "confidence": 0.7,
+      "date": "2026-12-26 22:02:38",
+      "enriched_at": "2026-12-27T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "scam",
+        "malvertising"
+      ],
+      "summary": "Affiliate hijack scripts on seven Brazilian sites redirect taps on phones through affiliate links; script domains indexanetwork.com.br and adtargett.com.",
+      "threat_type": "scam",
+      "tweet_id": "2136945809912447036",
+      "type": "domain",
+      "value": "crocs.com.br"
     },
     "cry.lat": {
       "confidence": 0.85,
@@ -50217,22 +50078,6 @@
       "type": "url",
       "value": "http://d0wnloadpdf.lat/files"
     },
-    "d1a2cf8882c254156848f4a12b6c6837a3cf0e460f876c6f8b00d32a1560640a": {
-      "confidence": 0.85,
-      "date": "2026-11-27 11:33:16",
-      "enriched_at": "2026-11-27T18:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "rat",
-        "malware",
-        "trojan"
-      ],
-      "summary": "Tampered Q-Dir and DesktopOK installers distributed via SoftwareOK's official site, installing a Python-based RAT, per AhnLab ASEC.",
-      "threat_type": "malware",
-      "tweet_id": "2126278176229777503",
-      "type": "sha256",
-      "value": "d1a2cf8882c254156848f4a12b6c6837a3cf0e460f876c6f8b00d32a1560640a"
-    },
     "d1b347bd3ce659a96782e869e897a808194921d9901124c79d31371da4e37a2b": {
       "confidence": 0.6,
       "date": "2026-12-03 23:42:44",
@@ -50345,21 +50190,6 @@
       "tweet_id": "2134230151843971081",
       "type": "sha256",
       "value": "d2535dc65d0365dd6463e67b17e4c5b34c8688b5da4302376d72c21c5dd7fcbc"
-    },
-    "d253c7899377b9583ef806a17f559c3c": {
-      "confidence": 0.6,
-      "date": "2026-11-26 19:19:44",
-      "enriched_at": "2026-11-27T00:40:04Z",
-      "family": "Casbaneiro",
-      "suggested_tags": [
-        "malware",
-        "trojan"
-      ],
-      "summary": "Favicon hash of a host linked to Casbaneiro banking trojan infrastructure described in a Fortinet report.",
-      "threat_type": "malware",
-      "tweet_id": "2126033179136200920",
-      "type": "md5",
-      "value": "d253c7899377b9583ef806a17f559c3c"
     },
     "d26280c7eae8bba70d2849c13cde9e491fc65fabd69b19d281d226f471691f3f": {
       "confidence": 0.8,
@@ -50916,21 +50746,6 @@
       "type": "sha256",
       "value": "daa131cb164f27aec22a83e5d918e20f3ccdaca926086366e6e8f33d90d1d5f4"
     },
-    "daa181f75ed6e0181b90c0660283eeb01a4b18a8aaf3fe98ffbdea484b37fa31": {
-      "confidence": 0.55,
-      "date": "2026-11-26 20:01:07",
-      "enriched_at": "2026-11-27T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "malware",
-        "rat"
-      ],
-      "summary": "Zip sample delivering an HVNC remote-access executable from copperlark.cyou.",
-      "threat_type": "malware",
-      "tweet_id": "2126043593122918779",
-      "type": "sha256",
-      "value": "daa181f75ed6e0181b90c0660283eeb01a4b18a8aaf3fe98ffbdea484b37fa31"
-    },
     "dabpulse.com": {
       "confidence": 0.8,
       "date": "2026-12-20 18:48:23",
@@ -51024,6 +50839,21 @@
       "tweet_id": "2131147786225889482",
       "type": "url",
       "value": "http://daili.n3ws.net/api/ws/"
+    },
+    "damasio.com.br": {
+      "confidence": 0.7,
+      "date": "2026-12-26 22:02:38",
+      "enriched_at": "2026-12-27T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "scam",
+        "malvertising"
+      ],
+      "summary": "Affiliate hijack scripts on seven Brazilian sites redirect taps on phones through affiliate links; script domains indexanetwork.com.br and adtargett.com.",
+      "threat_type": "scam",
+      "tweet_id": "2136945809912447036",
+      "type": "domain",
+      "value": "damasio.com.br"
     },
     "damcilarmobilya.com": {
       "confidence": 0.55,
@@ -51217,34 +51047,6 @@
       "tweet_id": "2134178837126934690",
       "type": "sha256",
       "value": "dbbee86c5437dc17a29146f829b311e864220739c533009d48df7dd5eb233dbc"
-    },
-    "dbcsb.com.my": {
-      "confidence": 0.85,
-      "date": "2026-11-26 19:20:04",
-      "enriched_at": "2026-11-27T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Verified phishing URL on dbcsb.com.my targeting Intesa Sanpaolo customers in Italy.",
-      "threat_type": "phishing",
-      "tweet_id": "2126033263546310965",
-      "type": "domain",
-      "value": "dbcsb.com.my"
-    },
-    "dbcsb.com.my/s": {
-      "confidence": 0.85,
-      "date": "2026-11-26 19:20:04",
-      "enriched_at": "2026-11-27T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Verified phishing URL on dbcsb.com.my targeting Intesa Sanpaolo customers in Italy.",
-      "threat_type": "phishing",
-      "tweet_id": "2126033263546310965",
-      "type": "url",
-      "value": "https://dbcsb.com.my/s/"
     },
     "dbe3151e1e6db0ab039366c5d03f4ae7f38546e9b4231c163086d9a6cb82d2e3": {
       "confidence": 0.5,
@@ -51952,6 +51754,34 @@
       "tweet_id": "2134722597686530431",
       "type": "domain",
       "value": "demizzy.com"
+    },
+    "dentalcremer.com.br": {
+      "confidence": 0.8,
+      "date": "2026-12-26 22:02:37",
+      "enriched_at": "2026-12-27T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "magecart"
+      ],
+      "summary": "Live card skimmer on five Latin American shops, loaded via GTM and sending full card details to a Google Apps Script.",
+      "threat_type": "other",
+      "tweet_id": "2136945808050114776",
+      "type": "domain",
+      "value": "dentalcremer.com.br"
+    },
+    "dentalspeed.com": {
+      "confidence": 0.8,
+      "date": "2026-12-26 22:02:37",
+      "enriched_at": "2026-12-27T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "magecart"
+      ],
+      "summary": "Live card skimmer on five Latin American shops, loaded via GTM and sending full card details to a Google Apps Script.",
+      "threat_type": "other",
+      "tweet_id": "2136945808050114776",
+      "type": "domain",
+      "value": "dentalspeed.com"
     },
     "deploy-passkey.com": {
       "confidence": 0.85,
@@ -52855,21 +52685,6 @@
       "type": "domain",
       "value": "dnb.mail-verify-center.com"
     },
-    "dnconnectsis.com": {
-      "confidence": 0.6,
-      "date": "2026-11-26 22:00:02",
-      "enriched_at": "2026-11-27T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "malware",
-        "c2"
-      ],
-      "summary": "Brazil-origin malware campaign targeting Argentina using share.google redirects and a multi-stage zip/lnk/PowerShell/mshta/AutoIt chain, with a likely remote-desktop C2.",
-      "threat_type": "malware",
-      "tweet_id": "2126073521902342536",
-      "type": "domain",
-      "value": "dnconnectsis.com"
-    },
     "dng.screenconnect.com": {
       "confidence": 0.85,
       "date": "2026-12-17 03:32:16",
@@ -53497,21 +53312,6 @@
       "type": "url",
       "value": "https://drive.google.com/file/d/invoice_202610.pdf"
     },
-    "drive.google.com/uc?export=download&id=1aapcrppeo_ytsllgjufm602coichct36": {
-      "confidence": 0.55,
-      "date": "2026-11-27 00:45:02",
-      "enriched_at": "2026-11-27T06:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "c2",
-        "malware"
-      ],
-      "summary": "Malware communication endpoints: a Google Drive download URL used as a payload/config source and a C2 at 102.220.161.229:2404.",
-      "threat_type": "c2",
-      "tweet_id": "2126115042823459058",
-      "type": "url",
-      "value": "https://drive.google.com/uc?export=download&id=1AaPCrPPEo_YTSlLGJuFM602cOiCHct36"
-    },
     "drive.google.com/uc?export=download&id=1attd3y5k6ala-9bw_n5ty0f8xm2ayqkt": {
       "confidence": 0.3,
       "date": "2026-12-11 08:47:22",
@@ -54095,6 +53895,20 @@
       "tweet_id": "2132745921637065186",
       "type": "md5",
       "value": "e34ed2b7c79fe893ffc4588456b11fd6"
+    },
+    "e38f6c73c62551ae24c9f68fdfbcc496f846af819a4073a1cfd6407df4a87262": {
+      "confidence": 0.6,
+      "date": "2026-12-26 19:00:33",
+      "enriched_at": "2026-12-27T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware"
+      ],
+      "summary": "Executable svchost_update.exe reaching out to a trycloudflare.com tunnel domain, flagged as FUD malware.",
+      "threat_type": "malware",
+      "tweet_id": "2136899989553000639",
+      "type": "sha256",
+      "value": "e38f6c73c62551ae24c9f68fdfbcc496f846af819a4073a1cfd6407df4a87262"
     },
     "e3a53ab5c3f4c889bb13edf07a62e1739075dc89c0f2866b356434ff2b46c526": {
       "confidence": 0.35,
@@ -55267,6 +55081,34 @@
       "type": "domain",
       "value": "eghgferr.eu.cc"
     },
+    "eight.zendesk.com": {
+      "confidence": 0.55,
+      "date": "2026-12-26 21:16:37",
+      "enriched_at": "2026-12-27T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware"
+      ],
+      "summary": "Crypto-themed zip lure, 2026-Crypto-Portfolio, fetching a payload text file hosted on a Zendesk attachments URL.",
+      "threat_type": "malware",
+      "tweet_id": "2136934230739534083",
+      "type": "domain",
+      "value": "eight.zendesk.com"
+    },
+    "eight.zendesk.com/sc/attachments/v2/01m9y00redhzgg3dgxn6xr3g01/18.txt": {
+      "confidence": 0.55,
+      "date": "2026-12-26 21:16:37",
+      "enriched_at": "2026-12-27T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware"
+      ],
+      "summary": "Crypto-themed zip lure, 2026-Crypto-Portfolio, fetching a payload text file hosted on a Zendesk attachments URL.",
+      "threat_type": "malware",
+      "tweet_id": "2136934230739534083",
+      "type": "url",
+      "value": "https://eight.zendesk.com/sc/attachments/v2/01M9Y00REDHZGG3DGXN6XR3G01/18.txt"
+    },
     "ekilibrelyon.fr": {
       "confidence": 0.8,
       "date": "2026-12-24 14:50:46",
@@ -55283,6 +55125,20 @@
       "tweet_id": "2136112352793682047",
       "type": "domain",
       "value": "ekilibrelyon.fr"
+    },
+    "elausa.com.br": {
+      "confidence": 0.8,
+      "date": "2026-12-26 22:02:37",
+      "enriched_at": "2026-12-27T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "magecart"
+      ],
+      "summary": "Live card skimmer on five Latin American shops, loaded via GTM and sending full card details to a Google Apps Script.",
+      "threat_type": "other",
+      "tweet_id": "2136945808050114776",
+      "type": "domain",
+      "value": "elausa.com.br"
     },
     "elcorteingles.mail-verify-center.com": {
       "confidence": 0.85,
@@ -56298,20 +56154,6 @@
       "type": "md5",
       "value": "f19b7d233bbca312d480404cf180c09b"
     },
-    "f1e8c2e4680a0baa49f4d6c1e4af5571dfc95d737aa147b5dc806897a67f1442": {
-      "confidence": 0.3,
-      "date": "2026-11-26 19:56:56",
-      "enriched_at": "2026-11-27T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "malware"
-      ],
-      "summary": "Executable 'OneSync.exe' seen from Austria on MalwareBazaar; no family identified.",
-      "threat_type": "malware",
-      "tweet_id": "2126042539379535897",
-      "type": "sha256",
-      "value": "f1e8c2e4680a0baa49f4d6c1e4af5571dfc95d737aa147b5dc806897a67f1442"
-    },
     "f1fe671bcefd4630e5ed8b87c9283534": {
       "confidence": 0.4,
       "date": "2026-12-04 11:38:33",
@@ -56747,22 +56589,6 @@
       "type": "sha256",
       "value": "f6e2c7596062c6b9f1a38a3ff489d46e17ef0d2595f5eb94665b375e7fe17968"
     },
-    "f6ed37559bca28eff3379e4a87c36383e0b0913c058bf124a8b20d5ea975706d": {
-      "confidence": 0.85,
-      "date": "2026-11-27 11:33:16",
-      "enriched_at": "2026-11-27T18:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "rat",
-        "malware",
-        "trojan"
-      ],
-      "summary": "Tampered Q-Dir and DesktopOK installers distributed via SoftwareOK's official site, installing a Python-based RAT, per AhnLab ASEC.",
-      "threat_type": "malware",
-      "tweet_id": "2126278176229777503",
-      "type": "sha256",
-      "value": "f6ed37559bca28eff3379e4a87c36383e0b0913c058bf124a8b20d5ea975706d"
-    },
     "f7444fa5e949408e2bfb328a17acf0ea3316570a33e0bbca27b934e551af5b8b": {
       "confidence": 0.5,
       "date": "2026-12-11 07:48:33",
@@ -56874,18 +56700,6 @@
       "type": "sha256",
       "value": "f82cb2be1231d59a8d149236a4f2796e1a194e801e787c453aca38c913f9b399"
     },
-    "f8626eb562d42fa42300198b92f4e42d173341c8ed7ab10c7af2ddc76a1e7174": {
-      "confidence": 0.95,
-      "date": "2026-11-27 11:37:52",
-      "enriched_at": "2026-11-27T12:40:05Z",
-      "family": null,
-      "suggested_tags": [],
-      "summary": "Not a threat: a researcher posts a SHA-256 hash as a timestamped commitment to a cryptography research technique. No malware or malicious activity described.",
-      "threat_type": "other",
-      "tweet_id": "2126279335862579296",
-      "type": "sha256",
-      "value": "f8626eb562d42fa42300198b92f4e42d173341c8ed7ab10c7af2ddc76a1e7174"
-    },
     "f8b0f1033a8cae4814350779ab39d624ced3b9019b041401e7d873258d0357ba": {
       "confidence": 0.4,
       "date": "2026-12-17 10:49:21",
@@ -56927,22 +56741,6 @@
       "tweet_id": "2133923139453149516",
       "type": "sha256",
       "value": "f92c43fe99f97bcfdbadef577d26ded602070c67c9cefaaf54f555e02eae7f0d"
-    },
-    "f96cab94d9f0e0000dfef8b9fce16bcefd23679443cc8ba8f7811a55ea5799ec": {
-      "confidence": 0.85,
-      "date": "2026-11-27 11:33:16",
-      "enriched_at": "2026-11-27T18:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "rat",
-        "malware",
-        "trojan"
-      ],
-      "summary": "Tampered Q-Dir and DesktopOK installers distributed via SoftwareOK's official site, installing a Python-based RAT, per AhnLab ASEC.",
-      "threat_type": "malware",
-      "tweet_id": "2126278176229777503",
-      "type": "sha256",
-      "value": "f96cab94d9f0e0000dfef8b9fce16bcefd23679443cc8ba8f7811a55ea5799ec"
     },
     "f97d15ea6ee1bada8c1e7a258ea003f9f4a9378e664121f0b2065990a2cd128c": {
       "confidence": 0.7,
@@ -57367,21 +57165,6 @@
       "type": "md5",
       "value": "fb339989dc1d017652f0f9070278cd93"
     },
-    "fbf12f553629165001f117dda1f93957ee1b47946821242b109b7ceab6a1010c": {
-      "confidence": 0.55,
-      "date": "2026-11-26 19:44:42",
-      "enriched_at": "2026-11-27T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "malware",
-        "c2"
-      ],
-      "summary": "Fake 'WindowsUpdateService.exe' seen from the UK using a trycloudflare.com tunnel domain impersonating Symantec for C2.",
-      "threat_type": "malware",
-      "tweet_id": "2126039463792943485",
-      "type": "sha256",
-      "value": "fbf12f553629165001f117dda1f93957ee1b47946821242b109b7ceab6a1010c"
-    },
     "fbr.mail-verify-center.com": {
       "confidence": 0.85,
       "date": "2026-12-11 05:52:24",
@@ -57413,22 +57196,6 @@
       "type": "domain",
       "value": "fbtgibbons.secureappsettings.com"
     },
-    "fc2993e6ad8cd9f82d56d7107018e0a77c90f66d4ba208b15f9fed5cd4609910": {
-      "confidence": 0.85,
-      "date": "2026-11-27 11:33:16",
-      "enriched_at": "2026-11-27T18:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "rat",
-        "malware",
-        "trojan"
-      ],
-      "summary": "Tampered Q-Dir and DesktopOK installers distributed via SoftwareOK's official site, installing a Python-based RAT, per AhnLab ASEC.",
-      "threat_type": "malware",
-      "tweet_id": "2126278176229777503",
-      "type": "sha256",
-      "value": "fc2993e6ad8cd9f82d56d7107018e0a77c90f66d4ba208b15f9fed5cd4609910"
-    },
     "fc6b86b44e5a457c4244e77047405fa4": {
       "confidence": 0.8,
       "date": "2026-12-25 18:47:50",
@@ -57442,6 +57209,22 @@
       "tweet_id": "2136534399915319450",
       "type": "md5",
       "value": "fc6b86b44e5a457c4244e77047405fa4"
+    },
+    "fc84628da7baa043dc41259cdf7afa31be533d16bbc849995a23a46362b816f2": {
+      "confidence": 0.8,
+      "date": "2026-12-27 11:42:56",
+      "enriched_at": "2026-12-27T12:40:03Z",
+      "family": null,
+      "suggested_tags": [
+        "android",
+        "phishing",
+        "malware"
+      ],
+      "summary": "Android malware impersonating ENEOS, distributed via a phishing site; sample hash shared on VirusTotal.",
+      "threat_type": "malware",
+      "tweet_id": "2137152247452852691",
+      "type": "sha256",
+      "value": "fc84628da7baa043dc41259cdf7afa31be533d16bbc849995a23a46362b816f2"
     },
     "fca7c9b31f5403524ac5283d8293e7bf": {
       "confidence": 0.6,
@@ -58057,22 +57840,6 @@
       "type": "sha256",
       "value": "ff4509546592485dfb97d3eccc938ffa7676413082e7c371196ba23f311f655a"
     },
-    "ff4ec1cca4746e33d1205ed434e1e2ac9cee71fec477b032f56d3bde577626d2": {
-      "confidence": 0.85,
-      "date": "2026-11-27 11:33:16",
-      "enriched_at": "2026-11-27T18:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "rat",
-        "malware",
-        "trojan"
-      ],
-      "summary": "Tampered Q-Dir and DesktopOK installers distributed via SoftwareOK's official site, installing a Python-based RAT, per AhnLab ASEC.",
-      "threat_type": "malware",
-      "tweet_id": "2126278176229777503",
-      "type": "sha256",
-      "value": "ff4ec1cca4746e33d1205ed434e1e2ac9cee71fec477b032f56d3bde577626d2"
-    },
     "ff82f2b95208e8c200df8099a9b8a7ed5aa076f32bc7fbc55447ee6c2b06893e": {
       "confidence": 0.65,
       "date": "2026-12-03 16:41:49",
@@ -58340,6 +58107,20 @@
       "tweet_id": "2133891760502034639",
       "type": "domain",
       "value": "filetoshare.xyz"
+    },
+    "finals-nelson-eval-rounds.trycloudflare.com": {
+      "confidence": 0.6,
+      "date": "2026-12-26 19:00:33",
+      "enriched_at": "2026-12-27T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware"
+      ],
+      "summary": "Executable svchost_update.exe reaching out to a trycloudflare.com tunnel domain, flagged as FUD malware.",
+      "threat_type": "malware",
+      "tweet_id": "2136899989553000639",
+      "type": "domain",
+      "value": "finals-nelson-eval-rounds.trycloudflare.com"
     },
     "finanzamt.mail-verify-center.com": {
       "confidence": 0.85,
@@ -58783,6 +58564,20 @@
       "type": "url",
       "value": "http://forum.exploit.in/topic/289891/"
     },
+    "fqn2t3mjt62j3sofi6rzyr7nxi6suckn64jcnijpytrkjrucqi2vx7qd.onion": {
+      "confidence": 0.9,
+      "date": "2026-12-26 22:11:33",
+      "enriched_at": "2026-12-27T00:40:04Z",
+      "family": "Exfs Team",
+      "suggested_tags": [
+        "ransomware"
+      ],
+      "summary": "New ransomware group Exfs Team added to leak-site tracking, with its Tor onion site listed.",
+      "threat_type": "ransomware",
+      "tweet_id": "2136948055827968045",
+      "type": "domain",
+      "value": "fqn2t3mjt62j3sofi6rzyr7nxi6suckn64jcnijpytrkjrucqi2vx7qd.onion"
+    },
     "frabjous-truffle-3505f4.netlify.app": {
       "confidence": 0.45,
       "date": "2026-12-02 12:00:33",
@@ -58827,6 +58622,18 @@
       "tweet_id": "2132346963224121692",
       "type": "domain",
       "value": "freeapzpshacks.com"
+    },
+    "freeassange.tech": {
+      "confidence": 0.6,
+      "date": "2026-12-26 11:43:52",
+      "enriched_at": "2026-12-27T00:40:04Z",
+      "family": null,
+      "suggested_tags": [],
+      "summary": "Research on RT's network of 53 domains evading EU bans; listed domains are state-media mirrors, not direct malware or phishing indicators.",
+      "threat_type": "other",
+      "tweet_id": "2136790094224699731",
+      "type": "domain",
+      "value": "freeassange.tech"
     },
     "freebiebingo.com": {
       "confidence": 0.85,
@@ -59061,6 +58868,24 @@
       "type": "domain",
       "value": "ftp.vietnam852.com"
     },
+    "fucccckkkthisshitisagain.com": {
+      "confidence": 0.85,
+      "date": "2026-12-27 11:01:56",
+      "enriched_at": "2026-12-27T12:40:03Z",
+      "family": "HijackLoader",
+      "suggested_tags": [
+        "hijackloader",
+        "malvertising",
+        "rat",
+        "stealer",
+        "c2"
+      ],
+      "summary": "Fake Bluebeam Google ad delivers a trojanized Electron app, then HijackLoader and a RAT/stealer with VNC, SOCKS5 and browser theft; C2 domain rotates every 4 days.",
+      "threat_type": "malware",
+      "tweet_id": "2137141929368281504",
+      "type": "domain",
+      "value": "fucccckkkthisshitisagain.com"
+    },
     "fuchou.app": {
       "confidence": 0.75,
       "date": "2026-12-22 15:00:49",
@@ -59193,6 +59018,62 @@
       "tweet_id": "2127339924341055829",
       "type": "domain",
       "value": "fyrvexorlanth.org"
+    },
+    "g1ha.lol": {
+      "confidence": 0.85,
+      "date": "2026-12-26 23:22:32",
+      "enriched_at": "2026-12-27T00:40:04Z",
+      "family": "DarkSword",
+      "suggested_tags": [
+        "malware"
+      ],
+      "summary": "DarkSword iOS exploit iframe injected into an Indian cooperative bank website, loading rce_loader.js from g1ha.lol only for iOS devices (WebKit RCE, PAC bypass).",
+      "threat_type": "malware",
+      "tweet_id": "2136965916630102092",
+      "type": "domain",
+      "value": "g1ha.lol"
+    },
+    "g1ha.lol/ch/first?ch=first": {
+      "confidence": 0.85,
+      "date": "2026-12-26 23:22:32",
+      "enriched_at": "2026-12-27T00:40:04Z",
+      "family": "DarkSword",
+      "suggested_tags": [
+        "malware"
+      ],
+      "summary": "DarkSword iOS exploit iframe injected into an Indian cooperative bank website, loading rce_loader.js from g1ha.lol only for iOS devices (WebKit RCE, PAC bypass).",
+      "threat_type": "malware",
+      "tweet_id": "2136965916630102092",
+      "type": "url",
+      "value": "https://g1ha.lol/ch/first?ch=first"
+    },
+    "g1ha.lol/rce_loader.js": {
+      "confidence": 0.85,
+      "date": "2026-12-26 23:22:32",
+      "enriched_at": "2026-12-27T00:40:04Z",
+      "family": "DarkSword",
+      "suggested_tags": [
+        "malware"
+      ],
+      "summary": "DarkSword iOS exploit iframe injected into an Indian cooperative bank website, loading rce_loader.js from g1ha.lol only for iOS devices (WebKit RCE, PAC bypass).",
+      "threat_type": "malware",
+      "tweet_id": "2136965916630102092",
+      "type": "url",
+      "value": "https://g1ha.lol/rce_loader.js"
+    },
+    "g1ha.lol/rce_worker_18.4.js": {
+      "confidence": 0.85,
+      "date": "2026-12-26 23:22:32",
+      "enriched_at": "2026-12-27T00:40:04Z",
+      "family": "DarkSword",
+      "suggested_tags": [
+        "malware"
+      ],
+      "summary": "DarkSword iOS exploit iframe injected into an Indian cooperative bank website, loading rce_loader.js from g1ha.lol only for iOS devices (WebKit RCE, PAC bypass).",
+      "threat_type": "malware",
+      "tweet_id": "2136965916630102092",
+      "type": "url",
+      "value": "https://g1ha.lol/rce_worker_18.4.js"
     },
     "g281.cc": {
       "confidence": 0.85,
@@ -59417,6 +59298,20 @@
       "tweet_id": "2126662283589804448",
       "type": "url",
       "value": "https://gayhrd.top/Bin/ScreenConnect.ClientSetup.msi?e=Access&y=Guest"
+    },
+    "gc2djqf4hpk3qe3f6qt3uhzdz4lkiec3537c42kz6unheglhfwcr4oad.onion": {
+      "confidence": 0.9,
+      "date": "2026-12-26 22:12:18",
+      "enriched_at": "2026-12-27T00:40:04Z",
+      "family": "Rx00rx",
+      "suggested_tags": [
+        "ransomware"
+      ],
+      "summary": "New ransomware group Rx00rx added to leak-site tracking, with its Tor onion site listed.",
+      "threat_type": "ransomware",
+      "tweet_id": "2136948244617838986",
+      "type": "domain",
+      "value": "gc2djqf4hpk3qe3f6qt3uhzdz4lkiec3537c42kz6unheglhfwcr4oad.onion"
     },
     "gdnkdl.eu.cc": {
       "confidence": 0.75,
@@ -63748,6 +63643,20 @@
       "type": "domain",
       "value": "hanoidoclab.org"
     },
+    "hans-beaver-bars-mariah.trycloudflare.com": {
+      "confidence": 0.6,
+      "date": "2026-12-26 18:57:01",
+      "enriched_at": "2026-12-27T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware"
+      ],
+      "summary": "FUD MSI installer sksks.msi communicating with three trycloudflare.com tunnel domains.",
+      "threat_type": "malware",
+      "tweet_id": "2136899099681054886",
+      "type": "domain",
+      "value": "hans-beaver-bars-mariah.trycloudflare.com"
+    },
     "happycamperevents.com": {
       "confidence": 0.9,
       "date": "2026-12-05 04:10:39",
@@ -65216,6 +65125,24 @@
       "type": "url",
       "value": "http://i.zhzy999.net/sys/iis.exe"
     },
+    "ianttlselcteeo.com": {
+      "confidence": 0.85,
+      "date": "2026-12-27 11:01:56",
+      "enriched_at": "2026-12-27T12:40:03Z",
+      "family": "HijackLoader",
+      "suggested_tags": [
+        "hijackloader",
+        "malvertising",
+        "rat",
+        "stealer",
+        "c2"
+      ],
+      "summary": "Fake Bluebeam Google ad delivers a trojanized Electron app, then HijackLoader and a RAT/stealer with VNC, SOCKS5 and browser theft; C2 domain rotates every 4 days.",
+      "threat_type": "malware",
+      "tweet_id": "2137141929368281504",
+      "type": "domain",
+      "value": "ianttlselcteeo.com"
+    },
     "icbc.mail-verify-center.com": {
       "confidence": 0.85,
       "date": "2026-12-11 05:52:24",
@@ -65600,6 +65527,21 @@
       "tweet_id": "2128695647108763983",
       "type": "domain",
       "value": "incptbug3ziqym4rhgsj7h7hbpzt3v4ympcf42gsdb5haqq237fziaad.onion"
+    },
+    "indexanetwork.com.br": {
+      "confidence": 0.7,
+      "date": "2026-12-26 22:02:38",
+      "enriched_at": "2026-12-27T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "scam",
+        "malvertising"
+      ],
+      "summary": "Affiliate hijack scripts on seven Brazilian sites redirect taps on phones through affiliate links; script domains indexanetwork.com.br and adtargett.com.",
+      "threat_type": "scam",
+      "tweet_id": "2136945809912447036",
+      "type": "domain",
+      "value": "indexanetwork.com.br"
     },
     "indianplayzone.com": {
       "confidence": 0.92,
@@ -66241,20 +66183,6 @@
       "type": "domain",
       "value": "itau.mail-verify-center.com"
     },
-    "itkeyenroll.com": {
-      "confidence": 0.85,
-      "date": "2026-11-27 01:11:05",
-      "enriched_at": "2026-11-27T06:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "450+ subdomains of itkeyenroll.com used for fake IT passkey/hardware key enrollment in vishing and credential harvesting targeting healthcare, finance and logistics.",
-      "threat_type": "phishing",
-      "tweet_id": "2126121601183695255",
-      "type": "domain",
-      "value": "itkeyenroll.com"
-    },
     "itm.ebay.co.uk.6e960cfc01e049.de": {
       "confidence": 0.9,
       "date": "2026-12-05 13:02:08",
@@ -66732,6 +66660,20 @@
       "type": "domain",
       "value": "jiancai008.com"
     },
+    "jihiha.com": {
+      "confidence": 0.65,
+      "date": "2026-12-26 19:24:48",
+      "enriched_at": "2026-12-27T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "magecart"
+      ],
+      "summary": "Canadian pet store Mondou's site runs apparent attacker test code via AB Tasty, pinging a known card skimmer domain; likely reconnaissance.",
+      "threat_type": "other",
+      "tweet_id": "2136906089169842679",
+      "type": "domain",
+      "value": "jihiha.com"
+    },
     "jinankaitai.com": {
       "confidence": 0.7,
       "date": "2026-12-15 09:46:21",
@@ -66825,6 +66767,23 @@
       "tweet_id": "2128608871174533461",
       "type": "url",
       "value": "https://jlrsyii.vu/EPtzz34567876yzzz./index.php"
+    },
+    "jmtarrio.com.br": {
+      "confidence": 0.88,
+      "date": "2026-12-27 10:55:54",
+      "enriched_at": "2026-12-27T12:40:03Z",
+      "family": "StatusTail",
+      "suggested_tags": [
+        "clickfix",
+        "infostealer",
+        "stealer",
+        "malware"
+      ],
+      "summary": "StatusTail ClickFix campaign on compromised WordPress sites delivers a modular infostealer via a PNG/ZIP polyglot, with wallet and browser theft and Cloudflare Workers C2.",
+      "threat_type": "malware",
+      "tweet_id": "2137140409109516302",
+      "type": "domain",
+      "value": "jmtarrio.com.br"
     },
     "johnlewis.mail-verify-center.com": {
       "confidence": 0.85,
@@ -67542,38 +67501,6 @@
       "tweet_id": "2131265826867351663",
       "type": "domain",
       "value": "keplr.mail-verify-center.com"
-    },
-    "kerino.vip": {
-      "confidence": 0.85,
-      "date": "2026-11-27 06:07:23",
-      "enriched_at": "2026-11-27T12:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "android",
-        "malware",
-        "phishing"
-      ],
-      "summary": "Android malware disguised as the Virus Buster security app, distributed via kerino[.]vip/p/virusbuster in a phishing campaign targeting Japanese users.",
-      "threat_type": "malware",
-      "tweet_id": "2126196166362894656",
-      "type": "domain",
-      "value": "kerino.vip"
-    },
-    "kerino.vip/p/virusbuster": {
-      "confidence": 0.85,
-      "date": "2026-11-27 06:07:23",
-      "enriched_at": "2026-11-27T12:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "android",
-        "malware",
-        "phishing"
-      ],
-      "summary": "Android malware disguised as the Virus Buster security app, distributed via kerino[.]vip/p/virusbuster in a phishing campaign targeting Japanese users.",
-      "threat_type": "malware",
-      "tweet_id": "2126196166362894656",
-      "type": "url",
-      "value": "https://kerino.vip/p/virusbuster"
     },
     "kestraaaa7bgmb5cqqq3tyf2oywjagwz7ibcixfefsmsmbdzuy7nfuyd.onion": {
       "confidence": 0.85,
@@ -68677,22 +68604,6 @@
       "tweet_id": "2131265826867351663",
       "type": "domain",
       "value": "lbank.mail-verify-center.com"
-    },
-    "ld-me.cfd": {
-      "confidence": 0.85,
-      "date": "2026-11-27 11:07:47",
-      "enriched_at": "2026-12-25T00:40:04Z",
-      "family": "Pear.Stealer",
-      "suggested_tags": [
-        "stealer",
-        "infostealer",
-        "malware"
-      ],
-      "summary": "Pear.Stealer dropper: bash script pulling macOS/Linux implant from ld-me.cfd via a curl|bash lure.",
-      "threat_type": "malware",
-      "tweet_id": "2126271763919327537",
-      "type": "domain",
-      "value": "ld-me.cfd"
     },
     "ld-me.sbs": {
       "confidence": 0.85,
@@ -70765,18 +70676,18 @@
       "value": "malaypoli.top"
     },
     "manageinvestoro.com": {
-      "confidence": 0.7,
-      "date": "2026-11-26 23:43:14",
-      "enriched_at": "2026-11-27T00:40:04Z",
+      "confidence": 0.75,
+      "date": "2026-11-27 15:04:27",
+      "enriched_at": "2026-12-27T06:40:04Z",
       "family": null,
       "suggested_tags": [
         "android",
         "malware",
         "phishing"
       ],
-      "summary": "Android malware posing as Dai-ichi Life, distributed via phishing domains bricsdepositoryl.com and manageinvestoro.com.",
+      "summary": "Android malware disguised as a Japanese life insurer app (Dai-ichi Life), distributed via phishing sites bricsdepositoryl.com and manageinvestoro.com.",
       "threat_type": "malware",
-      "tweet_id": "2126099490562314337",
+      "tweet_id": "2126331324487381008",
       "type": "domain",
       "value": "manageinvestoro.com"
     },
@@ -72663,6 +72574,21 @@
       "type": "domain",
       "value": "mostbet508.fun"
     },
+    "motorola.com.br": {
+      "confidence": 0.7,
+      "date": "2026-12-26 22:02:38",
+      "enriched_at": "2026-12-27T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "scam",
+        "malvertising"
+      ],
+      "summary": "Affiliate hijack scripts on seven Brazilian sites redirect taps on phones through affiliate links; script domains indexanetwork.com.br and adtargett.com.",
+      "threat_type": "scam",
+      "tweet_id": "2136945809912447036",
+      "type": "domain",
+      "value": "motorola.com.br"
+    },
     "mouvementfrancelibre.fr": {
       "confidence": 0.8,
       "date": "2026-12-22 16:46:56",
@@ -73774,6 +73700,20 @@
       "type": "domain",
       "value": "nec-reforms-cottage-norman.trycloudflare.com"
     },
+    "necessarily-starts-descending-black.trycloudflare.com": {
+      "confidence": 0.6,
+      "date": "2026-12-26 18:57:01",
+      "enriched_at": "2026-12-27T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware"
+      ],
+      "summary": "FUD MSI installer sksks.msi communicating with three trycloudflare.com tunnel domains.",
+      "threat_type": "malware",
+      "tweet_id": "2136899099681054886",
+      "type": "domain",
+      "value": "necessarily-starts-descending-black.trycloudflare.com"
+    },
     "needle.483rm5yr.cyou": {
       "confidence": 0.9,
       "date": "2026-12-25 13:13:22",
@@ -74496,6 +74436,18 @@
       "type": "domain",
       "value": "nikejob.careers"
     },
+    "nikkelauncher.com": {
+      "confidence": 0.5,
+      "date": "2026-12-26 18:22:19",
+      "enriched_at": "2026-12-27T00:40:04Z",
+      "family": null,
+      "suggested_tags": [],
+      "summary": "Newly registered domain nikkelauncher.com contacted by the official NIKKE PC launcher; no malicious behavior observed, but advised to block as a precaution.",
+      "threat_type": "other",
+      "tweet_id": "2136890364669657502",
+      "type": "domain",
+      "value": "nikkelauncher.com"
+    },
     "nimbuskeep.com": {
       "confidence": 0.8,
       "date": "2026-12-05 09:42:53",
@@ -74902,6 +74854,18 @@
       "tweet_id": "2128123281052241966",
       "type": "url",
       "value": "http://note-access-nj2w.rob-c2d.workers.dev/l/JM1Ga7IDJ7E"
+    },
+    "notimundo.press": {
+      "confidence": 0.6,
+      "date": "2026-12-26 11:43:52",
+      "enriched_at": "2026-12-27T00:40:04Z",
+      "family": null,
+      "suggested_tags": [],
+      "summary": "Research on RT's network of 53 domains evading EU bans; listed domains are state-media mirrors, not direct malware or phishing indicators.",
+      "threat_type": "other",
+      "tweet_id": "2136790094224699731",
+      "type": "domain",
+      "value": "notimundo.press"
     },
     "nougatannex.live": {
       "confidence": 0.8,
@@ -77150,6 +77114,21 @@
       "type": "url",
       "value": "https://pond.knsiyl.asia/tLyGDyhl/"
     },
+    "pontodaporcelana.com.br": {
+      "confidence": 0.7,
+      "date": "2026-12-26 22:02:38",
+      "enriched_at": "2026-12-27T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "scam",
+        "malvertising"
+      ],
+      "summary": "Affiliate hijack scripts on seven Brazilian sites redirect taps on phones through affiliate links; script domains indexanetwork.com.br and adtargett.com.",
+      "threat_type": "scam",
+      "tweet_id": "2136945809912447036",
+      "type": "domain",
+      "value": "pontodaporcelana.com.br"
+    },
     "pools-wars-standard-fiction.trycloudflare.com": {
       "confidence": 0.9,
       "date": "2026-11-30 09:14:48",
@@ -77307,6 +77286,23 @@
       "tweet_id": "2136216983649780106",
       "type": "domain",
       "value": "portal.xhtd816a.cc"
+    },
+    "portalbillingonline.com": {
+      "confidence": 0.85,
+      "date": "2026-12-26 20:30:55",
+      "enriched_at": "2026-12-27T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "android",
+        "rat",
+        "c2",
+        "malware"
+      ],
+      "summary": "Android RAT C2 panel with remote shell, SMS, camera, screen control and APK builder; related domain portalbillingonline.com on the same server.",
+      "threat_type": "c2",
+      "tweet_id": "2136922728901103888",
+      "type": "domain",
+      "value": "portalbillingonline.com"
     },
     "portalpasskey.com": {
       "confidence": 0.7,
@@ -78437,6 +78433,21 @@
       "type": "domain",
       "value": "qaveldgainatm.biz"
     },
+    "qconcursos.com": {
+      "confidence": 0.7,
+      "date": "2026-12-26 22:02:38",
+      "enriched_at": "2026-12-27T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "scam",
+        "malvertising"
+      ],
+      "summary": "Affiliate hijack scripts on seven Brazilian sites redirect taps on phones through affiliate links; script domains indexanetwork.com.br and adtargett.com.",
+      "threat_type": "scam",
+      "tweet_id": "2136945809912447036",
+      "type": "domain",
+      "value": "qconcursos.com"
+    },
     "qczpay.com": {
       "confidence": 0.7,
       "date": "2026-12-21 10:40:27",
@@ -78990,6 +79001,20 @@
       "type": "domain",
       "value": "rapix.cc"
     },
+    "rapsodia.com.ar": {
+      "confidence": 0.8,
+      "date": "2026-12-26 22:02:37",
+      "enriched_at": "2026-12-27T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "magecart"
+      ],
+      "summary": "Live card skimmer on five Latin American shops, loaded via GTM and sending full card details to a Google Apps Script.",
+      "threat_type": "other",
+      "tweet_id": "2136945808050114776",
+      "type": "domain",
+      "value": "rapsodia.com.ar"
+    },
     "rared.cn": {
       "confidence": 0.85,
       "date": "2026-12-24 21:46:32",
@@ -79097,17 +79122,17 @@
       "value": "https://raw.githubusercontent.com/slynet999-coder/Yambo/main/t.txt"
     },
     "rbsg9jsad.com": {
-      "confidence": 0.65,
-      "date": "2026-11-26 20:26:31",
-      "enriched_at": "2026-11-27T00:40:04Z",
+      "confidence": 0.5,
+      "date": "2026-12-03 17:41:58",
+      "enriched_at": "2026-12-27T06:40:04Z",
       "family": null,
       "suggested_tags": [
         "malware",
-        "c2"
+        "trojan"
       ],
-      "summary": "Fake Google Chrome installer executable with undetected C2 domain www.rbsg9jsad.com and IP 192.229.81.203.",
+      "summary": "Malware sample named 'LetsVPN.exe' reported on MalwareBazaar, associated with the domain www.rbsg9jsad.com.",
       "threat_type": "malware",
-      "tweet_id": "2126049986005643775",
+      "tweet_id": "2128545291724886403",
       "type": "domain",
       "value": "rbsg9jsad.com"
     },
@@ -80232,6 +80257,20 @@
       "type": "domain",
       "value": "rhp.wmcrhk.asia"
     },
+    "ripe-finals-elliott-quantum.trycloudflare.com": {
+      "confidence": 0.6,
+      "date": "2026-12-26 18:57:01",
+      "enriched_at": "2026-12-27T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware"
+      ],
+      "summary": "FUD MSI installer sksks.msi communicating with three trycloudflare.com tunnel domains.",
+      "threat_type": "malware",
+      "tweet_id": "2136899099681054886",
+      "type": "domain",
+      "value": "ripe-finals-elliott-quantum.trycloudflare.com"
+    },
     "rivonela.shop": {
       "confidence": 0.8,
       "date": "2026-11-29 10:03:25",
@@ -80776,6 +80815,18 @@
       "tweet_id": "2127315490922230264",
       "type": "url",
       "value": "https://rs65zqkvi62fla3od5ajifrite0gmkgs.lambda-url.ap-northeast-3.on.aws/kyoukaikenpo"
+    },
+    "rt-english.com": {
+      "confidence": 0.6,
+      "date": "2026-12-26 11:43:52",
+      "enriched_at": "2026-12-27T00:40:04Z",
+      "family": null,
+      "suggested_tags": [],
+      "summary": "Research on RT's network of 53 domains evading EU bans; listed domains are state-media mirrors, not direct malware or phishing indicators.",
+      "threat_type": "other",
+      "tweet_id": "2136790094224699731",
+      "type": "domain",
+      "value": "rt-english.com"
     },
     "rtyfghb.cfd": {
       "confidence": 0.85,
@@ -81489,6 +81540,20 @@
       "type": "domain",
       "value": "salcg.cn"
     },
+    "samuraifvfvuxuch5ps2kdt3symnqjcqx5fylux5halwzpnel5in4fyd.onion": {
+      "confidence": 0.9,
+      "date": "2026-12-26 22:12:41",
+      "enriched_at": "2026-12-27T00:40:04Z",
+      "family": "Samurai",
+      "suggested_tags": [
+        "ransomware"
+      ],
+      "summary": "New ransomware group Samurai added to leak-site tracking, with its Tor onion site listed.",
+      "threat_type": "ransomware",
+      "tweet_id": "2136948341506200035",
+      "type": "domain",
+      "value": "samuraifvfvuxuch5ps2kdt3symnqjcqx5fylux5halwzpnel5in4fyd.onion"
+    },
     "santanderbr.mail-verify-center.com": {
       "confidence": 0.85,
       "date": "2026-12-11 05:52:24",
@@ -81878,6 +81943,22 @@
       "tweet_id": "2134230151843971081",
       "type": "domain",
       "value": "sdccomps.co.uk"
+    },
+    "sdfbgfdsiuyter6345.eu.cc": {
+      "confidence": 0.8,
+      "date": "2026-12-27 11:42:56",
+      "enriched_at": "2026-12-27T12:40:03Z",
+      "family": null,
+      "suggested_tags": [
+        "android",
+        "phishing",
+        "malware"
+      ],
+      "summary": "Android malware impersonating ENEOS, distributed via a phishing site; sample hash shared on VirusTotal.",
+      "threat_type": "malware",
+      "tweet_id": "2137152247452852691",
+      "type": "domain",
+      "value": "sdfbgfdsiuyter6345.eu.cc"
     },
     "sdk.51.la": {
       "confidence": 0.85,
@@ -82338,6 +82419,21 @@
       "type": "url",
       "value": "http://semetioseptiembre202220222022.duckdns.org:3009"
     },
+    "sender6-26.zohomail360.com": {
+      "confidence": 0.9,
+      "date": "2026-12-27 08:27:19",
+      "enriched_at": "2026-12-27T12:40:03Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing",
+        "scam"
+      ],
+      "summary": "Phishing email impersonating OpenAI claims a failed ChatGPT Plus payment and leads to a fake payment portal that harvests card details.",
+      "threat_type": "phishing",
+      "tweet_id": "2137103015735882224",
+      "type": "domain",
+      "value": "sender6-26.zohomail360.com"
+    },
     "seputaewisata.com": {
       "confidence": 0.85,
       "date": "2026-12-16 00:53:45",
@@ -82649,6 +82745,36 @@
       "type": "domain",
       "value": "sfiegy.surf"
     },
+    "sfo3.digitaloceanspaces.com": {
+      "confidence": 0.9,
+      "date": "2026-12-27 08:27:19",
+      "enriched_at": "2026-12-27T12:40:03Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing",
+        "scam"
+      ],
+      "summary": "Phishing email impersonating OpenAI claims a failed ChatGPT Plus payment and leads to a fake payment portal that harvests card details.",
+      "threat_type": "phishing",
+      "tweet_id": "2137103015735882224",
+      "type": "domain",
+      "value": "sfo3.digitaloceanspaces.com"
+    },
+    "sfo3.digitaloceanspaces.com/ma5315/fz5315": {
+      "confidence": 0.9,
+      "date": "2026-12-27 08:27:19",
+      "enriched_at": "2026-12-27T12:40:03Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing",
+        "scam"
+      ],
+      "summary": "Phishing email impersonating OpenAI claims a failed ChatGPT Plus payment and leads to a fake payment portal that harvests card details.",
+      "threat_type": "phishing",
+      "tweet_id": "2137103015735882224",
+      "type": "url",
+      "value": "https://sfo3.digitaloceanspaces.com/ma5315/fz5315"
+    },
     "sfunawngswtg.com": {
       "confidence": 0.9,
       "date": "2026-12-21 22:10:37",
@@ -82737,21 +82863,6 @@
       "tweet_id": "2128540565793034552",
       "type": "url",
       "value": "https://share.google/PYQa9AHRtPuADi0Ep"
-    },
-    "share.google/qlgmsj9enxryf0tsx": {
-      "confidence": 0.6,
-      "date": "2026-11-26 22:00:02",
-      "enriched_at": "2026-11-27T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "malware",
-        "c2"
-      ],
-      "summary": "Brazil-origin malware campaign targeting Argentina using share.google redirects and a multi-stage zip/lnk/PowerShell/mshta/AutoIt chain, with a likely remote-desktop C2.",
-      "threat_type": "malware",
-      "tweet_id": "2126073521902342536",
-      "type": "url",
-      "value": "http://share.google/QLGMsj9ENxrYf0tSX"
     },
     "shares.prunepayment.com": {
       "confidence": 0.6,
@@ -85249,21 +85360,6 @@
       "type": "url",
       "value": "https://swzlqtpdvxy44z7sgliqh54fai0vwylr.lambda-url.ap-northeast-1.on.aws/TEPCO"
     },
-    "symantec-deadline-particular-repeated.trycloudflare.com": {
-      "confidence": 0.55,
-      "date": "2026-11-26 19:44:42",
-      "enriched_at": "2026-11-27T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "malware",
-        "c2"
-      ],
-      "summary": "Fake 'WindowsUpdateService.exe' seen from the UK using a trycloudflare.com tunnel domain impersonating Symantec for C2.",
-      "threat_type": "malware",
-      "tweet_id": "2126039463792943485",
-      "type": "domain",
-      "value": "symantec-deadline-particular-repeated.trycloudflare.com"
-    },
     "synb5ygfhwvuth3po6jg24dd5ngbiftqftfea5phvv4yuqew2kqbebid.onion": {
       "confidence": 0.85,
       "date": "2026-12-10 15:15:35",
@@ -85414,23 +85510,6 @@
       "tweet_id": "2128625889089073165",
       "type": "domain",
       "value": "systemd.cfd"
-    },
-    "sysvolume.zip": {
-      "confidence": 0.85,
-      "date": "2026-11-27 06:12:28",
-      "enriched_at": "2026-12-26T18:40:04Z",
-      "family": "Enterotoxin",
-      "suggested_tags": [
-        "malware",
-        "infostealer",
-        "stealer",
-        "rat"
-      ],
-      "summary": "npm package clamp4js tied to the Enterotoxin campaign: install-time loader fetches a Windows stealer/RAT that exfiltrates credentials via Telegram.",
-      "threat_type": "malware",
-      "tweet_id": "2126197443985547353",
-      "type": "domain",
-      "value": "sysvolume.zip"
     },
     "syzymt.com": {
       "confidence": 0.85,
@@ -85930,6 +86009,21 @@
       "type": "domain",
       "value": "tec75.fr"
     },
+    "technos.com.br": {
+      "confidence": 0.7,
+      "date": "2026-12-26 22:02:38",
+      "enriched_at": "2026-12-27T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "scam",
+        "malvertising"
+      ],
+      "summary": "Affiliate hijack scripts on seven Brazilian sites redirect taps on phones through affiliate links; script domains indexanetwork.com.br and adtargett.com.",
+      "threat_type": "scam",
+      "tweet_id": "2136945809912447036",
+      "type": "domain",
+      "value": "technos.com.br"
+    },
     "tefhvibe.com": {
       "confidence": 0.15,
       "date": "2026-12-04 15:48:51",
@@ -86306,6 +86400,111 @@
       "tweet_id": "2134491562327658780",
       "type": "domain",
       "value": "tgvcsw65243.eu.cc"
+    },
+    "tharakawomen.org": {
+      "confidence": 0.9,
+      "date": "2026-12-27 08:27:19",
+      "enriched_at": "2026-12-27T12:40:03Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing",
+        "scam"
+      ],
+      "summary": "Phishing email impersonating OpenAI claims a failed ChatGPT Plus payment and leads to a fake payment portal that harvests card details.",
+      "threat_type": "phishing",
+      "tweet_id": "2137103015735882224",
+      "type": "domain",
+      "value": "tharakawomen.org"
+    },
+    "tharakawomen.org/app/auth": {
+      "confidence": 0.9,
+      "date": "2026-12-27 08:27:19",
+      "enriched_at": "2026-12-27T12:40:03Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing",
+        "scam"
+      ],
+      "summary": "Phishing email impersonating OpenAI claims a failed ChatGPT Plus payment and leads to a fake payment portal that harvests card details.",
+      "threat_type": "phishing",
+      "tweet_id": "2137103015735882224",
+      "type": "url",
+      "value": "https://tharakawomen.org/app/auth"
+    },
+    "tharakawomen.org/app/auth/address.php": {
+      "confidence": 0.9,
+      "date": "2026-12-27 08:27:19",
+      "enriched_at": "2026-12-27T12:40:03Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing",
+        "scam"
+      ],
+      "summary": "Phishing email impersonating OpenAI claims a failed ChatGPT Plus payment and leads to a fake payment portal that harvests card details.",
+      "threat_type": "phishing",
+      "tweet_id": "2137103015735882224",
+      "type": "url",
+      "value": "https://tharakawomen.org/app/auth/address.php"
+    },
+    "tharakawomen.org/app/auth/card.php": {
+      "confidence": 0.9,
+      "date": "2026-12-27 08:27:19",
+      "enriched_at": "2026-12-27T12:40:03Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing",
+        "scam"
+      ],
+      "summary": "Phishing email impersonating OpenAI claims a failed ChatGPT Plus payment and leads to a fake payment portal that harvests card details.",
+      "threat_type": "phishing",
+      "tweet_id": "2137103015735882224",
+      "type": "url",
+      "value": "https://tharakawomen.org/app/auth/card.php"
+    },
+    "tharakawomen.org/app/auth/post.php": {
+      "confidence": 0.9,
+      "date": "2026-12-27 08:27:19",
+      "enriched_at": "2026-12-27T12:40:03Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing",
+        "scam"
+      ],
+      "summary": "Phishing email impersonating OpenAI claims a failed ChatGPT Plus payment and leads to a fake payment portal that harvests card details.",
+      "threat_type": "phishing",
+      "tweet_id": "2137103015735882224",
+      "type": "url",
+      "value": "https://tharakawomen.org/app/auth/post.php"
+    },
+    "tharakawomen.org/app/auth/wait.php": {
+      "confidence": 0.9,
+      "date": "2026-12-27 08:27:19",
+      "enriched_at": "2026-12-27T12:40:03Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing",
+        "scam"
+      ],
+      "summary": "Phishing email impersonating OpenAI claims a failed ChatGPT Plus payment and leads to a fake payment portal that harvests card details.",
+      "threat_type": "phishing",
+      "tweet_id": "2137103015735882224",
+      "type": "url",
+      "value": "https://tharakawomen.org/app/auth/wait.php"
+    },
+    "tharakawomen.org/app/panel/api.php": {
+      "confidence": 0.9,
+      "date": "2026-12-27 08:27:19",
+      "enriched_at": "2026-12-27T12:40:03Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing",
+        "scam"
+      ],
+      "summary": "Phishing email impersonating OpenAI claims a failed ChatGPT Plus payment and leads to a fake payment portal that harvests card details.",
+      "threat_type": "phishing",
+      "tweet_id": "2137103015735882224",
+      "type": "url",
+      "value": "https://tharakawomen.org/app/panel/api.php"
     },
     "theholidaymarkets.com": {
       "confidence": 0.75,
@@ -87615,23 +87814,6 @@
       "type": "domain",
       "value": "ur.aouhewo.cfd"
     },
-    "urlto.me": {
-      "confidence": 0.85,
-      "date": "2026-11-27 06:12:28",
-      "enriched_at": "2026-12-26T18:40:04Z",
-      "family": "Enterotoxin",
-      "suggested_tags": [
-        "malware",
-        "infostealer",
-        "stealer",
-        "rat"
-      ],
-      "summary": "npm package clamp4js tied to the Enterotoxin campaign: install-time loader fetches a Windows stealer/RAT that exfiltrates credentials via Telegram.",
-      "threat_type": "malware",
-      "tweet_id": "2126197443985547353",
-      "type": "domain",
-      "value": "urlto.me"
-    },
     "usaa.mail-verify-center.com": {
       "confidence": 0.85,
       "date": "2026-12-11 05:52:24",
@@ -88710,6 +88892,21 @@
       "tweet_id": "2129274916503441456",
       "type": "domain",
       "value": "vodafoner.top"
+    },
+    "voegol.com.br": {
+      "confidence": 0.7,
+      "date": "2026-12-26 22:02:38",
+      "enriched_at": "2026-12-27T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "scam",
+        "malvertising"
+      ],
+      "summary": "Affiliate hijack scripts on seven Brazilian sites redirect taps on phones through affiliate links; script domains indexanetwork.com.br and adtargett.com.",
+      "threat_type": "scam",
+      "tweet_id": "2136945809912447036",
+      "type": "domain",
+      "value": "voegol.com.br"
     },
     "volt.mountmykey.com": {
       "confidence": 0.7,
@@ -91445,6 +91642,18 @@
       "type": "url",
       "value": "http://www.newsession-view.us"
     },
+    "www.nikkelauncher.com": {
+      "confidence": 0.5,
+      "date": "2026-12-26 18:22:19",
+      "enriched_at": "2026-12-27T00:40:04Z",
+      "family": null,
+      "suggested_tags": [],
+      "summary": "Newly registered domain nikkelauncher.com contacted by the official NIKKE PC launcher; no malicious behavior observed, but advised to block as a precaution.",
+      "threat_type": "other",
+      "tweet_id": "2136890364669657502",
+      "type": "url",
+      "value": "http://www.nikkelauncher.com"
+    },
     "www.pg914.cc": {
       "confidence": 0.85,
       "date": "2026-12-24 21:46:32",
@@ -91523,17 +91732,17 @@
       "value": "http://www.rared.cn"
     },
     "www.rbsg9jsad.com": {
-      "confidence": 0.65,
-      "date": "2026-11-26 20:26:31",
-      "enriched_at": "2026-11-27T00:40:04Z",
+      "confidence": 0.5,
+      "date": "2026-12-03 17:41:58",
+      "enriched_at": "2026-12-27T06:40:04Z",
       "family": null,
       "suggested_tags": [
         "malware",
-        "c2"
+        "trojan"
       ],
-      "summary": "Fake Google Chrome installer executable with undetected C2 domain www.rbsg9jsad.com and IP 192.229.81.203.",
+      "summary": "Malware sample named 'LetsVPN.exe' reported on MalwareBazaar, associated with the domain www.rbsg9jsad.com.",
       "threat_type": "malware",
-      "tweet_id": "2126049986005643775",
+      "tweet_id": "2128545291724886403",
       "type": "url",
       "value": "http://www.rbsg9jsad.com"
     },
@@ -92871,6 +93080,22 @@
       "type": "url",
       "value": "https://ynyihexinyong.com/qkjl/open.co.jp"
     },
+    "yoicinema.shop": {
+      "confidence": 0.75,
+      "date": "2026-12-27 03:32:19",
+      "enriched_at": "2026-12-27T06:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "android",
+        "malware",
+        "phishing"
+      ],
+      "summary": "Android malware disguised as a cinema app, distributed via a phishing site at yoicinema.shop; a sample hash was shared on VirusTotal.",
+      "threat_type": "malware",
+      "tweet_id": "2137028778560020928",
+      "type": "domain",
+      "value": "yoicinema.shop"
+    },
     "yonataxi.at": {
       "confidence": 0.85,
       "date": "2026-12-18 04:52:56",
@@ -93110,6 +93335,20 @@
       "tweet_id": "2133820946779975788",
       "type": "url",
       "value": "https://yvkmrdz.cfd/trade/#/index"
+    },
+    "ywdgnifpexpd6s3mt37ym4zohg33msociqz7mcgy5quaacgee3o2mfyd.onion": {
+      "confidence": 0.9,
+      "date": "2026-12-26 22:13:16",
+      "enriched_at": "2026-12-27T00:40:04Z",
+      "family": "Team13",
+      "suggested_tags": [
+        "ransomware"
+      ],
+      "summary": "New ransomware group Team13 added to leak-site tracking, with its Tor onion site listed.",
+      "threat_type": "ransomware",
+      "tweet_id": "2136948485660229961",
+      "type": "domain",
+      "value": "ywdgnifpexpd6s3mt37ym4zohg33msociqz7mcgy5quaacgee3o2mfyd.onion"
     },
     "yzgszx.com": {
       "confidence": 0.85,
@@ -93946,6 +94185,6 @@
       "value": "\u8acb\u6c42\u66f8\u660e\u7d30\u66f8.pdf.zip"
     }
   },
-  "generated_at": "2026-12-26T18:40:04Z",
+  "generated_at": "2026-12-27T12:40:03Z",
   "window_days": 30
 }
