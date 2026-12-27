@@ -54,7 +54,7 @@ If you like the project, please consider:
     </thead>
     <tbody>
     <tr>
-        <th colspan=4>2026-12-27 09:45:14 (UTC)</th>
+        <th colspan=4>2026-12-27 10:00:17 (UTC)</th>
     </tr>
     <tr>
             <th>Today</th>
@@ -190,7 +190,7 @@ Full request/response shapes live in the <a href="https://tweetfeed.live/openapi
 | **:link: URLs** | 18 | 1024 | 4151 | 43800 |
 | **:globe_with_meridians: Domains** | 11 | 660 | 3008 | 36766 |
 | **:triangular_flag_on_post: IPs** | 3 | 363 | 1215 | 9385 |
-| **:1234: SHA256** | 3 | 185 | 1115 | 4726 |
+| **:1234: SHA256** | 4 | 186 | 1116 | 4727 |
 | **:1234: MD5** | 0 | 56 | 249 | 2204 |
 
 </div>
@@ -207,7 +207,7 @@ Full request/response shapes live in the <a href="https://tweetfeed.live/openapi
 | **#phishing** | 33 | 236 | 2083 | 31112 |
 | **#Kimsuky** | 0 | 2 | 54 | 13458 |
 | **#DPRK** | 0 | 0 | 9 | 11696 |
-| **#malware** | 9 | 199 | 1292 | 6323 |
+| **#malware** | 10 | 200 | 1293 | 6324 |
 | **#C2** | 2 | 41 | 223 | 2245 |
 | **#scam** | 0 | 2 | 21 | 1850 |
 | **#ClickFix** | 0 | 17 | 232 | 1841 |
@@ -232,7 +232,7 @@ These are the busiest 10 of <!-- TAG_COUNT_START -->95<!-- TAG_COUNT_END --> tag
 | **#1** | [Malwarehunterr](https://x.com/Malwarehunterr) | 18 |
 | **#2** | [masaomi346](https://x.com/masaomi346) | 15 |
 | **#3** | [Fact_Finder03](https://x.com/Fact_Finder03) | 2 |
-| **#4** | [-](https://x.com/-) | 0 |
+| **#4** | [koodous_project](https://x.com/koodous_project) | 1 |
 | **#5** | [-](https://x.com/-) | 0 |
 | **#6** | [-](https://x.com/-) | 0 |
 | **#7** | [-](https://x.com/-) | 0 |
