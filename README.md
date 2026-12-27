@@ -54,7 +54,7 @@ If you like the project, please consider:
     </thead>
     <tbody>
     <tr>
-        <th colspan=4>2026-12-27 19:45:16 (UTC)</th>
+        <th colspan=4>2026-12-27 20:00:18 (UTC)</th>
     </tr>
     <tr>
             <th>Today</th>
@@ -187,11 +187,11 @@ Full request/response shapes live in the <a href="https://tweetfeed.live/openapi
 
 | Type | Today | Week | Month | Year |
 | :--- | :---: | :---: | :---: | :---: |
-| **:link: URLs** | 83 | 1089 | 4216 | 43865 |
-| **:globe_with_meridians: Domains** | 61 | 710 | 3058 | 36816 |
-| **:triangular_flag_on_post: IPs** | 12 | 372 | 1224 | 9394 |
-| **:1234: SHA256** | 45 | 227 | 1157 | 4768 |
-| **:1234: MD5** | 5 | 61 | 254 | 2209 |
+| **:link: URLs** | 120 | 1126 | 4253 | 43902 |
+| **:globe_with_meridians: Domains** | 88 | 737 | 3085 | 36843 |
+| **:triangular_flag_on_post: IPs** | 18 | 378 | 1230 | 9400 |
+| **:1234: SHA256** | 50 | 232 | 1162 | 4773 |
+| **:1234: MD5** | 6 | 62 | 255 | 2210 |
 
 </div>
 
@@ -230,15 +230,15 @@ These are the busiest 10 of <!-- TAG_COUNT_START -->95<!-- TAG_COUNT_END --> tag
 | Number | User | IOCs |
 | :--- | :---: | :---: |
 | **#1** | [Malwarehunterr](https://x.com/Malwarehunterr) | 127 |
-| **#2** | [masaomi346](https://x.com/masaomi346) | 18 |
-| **#3** | [scanmalware](https://x.com/scanmalware) | 12 |
-| **#4** | [hey_shi1](https://x.com/hey_shi1) | 9 |
-| **#5** | [orlof_v](https://x.com/orlof_v) | 8 |
-| **#6** | [gossy_84](https://x.com/gossy_84) | 8 |
-| **#7** | [sdcyberresearch](https://x.com/sdcyberresearch) | 7 |
-| **#8** | [BlinkzSec](https://x.com/BlinkzSec) | 5 |
-| **#9** | [mgreen27](https://x.com/mgreen27) | 2 |
-| **#10** | [Fact_Finder03](https://x.com/Fact_Finder03) | 2 |
+| **#2** | [Tuxxin](https://x.com/Tuxxin) | 76 |
+| **#3** | [masaomi346](https://x.com/masaomi346) | 18 |
+| **#4** | [scanmalware](https://x.com/scanmalware) | 12 |
+| **#5** | [hey_shi1](https://x.com/hey_shi1) | 9 |
+| **#6** | [orlof_v](https://x.com/orlof_v) | 8 |
+| **#7** | [gossy_84](https://x.com/gossy_84) | 8 |
+| **#8** | [sdcyberresearch](https://x.com/sdcyberresearch) | 7 |
+| **#9** | [BlinkzSec](https://x.com/BlinkzSec) | 5 |
+| **#10** | [mgreen27](https://x.com/mgreen27) | 2 |
 <!-- TOP_REPORTERS_END -->
 
 </div>
