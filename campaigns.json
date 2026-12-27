@@ -1,5 +1,5 @@
 {
-  "campaign_count": 57,
+  "campaign_count": 53,
   "campaigns": [
     {
       "activity": {
@@ -103,7 +103,7 @@
       "ioc_count": 302,
       "ioc_count_1d": 0,
       "ioc_count_30d": 302,
-      "ioc_count_7d": 276,
+      "ioc_count_7d": 269,
       "iocs": [
         {
           "ai": {
@@ -417,7 +417,7 @@
       ],
       "name": "ARTEX console login pages and lookalike phishing hosts",
       "related": {
-        "checked_at": "2026-12-26T06:28:19Z",
+        "checked_at": "2026-12-27T06:27:25Z",
         "match_count": 1,
         "matches": [
           {
@@ -468,7 +468,6 @@
     },
     {
       "activity": {
-        "2026-11-26": 8,
         "2026-12-01": 2,
         "2026-12-10": 3,
         "2026-12-11": 46,
@@ -483,7 +482,6 @@
       "anchors": {
         "registered_domains": [
           "22.zip",
-          "_20261123.zip",
           "bernamu.my",
           "inv2026121010651.zip",
           "read-tax.top",
@@ -500,17 +498,17 @@
       },
       "confidence": "medium",
       "context": "ValleyRAT samples delivered as zip files, with C2 endpoints on high TCP ports. Enrichment describes Japanese tax and invoice malspam. The grouping rests on the family tag.",
-      "enriched_count": 117,
+      "enriched_count": 109,
       "families": {
         "Overlord": 5,
-        "ValleyRAT": 34
+        "ValleyRAT": 32
       },
-      "first_seen": "2026-11-26",
+      "first_seen": "2026-12-01",
       "history": {
         "by_pattern": [],
-        "domains_365d": 8,
+        "domains_365d": 7,
         "first_seen_365d": "2026-08-18",
-        "iocs_365d": 19,
+        "iocs_365d": 18,
         "iocs_before_window": 2,
         "last_seen_365d": "2026-12-22",
         "window_days": 365
@@ -518,8 +516,8 @@
       "id": "tfc-18d83e86db04",
       "infra": [
         {
-          "country": "HK",
-          "ip_count": 4,
+          "country": "JP",
+          "ip_count": 3,
           "org": "AS152194 CTG Server Limited"
         },
         {
@@ -548,7 +546,7 @@
           "org": "AS54801 Zillion Network Inc."
         }
       ],
-      "ioc_count": 117,
+      "ioc_count": 109,
       "ioc_count_1d": 0,
       "ioc_count_30d": 109,
       "ioc_count_7d": 21,
@@ -927,7 +925,7 @@
       "targeted_sector": null,
       "threat_types": {
         "c2": 9,
-        "malware": 108
+        "malware": 100
       },
       "ttps": [
         "T1588.001",
@@ -935,11 +933,538 @@
         "T1583.001"
       ],
       "types": {
-        "domain": 9,
-        "ip": 13,
-        "md5": 50,
-        "sha256": 23,
-        "url": 22
+        "domain": 8,
+        "ip": 12,
+        "md5": 48,
+        "sha256": 21,
+        "url": 20
+      }
+    },
+    {
+      "activity": {
+        "2026-11-27": 5,
+        "2026-12-04": 52,
+        "2026-12-10": 25,
+        "2026-12-11": 2,
+        "2026-12-15": 1,
+        "2026-12-21": 2,
+        "2026-12-26": 11
+      },
+      "anchors": {
+        "registered_domains": [
+          "000445.com",
+          "12ok.cn",
+          "14ok.cn",
+          "22ok.cn",
+          "2okx.cn",
+          "3okx.cn",
+          "4okx.cn",
+          "5okx.cn",
+          "7okx.cn",
+          "84ok.cn",
+          "8okx.cn",
+          "8skw.com",
+          "9okx.cn",
+          "binancezhongwenguanwangdd.org.cn",
+          "cc-okx.sh.cn",
+          "cineva.online",
+          "dkgwpqxvfnr.com",
+          "grting.sbs",
+          "jonwrtjdynw.com",
+          "mitwjnxqvkf.net",
+          "n3ws.net",
+          "njalla.net",
+          "okx10.cn",
+          "ouegw.org.cn",
+          "qrptnfjltch.com",
+          "usdtguanw.com.cn",
+          "xn--ghqs99cosdf29b.com"
+        ],
+        "tags": [
+          "#Android",
+          "#cryptoscam"
+        ],
+        "url_path_patterns": [
+          "/CoreServices.apk",
+          "/api/ws",
+          "/coretax",
+          "/udjs.js",
+          "/upgradeapp/android_ACEN.apk",
+          "/upgradeapp/android_N.apk",
+          "/ws-device",
+          "/ws-panel",
+          "/zh-hans/join"
+        ]
+      },
+      "confidence": "medium",
+      "context": "Chinese-language lookalike sites on .cn domains push APKs posing as Binance and OKX apps. Enrichment also ties part of the set to a Shoulaoshou Android RAT panel and BTMOB.",
+      "enriched_count": 98,
+      "families": {
+        "BTMOB": 5,
+        "Gigabud.RAT": 1,
+        "Joker": 3,
+        "Shoulaoshou": 26
+      },
+      "first_seen": "2026-11-27",
+      "history": {
+        "by_pattern": [],
+        "domains_365d": 27,
+        "first_seen_365d": "2026-11-27",
+        "iocs_365d": 75,
+        "iocs_before_window": 0,
+        "last_seen_365d": "2026-12-26",
+        "window_days": 365
+      },
+      "id": "tfc-d64110d8599d",
+      "infra": [
+        {
+          "country": "TW",
+          "ip_count": 3,
+          "org": "AS63902 SHINE TELECOM CO., LTD."
+        },
+        {
+          "country": "TW",
+          "ip_count": 1,
+          "org": "AS3462 Data Communication Business Group"
+        },
+        {
+          "country": "PE",
+          "ip_count": 1,
+          "org": "AS58061 Scalaxy B.V."
+        }
+      ],
+      "ioc_count": 98,
+      "ioc_count_1d": 11,
+      "ioc_count_30d": 98,
+      "ioc_count_7d": 13,
+      "iocs": [
+        {
+          "ai": {
+            "threat_type": "malware"
+          },
+          "date": "2026-12-26 19:01:45",
+          "tags": [
+            "#Android",
+            "#RAT",
+            "#malware"
+          ],
+          "tweet": "https://x.com/Malwarehunterr/status/2136900290477740217",
+          "type": "url",
+          "user": "Malwarehunterr",
+          "value": "http://80.78.26.234:8080/ws-panel"
+        },
+        {
+          "ai": {
+            "threat_type": "malware"
+          },
+          "date": "2026-12-26 19:01:45",
+          "tags": [
+            "#Android",
+            "#RAT",
+            "#malware"
+          ],
+          "tweet": "https://x.com/Malwarehunterr/status/2136900290477740217",
+          "type": "url",
+          "user": "Malwarehunterr",
+          "value": "http://80.78.26.234:8080/ws-device"
+        },
+        {
+          "ai": {
+            "threat_type": "malware"
+          },
+          "date": "2026-12-26 19:01:45",
+          "tags": [
+            "#Android",
+            "#RAT",
+            "#malware"
+          ],
+          "tweet": "https://x.com/Malwarehunterr/status/2136900290477740217",
+          "type": "url",
+          "user": "Malwarehunterr",
+          "value": "http://504e1aea.host.njalla.net:8080/CoreServices.apk"
+        },
+        {
+          "ai": {
+            "threat_type": "malware"
+          },
+          "date": "2026-12-26 19:01:45",
+          "tags": [
+            "#Android",
+            "#RAT",
+            "#malware"
+          ],
+          "tweet": "https://x.com/Malwarehunterr/status/2136900290477740217",
+          "type": "sha256",
+          "user": "Malwarehunterr",
+          "value": "89204e6f16b97625c774b068e026283283028dcfea0fa31b5c37b52ab5b36a05"
+        },
+        {
+          "ai": {
+            "threat_type": "malware"
+          },
+          "date": "2026-12-26 19:01:45",
+          "tags": [
+            "#Android",
+            "#RAT",
+            "#malware"
+          ],
+          "tweet": "https://x.com/Malwarehunterr/status/2136900290477740217",
+          "type": "ip",
+          "user": "Malwarehunterr",
+          "value": "80.78.26.234"
+        },
+        {
+          "ai": {
+            "family": "Joker",
+            "threat_type": "malware"
+          },
+          "date": "2026-12-21 04:35:56",
+          "tags": [
+            "#Android",
+            "#Trojan",
+            "#malware"
+          ],
+          "tweet": "https://x.com/ReBensk/status/2134870458898219336",
+          "type": "md5",
+          "user": "ReBensk",
+          "value": "ba4fa7516e320dff17678e8a98ef4079"
+        },
+        {
+          "ai": {
+            "family": "Shoulaoshou",
+            "threat_type": "malware"
+          },
+          "date": "2026-12-11 07:38:37",
+          "tags": [
+            "#Android",
+            "#phishing"
+          ],
+          "tweet": "https://x.com/Malwarehunterr/status/2131292557607125117",
+          "type": "domain",
+          "user": "Malwarehunterr",
+          "value": "n3ws.net"
+        },
+        {
+          "ai": {
+            "family": "Gigabud.RAT",
+            "threat_type": "phishing"
+          },
+          "date": "2026-12-11 07:38:37",
+          "tags": [
+            "#Android",
+            "#phishing"
+          ],
+          "tweet": "https://x.com/Malwarehunterr/status/2131292557607125117",
+          "type": "url",
+          "user": "Malwarehunterr",
+          "value": "https://n3ws.net/coretax/"
+        },
+        {
+          "ai": {
+            "family": "Shoulaoshou",
+            "threat_type": "c2"
+          },
+          "date": "2026-12-10 22:03:21",
+          "tags": [
+            "#Android",
+            "#C2",
+            "#RAT",
+            "#malware",
+            "#phishing"
+          ],
+          "tweet": "https://x.com/Malwarehunterr/status/2131147786225889482",
+          "type": "url",
+          "user": "Malwarehunterr",
+          "value": "http://n3ws.net/api/ws/"
+        },
+        {
+          "ai": {
+            "family": "Shoulaoshou",
+            "threat_type": "c2"
+          },
+          "date": "2026-12-10 22:03:21",
+          "tags": [
+            "#Android",
+            "#C2",
+            "#RAT",
+            "#malware",
+            "#phishing"
+          ],
+          "tweet": "https://x.com/Malwarehunterr/status/2131147786225889482",
+          "type": "url",
+          "user": "Malwarehunterr",
+          "value": "http://kefu.n3ws.net/api/ws/"
+        },
+        {
+          "ai": {
+            "family": "Shoulaoshou",
+            "threat_type": "malware"
+          },
+          "date": "2026-12-10 22:03:20",
+          "tags": [
+            "#Android",
+            "#C2",
+            "#RAT",
+            "#malware",
+            "#phishing"
+          ],
+          "tweet": "https://x.com/Malwarehunterr/status/2131147782916608119",
+          "type": "url",
+          "user": "Malwarehunterr",
+          "value": "http://b.000445.com"
+        },
+        {
+          "ai": {
+            "family": "Shoulaoshou",
+            "threat_type": "malware"
+          },
+          "date": "2026-12-10 22:03:20",
+          "net": {
+            "country": "TW",
+            "org": "AS63902 SHINE TELECOM CO., LTD."
+          },
+          "tags": [
+            "#Android",
+            "#C2",
+            "#RAT",
+            "#malware",
+            "#phishing"
+          ],
+          "tweet": "https://x.com/Malwarehunterr/status/2131147782916608119",
+          "type": "ip",
+          "user": "Malwarehunterr",
+          "value": "31.59.166.86"
+        },
+        {
+          "ai": {
+            "threat_type": "scam"
+          },
+          "date": "2026-12-04 17:00:00",
+          "tags": [
+            "#Android"
+          ],
+          "tweet": "https://x.com/Malwarehunterr/status/2128897118563909990",
+          "type": "domain",
+          "user": "Malwarehunterr",
+          "value": "ios.12ok.cn"
+        },
+        {
+          "ai": {
+            "threat_type": "scam"
+          },
+          "date": "2026-12-04 17:00:00",
+          "tags": [
+            "#Android"
+          ],
+          "tweet": "https://x.com/Malwarehunterr/status/2128897118563909990",
+          "type": "url",
+          "user": "Malwarehunterr",
+          "value": "http://ios.12ok.cn"
+        },
+        {
+          "ai": {
+            "threat_type": "scam"
+          },
+          "date": "2026-12-04 17:00:00",
+          "tags": [
+            "#Android"
+          ],
+          "tweet": "https://x.com/Malwarehunterr/status/2128897118563909990",
+          "type": "url",
+          "user": "Malwarehunterr",
+          "value": "http://84ok.cn"
+        },
+        {
+          "ai": {
+            "threat_type": "scam"
+          },
+          "date": "2026-12-04 17:00:00",
+          "tags": [
+            "#Android"
+          ],
+          "tweet": "https://x.com/Malwarehunterr/status/2128897118563909990",
+          "type": "url",
+          "user": "Malwarehunterr",
+          "value": "http://7okx.cn"
+        },
+        {
+          "ai": {
+            "threat_type": "scam"
+          },
+          "date": "2026-12-04 17:00:00",
+          "tags": [
+            "#Android"
+          ],
+          "tweet": "https://x.com/Malwarehunterr/status/2128897118563909990",
+          "type": "url",
+          "user": "Malwarehunterr",
+          "value": "http://5okx.cn"
+        },
+        {
+          "ai": {
+            "threat_type": "scam"
+          },
+          "date": "2026-12-04 17:00:00",
+          "tags": [
+            "#Android"
+          ],
+          "tweet": "https://x.com/Malwarehunterr/status/2128897118563909990",
+          "type": "url",
+          "user": "Malwarehunterr",
+          "value": "http://4okx.cn"
+        },
+        {
+          "ai": {
+            "threat_type": "scam"
+          },
+          "date": "2026-12-04 17:00:00",
+          "tags": [
+            "#Android"
+          ],
+          "tweet": "https://x.com/Malwarehunterr/status/2128897118563909990",
+          "type": "url",
+          "user": "Malwarehunterr",
+          "value": "http://3okx.cn"
+        },
+        {
+          "ai": {
+            "threat_type": "scam"
+          },
+          "date": "2026-12-04 17:00:00",
+          "tags": [
+            "#Android"
+          ],
+          "tweet": "https://x.com/Malwarehunterr/status/2128897118563909990",
+          "type": "url",
+          "user": "Malwarehunterr",
+          "value": "http://2okx.cn"
+        },
+        {
+          "ai": {
+            "threat_type": "scam"
+          },
+          "date": "2026-12-04 17:00:00",
+          "tags": [
+            "#Android"
+          ],
+          "tweet": "https://x.com/Malwarehunterr/status/2128897118563909990",
+          "type": "url",
+          "user": "Malwarehunterr",
+          "value": "http://22ok.cn"
+        },
+        {
+          "ai": {
+            "threat_type": "scam"
+          },
+          "date": "2026-12-04 17:00:00",
+          "tags": [
+            "#Android"
+          ],
+          "tweet": "https://x.com/Malwarehunterr/status/2128897118563909990",
+          "type": "url",
+          "user": "Malwarehunterr",
+          "value": "http://14ok.cn"
+        },
+        {
+          "ai": {
+            "threat_type": "cryptoscam"
+          },
+          "date": "2026-12-04 14:32:27",
+          "tags": [
+            "#Android",
+            "#cryptoscam",
+            "#malware"
+          ],
+          "tweet": "https://x.com/skocherhan/status/2128859986289729902",
+          "type": "domain",
+          "user": "skocherhan",
+          "value": "mitwjnxqvkf.net"
+        },
+        {
+          "ai": {
+            "threat_type": "cryptoscam"
+          },
+          "date": "2026-12-04 14:32:27",
+          "tags": [
+            "#Android",
+            "#cryptoscam",
+            "#malware"
+          ],
+          "tweet": "https://x.com/skocherhan/status/2128859986289729902",
+          "type": "domain",
+          "user": "skocherhan",
+          "value": "jonwrtjdynw.com"
+        },
+        {
+          "ai": {
+            "threat_type": "cryptoscam"
+          },
+          "date": "2026-12-04 14:32:27",
+          "tags": [
+            "#Android",
+            "#cryptoscam",
+            "#malware"
+          ],
+          "tweet": "https://x.com/skocherhan/status/2128859986289729902",
+          "type": "url",
+          "user": "skocherhan",
+          "value": "https://binancezhongwenguanwangdd.org.cn/udjs.js"
+        }
+      ],
+      "last_seen": "2026-12-26",
+      "member_cluster_ids": [
+        "tfc-d64110d8599d"
+      ],
+      "name": "Fake Binance and OKX download sites pushing Android APKs",
+      "related": {
+        "checked_at": "2026-12-27T06:27:25Z",
+        "match_count": 1,
+        "matches": [
+          {
+            "asn": "AS138415",
+            "company": "binance",
+            "domain": "binancezhongwenguanwangdd.org.cn",
+            "match": "exact"
+          }
+        ],
+        "source": "phishunt.io"
+      },
+      "reporters": [
+        "Malwarehunterr",
+        "Merlax_",
+        "ReBensk",
+        "skocherhan"
+      ],
+      "tags": [
+        "#Android",
+        "#C2",
+        "#RAT",
+        "#Trojan",
+        "#cryptoscam",
+        "#malware",
+        "#phishing"
+      ],
+      "targeted_brand": "Binance",
+      "targeted_country": "CN",
+      "targeted_sector": "financial-services",
+      "threat_types": {
+        "c2": 4,
+        "cryptoscam": 14,
+        "malware": 41,
+        "phishing": 1,
+        "scam": 38
+      },
+      "ttps": [
+        "T1657",
+        "T1608.001",
+        "T1583.001"
+      ],
+      "types": {
+        "domain": 33,
+        "ip": 6,
+        "md5": 3,
+        "sha256": 5,
+        "url": 51
       }
     },
     {
@@ -1021,7 +1546,7 @@
         }
       ],
       "ioc_count": 95,
-      "ioc_count_1d": 2,
+      "ioc_count_1d": 0,
       "ioc_count_30d": 95,
       "ioc_count_7d": 2,
       "iocs": [
@@ -1397,534 +1922,6 @@
     },
     {
       "activity": {
-        "2026-11-27": 5,
-        "2026-12-04": 52,
-        "2026-12-10": 25,
-        "2026-12-11": 2,
-        "2026-12-15": 1,
-        "2026-12-21": 2
-      },
-      "anchors": {
-        "registered_domains": [
-          "000445.com",
-          "12ok.cn",
-          "14ok.cn",
-          "22ok.cn",
-          "2okx.cn",
-          "3okx.cn",
-          "4okx.cn",
-          "5okx.cn",
-          "7okx.cn",
-          "84ok.cn",
-          "8okx.cn",
-          "8skw.com",
-          "9okx.cn",
-          "binancezhongwenguanwangdd.org.cn",
-          "cc-okx.sh.cn",
-          "cineva.online",
-          "dkgwpqxvfnr.com",
-          "grting.sbs",
-          "jonwrtjdynw.com",
-          "mitwjnxqvkf.net",
-          "n3ws.net",
-          "okx10.cn",
-          "ouegw.org.cn",
-          "qrptnfjltch.com",
-          "usdtguanw.com.cn",
-          "xn--ghqs99cosdf29b.com"
-        ],
-        "tags": [
-          "#Android",
-          "#cryptoscam"
-        ],
-        "url_path_patterns": [
-          "/api/ws",
-          "/coretax",
-          "/udjs.js",
-          "/upgradeapp/android_ACEN.apk",
-          "/upgradeapp/android_N.apk",
-          "/zh-hans/join"
-        ]
-      },
-      "confidence": "medium",
-      "context": "Chinese-language lookalike sites on .cn domains push APKs posing as Binance and OKX apps. Enrichment also ties part of the set to a Shoulaoshou Android RAT panel and BTMOB.",
-      "enriched_count": 87,
-      "families": {
-        "BTMOB": 5,
-        "Gigabud.RAT": 1,
-        "Joker": 3,
-        "Shoulaoshou": 26
-      },
-      "first_seen": "2026-11-27",
-      "history": {
-        "by_pattern": [],
-        "domains_365d": 26,
-        "first_seen_365d": "2026-11-27",
-        "iocs_365d": 71,
-        "iocs_before_window": 0,
-        "last_seen_365d": "2026-12-11",
-        "window_days": 365
-      },
-      "id": "tfc-d64110d8599d",
-      "infra": [
-        {
-          "country": "TW",
-          "ip_count": 3,
-          "org": "AS63902 SHINE TELECOM CO., LTD."
-        },
-        {
-          "country": "TW",
-          "ip_count": 1,
-          "org": "AS3462 Data Communication Business Group"
-        },
-        {
-          "country": "PE",
-          "ip_count": 1,
-          "org": "AS58061 Scalaxy B.V."
-        }
-      ],
-      "ioc_count": 87,
-      "ioc_count_1d": 0,
-      "ioc_count_30d": 87,
-      "ioc_count_7d": 2,
-      "iocs": [
-        {
-          "ai": {
-            "family": "Joker",
-            "threat_type": "malware"
-          },
-          "date": "2026-12-21 04:35:56",
-          "tags": [
-            "#Android",
-            "#Trojan",
-            "#malware"
-          ],
-          "tweet": "https://x.com/ReBensk/status/2134870458898219336",
-          "type": "md5",
-          "user": "ReBensk",
-          "value": "ba4fa7516e320dff17678e8a98ef4079"
-        },
-        {
-          "ai": {
-            "family": "Shoulaoshou",
-            "threat_type": "malware"
-          },
-          "date": "2026-12-11 07:38:37",
-          "tags": [
-            "#Android",
-            "#phishing"
-          ],
-          "tweet": "https://x.com/Malwarehunterr/status/2131292557607125117",
-          "type": "domain",
-          "user": "Malwarehunterr",
-          "value": "n3ws.net"
-        },
-        {
-          "ai": {
-            "family": "Gigabud.RAT",
-            "threat_type": "phishing"
-          },
-          "date": "2026-12-11 07:38:37",
-          "tags": [
-            "#Android",
-            "#phishing"
-          ],
-          "tweet": "https://x.com/Malwarehunterr/status/2131292557607125117",
-          "type": "url",
-          "user": "Malwarehunterr",
-          "value": "https://n3ws.net/coretax/"
-        },
-        {
-          "ai": {
-            "family": "Shoulaoshou",
-            "threat_type": "c2"
-          },
-          "date": "2026-12-10 22:03:21",
-          "tags": [
-            "#Android",
-            "#C2",
-            "#RAT",
-            "#malware",
-            "#phishing"
-          ],
-          "tweet": "https://x.com/Malwarehunterr/status/2131147786225889482",
-          "type": "url",
-          "user": "Malwarehunterr",
-          "value": "http://n3ws.net/api/ws/"
-        },
-        {
-          "ai": {
-            "family": "Shoulaoshou",
-            "threat_type": "c2"
-          },
-          "date": "2026-12-10 22:03:21",
-          "tags": [
-            "#Android",
-            "#C2",
-            "#RAT",
-            "#malware",
-            "#phishing"
-          ],
-          "tweet": "https://x.com/Malwarehunterr/status/2131147786225889482",
-          "type": "url",
-          "user": "Malwarehunterr",
-          "value": "http://kefu.n3ws.net/api/ws/"
-        },
-        {
-          "ai": {
-            "family": "Shoulaoshou",
-            "threat_type": "malware"
-          },
-          "date": "2026-12-10 22:03:20",
-          "tags": [
-            "#Android",
-            "#C2",
-            "#RAT",
-            "#malware",
-            "#phishing"
-          ],
-          "tweet": "https://x.com/Malwarehunterr/status/2131147782916608119",
-          "type": "url",
-          "user": "Malwarehunterr",
-          "value": "http://b.000445.com"
-        },
-        {
-          "ai": {
-            "family": "Shoulaoshou",
-            "threat_type": "malware"
-          },
-          "date": "2026-12-10 22:03:20",
-          "tags": [
-            "#Android",
-            "#C2",
-            "#RAT",
-            "#malware",
-            "#phishing"
-          ],
-          "tweet": "https://x.com/Malwarehunterr/status/2131147782916608119",
-          "type": "url",
-          "user": "Malwarehunterr",
-          "value": "http://8skw.com"
-        },
-        {
-          "ai": {
-            "family": "Shoulaoshou",
-            "threat_type": "malware"
-          },
-          "date": "2026-12-10 22:03:20",
-          "tags": [
-            "#Android",
-            "#C2",
-            "#RAT",
-            "#malware",
-            "#phishing"
-          ],
-          "tweet": "https://x.com/Malwarehunterr/status/2131147782916608119",
-          "type": "url",
-          "user": "Malwarehunterr",
-          "value": "http://31.59.166.86"
-        },
-        {
-          "ai": {
-            "family": "Shoulaoshou",
-            "threat_type": "malware"
-          },
-          "date": "2026-12-10 22:03:20",
-          "tags": [
-            "#Android",
-            "#C2",
-            "#RAT",
-            "#malware",
-            "#phishing"
-          ],
-          "tweet": "https://x.com/Malwarehunterr/status/2131147782916608119",
-          "type": "sha256",
-          "user": "Malwarehunterr",
-          "value": "a24f367a80d37dcad6c3395ed5d4e971922de37de8dd0939e8a2861269e4a6d4"
-        },
-        {
-          "ai": {
-            "family": "Shoulaoshou",
-            "threat_type": "malware"
-          },
-          "date": "2026-12-10 22:03:20",
-          "net": {
-            "country": "TW",
-            "org": "AS63902 SHINE TELECOM CO., LTD."
-          },
-          "tags": [
-            "#Android",
-            "#C2",
-            "#RAT",
-            "#malware",
-            "#phishing"
-          ],
-          "tweet": "https://x.com/Malwarehunterr/status/2131147782916608119",
-          "type": "ip",
-          "user": "Malwarehunterr",
-          "value": "31.59.166.86"
-        },
-        {
-          "ai": {
-            "threat_type": "scam"
-          },
-          "date": "2026-12-04 17:00:00",
-          "tags": [
-            "#Android"
-          ],
-          "tweet": "https://x.com/Malwarehunterr/status/2128897118563909990",
-          "type": "domain",
-          "user": "Malwarehunterr",
-          "value": "ios.12ok.cn"
-        },
-        {
-          "ai": {
-            "threat_type": "scam"
-          },
-          "date": "2026-12-04 17:00:00",
-          "tags": [
-            "#Android"
-          ],
-          "tweet": "https://x.com/Malwarehunterr/status/2128897118563909990",
-          "type": "url",
-          "user": "Malwarehunterr",
-          "value": "http://ios.12ok.cn"
-        },
-        {
-          "ai": {
-            "threat_type": "scam"
-          },
-          "date": "2026-12-04 17:00:00",
-          "tags": [
-            "#Android"
-          ],
-          "tweet": "https://x.com/Malwarehunterr/status/2128897118563909990",
-          "type": "url",
-          "user": "Malwarehunterr",
-          "value": "http://9okx.cn"
-        },
-        {
-          "ai": {
-            "threat_type": "scam"
-          },
-          "date": "2026-12-04 17:00:00",
-          "tags": [
-            "#Android"
-          ],
-          "tweet": "https://x.com/Malwarehunterr/status/2128897118563909990",
-          "type": "url",
-          "user": "Malwarehunterr",
-          "value": "http://8okx.cn"
-        },
-        {
-          "ai": {
-            "threat_type": "scam"
-          },
-          "date": "2026-12-04 17:00:00",
-          "tags": [
-            "#Android"
-          ],
-          "tweet": "https://x.com/Malwarehunterr/status/2128897118563909990",
-          "type": "url",
-          "user": "Malwarehunterr",
-          "value": "http://84ok.cn"
-        },
-        {
-          "ai": {
-            "threat_type": "scam"
-          },
-          "date": "2026-12-04 17:00:00",
-          "tags": [
-            "#Android"
-          ],
-          "tweet": "https://x.com/Malwarehunterr/status/2128897118563909990",
-          "type": "url",
-          "user": "Malwarehunterr",
-          "value": "http://7okx.cn"
-        },
-        {
-          "ai": {
-            "threat_type": "scam"
-          },
-          "date": "2026-12-04 17:00:00",
-          "tags": [
-            "#Android"
-          ],
-          "tweet": "https://x.com/Malwarehunterr/status/2128897118563909990",
-          "type": "url",
-          "user": "Malwarehunterr",
-          "value": "http://5okx.cn"
-        },
-        {
-          "ai": {
-            "threat_type": "scam"
-          },
-          "date": "2026-12-04 17:00:00",
-          "tags": [
-            "#Android"
-          ],
-          "tweet": "https://x.com/Malwarehunterr/status/2128897118563909990",
-          "type": "url",
-          "user": "Malwarehunterr",
-          "value": "http://4okx.cn"
-        },
-        {
-          "ai": {
-            "threat_type": "scam"
-          },
-          "date": "2026-12-04 17:00:00",
-          "tags": [
-            "#Android"
-          ],
-          "tweet": "https://x.com/Malwarehunterr/status/2128897118563909990",
-          "type": "url",
-          "user": "Malwarehunterr",
-          "value": "http://3okx.cn"
-        },
-        {
-          "ai": {
-            "threat_type": "scam"
-          },
-          "date": "2026-12-04 17:00:00",
-          "tags": [
-            "#Android"
-          ],
-          "tweet": "https://x.com/Malwarehunterr/status/2128897118563909990",
-          "type": "url",
-          "user": "Malwarehunterr",
-          "value": "http://2okx.cn"
-        },
-        {
-          "ai": {
-            "threat_type": "scam"
-          },
-          "date": "2026-12-04 17:00:00",
-          "tags": [
-            "#Android"
-          ],
-          "tweet": "https://x.com/Malwarehunterr/status/2128897118563909990",
-          "type": "url",
-          "user": "Malwarehunterr",
-          "value": "http://22ok.cn"
-        },
-        {
-          "ai": {
-            "threat_type": "scam"
-          },
-          "date": "2026-12-04 17:00:00",
-          "tags": [
-            "#Android"
-          ],
-          "tweet": "https://x.com/Malwarehunterr/status/2128897118563909990",
-          "type": "url",
-          "user": "Malwarehunterr",
-          "value": "http://14ok.cn"
-        },
-        {
-          "ai": {
-            "threat_type": "cryptoscam"
-          },
-          "date": "2026-12-04 14:32:27",
-          "tags": [
-            "#Android",
-            "#cryptoscam",
-            "#malware"
-          ],
-          "tweet": "https://x.com/skocherhan/status/2128859986289729902",
-          "type": "domain",
-          "user": "skocherhan",
-          "value": "mitwjnxqvkf.net"
-        },
-        {
-          "ai": {
-            "threat_type": "cryptoscam"
-          },
-          "date": "2026-12-04 14:32:27",
-          "tags": [
-            "#Android",
-            "#cryptoscam",
-            "#malware"
-          ],
-          "tweet": "https://x.com/skocherhan/status/2128859986289729902",
-          "type": "domain",
-          "user": "skocherhan",
-          "value": "jonwrtjdynw.com"
-        },
-        {
-          "ai": {
-            "threat_type": "cryptoscam"
-          },
-          "date": "2026-12-04 14:32:27",
-          "tags": [
-            "#Android",
-            "#cryptoscam",
-            "#malware"
-          ],
-          "tweet": "https://x.com/skocherhan/status/2128859986289729902",
-          "type": "url",
-          "user": "skocherhan",
-          "value": "https://binancezhongwenguanwangdd.org.cn/udjs.js"
-        }
-      ],
-      "last_seen": "2026-12-21",
-      "member_cluster_ids": [
-        "tfc-d64110d8599d"
-      ],
-      "name": "Fake Binance and OKX download sites pushing Android APKs",
-      "related": {
-        "checked_at": "2026-12-26T06:28:19Z",
-        "match_count": 1,
-        "matches": [
-          {
-            "asn": "AS138415",
-            "company": "binance",
-            "domain": "binancezhongwenguanwangdd.org.cn",
-            "match": "exact"
-          }
-        ],
-        "source": "phishunt.io"
-      },
-      "reporters": [
-        "Malwarehunterr",
-        "Merlax_",
-        "ReBensk",
-        "skocherhan"
-      ],
-      "tags": [
-        "#Android",
-        "#C2",
-        "#RAT",
-        "#Trojan",
-        "#cryptoscam",
-        "#malware",
-        "#phishing"
-      ],
-      "targeted_brand": "Binance",
-      "targeted_country": "CN",
-      "targeted_sector": "financial-services",
-      "threat_types": {
-        "c2": 4,
-        "cryptoscam": 14,
-        "malware": 30,
-        "phishing": 1,
-        "scam": 38
-      },
-      "ttps": [
-        "T1657",
-        "T1608.001",
-        "T1583.001"
-      ],
-      "types": {
-        "domain": 32,
-        "ip": 5,
-        "md5": 3,
-        "sha256": 4,
-        "url": 43
-      }
-    },
-    {
-      "activity": {
-        "2026-11-26": 7,
         "2026-11-27": 7,
         "2026-11-30": 4,
         "2026-12-01": 3,
@@ -1939,7 +1936,8 @@
         "2026-12-16": 4,
         "2026-12-22": 4,
         "2026-12-23": 3,
-        "2026-12-24": 3
+        "2026-12-24": 3,
+        "2026-12-26": 4
       },
       "anchors": {
         "registered_domains": [],
@@ -1950,22 +1948,22 @@
       },
       "confidence": "medium",
       "context": "A bucket of IP addresses attributed to the Sliver C2 framework, with enrichment citing Shodan results. No domains or lure content are present.",
-      "enriched_count": 68,
+      "enriched_count": 62,
       "families": {
-        "Sliver": 68
+        "Sliver": 62
       },
-      "first_seen": "2026-11-26",
+      "first_seen": "2026-11-27",
       "id": "tfc-037f20476929",
       "infra": [
-        {
-          "country": "HK",
-          "ip_count": 5,
-          "org": "AS401701 cognetcloud INC"
-        },
         {
           "country": "DE",
           "ip_count": 4,
           "org": "AS14061 DigitalOcean, LLC"
+        },
+        {
+          "country": "HK",
+          "ip_count": 4,
+          "org": "AS401701 cognetcloud INC"
         },
         {
           "country": "CN",
@@ -1980,17 +1978,17 @@
         {
           "country": "HK",
           "ip_count": 3,
-          "org": "AS8075 Microsoft Corporation"
-        },
-        {
-          "country": "US",
-          "ip_count": 2,
-          "org": "AS36352 HostPapa"
+          "org": "AS401696 cognetcloud INC"
         },
         {
           "country": "HK",
+          "ip_count": 3,
+          "org": "AS8075 Microsoft Corporation"
+        },
+        {
+          "country": "JP",
           "ip_count": 2,
-          "org": "AS401696 cognetcloud INC"
+          "org": "AS152194 CTG Server Limited"
         },
         {
           "country": "NL",
@@ -2015,6 +2013,11 @@
         {
           "country": "HK",
           "ip_count": 1,
+          "org": "AS133398 Tele Asia Limited"
+        },
+        {
+          "country": "HK",
+          "ip_count": 1,
           "org": "AS139659 LUCIDACLOUD LIMITED"
         },
         {
@@ -2031,16 +2034,6 @@
           "country": "ID",
           "ip_count": 1,
           "org": "AS151000 PT Awan Data Indonesia"
-        },
-        {
-          "country": "JP",
-          "ip_count": 1,
-          "org": "AS152194 CTG Server Limited"
-        },
-        {
-          "country": "ID",
-          "ip_count": 1,
-          "org": "AS154896 CV Griya Cloud Server"
         },
         {
           "country": "SG",
@@ -2066,6 +2059,11 @@
           "country": "US",
           "ip_count": 1,
           "org": "AS206216 Advin Services LLC"
+        },
+        {
+          "country": "HK",
+          "ip_count": 1,
+          "org": "AS210699 WEDEPLOY SAS"
         },
         {
           "country": "US",
@@ -2103,6 +2101,11 @@
           "org": "AS329278 Truehost Cloud Limited"
         },
         {
+          "country": "US",
+          "ip_count": 1,
+          "org": "AS36352 HostPapa"
+        },
+        {
           "country": "CN",
           "ip_count": 1,
           "org": "AS37963 Hangzhou Alibaba Advertising Co.,Ltd."
@@ -2126,11 +2129,6 @@
           "country": "HK",
           "ip_count": 1,
           "org": "AS42960 VH Global Limited"
-        },
-        {
-          "country": "CN",
-          "ip_count": 1,
-          "org": "AS4816 China Telecom (Group)"
         },
         {
           "country": "AE",
@@ -2173,11 +2171,83 @@
           "org": "AS906 DMIT Cloud Services"
         }
       ],
-      "ioc_count": 68,
-      "ioc_count_1d": 0,
-      "ioc_count_30d": 68,
-      "ioc_count_7d": 10,
+      "ioc_count": 65,
+      "ioc_count_1d": 4,
+      "ioc_count_30d": 65,
+      "ioc_count_7d": 14,
       "iocs": [
+        {
+          "ai": {
+            "family": "Sliver",
+            "threat_type": "c2"
+          },
+          "date": "2026-12-26 18:58:54",
+          "net": {
+            "country": "HK",
+            "org": "AS210699 WEDEPLOY SAS"
+          },
+          "tags": [
+            "#malware"
+          ],
+          "tweet": "https://x.com/orlof_v/status/2136899573851521073",
+          "type": "ip",
+          "user": "orlof_v",
+          "value": "193.108.56.154"
+        },
+        {
+          "ai": {
+            "family": "Sliver",
+            "threat_type": "c2"
+          },
+          "date": "2026-12-26 18:58:54",
+          "net": {
+            "country": "HK",
+            "org": "AS152194 CTG Server Limited"
+          },
+          "tags": [
+            "#malware"
+          ],
+          "tweet": "https://x.com/orlof_v/status/2136899573851521073",
+          "type": "ip",
+          "user": "orlof_v",
+          "value": "137.220.205.99"
+        },
+        {
+          "ai": {
+            "family": "Sliver",
+            "threat_type": "c2"
+          },
+          "date": "2026-12-26 18:58:54",
+          "net": {
+            "country": "HK",
+            "org": "AS401696 cognetcloud INC"
+          },
+          "tags": [
+            "#malware"
+          ],
+          "tweet": "https://x.com/orlof_v/status/2136899573851521073",
+          "type": "ip",
+          "user": "orlof_v",
+          "value": "114.134.185.226"
+        },
+        {
+          "ai": {
+            "family": "Sliver",
+            "threat_type": "c2"
+          },
+          "date": "2026-12-26 18:58:54",
+          "net": {
+            "country": "HK",
+            "org": "AS133398 Tele Asia Limited"
+          },
+          "tags": [
+            "#malware"
+          ],
+          "tweet": "https://x.com/orlof_v/status/2136899573851521073",
+          "type": "ip",
+          "user": "orlof_v",
+          "value": "103.16.231.43"
+        },
         {
           "ai": {
             "family": "Sliver",
@@ -2533,78 +2603,6 @@
           "value": "156.233.233.67"
         },
         {
-          "ai": {
-            "family": "Sliver",
-            "threat_type": "c2"
-          },
-          "date": "2026-12-13 12:35:12",
-          "net": {
-            "country": "US",
-            "org": "AS14061 DigitalOcean, LLC"
-          },
-          "tags": [
-            "#malware"
-          ],
-          "tweet": "https://x.com/orlof_v/status/2132091969405120721",
-          "type": "ip",
-          "user": "orlof_v",
-          "value": "147.182.234.126"
-        },
-        {
-          "ai": {
-            "family": "Sliver",
-            "threat_type": "c2"
-          },
-          "date": "2026-12-13 12:35:12",
-          "net": {
-            "country": "DE",
-            "org": "AS31898 Oracle Corporation"
-          },
-          "tags": [
-            "#malware"
-          ],
-          "tweet": "https://x.com/orlof_v/status/2132091969405120721",
-          "type": "ip",
-          "user": "orlof_v",
-          "value": "130.61.220.193"
-        },
-        {
-          "ai": {
-            "family": "Sliver",
-            "threat_type": "c2"
-          },
-          "date": "2026-12-13 12:35:12",
-          "net": {
-            "country": "CN",
-            "org": "AS45090 Shenzhen Tencent Computer Systems Company Limited"
-          },
-          "tags": [
-            "#malware"
-          ],
-          "tweet": "https://x.com/orlof_v/status/2132091969405120721",
-          "type": "ip",
-          "user": "orlof_v",
-          "value": "106.52.100.178"
-        },
-        {
-          "ai": {
-            "family": "Sliver",
-            "threat_type": "c2"
-          },
-          "date": "2026-11-27 11:36:06",
-          "tags": [
-            "#Sliver"
-          ],
-          "tweet": "https://x.com/skocherhan/status/2126278888607142010",
-          "type": "url",
-          "user": "skocherhan",
-          "value": "http://203.160.52.65"
-        },
-        {
-          "ai": {
-            "family": "Sliver",
-            "threat_type": "c2"
-          },
           "date": "2026-11-27 11:36:06",
           "tags": [
             "#Sliver"
@@ -2615,7 +2613,7 @@
           "value": "669e6059475fcfc115bc8f49b0d53a8111448491970956763af85c24b576b5e9"
         }
       ],
-      "last_seen": "2026-12-24",
+      "last_seen": "2026-12-26",
       "member_cluster_ids": [
         "tfc-037f20476929"
       ],
@@ -2623,8 +2621,7 @@
       "reporters": [
         "Seifreed",
         "orlof_v",
-        "skocherhan",
-        "smica83"
+        "skocherhan"
       ],
       "tags": [
         "#Sliver",
@@ -2634,7 +2631,7 @@
       "targeted_country": null,
       "targeted_sector": null,
       "threat_types": {
-        "c2": 65,
+        "c2": 59,
         "malware": 3
       },
       "ttps": [
@@ -2642,9 +2639,9 @@
         "T1071.001"
       ],
       "types": {
-        "ip": 64,
-        "sha256": 2,
-        "url": 2
+        "ip": 63,
+        "sha256": 1,
+        "url": 1
       }
     },
     {
@@ -2706,7 +2703,7 @@
       "ioc_count": 42,
       "ioc_count_1d": 0,
       "ioc_count_30d": 42,
-      "ioc_count_7d": 22,
+      "ioc_count_7d": 18,
       "iocs": [
         {
           "ai": {
@@ -3070,6 +3067,387 @@
       "types": {
         "domain": 21,
         "url": 21
+      }
+    },
+    {
+      "activity": {
+        "2026-12-10": 2,
+        "2026-12-20": 2,
+        "2026-12-21": 11,
+        "2026-12-22": 8,
+        "2026-12-23": 5,
+        "2026-12-24": 4
+      },
+      "anchors": {
+        "registered_domains": [
+          "aiwuuw.com",
+          "bizmonit.com",
+          "klub1.com",
+          "pdcore01.com",
+          "sabis.net",
+          "walletalert.app",
+          "ypnfeo.cc"
+        ],
+        "tags": [],
+        "url_path_patterns": []
+      },
+      "confidence": "medium",
+      "context": "Domains tied by enrichment to an injected JS loader that sends iOS visitors to Coruna, DarkSword or C10 exploit chains by version. Covers aiwuuw.com, klub1.com and bizmonit.com, plus pdcore01.com, a fake WalletAlert site and reportedly compromised Volvo and school network (sabis.net) sites serving the same exploit kits.",
+      "enriched_count": 32,
+      "families": {
+        "Coruna": 24,
+        "DarkSword": 4
+      },
+      "first_seen": "2026-12-10",
+      "history": {
+        "by_pattern": [],
+        "domains_365d": 7,
+        "first_seen_365d": "2026-10-19",
+        "iocs_365d": 35,
+        "iocs_before_window": 3,
+        "last_seen_365d": "2026-12-24",
+        "window_days": 365
+      },
+      "id": "tfc-e3c02bf4dc0e",
+      "ioc_count": 32,
+      "ioc_count_1d": 0,
+      "ioc_count_30d": 32,
+      "ioc_count_7d": 30,
+      "iocs": [
+        {
+          "ai": {
+            "family": "Coruna",
+            "threat_type": "malware"
+          },
+          "date": "2026-12-24 14:50:46",
+          "tags": [],
+          "tweet": "https://x.com/Cybeyes/status/2136112352793682047",
+          "type": "domain",
+          "user": "Cybeyes",
+          "value": "pdcore01.com"
+        },
+        {
+          "ai": {
+            "family": "Coruna",
+            "threat_type": "malware"
+          },
+          "date": "2026-12-24 14:50:46",
+          "tags": [],
+          "tweet": "https://x.com/Cybeyes/status/2136112352793682047",
+          "type": "url",
+          "user": "Cybeyes",
+          "value": "http://pdcore01.com"
+        },
+        {
+          "ai": {
+            "family": "Coruna",
+            "threat_type": "malware"
+          },
+          "date": "2026-12-24 11:13:10",
+          "tags": [],
+          "tweet": "https://x.com/urlyzeio/status/2136057593109819816",
+          "type": "domain",
+          "user": "urlyzeio",
+          "value": "walletalert.app"
+        },
+        {
+          "ai": {
+            "family": "Coruna",
+            "threat_type": "malware"
+          },
+          "date": "2026-12-24 11:13:10",
+          "tags": [],
+          "tweet": "https://x.com/urlyzeio/status/2136057593109819816",
+          "type": "url",
+          "user": "urlyzeio",
+          "value": "http://walletalert.app"
+        },
+        {
+          "ai": {
+            "family": "Coruna",
+            "threat_type": "malware"
+          },
+          "date": "2026-12-23 16:00:52",
+          "tags": [],
+          "tweet": "https://x.com/scanmalware/status/2135767605528985970",
+          "type": "url",
+          "user": "scanmalware",
+          "value": "http://walletalert.app"
+        },
+        {
+          "ai": {
+            "threat_type": "vulnerability"
+          },
+          "date": "2026-12-23 15:32:53",
+          "tags": [],
+          "tweet": "https://x.com/blackorbird/status/2135760562336514246",
+          "type": "domain",
+          "user": "blackorbird",
+          "value": "sabis.net"
+        },
+        {
+          "ai": {
+            "threat_type": "vulnerability"
+          },
+          "date": "2026-12-23 15:32:53",
+          "tags": [],
+          "tweet": "https://x.com/blackorbird/status/2135760562336514246",
+          "type": "url",
+          "user": "blackorbird",
+          "value": "http://sabis.net"
+        },
+        {
+          "ai": {
+            "family": "Coruna",
+            "threat_type": "malware"
+          },
+          "date": "2026-12-23 01:04:56",
+          "tags": [],
+          "tweet": "https://x.com/masaomi346/status/2135542134833098923",
+          "type": "domain",
+          "user": "masaomi346",
+          "value": "walletalert.app"
+        },
+        {
+          "ai": {
+            "family": "Coruna",
+            "threat_type": "malware"
+          },
+          "date": "2026-12-22 16:46:56",
+          "tags": [],
+          "tweet": "https://x.com/Cybeyes/status/2135416809092247629",
+          "type": "domain",
+          "user": "Cybeyes",
+          "value": "pdcore01.com"
+        },
+        {
+          "ai": {
+            "family": "Coruna",
+            "threat_type": "vulnerability"
+          },
+          "date": "2026-12-22 16:46:56",
+          "tags": [],
+          "tweet": "https://x.com/Cybeyes/status/2135416809092247629",
+          "type": "domain",
+          "user": "Cybeyes",
+          "value": "klub1.com"
+        },
+        {
+          "ai": {
+            "family": "Coruna",
+            "threat_type": "vulnerability"
+          },
+          "date": "2026-12-22 16:46:56",
+          "tags": [],
+          "tweet": "https://x.com/Cybeyes/status/2135416809092247629",
+          "type": "url",
+          "user": "Cybeyes",
+          "value": "http://www.aiwuuw.com"
+        },
+        {
+          "ai": {
+            "family": "Coruna",
+            "threat_type": "malware"
+          },
+          "date": "2026-12-22 16:46:56",
+          "tags": [],
+          "tweet": "https://x.com/Cybeyes/status/2135416809092247629",
+          "type": "url",
+          "user": "Cybeyes",
+          "value": "http://pdcore01.com"
+        },
+        {
+          "ai": {
+            "family": "Coruna",
+            "threat_type": "vulnerability"
+          },
+          "date": "2026-12-22 16:46:56",
+          "tags": [],
+          "tweet": "https://x.com/Cybeyes/status/2135416809092247629",
+          "type": "url",
+          "user": "Cybeyes",
+          "value": "http://klub1.com"
+        },
+        {
+          "ai": {
+            "family": "Coruna",
+            "threat_type": "vulnerability"
+          },
+          "date": "2026-12-22 16:46:56",
+          "tags": [],
+          "tweet": "https://x.com/Cybeyes/status/2135416809092247629",
+          "type": "url",
+          "user": "Cybeyes",
+          "value": "http://bizmonit.com"
+        },
+        {
+          "ai": {
+            "family": "Coruna",
+            "threat_type": "vulnerability"
+          },
+          "date": "2026-12-22 16:46:56",
+          "tags": [],
+          "tweet": "https://x.com/Cybeyes/status/2135416809092247629",
+          "type": "domain",
+          "user": "Cybeyes",
+          "value": "bizmonit.com"
+        },
+        {
+          "ai": {
+            "family": "Coruna",
+            "threat_type": "vulnerability"
+          },
+          "date": "2026-12-22 16:46:56",
+          "tags": [],
+          "tweet": "https://x.com/Cybeyes/status/2135416809092247629",
+          "type": "domain",
+          "user": "Cybeyes",
+          "value": "aiwuuw.com"
+        },
+        {
+          "ai": {
+            "family": "Coruna",
+            "threat_type": "malware"
+          },
+          "date": "2026-12-21 20:03:39",
+          "tags": [],
+          "tweet": "https://x.com/LandscapeThreat/status/2135103927796302267",
+          "type": "domain",
+          "user": "LandscapeThreat",
+          "value": "pdcore01.com"
+        },
+        {
+          "ai": {
+            "family": "DarkSword",
+            "threat_type": "vulnerability"
+          },
+          "date": "2026-12-21 13:22:46",
+          "tags": [],
+          "tweet": "https://x.com/LupovisDefence/status/2135003040927056043",
+          "type": "domain",
+          "user": "LupovisDefence",
+          "value": "ypnfeo.cc"
+        },
+        {
+          "ai": {
+            "family": "DarkSword",
+            "threat_type": "vulnerability"
+          },
+          "date": "2026-12-21 13:22:46",
+          "tags": [],
+          "tweet": "https://x.com/LupovisDefence/status/2135003040927056043",
+          "type": "url",
+          "user": "LupovisDefence",
+          "value": "http://ypnfeo.cc"
+        },
+        {
+          "ai": {
+            "family": "Coruna",
+            "threat_type": "vulnerability"
+          },
+          "date": "2026-12-21 08:10:19",
+          "tags": [],
+          "tweet": "https://x.com/Malwarehunterr/status/2134924412092899647",
+          "type": "domain",
+          "user": "Malwarehunterr",
+          "value": "klub1.com"
+        },
+        {
+          "ai": {
+            "family": "Coruna",
+            "threat_type": "vulnerability"
+          },
+          "date": "2026-12-21 08:10:19",
+          "tags": [],
+          "tweet": "https://x.com/Malwarehunterr/status/2134924412092899647",
+          "type": "url",
+          "user": "Malwarehunterr",
+          "value": "http://www.aiwuuw.com"
+        },
+        {
+          "ai": {
+            "family": "Coruna",
+            "threat_type": "vulnerability"
+          },
+          "date": "2026-12-21 08:10:19",
+          "tags": [],
+          "tweet": "https://x.com/Malwarehunterr/status/2134924412092899647",
+          "type": "url",
+          "user": "Malwarehunterr",
+          "value": "http://bizmonit.com"
+        },
+        {
+          "ai": {
+            "family": "Coruna",
+            "threat_type": "vulnerability"
+          },
+          "date": "2026-12-21 08:10:19",
+          "tags": [],
+          "tweet": "https://x.com/Malwarehunterr/status/2134924412092899647",
+          "type": "url",
+          "user": "Malwarehunterr",
+          "value": "http://aiwuuw.com"
+        },
+        {
+          "ai": {
+            "family": "DarkSword",
+            "threat_type": "vulnerability"
+          },
+          "date": "2026-12-20 09:43:26",
+          "tags": [],
+          "tweet": "https://x.com/Scott_Helme/status/2134585459745366241",
+          "type": "domain",
+          "user": "Scott_Helme",
+          "value": "ypnfeo.cc"
+        },
+        {
+          "ai": {
+            "threat_type": "vulnerability"
+          },
+          "date": "2026-12-10 18:31:23",
+          "tags": [],
+          "tweet": "https://x.com/Scott_Helme/status/2131094443910471783",
+          "type": "domain",
+          "user": "Scott_Helme",
+          "value": "sabis.net"
+        }
+      ],
+      "last_seen": "2026-12-24",
+      "member_cluster_ids": [
+        "tfc-e3c02bf4dc0e",
+        "tfc-4efec515d6bf",
+        "tfc-612d58afe219",
+        "tfc-48283a788b8e",
+        "tfc-fffbfa1346df",
+        "tfc-5a9b71453a0a",
+        "tfc-5df2ce17a8f6"
+      ],
+      "name": "Compromised-site JS loader routing iOS visitors to exploit chains",
+      "reporters": [
+        "Cybeyes",
+        "LandscapeThreat",
+        "LupovisDefence",
+        "Malwarehunterr",
+        "Scott_Helme",
+        "blackorbird",
+        "masaomi346",
+        "scanmalware",
+        "urlyzeio"
+      ],
+      "tags": [],
+      "targeted_brand": null,
+      "targeted_country": null,
+      "targeted_sector": null,
+      "threat_types": {
+        "malware": 11,
+        "vulnerability": 21
+      },
+      "ttps": [
+        "T1583.001"
+      ],
+      "types": {
+        "domain": 15,
+        "url": 17
       }
     },
     {
@@ -4341,334 +4719,6 @@
     },
     {
       "activity": {
-        "2026-12-19": 2,
-        "2026-12-20": 2,
-        "2026-12-21": 2,
-        "2026-12-22": 2,
-        "2026-12-23": 3,
-        "2026-12-24": 10
-      },
-      "anchors": {
-        "registered_domains": [
-          "mornlaser.com",
-          "pdcore01.com",
-          "vijaysales.com",
-          "walletalert.app"
-        ],
-        "tags": [],
-        "url_path_patterns": []
-      },
-      "confidence": "medium",
-      "context": "Domains tied by enrichment to the same iOS exploit kit chains: mornlaser.com country subdomains, pdcore01.com, a fake WalletAlert site, and a retail site reported as injected with DarkSword.",
-      "enriched_count": 21,
-      "families": {
-        "Coruna": 11,
-        "DarkSword": 10
-      },
-      "first_seen": "2026-12-19",
-      "history": {
-        "by_pattern": [],
-        "domains_365d": 4,
-        "first_seen_365d": "2026-12-19",
-        "iocs_365d": 21,
-        "iocs_before_window": 0,
-        "last_seen_365d": "2026-12-24",
-        "window_days": 365
-      },
-      "id": "tfc-5c68c9950e83",
-      "ioc_count": 21,
-      "ioc_count_1d": 0,
-      "ioc_count_30d": 21,
-      "ioc_count_7d": 21,
-      "iocs": [
-        {
-          "ai": {
-            "family": "DarkSword",
-            "threat_type": "malware"
-          },
-          "date": "2026-12-24 21:46:32",
-          "tags": [],
-          "tweet": "https://x.com/Malwarehunterr/status/2136216983649780106",
-          "type": "domain",
-          "user": "Malwarehunterr",
-          "value": "sa.mornlaser.com"
-        },
-        {
-          "ai": {
-            "family": "DarkSword",
-            "threat_type": "malware"
-          },
-          "date": "2026-12-24 21:46:32",
-          "tags": [],
-          "tweet": "https://x.com/Malwarehunterr/status/2136216983649780106",
-          "type": "domain",
-          "user": "Malwarehunterr",
-          "value": "kr.mornlaser.com"
-        },
-        {
-          "ai": {
-            "family": "DarkSword",
-            "threat_type": "malware"
-          },
-          "date": "2026-12-24 21:46:32",
-          "tags": [],
-          "tweet": "https://x.com/Malwarehunterr/status/2136216983649780106",
-          "type": "url",
-          "user": "Malwarehunterr",
-          "value": "http://sa.mornlaser.com"
-        },
-        {
-          "ai": {
-            "family": "DarkSword",
-            "threat_type": "malware"
-          },
-          "date": "2026-12-24 21:46:32",
-          "tags": [],
-          "tweet": "https://x.com/Malwarehunterr/status/2136216983649780106",
-          "type": "url",
-          "user": "Malwarehunterr",
-          "value": "http://kr.mornlaser.com"
-        },
-        {
-          "ai": {
-            "family": "DarkSword",
-            "threat_type": "malware"
-          },
-          "date": "2026-12-24 21:46:32",
-          "tags": [],
-          "tweet": "https://x.com/Malwarehunterr/status/2136216983649780106",
-          "type": "url",
-          "user": "Malwarehunterr",
-          "value": "http://es.mornlaser.com"
-        },
-        {
-          "ai": {
-            "family": "DarkSword",
-            "threat_type": "malware"
-          },
-          "date": "2026-12-24 21:46:32",
-          "tags": [],
-          "tweet": "https://x.com/Malwarehunterr/status/2136216983649780106",
-          "type": "domain",
-          "user": "Malwarehunterr",
-          "value": "es.mornlaser.com"
-        },
-        {
-          "ai": {
-            "family": "Coruna",
-            "threat_type": "malware"
-          },
-          "date": "2026-12-24 14:50:46",
-          "tags": [],
-          "tweet": "https://x.com/Cybeyes/status/2136112352793682047",
-          "type": "domain",
-          "user": "Cybeyes",
-          "value": "pdcore01.com"
-        },
-        {
-          "ai": {
-            "family": "Coruna",
-            "threat_type": "malware"
-          },
-          "date": "2026-12-24 14:50:46",
-          "tags": [],
-          "tweet": "https://x.com/Cybeyes/status/2136112352793682047",
-          "type": "url",
-          "user": "Cybeyes",
-          "value": "http://pdcore01.com"
-        },
-        {
-          "ai": {
-            "family": "Coruna",
-            "threat_type": "malware"
-          },
-          "date": "2026-12-24 11:13:10",
-          "tags": [],
-          "tweet": "https://x.com/urlyzeio/status/2136057593109819816",
-          "type": "domain",
-          "user": "urlyzeio",
-          "value": "walletalert.app"
-        },
-        {
-          "ai": {
-            "family": "Coruna",
-            "threat_type": "malware"
-          },
-          "date": "2026-12-24 11:13:10",
-          "tags": [],
-          "tweet": "https://x.com/urlyzeio/status/2136057593109819816",
-          "type": "url",
-          "user": "urlyzeio",
-          "value": "http://walletalert.app"
-        },
-        {
-          "ai": {
-            "family": "Coruna",
-            "threat_type": "malware"
-          },
-          "date": "2026-12-23 16:00:52",
-          "tags": [],
-          "tweet": "https://x.com/scanmalware/status/2135767605528985970",
-          "type": "url",
-          "user": "scanmalware",
-          "value": "http://walletalert.app"
-        },
-        {
-          "ai": {
-            "family": "Coruna",
-            "threat_type": "malware"
-          },
-          "date": "2026-12-23 01:04:56",
-          "tags": [],
-          "tweet": "https://x.com/masaomi346/status/2135542134833098923",
-          "type": "domain",
-          "user": "masaomi346",
-          "value": "walletalert.app"
-        },
-        {
-          "ai": {
-            "family": "Coruna",
-            "threat_type": "malware"
-          },
-          "date": "2026-12-23 01:04:56",
-          "tags": [],
-          "tweet": "https://x.com/masaomi346/status/2135542134833098923",
-          "type": "url",
-          "user": "masaomi346",
-          "value": "https://walletalert.app"
-        },
-        {
-          "ai": {
-            "family": "Coruna",
-            "threat_type": "malware"
-          },
-          "date": "2026-12-22 16:46:56",
-          "tags": [],
-          "tweet": "https://x.com/Cybeyes/status/2135416809092247629",
-          "type": "domain",
-          "user": "Cybeyes",
-          "value": "pdcore01.com"
-        },
-        {
-          "ai": {
-            "family": "Coruna",
-            "threat_type": "malware"
-          },
-          "date": "2026-12-22 16:46:56",
-          "tags": [],
-          "tweet": "https://x.com/Cybeyes/status/2135416809092247629",
-          "type": "url",
-          "user": "Cybeyes",
-          "value": "http://pdcore01.com"
-        },
-        {
-          "ai": {
-            "family": "Coruna",
-            "threat_type": "malware"
-          },
-          "date": "2026-12-21 20:03:39",
-          "tags": [],
-          "tweet": "https://x.com/LandscapeThreat/status/2135103927796302267",
-          "type": "domain",
-          "user": "LandscapeThreat",
-          "value": "pdcore01.com"
-        },
-        {
-          "ai": {
-            "family": "Coruna",
-            "threat_type": "malware"
-          },
-          "date": "2026-12-21 20:03:39",
-          "tags": [],
-          "tweet": "https://x.com/LandscapeThreat/status/2135103927796302267",
-          "type": "url",
-          "user": "LandscapeThreat",
-          "value": "http://pdcore01.com"
-        },
-        {
-          "ai": {
-            "family": "DarkSword",
-            "threat_type": "vulnerability"
-          },
-          "date": "2026-12-20 05:19:19",
-          "tags": [],
-          "tweet": "https://x.com/skocherhan/status/2134518988801519683",
-          "type": "domain",
-          "user": "skocherhan",
-          "value": "vijaysales.com"
-        },
-        {
-          "ai": {
-            "family": "DarkSword",
-            "threat_type": "vulnerability"
-          },
-          "date": "2026-12-20 05:19:19",
-          "tags": [],
-          "tweet": "https://x.com/skocherhan/status/2134518988801519683",
-          "type": "url",
-          "user": "skocherhan",
-          "value": "http://vijaysales.com"
-        },
-        {
-          "ai": {
-            "family": "DarkSword",
-            "threat_type": "vulnerability"
-          },
-          "date": "2026-12-19 21:17:48",
-          "tags": [],
-          "tweet": "https://x.com/skocherhan/status/2134397813295309074",
-          "type": "domain",
-          "user": "skocherhan",
-          "value": "vijaysales.com"
-        },
-        {
-          "ai": {
-            "family": "DarkSword",
-            "threat_type": "vulnerability"
-          },
-          "date": "2026-12-19 21:17:48",
-          "tags": [],
-          "tweet": "https://x.com/skocherhan/status/2134397813295309074",
-          "type": "url",
-          "user": "skocherhan",
-          "value": "http://vijaysales.com"
-        }
-      ],
-      "last_seen": "2026-12-24",
-      "member_cluster_ids": [
-        "tfc-5c68c9950e83",
-        "tfc-48283a788b8e",
-        "tfc-fffbfa1346df",
-        "tfc-42299a8024fc"
-      ],
-      "name": "DarkSword and Coruna iOS exploit kit delivery domains",
-      "reporters": [
-        "Cybeyes",
-        "LandscapeThreat",
-        "Malwarehunterr",
-        "masaomi346",
-        "scanmalware",
-        "skocherhan",
-        "urlyzeio"
-      ],
-      "tags": [],
-      "targeted_brand": null,
-      "targeted_country": null,
-      "targeted_sector": null,
-      "threat_types": {
-        "malware": 17,
-        "vulnerability": 4
-      },
-      "ttps": [
-        "T1583.001"
-      ],
-      "types": {
-        "domain": 10,
-        "url": 11
-      }
-    },
-    {
-      "activity": {
         "2026-12-03": 2,
         "2026-12-11": 4,
         "2026-12-22": 11,
@@ -4970,330 +5020,6 @@
     },
     {
       "activity": {
-        "2026-11-27": 2,
-        "2026-11-29": 2,
-        "2026-11-30": 2,
-        "2026-12-01": 2,
-        "2026-12-04": 2,
-        "2026-12-13": 2,
-        "2026-12-16": 2,
-        "2026-12-18": 2,
-        "2026-12-19": 2,
-        "2026-12-20": 2
-      },
-      "anchors": {
-        "registered_domains": [
-          "assetmaplewood.com"
-        ],
-        "tags": [],
-        "url_path_patterns": []
-      },
-      "confidence": "low",
-      "context": "A single domain tagged phishing, reported repeatedly by one reporter. Enrichment mentions a booking lure themed on a blinds retailer, but the host is unrelated to it.",
-      "enriched_count": 20,
-      "families": {},
-      "first_seen": "2026-11-27",
-      "history": {
-        "by_pattern": [],
-        "domains_365d": 1,
-        "first_seen_365d": "2026-11-12",
-        "iocs_365d": 24,
-        "iocs_before_window": 4,
-        "last_seen_365d": "2026-12-20",
-        "window_days": 365
-      },
-      "id": "tfc-acf5960a11c2",
-      "ioc_count": 20,
-      "ioc_count_1d": 0,
-      "ioc_count_30d": 20,
-      "ioc_count_7d": 2,
-      "iocs": [
-        {
-          "ai": {
-            "threat_type": "phishing"
-          },
-          "date": "2026-12-20 02:11:22",
-          "tags": [
-            "#phishing"
-          ],
-          "tweet": "https://x.com/TKemmerling/status/2134471690818351478",
-          "type": "url",
-          "user": "TKemmerling",
-          "value": "http://assetmaplewood.com"
-        },
-        {
-          "ai": {
-            "threat_type": "phishing"
-          },
-          "date": "2026-12-20 02:11:22",
-          "tags": [
-            "#phishing"
-          ],
-          "tweet": "https://x.com/TKemmerling/status/2134471690818351478",
-          "type": "domain",
-          "user": "TKemmerling",
-          "value": "assetmaplewood.com"
-        },
-        {
-          "ai": {
-            "threat_type": "phishing"
-          },
-          "date": "2026-12-19 02:10:20",
-          "tags": [
-            "#phishing"
-          ],
-          "tweet": "https://x.com/TKemmerling/status/2134109043929309491",
-          "type": "url",
-          "user": "TKemmerling",
-          "value": "http://assetmaplewood.com"
-        },
-        {
-          "ai": {
-            "threat_type": "phishing"
-          },
-          "date": "2026-12-19 02:10:20",
-          "tags": [
-            "#phishing"
-          ],
-          "tweet": "https://x.com/TKemmerling/status/2134109043929309491",
-          "type": "domain",
-          "user": "TKemmerling",
-          "value": "assetmaplewood.com"
-        },
-        {
-          "ai": {
-            "threat_type": "phishing"
-          },
-          "date": "2026-12-18 23:01:03",
-          "tags": [
-            "#phishing"
-          ],
-          "tweet": "https://x.com/TKemmerling/status/2134061410632224988",
-          "type": "url",
-          "user": "TKemmerling",
-          "value": "http://assetmaplewood.com"
-        },
-        {
-          "ai": {
-            "threat_type": "phishing"
-          },
-          "date": "2026-12-18 23:01:03",
-          "tags": [
-            "#phishing"
-          ],
-          "tweet": "https://x.com/TKemmerling/status/2134061410632224988",
-          "type": "domain",
-          "user": "TKemmerling",
-          "value": "assetmaplewood.com"
-        },
-        {
-          "ai": {
-            "threat_type": "phishing"
-          },
-          "date": "2026-12-16 22:56:16",
-          "tags": [
-            "#phishing"
-          ],
-          "tweet": "https://x.com/TKemmerling/status/2133335427436401100",
-          "type": "url",
-          "user": "TKemmerling",
-          "value": "http://assetmaplewood.com"
-        },
-        {
-          "ai": {
-            "threat_type": "phishing"
-          },
-          "date": "2026-12-16 22:56:16",
-          "tags": [
-            "#phishing"
-          ],
-          "tweet": "https://x.com/TKemmerling/status/2133335427436401100",
-          "type": "domain",
-          "user": "TKemmerling",
-          "value": "assetmaplewood.com"
-        },
-        {
-          "ai": {
-            "threat_type": "phishing"
-          },
-          "date": "2026-12-13 22:56:57",
-          "tags": [
-            "#phishing"
-          ],
-          "tweet": "https://x.com/TKemmerling/status/2132248437634854955",
-          "type": "url",
-          "user": "TKemmerling",
-          "value": "http://assetmaplewood.com"
-        },
-        {
-          "ai": {
-            "threat_type": "phishing"
-          },
-          "date": "2026-12-13 22:56:57",
-          "tags": [
-            "#phishing"
-          ],
-          "tweet": "https://x.com/TKemmerling/status/2132248437634854955",
-          "type": "domain",
-          "user": "TKemmerling",
-          "value": "assetmaplewood.com"
-        },
-        {
-          "ai": {
-            "threat_type": "phishing"
-          },
-          "date": "2026-12-04 23:02:30",
-          "tags": [
-            "#phishing"
-          ],
-          "tweet": "https://x.com/TKemmerling/status/2128988344587874546",
-          "type": "url",
-          "user": "TKemmerling",
-          "value": "http://assetmaplewood.com"
-        },
-        {
-          "ai": {
-            "threat_type": "phishing"
-          },
-          "date": "2026-12-04 23:02:30",
-          "tags": [
-            "#phishing"
-          ],
-          "tweet": "https://x.com/TKemmerling/status/2128988344587874546",
-          "type": "domain",
-          "user": "TKemmerling",
-          "value": "assetmaplewood.com"
-        },
-        {
-          "ai": {
-            "threat_type": "phishing"
-          },
-          "date": "2026-12-01 00:06:22",
-          "tags": [
-            "#phishing"
-          ],
-          "tweet": "https://x.com/TKemmerling/status/2127554865237029037",
-          "type": "url",
-          "user": "TKemmerling",
-          "value": "http://assetmaplewood.com"
-        },
-        {
-          "ai": {
-            "threat_type": "phishing"
-          },
-          "date": "2026-12-01 00:06:22",
-          "tags": [
-            "#phishing"
-          ],
-          "tweet": "https://x.com/TKemmerling/status/2127554865237029037",
-          "type": "domain",
-          "user": "TKemmerling",
-          "value": "assetmaplewood.com"
-        },
-        {
-          "ai": {
-            "threat_type": "phishing"
-          },
-          "date": "2026-11-30 02:02:27",
-          "tags": [
-            "#phishing"
-          ],
-          "tweet": "https://x.com/TKemmerling/status/2127221688656077266",
-          "type": "url",
-          "user": "TKemmerling",
-          "value": "http://assetmaplewood.com"
-        },
-        {
-          "ai": {
-            "threat_type": "phishing"
-          },
-          "date": "2026-11-30 02:02:27",
-          "tags": [
-            "#phishing"
-          ],
-          "tweet": "https://x.com/TKemmerling/status/2127221688656077266",
-          "type": "domain",
-          "user": "TKemmerling",
-          "value": "assetmaplewood.com"
-        },
-        {
-          "ai": {
-            "threat_type": "phishing"
-          },
-          "date": "2026-11-29 00:04:01",
-          "tags": [
-            "#phishing"
-          ],
-          "tweet": "https://x.com/TKemmerling/status/2126829498146681321",
-          "type": "url",
-          "user": "TKemmerling",
-          "value": "http://assetmaplewood.com"
-        },
-        {
-          "ai": {
-            "threat_type": "phishing"
-          },
-          "date": "2026-11-29 00:04:01",
-          "tags": [
-            "#phishing"
-          ],
-          "tweet": "https://x.com/TKemmerling/status/2126829498146681321",
-          "type": "domain",
-          "user": "TKemmerling",
-          "value": "assetmaplewood.com"
-        },
-        {
-          "ai": {
-            "threat_type": "phishing"
-          },
-          "date": "2026-11-27 16:32:15",
-          "tags": [
-            "#phishing"
-          ],
-          "tweet": "https://x.com/TKemmerling/status/2126353417992036764",
-          "type": "url",
-          "user": "TKemmerling",
-          "value": "http://assetmaplewood.com"
-        },
-        {
-          "ai": {
-            "threat_type": "phishing"
-          },
-          "date": "2026-11-27 16:32:15",
-          "tags": [
-            "#phishing"
-          ],
-          "tweet": "https://x.com/TKemmerling/status/2126353417992036764",
-          "type": "domain",
-          "user": "TKemmerling",
-          "value": "assetmaplewood.com"
-        }
-      ],
-      "last_seen": "2026-12-20",
-      "member_cluster_ids": [
-        "tfc-acf5960a11c2"
-      ],
-      "name": "Phishing lure redirecting to assetmaplewood.com",
-      "reporters": [
-        "TKemmerling"
-      ],
-      "tags": [
-        "#phishing"
-      ],
-      "targeted_brand": null,
-      "targeted_country": null,
-      "targeted_sector": null,
-      "threat_types": {
-        "phishing": 20
-      },
-      "ttps": [],
-      "types": {
-        "domain": 10,
-        "url": 10
-      }
-    },
-    {
-      "activity": {
         "2026-11-27": 4,
         "2026-12-04": 4,
         "2026-12-10": 1,
@@ -5355,8 +5081,8 @@
       ],
       "ioc_count": 20,
       "ioc_count_1d": 0,
-      "ioc_count_30d": 20,
-      "ioc_count_7d": 7,
+      "ioc_count_30d": 16,
+      "ioc_count_7d": 5,
       "iocs": [
         {
           "ai": {
@@ -5629,7 +5355,7 @@
       ],
       "name": "Google-lookalike domains and Remcos/GuLoader infrastructure",
       "related": {
-        "checked_at": "2026-12-26T06:28:19Z",
+        "checked_at": "2026-12-27T06:27:25Z",
         "match_count": 2,
         "matches": [
           {
@@ -5682,6 +5408,282 @@
         "ip": 2,
         "sha256": 1,
         "url": 11
+      }
+    },
+    {
+      "activity": {
+        "2026-12-19": 6,
+        "2026-12-23": 6,
+        "2026-12-27": 6
+      },
+      "anchors": {
+        "registered_domains": [
+          "asarico21.com"
+        ],
+        "tags": [],
+        "url_path_patterns": []
+      },
+      "confidence": "medium",
+      "context": "Numbered cart-registration-payment subdomains on one domain. Enrichment describes Japanese-language phishing pages posing as cart and payment registration.",
+      "enriched_count": 12,
+      "families": {},
+      "first_seen": "2026-12-19",
+      "history": {
+        "by_pattern": [],
+        "domains_365d": 1,
+        "first_seen_365d": "2026-12-19",
+        "iocs_365d": 18,
+        "iocs_before_window": 0,
+        "last_seen_365d": "2026-12-27",
+        "window_days": 365
+      },
+      "id": "tfc-8df30536ae23",
+      "ioc_count": 18,
+      "ioc_count_1d": 6,
+      "ioc_count_30d": 18,
+      "ioc_count_7d": 12,
+      "iocs": [
+        {
+          "date": "2026-12-27 02:04:02",
+          "tags": [
+            "#phishing"
+          ],
+          "tweet": "https://x.com/masaomi346/status/2137006563156181321",
+          "type": "url",
+          "user": "masaomi346",
+          "value": "https://cart-registration-payment-7324872436.asarico21.com"
+        },
+        {
+          "date": "2026-12-27 02:04:02",
+          "tags": [
+            "#phishing"
+          ],
+          "tweet": "https://x.com/masaomi346/status/2137006563156181321",
+          "type": "url",
+          "user": "masaomi346",
+          "value": "https://cart-registration-payment-7123009692.asarico21.com"
+        },
+        {
+          "date": "2026-12-27 02:04:02",
+          "tags": [
+            "#phishing"
+          ],
+          "tweet": "https://x.com/masaomi346/status/2137006563156181321",
+          "type": "url",
+          "user": "masaomi346",
+          "value": "https://cart-registration-payment-1645396614.asarico21.com"
+        },
+        {
+          "date": "2026-12-27 02:04:02",
+          "tags": [
+            "#phishing"
+          ],
+          "tweet": "https://x.com/masaomi346/status/2137006563156181321",
+          "type": "domain",
+          "user": "masaomi346",
+          "value": "cart-registration-payment-7324872436.asarico21.com"
+        },
+        {
+          "date": "2026-12-27 02:04:02",
+          "tags": [
+            "#phishing"
+          ],
+          "tweet": "https://x.com/masaomi346/status/2137006563156181321",
+          "type": "domain",
+          "user": "masaomi346",
+          "value": "cart-registration-payment-7123009692.asarico21.com"
+        },
+        {
+          "date": "2026-12-27 02:04:02",
+          "tags": [
+            "#phishing"
+          ],
+          "tweet": "https://x.com/masaomi346/status/2137006563156181321",
+          "type": "domain",
+          "user": "masaomi346",
+          "value": "cart-registration-payment-1645396614.asarico21.com"
+        },
+        {
+          "ai": {
+            "threat_type": "phishing"
+          },
+          "date": "2026-12-23 23:38:14",
+          "tags": [
+            "#phishing"
+          ],
+          "tweet": "https://x.com/masaomi346/status/2135882703816049068",
+          "type": "url",
+          "user": "masaomi346",
+          "value": "https://cart-registration-payment-6002414878.asarico21.com"
+        },
+        {
+          "ai": {
+            "threat_type": "phishing"
+          },
+          "date": "2026-12-23 23:38:14",
+          "tags": [
+            "#phishing"
+          ],
+          "tweet": "https://x.com/masaomi346/status/2135882703816049068",
+          "type": "url",
+          "user": "masaomi346",
+          "value": "https://cart-registration-payment-5016648403.asarico21.com"
+        },
+        {
+          "ai": {
+            "threat_type": "phishing"
+          },
+          "date": "2026-12-23 23:38:14",
+          "tags": [
+            "#phishing"
+          ],
+          "tweet": "https://x.com/masaomi346/status/2135882703816049068",
+          "type": "url",
+          "user": "masaomi346",
+          "value": "https://cart-registration-payment-4466147350.asarico21.com"
+        },
+        {
+          "ai": {
+            "threat_type": "phishing"
+          },
+          "date": "2026-12-23 23:38:14",
+          "tags": [
+            "#phishing"
+          ],
+          "tweet": "https://x.com/masaomi346/status/2135882703816049068",
+          "type": "domain",
+          "user": "masaomi346",
+          "value": "cart-registration-payment-6002414878.asarico21.com"
+        },
+        {
+          "ai": {
+            "threat_type": "phishing"
+          },
+          "date": "2026-12-23 23:38:14",
+          "tags": [
+            "#phishing"
+          ],
+          "tweet": "https://x.com/masaomi346/status/2135882703816049068",
+          "type": "domain",
+          "user": "masaomi346",
+          "value": "cart-registration-payment-5016648403.asarico21.com"
+        },
+        {
+          "ai": {
+            "threat_type": "phishing"
+          },
+          "date": "2026-12-23 23:38:14",
+          "tags": [
+            "#phishing"
+          ],
+          "tweet": "https://x.com/masaomi346/status/2135882703816049068",
+          "type": "domain",
+          "user": "masaomi346",
+          "value": "cart-registration-payment-4466147350.asarico21.com"
+        },
+        {
+          "ai": {
+            "threat_type": "phishing"
+          },
+          "date": "2026-12-19 23:20:51",
+          "tags": [
+            "#phishing"
+          ],
+          "tweet": "https://x.com/masaomi346/status/2134428781272342560",
+          "type": "url",
+          "user": "masaomi346",
+          "value": "https://cart-registration-payment-6793916890.asarico21.com"
+        },
+        {
+          "ai": {
+            "threat_type": "phishing"
+          },
+          "date": "2026-12-19 23:20:51",
+          "tags": [
+            "#phishing"
+          ],
+          "tweet": "https://x.com/masaomi346/status/2134428781272342560",
+          "type": "url",
+          "user": "masaomi346",
+          "value": "https://cart-registration-payment-6267786202.asarico21.com"
+        },
+        {
+          "ai": {
+            "threat_type": "phishing"
+          },
+          "date": "2026-12-19 23:20:51",
+          "tags": [
+            "#phishing"
+          ],
+          "tweet": "https://x.com/masaomi346/status/2134428781272342560",
+          "type": "url",
+          "user": "masaomi346",
+          "value": "https://cart-registration-payment-1492725479.asarico21.com"
+        },
+        {
+          "ai": {
+            "threat_type": "phishing"
+          },
+          "date": "2026-12-19 23:20:51",
+          "tags": [
+            "#phishing"
+          ],
+          "tweet": "https://x.com/masaomi346/status/2134428781272342560",
+          "type": "domain",
+          "user": "masaomi346",
+          "value": "cart-registration-payment-6793916890.asarico21.com"
+        },
+        {
+          "ai": {
+            "threat_type": "phishing"
+          },
+          "date": "2026-12-19 23:20:51",
+          "tags": [
+            "#phishing"
+          ],
+          "tweet": "https://x.com/masaomi346/status/2134428781272342560",
+          "type": "domain",
+          "user": "masaomi346",
+          "value": "cart-registration-payment-6267786202.asarico21.com"
+        },
+        {
+          "ai": {
+            "threat_type": "phishing"
+          },
+          "date": "2026-12-19 23:20:51",
+          "tags": [
+            "#phishing"
+          ],
+          "tweet": "https://x.com/masaomi346/status/2134428781272342560",
+          "type": "domain",
+          "user": "masaomi346",
+          "value": "cart-registration-payment-1492725479.asarico21.com"
+        }
+      ],
+      "last_seen": "2026-12-27",
+      "member_cluster_ids": [
+        "tfc-8df30536ae23"
+      ],
+      "name": "Cart payment registration phishing on asarico21.com subdomains",
+      "reporters": [
+        "masaomi346"
+      ],
+      "tags": [
+        "#phishing"
+      ],
+      "targeted_brand": null,
+      "targeted_country": "JP",
+      "targeted_sector": null,
+      "threat_types": {
+        "phishing": 12
+      },
+      "ttps": [
+        "T1566.002",
+        "T1583.001"
+      ],
+      "types": {
+        "domain": 9,
+        "url": 9
       }
     },
     {
@@ -6066,9 +6068,9 @@
       "history": {
         "by_pattern": [],
         "domains_365d": 1,
-        "first_seen_365d": "2025-12-27",
-        "iocs_365d": 185,
-        "iocs_before_window": 168,
+        "first_seen_365d": "2025-12-29",
+        "iocs_365d": 184,
+        "iocs_before_window": 167,
         "last_seen_365d": "2026-12-22",
         "window_days": 365
       },
@@ -7258,216 +7260,196 @@
     },
     {
       "activity": {
-        "2026-12-19": 6,
-        "2026-12-23": 6
+        "2026-12-24": 9,
+        "2026-12-25": 2
       },
       "anchors": {
         "registered_domains": [
-          "asarico21.com"
+          "cdnjsver.com",
+          "mornlaser.com"
         ],
         "tags": [],
-        "url_path_patterns": []
+        "url_path_patterns": [
+          "/dist/decoy-entry.html",
+          "/dist/frame.html"
+        ]
       },
       "confidence": "medium",
-      "context": "Numbered cart-registration-payment subdomains on one domain. Enrichment describes Japanese-language phishing pages posing as cart and payment registration.",
-      "enriched_count": 12,
-      "families": {},
-      "first_seen": "2026-12-19",
+      "context": "Enrichment says a trojanized sdk.51.la script is served only to iPhones and reports to cdnjsver.com. Also covers mornlaser.com country subdomains from the same DarkSword report.",
+      "enriched_count": 11,
+      "families": {
+        "DarkSword": 10
+      },
+      "first_seen": "2026-12-24",
       "history": {
         "by_pattern": [],
-        "domains_365d": 1,
-        "first_seen_365d": "2026-12-19",
-        "iocs_365d": 12,
+        "domains_365d": 2,
+        "first_seen_365d": "2026-12-24",
+        "iocs_365d": 11,
         "iocs_before_window": 0,
-        "last_seen_365d": "2026-12-23",
+        "last_seen_365d": "2026-12-25",
         "window_days": 365
       },
-      "id": "tfc-8df30536ae23",
-      "ioc_count": 12,
+      "id": "tfc-5c68c9950e83",
+      "ioc_count": 11,
       "ioc_count_1d": 0,
-      "ioc_count_30d": 12,
-      "ioc_count_7d": 12,
+      "ioc_count_30d": 11,
+      "ioc_count_7d": 11,
       "iocs": [
         {
           "ai": {
-            "threat_type": "phishing"
+            "threat_type": "malware"
           },
-          "date": "2026-12-23 23:38:14",
-          "tags": [
-            "#phishing"
-          ],
-          "tweet": "https://x.com/masaomi346/status/2135882703816049068",
+          "date": "2026-12-25 15:32:30",
+          "tags": [],
+          "tweet": "https://x.com/scanmalware/status/2136485242953507300",
           "type": "url",
-          "user": "masaomi346",
-          "value": "https://cart-registration-payment-6002414878.asarico21.com"
+          "user": "scanmalware",
+          "value": "http://www.cdnjsver.com"
         },
         {
           "ai": {
-            "threat_type": "phishing"
+            "family": "DarkSword",
+            "threat_type": "malware"
           },
-          "date": "2026-12-23 23:38:14",
-          "tags": [
-            "#phishing"
-          ],
-          "tweet": "https://x.com/masaomi346/status/2135882703816049068",
+          "date": "2026-12-25 15:32:30",
+          "tags": [],
+          "tweet": "https://x.com/scanmalware/status/2136485242953507300",
+          "type": "domain",
+          "user": "scanmalware",
+          "value": "cdnjsver.com"
+        },
+        {
+          "ai": {
+            "family": "DarkSword",
+            "threat_type": "malware"
+          },
+          "date": "2026-12-24 21:46:32",
+          "tags": [],
+          "tweet": "https://x.com/Malwarehunterr/status/2136216983649780106",
+          "type": "domain",
+          "user": "Malwarehunterr",
+          "value": "sa.mornlaser.com"
+        },
+        {
+          "ai": {
+            "family": "DarkSword",
+            "threat_type": "malware"
+          },
+          "date": "2026-12-24 21:46:32",
+          "tags": [],
+          "tweet": "https://x.com/Malwarehunterr/status/2136216983649780106",
+          "type": "domain",
+          "user": "Malwarehunterr",
+          "value": "kr.mornlaser.com"
+        },
+        {
+          "ai": {
+            "family": "DarkSword",
+            "threat_type": "malware"
+          },
+          "date": "2026-12-24 21:46:32",
+          "tags": [],
+          "tweet": "https://x.com/Malwarehunterr/status/2136216983649780106",
           "type": "url",
-          "user": "masaomi346",
-          "value": "https://cart-registration-payment-5016648403.asarico21.com"
+          "user": "Malwarehunterr",
+          "value": "http://www.cdnjsver.com/dist/frame.html"
         },
         {
           "ai": {
-            "threat_type": "phishing"
+            "family": "DarkSword",
+            "threat_type": "malware"
           },
-          "date": "2026-12-23 23:38:14",
-          "tags": [
-            "#phishing"
-          ],
-          "tweet": "https://x.com/masaomi346/status/2135882703816049068",
+          "date": "2026-12-24 21:46:32",
+          "tags": [],
+          "tweet": "https://x.com/Malwarehunterr/status/2136216983649780106",
           "type": "url",
-          "user": "masaomi346",
-          "value": "https://cart-registration-payment-4466147350.asarico21.com"
+          "user": "Malwarehunterr",
+          "value": "http://www.cdnjsver.com/dist/decoy-entry.html"
         },
         {
           "ai": {
-            "threat_type": "phishing"
+            "family": "DarkSword",
+            "threat_type": "malware"
           },
-          "date": "2026-12-23 23:38:14",
-          "tags": [
-            "#phishing"
-          ],
-          "tweet": "https://x.com/masaomi346/status/2135882703816049068",
-          "type": "domain",
-          "user": "masaomi346",
-          "value": "cart-registration-payment-6002414878.asarico21.com"
-        },
-        {
-          "ai": {
-            "threat_type": "phishing"
-          },
-          "date": "2026-12-23 23:38:14",
-          "tags": [
-            "#phishing"
-          ],
-          "tweet": "https://x.com/masaomi346/status/2135882703816049068",
-          "type": "domain",
-          "user": "masaomi346",
-          "value": "cart-registration-payment-5016648403.asarico21.com"
-        },
-        {
-          "ai": {
-            "threat_type": "phishing"
-          },
-          "date": "2026-12-23 23:38:14",
-          "tags": [
-            "#phishing"
-          ],
-          "tweet": "https://x.com/masaomi346/status/2135882703816049068",
-          "type": "domain",
-          "user": "masaomi346",
-          "value": "cart-registration-payment-4466147350.asarico21.com"
-        },
-        {
-          "ai": {
-            "threat_type": "phishing"
-          },
-          "date": "2026-12-19 23:20:51",
-          "tags": [
-            "#phishing"
-          ],
-          "tweet": "https://x.com/masaomi346/status/2134428781272342560",
+          "date": "2026-12-24 21:46:32",
+          "tags": [],
+          "tweet": "https://x.com/Malwarehunterr/status/2136216983649780106",
           "type": "url",
-          "user": "masaomi346",
-          "value": "https://cart-registration-payment-6793916890.asarico21.com"
+          "user": "Malwarehunterr",
+          "value": "http://sa.mornlaser.com"
         },
         {
           "ai": {
-            "threat_type": "phishing"
+            "family": "DarkSword",
+            "threat_type": "malware"
           },
-          "date": "2026-12-19 23:20:51",
-          "tags": [
-            "#phishing"
-          ],
-          "tweet": "https://x.com/masaomi346/status/2134428781272342560",
+          "date": "2026-12-24 21:46:32",
+          "tags": [],
+          "tweet": "https://x.com/Malwarehunterr/status/2136216983649780106",
           "type": "url",
-          "user": "masaomi346",
-          "value": "https://cart-registration-payment-6267786202.asarico21.com"
+          "user": "Malwarehunterr",
+          "value": "http://kr.mornlaser.com"
         },
         {
           "ai": {
-            "threat_type": "phishing"
+            "family": "DarkSword",
+            "threat_type": "malware"
           },
-          "date": "2026-12-19 23:20:51",
-          "tags": [
-            "#phishing"
-          ],
-          "tweet": "https://x.com/masaomi346/status/2134428781272342560",
+          "date": "2026-12-24 21:46:32",
+          "tags": [],
+          "tweet": "https://x.com/Malwarehunterr/status/2136216983649780106",
           "type": "url",
-          "user": "masaomi346",
-          "value": "https://cart-registration-payment-1492725479.asarico21.com"
+          "user": "Malwarehunterr",
+          "value": "http://es.mornlaser.com"
         },
         {
           "ai": {
-            "threat_type": "phishing"
+            "family": "DarkSword",
+            "threat_type": "malware"
           },
-          "date": "2026-12-19 23:20:51",
-          "tags": [
-            "#phishing"
-          ],
-          "tweet": "https://x.com/masaomi346/status/2134428781272342560",
+          "date": "2026-12-24 21:46:32",
+          "tags": [],
+          "tweet": "https://x.com/Malwarehunterr/status/2136216983649780106",
           "type": "domain",
-          "user": "masaomi346",
-          "value": "cart-registration-payment-6793916890.asarico21.com"
+          "user": "Malwarehunterr",
+          "value": "es.mornlaser.com"
         },
         {
           "ai": {
-            "threat_type": "phishing"
+            "family": "DarkSword",
+            "threat_type": "malware"
           },
-          "date": "2026-12-19 23:20:51",
-          "tags": [
-            "#phishing"
-          ],
-          "tweet": "https://x.com/masaomi346/status/2134428781272342560",
+          "date": "2026-12-24 21:46:32",
+          "tags": [],
+          "tweet": "https://x.com/Malwarehunterr/status/2136216983649780106",
           "type": "domain",
-          "user": "masaomi346",
-          "value": "cart-registration-payment-6267786202.asarico21.com"
-        },
-        {
-          "ai": {
-            "threat_type": "phishing"
-          },
-          "date": "2026-12-19 23:20:51",
-          "tags": [
-            "#phishing"
-          ],
-          "tweet": "https://x.com/masaomi346/status/2134428781272342560",
-          "type": "domain",
-          "user": "masaomi346",
-          "value": "cart-registration-payment-1492725479.asarico21.com"
+          "user": "Malwarehunterr",
+          "value": "cdnjsver.com"
         }
       ],
-      "last_seen": "2026-12-23",
+      "last_seen": "2026-12-25",
       "member_cluster_ids": [
-        "tfc-8df30536ae23"
+        "tfc-5c68c9950e83",
+        "tfc-cde12a48bbd7"
       ],
-      "name": "Cart payment registration phishing on asarico21.com subdomains",
+      "name": "Trojanized 51LA SDK serving DarkSword to iPhones",
       "reporters": [
-        "masaomi346"
+        "Malwarehunterr",
+        "scanmalware"
       ],
-      "tags": [
-        "#phishing"
-      ],
+      "tags": [],
       "targeted_brand": null,
-      "targeted_country": "JP",
+      "targeted_country": null,
       "targeted_sector": null,
       "threat_types": {
-        "phishing": 12
+        "malware": 11
       },
       "ttps": [
-        "T1566.002",
         "T1583.001"
       ],
       "types": {
-        "domain": 6,
+        "domain": 5,
         "url": 6
       }
     },
@@ -7506,7 +7488,7 @@
       "ioc_count": 10,
       "ioc_count_1d": 0,
       "ioc_count_30d": 10,
-      "ioc_count_7d": 10,
+      "ioc_count_7d": 6,
       "iocs": [
         {
           "ai": {
@@ -7656,65 +7638,112 @@
     },
     {
       "activity": {
-        "2026-12-21": 3,
-        "2026-12-22": 7
+        "2026-12-22": 5,
+        "2026-12-26": 5
       },
       "anchors": {
         "registered_domains": [
-          "aiwuuw.com",
-          "ayxpg.com"
+          "ayxpg.com",
+          "g1ha.lol"
         ],
         "tags": [],
         "url_path_patterns": [
-          "/rce_loader.js"
+          "/ch/first",
+          "/rce_loader.js",
+          "/rce_worker_N.N.js"
         ]
       },
       "confidence": "medium",
-      "context": "Domains tied by enrichment to iOS exploit chains: an injected JS loader routing iOS visitors to Coruna, DarkSword or C10 by version, and an admin host with rce_loader.js and a panel on port 8443.",
+      "context": "Both domains serve an rce_loader.js script tied by enrichment to DarkSword iOS exploitation. One has an exposed admin panel, the other was injected into a bank website.",
       "enriched_count": 10,
       "families": {
-        "Coruna": 5,
-        "DarkSword": 5
+        "DarkSword": 10
       },
-      "first_seen": "2026-12-21",
+      "first_seen": "2026-12-22",
       "history": {
         "by_pattern": [],
         "domains_365d": 2,
-        "first_seen_365d": "2026-12-21",
+        "first_seen_365d": "2026-12-22",
         "iocs_365d": 10,
         "iocs_before_window": 0,
-        "last_seen_365d": "2026-12-22",
+        "last_seen_365d": "2026-12-26",
         "window_days": 365
       },
       "id": "tfc-379047b15964",
       "ioc_count": 10,
-      "ioc_count_1d": 0,
+      "ioc_count_1d": 5,
       "ioc_count_30d": 10,
       "ioc_count_7d": 10,
       "iocs": [
         {
           "ai": {
-            "family": "Coruna",
-            "threat_type": "vulnerability"
+            "family": "DarkSword",
+            "threat_type": "malware"
           },
-          "date": "2026-12-22 16:46:56",
-          "tags": [],
-          "tweet": "https://x.com/Cybeyes/status/2135416809092247629",
+          "date": "2026-12-26 23:22:32",
+          "tags": [
+            "#malware"
+          ],
+          "tweet": "https://x.com/Malwarehunterr/status/2136965916630102092",
           "type": "url",
-          "user": "Cybeyes",
-          "value": "http://www.aiwuuw.com"
+          "user": "Malwarehunterr",
+          "value": "https://g1ha.lol/rce_worker_18.4.js"
         },
         {
           "ai": {
-            "family": "Coruna",
-            "threat_type": "vulnerability"
+            "family": "DarkSword",
+            "threat_type": "malware"
           },
-          "date": "2026-12-22 16:46:56",
-          "tags": [],
-          "tweet": "https://x.com/Cybeyes/status/2135416809092247629",
+          "date": "2026-12-26 23:22:32",
+          "tags": [
+            "#malware"
+          ],
+          "tweet": "https://x.com/Malwarehunterr/status/2136965916630102092",
+          "type": "url",
+          "user": "Malwarehunterr",
+          "value": "https://g1ha.lol/rce_loader.js"
+        },
+        {
+          "ai": {
+            "family": "DarkSword",
+            "threat_type": "malware"
+          },
+          "date": "2026-12-26 23:22:32",
+          "tags": [
+            "#malware"
+          ],
+          "tweet": "https://x.com/Malwarehunterr/status/2136965916630102092",
+          "type": "url",
+          "user": "Malwarehunterr",
+          "value": "https://g1ha.lol/ch/first?ch=first"
+        },
+        {
+          "ai": {
+            "family": "DarkSword",
+            "threat_type": "malware"
+          },
+          "date": "2026-12-26 23:22:32",
+          "tags": [
+            "#malware"
+          ],
+          "tweet": "https://x.com/Malwarehunterr/status/2136965916630102092",
+          "type": "url",
+          "user": "Malwarehunterr",
+          "value": "http://g1ha.lol"
+        },
+        {
+          "ai": {
+            "family": "DarkSword",
+            "threat_type": "malware"
+          },
+          "date": "2026-12-26 23:22:32",
+          "tags": [
+            "#malware"
+          ],
+          "tweet": "https://x.com/Malwarehunterr/status/2136965916630102092",
           "type": "domain",
-          "user": "Cybeyes",
-          "value": "aiwuuw.com"
+          "user": "Malwarehunterr",
+          "value": "g1ha.lol"
         },
         {
           "ai": {
@@ -7790,52 +7819,15 @@
           "type": "domain",
           "user": "Malwarehunterr",
           "value": "admin.ayxpg.com"
-        },
-        {
-          "ai": {
-            "family": "Coruna",
-            "threat_type": "vulnerability"
-          },
-          "date": "2026-12-21 08:10:19",
-          "tags": [],
-          "tweet": "https://x.com/Malwarehunterr/status/2134924412092899647",
-          "type": "url",
-          "user": "Malwarehunterr",
-          "value": "http://www.aiwuuw.com"
-        },
-        {
-          "ai": {
-            "family": "Coruna",
-            "threat_type": "vulnerability"
-          },
-          "date": "2026-12-21 08:10:19",
-          "tags": [],
-          "tweet": "https://x.com/Malwarehunterr/status/2134924412092899647",
-          "type": "url",
-          "user": "Malwarehunterr",
-          "value": "http://aiwuuw.com"
-        },
-        {
-          "ai": {
-            "family": "Coruna",
-            "threat_type": "vulnerability"
-          },
-          "date": "2026-12-21 08:10:19",
-          "tags": [],
-          "tweet": "https://x.com/Malwarehunterr/status/2134924412092899647",
-          "type": "domain",
-          "user": "Malwarehunterr",
-          "value": "aiwuuw.com"
         }
       ],
-      "last_seen": "2026-12-22",
+      "last_seen": "2026-12-26",
       "member_cluster_ids": [
         "tfc-379047b15964",
-        "tfc-e3c02bf4dc0e"
+        "tfc-ba777a7b9264"
       ],
-      "name": "Coruna and DarkSword iOS exploit loader and admin panel domains",
+      "name": "DarkSword rce_loader.js hosts on admin.ayxpg.com and g1ha.lol",
       "reporters": [
-        "Cybeyes",
         "Malwarehunterr"
       ],
       "tags": [
@@ -7847,212 +7839,15 @@
       "targeted_sector": null,
       "threat_types": {
         "c2": 5,
-        "vulnerability": 5
+        "malware": 5
       },
       "ttps": [
         "T1071.001",
         "T1583.001"
       ],
       "types": {
-        "domain": 3,
-        "url": 7
-      }
-    },
-    {
-      "activity": {
-        "2026-12-04": 4,
-        "2026-12-10": 2,
-        "2026-12-18": 2,
-        "2026-12-20": 2
-      },
-      "anchors": {
-        "registered_domains": [
-          "mesaccesstreaming.com",
-          "mesfilmstreamings.com",
-          "monespacesvideos.com",
-          "primestreamingtv.com",
-          "updatemy-subscription.com"
-        ],
-        "tags": [],
-        "url_path_patterns": [
-          "/captcha"
-        ]
-      },
-      "confidence": "low",
-      "context": "Domains with French-style streaming names share a /captcha path behind Cloudflare. Enrichment reports them as phishing URLs; no brand is visible.",
-      "enriched_count": 10,
-      "families": {},
-      "first_seen": "2026-12-04",
-      "history": {
-        "by_pattern": [],
-        "domains_365d": 5,
-        "first_seen_365d": "2026-12-04",
-        "iocs_365d": 10,
-        "iocs_before_window": 0,
-        "last_seen_365d": "2026-12-20",
-        "window_days": 365
-      },
-      "id": "tfc-b8fe671faa76",
-      "ioc_count": 10,
-      "ioc_count_1d": 0,
-      "ioc_count_30d": 10,
-      "ioc_count_7d": 2,
-      "iocs": [
-        {
-          "ai": {
-            "threat_type": "phishing"
-          },
-          "date": "2026-12-20 02:03:39",
-          "tags": [
-            "#phishing"
-          ],
-          "tweet": "https://x.com/PhishStats/status/2134469748805013849",
-          "type": "domain",
-          "user": "PhishStats",
-          "value": "updatemy-subscription.com"
-        },
-        {
-          "ai": {
-            "threat_type": "phishing"
-          },
-          "date": "2026-12-20 02:03:39",
-          "tags": [
-            "#phishing"
-          ],
-          "tweet": "https://x.com/PhishStats/status/2134469748805013849",
-          "type": "url",
-          "user": "PhishStats",
-          "value": "https://updatemy-subscription.com/captcha"
-        },
-        {
-          "ai": {
-            "threat_type": "phishing"
-          },
-          "date": "2026-12-18 08:01:29",
-          "tags": [
-            "#phishing"
-          ],
-          "tweet": "https://x.com/PhishStats/status/2133835026760642909",
-          "type": "domain",
-          "user": "PhishStats",
-          "value": "monespacesvideos.com"
-        },
-        {
-          "ai": {
-            "threat_type": "phishing"
-          },
-          "date": "2026-12-18 08:01:29",
-          "tags": [
-            "#phishing"
-          ],
-          "tweet": "https://x.com/PhishStats/status/2133835026760642909",
-          "type": "url",
-          "user": "PhishStats",
-          "value": "https://monespacesvideos.com/captcha"
-        },
-        {
-          "ai": {
-            "threat_type": "phishing"
-          },
-          "date": "2026-12-10 16:07:26",
-          "tags": [
-            "#phishing"
-          ],
-          "tweet": "https://x.com/PhishStats/status/2131058214598754318",
-          "type": "domain",
-          "user": "PhishStats",
-          "value": "mesaccesstreaming.com"
-        },
-        {
-          "ai": {
-            "threat_type": "phishing"
-          },
-          "date": "2026-12-10 16:07:26",
-          "tags": [
-            "#phishing"
-          ],
-          "tweet": "https://x.com/PhishStats/status/2131058214598754318",
-          "type": "url",
-          "user": "PhishStats",
-          "value": "https://mesaccesstreaming.com/captcha"
-        },
-        {
-          "ai": {
-            "threat_type": "phishing"
-          },
-          "date": "2026-12-04 18:01:52",
-          "tags": [
-            "#phishing"
-          ],
-          "tweet": "https://x.com/PhishStats/status/2128912687744549369",
-          "type": "domain",
-          "user": "PhishStats",
-          "value": "primestreamingtv.com"
-        },
-        {
-          "ai": {
-            "threat_type": "phishing"
-          },
-          "date": "2026-12-04 18:01:52",
-          "tags": [
-            "#phishing"
-          ],
-          "tweet": "https://x.com/PhishStats/status/2128912687744549369",
-          "type": "url",
-          "user": "PhishStats",
-          "value": "https://primestreamingtv.com/captcha"
-        },
-        {
-          "ai": {
-            "threat_type": "phishing"
-          },
-          "date": "2026-12-04 10:03:59",
-          "tags": [
-            "#phishing"
-          ],
-          "tweet": "https://x.com/PhishStats/status/2128792424843501921",
-          "type": "domain",
-          "user": "PhishStats",
-          "value": "mesfilmstreamings.com"
-        },
-        {
-          "ai": {
-            "threat_type": "phishing"
-          },
-          "date": "2026-12-04 10:03:59",
-          "tags": [
-            "#phishing"
-          ],
-          "tweet": "https://x.com/PhishStats/status/2128792424843501921",
-          "type": "url",
-          "user": "PhishStats",
-          "value": "https://mesfilmstreamings.com/captcha"
-        }
-      ],
-      "last_seen": "2026-12-20",
-      "member_cluster_ids": [
-        "tfc-b8fe671faa76"
-      ],
-      "name": "Fake streaming site phishing on /captcha paths",
-      "reporters": [
-        "PhishStats"
-      ],
-      "tags": [
-        "#phishing"
-      ],
-      "targeted_brand": null,
-      "targeted_country": null,
-      "targeted_sector": null,
-      "threat_types": {
-        "phishing": 10
-      },
-      "ttps": [
-        "T1566.002",
-        "T1583.001"
-      ],
-      "types": {
-        "domain": 5,
-        "url": 5
+        "domain": 2,
+        "url": 8
       }
     },
     {
@@ -8214,198 +8009,6 @@
       "types": {
         "domain": 4,
         "url": 5
-      }
-    },
-    {
-      "activity": {
-        "2026-12-20": 9
-      },
-      "anchors": {
-        "registered_domains": [
-          "ihunong.com",
-          "usnbweb.blue"
-        ],
-        "tags": [
-          "#AiTM"
-        ],
-        "url_path_patterns": [
-          "/ads.js"
-        ]
-      },
-      "confidence": "medium",
-      "context": "Lookalike domains tagged AiTM and phishing. Enrichment describes Binance clone sites with a service worker reverse proxy and obfuscated APK downloads.",
-      "enriched_count": 9,
-      "families": {},
-      "first_seen": "2026-12-20",
-      "history": {
-        "by_pattern": [],
-        "domains_365d": 2,
-        "first_seen_365d": "2026-12-20",
-        "iocs_365d": 9,
-        "iocs_before_window": 0,
-        "last_seen_365d": "2026-12-20",
-        "window_days": 365
-      },
-      "id": "tfc-6a0a3158d4b7",
-      "ioc_count": 9,
-      "ioc_count_1d": 0,
-      "ioc_count_30d": 9,
-      "ioc_count_7d": 9,
-      "iocs": [
-        {
-          "ai": {
-            "threat_type": "phishing"
-          },
-          "date": "2026-12-20 09:56:50",
-          "tags": [
-            "#AiTM",
-            "#phishing"
-          ],
-          "tweet": "https://x.com/Malwarehunterr/status/2134588831047536951",
-          "type": "domain",
-          "user": "Malwarehunterr",
-          "value": "usnbweb.blue"
-        },
-        {
-          "ai": {
-            "threat_type": "phishing"
-          },
-          "date": "2026-12-20 09:56:50",
-          "tags": [
-            "#AiTM",
-            "#phishing"
-          ],
-          "tweet": "https://x.com/Malwarehunterr/status/2134588831047536951",
-          "type": "domain",
-          "user": "Malwarehunterr",
-          "value": "ihunong.com"
-        },
-        {
-          "ai": {
-            "threat_type": "phishing"
-          },
-          "date": "2026-12-20 09:56:50",
-          "tags": [
-            "#AiTM",
-            "#phishing"
-          ],
-          "tweet": "https://x.com/Malwarehunterr/status/2134588831047536951",
-          "type": "url",
-          "user": "Malwarehunterr",
-          "value": "http://www.usnbweb.blue"
-        },
-        {
-          "ai": {
-            "threat_type": "phishing"
-          },
-          "date": "2026-12-20 09:56:50",
-          "tags": [
-            "#AiTM",
-            "#phishing"
-          ],
-          "tweet": "https://x.com/Malwarehunterr/status/2134588831047536951",
-          "type": "url",
-          "user": "Malwarehunterr",
-          "value": "http://www.ihunong.com"
-        },
-        {
-          "ai": {
-            "threat_type": "phishing"
-          },
-          "date": "2026-12-20 09:56:50",
-          "tags": [
-            "#AiTM",
-            "#phishing"
-          ],
-          "tweet": "https://x.com/Malwarehunterr/status/2134588831047536951",
-          "type": "url",
-          "user": "Malwarehunterr",
-          "value": "http://usnbweb.blue"
-        },
-        {
-          "ai": {
-            "threat_type": "phishing"
-          },
-          "date": "2026-12-20 09:56:50",
-          "tags": [
-            "#AiTM",
-            "#phishing"
-          ],
-          "tweet": "https://x.com/Malwarehunterr/status/2134588831047536951",
-          "type": "url",
-          "user": "Malwarehunterr",
-          "value": "http://ihunong.com/ads.js"
-        },
-        {
-          "ai": {
-            "threat_type": "phishing"
-          },
-          "date": "2026-12-20 09:56:50",
-          "tags": [
-            "#AiTM",
-            "#phishing"
-          ],
-          "tweet": "https://x.com/Malwarehunterr/status/2134588831047536951",
-          "type": "url",
-          "user": "Malwarehunterr",
-          "value": "http://ihunong.com"
-        },
-        {
-          "ai": {
-            "threat_type": "phishing"
-          },
-          "date": "2026-12-20 09:56:50",
-          "tags": [
-            "#AiTM",
-            "#phishing"
-          ],
-          "tweet": "https://x.com/Malwarehunterr/status/2134588831047536951",
-          "type": "url",
-          "user": "Malwarehunterr",
-          "value": "http://accounts.usnbweb.blue"
-        },
-        {
-          "ai": {
-            "threat_type": "phishing"
-          },
-          "date": "2026-12-20 09:56:50",
-          "tags": [
-            "#AiTM",
-            "#phishing"
-          ],
-          "tweet": "https://x.com/Malwarehunterr/status/2134588831047536951",
-          "type": "domain",
-          "user": "Malwarehunterr",
-          "value": "accounts.usnbweb.blue"
-        }
-      ],
-      "last_seen": "2026-12-20",
-      "member_cluster_ids": [
-        "tfc-6a0a3158d4b7",
-        "tfc-3bde63fc655c"
-      ],
-      "name": "Binance impersonation with AiTM proxy on lookalike domains",
-      "reporters": [
-        "Malwarehunterr"
-      ],
-      "tags": [
-        "#AiTM",
-        "#phishing"
-      ],
-      "targeted_brand": "Binance",
-      "targeted_country": null,
-      "targeted_sector": "financial-services",
-      "threat_types": {
-        "phishing": 9
-      },
-      "ttps": [
-        "T1566.002",
-        "T1657",
-        "T1583.001"
-      ],
-      "types": {
-        "domain": 3,
-        "url": 6
       }
     },
     {
@@ -8752,160 +8355,6 @@
     },
     {
       "activity": {
-        "2026-11-30": 2,
-        "2026-12-19": 6
-      },
-      "anchors": {
-        "registered_domains": [
-          "xyzandthehomebois.com"
-        ],
-        "tags": [],
-        "url_path_patterns": []
-      },
-      "confidence": "medium",
-      "context": "Seed subdomains on port 7777 tied by enrichment to fleetd, a Go P2P botnet with a DDoS engine that targets FreeSWITCH and n8n hosts.",
-      "enriched_count": 8,
-      "families": {
-        "fleetd": 6
-      },
-      "first_seen": "2026-11-30",
-      "history": {
-        "by_pattern": [],
-        "domains_365d": 1,
-        "first_seen_365d": "2026-11-30",
-        "iocs_365d": 8,
-        "iocs_before_window": 0,
-        "last_seen_365d": "2026-12-19",
-        "window_days": 365
-      },
-      "id": "tfc-0c9898912b26",
-      "ioc_count": 8,
-      "ioc_count_1d": 0,
-      "ioc_count_30d": 8,
-      "ioc_count_7d": 6,
-      "iocs": [
-        {
-          "ai": {
-            "family": "fleetd",
-            "threat_type": "c2"
-          },
-          "date": "2026-12-19 20:53:29",
-          "tags": [],
-          "tweet": "https://x.com/skocherhan/status/2134391693365633109",
-          "type": "domain",
-          "user": "skocherhan",
-          "value": "seed3.xyzandthehomebois.com"
-        },
-        {
-          "ai": {
-            "family": "fleetd",
-            "threat_type": "c2"
-          },
-          "date": "2026-12-19 20:53:29",
-          "tags": [],
-          "tweet": "https://x.com/skocherhan/status/2134391693365633109",
-          "type": "domain",
-          "user": "skocherhan",
-          "value": "seed2.xyzandthehomebois.com"
-        },
-        {
-          "ai": {
-            "family": "fleetd",
-            "threat_type": "c2"
-          },
-          "date": "2026-12-19 20:53:29",
-          "tags": [],
-          "tweet": "https://x.com/skocherhan/status/2134391693365633109",
-          "type": "domain",
-          "user": "skocherhan",
-          "value": "seed1.xyzandthehomebois.com"
-        },
-        {
-          "ai": {
-            "family": "fleetd",
-            "threat_type": "c2"
-          },
-          "date": "2026-12-19 20:53:29",
-          "tags": [],
-          "tweet": "https://x.com/skocherhan/status/2134391693365633109",
-          "type": "url",
-          "user": "skocherhan",
-          "value": "http://seed3.xyzandthehomebois.com:7777"
-        },
-        {
-          "ai": {
-            "family": "fleetd",
-            "threat_type": "c2"
-          },
-          "date": "2026-12-19 20:53:29",
-          "tags": [],
-          "tweet": "https://x.com/skocherhan/status/2134391693365633109",
-          "type": "url",
-          "user": "skocherhan",
-          "value": "http://seed2.xyzandthehomebois.com:7777"
-        },
-        {
-          "ai": {
-            "family": "fleetd",
-            "threat_type": "c2"
-          },
-          "date": "2026-12-19 20:53:29",
-          "tags": [],
-          "tweet": "https://x.com/skocherhan/status/2134391693365633109",
-          "type": "url",
-          "user": "skocherhan",
-          "value": "http://seed1.xyzandthehomebois.com:7777"
-        },
-        {
-          "ai": {
-            "threat_type": "other"
-          },
-          "date": "2026-11-30 14:30:39",
-          "tags": [],
-          "tweet": "https://x.com/malwrhunterteam/status/2127409982350184956",
-          "type": "domain",
-          "user": "malwrhunterteam",
-          "value": "xyzandthehomebois.com"
-        },
-        {
-          "ai": {
-            "threat_type": "other"
-          },
-          "date": "2026-11-30 14:30:39",
-          "tags": [],
-          "tweet": "https://x.com/malwrhunterteam/status/2127409982350184956",
-          "type": "url",
-          "user": "malwrhunterteam",
-          "value": "http://xyzandthehomebois.com"
-        }
-      ],
-      "last_seen": "2026-12-19",
-      "member_cluster_ids": [
-        "tfc-0c9898912b26"
-      ],
-      "name": "fleetd P2P botnet seed domains on xyzandthehomebois.com",
-      "reporters": [
-        "malwrhunterteam",
-        "skocherhan"
-      ],
-      "tags": [],
-      "targeted_brand": null,
-      "targeted_country": null,
-      "targeted_sector": null,
-      "threat_types": {
-        "c2": 6,
-        "other": 2
-      },
-      "ttps": [
-        "T1583.001"
-      ],
-      "types": {
-        "domain": 4,
-        "url": 4
-      }
-    },
-    {
-      "activity": {
         "2026-12-19": 2,
         "2026-12-20": 2,
         "2026-12-21": 2,
@@ -8936,7 +8385,7 @@
       "ioc_count": 8,
       "ioc_count_1d": 0,
       "ioc_count_30d": 8,
-      "ioc_count_7d": 8,
+      "ioc_count_7d": 6,
       "iocs": [
         {
           "ai": {
@@ -9207,168 +8656,6 @@
       "ttps": [
         "T1583.001"
       ],
-      "types": {
-        "domain": 4,
-        "url": 4
-      }
-    },
-    {
-      "activity": {
-        "2026-11-29": 2,
-        "2026-11-30": 2,
-        "2026-12-02": 2,
-        "2026-12-19": 2
-      },
-      "anchors": {
-        "registered_domains": [
-          "elitewealthdaily.com"
-        ],
-        "tags": [],
-        "url_path_patterns": []
-      },
-      "confidence": "low",
-      "context": "A single domain tagged phishing, reported repeatedly by one reporter. Enrichment mentions several unrelated product lures; no brand is visible.",
-      "enriched_count": 8,
-      "families": {},
-      "first_seen": "2026-11-29",
-      "history": {
-        "by_pattern": [],
-        "domains_365d": 1,
-        "first_seen_365d": "2026-09-30",
-        "iocs_365d": 24,
-        "iocs_before_window": 16,
-        "last_seen_365d": "2026-12-19",
-        "window_days": 365
-      },
-      "id": "tfc-6223901a932b",
-      "ioc_count": 8,
-      "ioc_count_1d": 0,
-      "ioc_count_30d": 8,
-      "ioc_count_7d": 0,
-      "iocs": [
-        {
-          "ai": {
-            "threat_type": "phishing"
-          },
-          "date": "2026-12-19 00:02:38",
-          "tags": [
-            "#phishing"
-          ],
-          "tweet": "https://x.com/TKemmerling/status/2134076907729928274",
-          "type": "url",
-          "user": "TKemmerling",
-          "value": "http://elitewealthdaily.com"
-        },
-        {
-          "ai": {
-            "threat_type": "phishing"
-          },
-          "date": "2026-12-19 00:02:38",
-          "tags": [
-            "#phishing"
-          ],
-          "tweet": "https://x.com/TKemmerling/status/2134076907729928274",
-          "type": "domain",
-          "user": "TKemmerling",
-          "value": "elitewealthdaily.com"
-        },
-        {
-          "ai": {
-            "threat_type": "phishing"
-          },
-          "date": "2026-12-02 02:08:46",
-          "tags": [
-            "#phishing"
-          ],
-          "tweet": "https://x.com/TKemmerling/status/2127948054871642209",
-          "type": "url",
-          "user": "TKemmerling",
-          "value": "http://elitewealthdaily.com"
-        },
-        {
-          "ai": {
-            "threat_type": "phishing"
-          },
-          "date": "2026-12-02 02:08:46",
-          "tags": [
-            "#phishing"
-          ],
-          "tweet": "https://x.com/TKemmerling/status/2127948054871642209",
-          "type": "domain",
-          "user": "TKemmerling",
-          "value": "elitewealthdaily.com"
-        },
-        {
-          "ai": {
-            "threat_type": "phishing"
-          },
-          "date": "2026-11-30 01:01:41",
-          "tags": [
-            "#phishing"
-          ],
-          "tweet": "https://x.com/TKemmerling/status/2127206398954238360",
-          "type": "url",
-          "user": "TKemmerling",
-          "value": "http://elitewealthdaily.com"
-        },
-        {
-          "ai": {
-            "threat_type": "phishing"
-          },
-          "date": "2026-11-30 01:01:41",
-          "tags": [
-            "#phishing"
-          ],
-          "tweet": "https://x.com/TKemmerling/status/2127206398954238360",
-          "type": "domain",
-          "user": "TKemmerling",
-          "value": "elitewealthdaily.com"
-        },
-        {
-          "ai": {
-            "threat_type": "phishing"
-          },
-          "date": "2026-11-29 03:03:20",
-          "tags": [
-            "#phishing"
-          ],
-          "tweet": "https://x.com/TKemmerling/status/2126874625758089408",
-          "type": "url",
-          "user": "TKemmerling",
-          "value": "http://elitewealthdaily.com"
-        },
-        {
-          "ai": {
-            "threat_type": "phishing"
-          },
-          "date": "2026-11-29 03:03:20",
-          "tags": [
-            "#phishing"
-          ],
-          "tweet": "https://x.com/TKemmerling/status/2126874625758089408",
-          "type": "domain",
-          "user": "TKemmerling",
-          "value": "elitewealthdaily.com"
-        }
-      ],
-      "last_seen": "2026-12-19",
-      "member_cluster_ids": [
-        "tfc-6223901a932b"
-      ],
-      "name": "Phishing lure redirecting to elitewealthdaily.com",
-      "reporters": [
-        "TKemmerling"
-      ],
-      "tags": [
-        "#phishing"
-      ],
-      "targeted_brand": null,
-      "targeted_country": null,
-      "targeted_sector": null,
-      "threat_types": {
-        "phishing": 8
-      },
-      "ttps": [],
       "types": {
         "domain": 4,
         "url": 4
@@ -10039,6 +9326,11 @@
           "country": "SG",
           "ip_count": 1,
           "org": "AS216382 LAYER MARKETING SERVICES L.L.C"
+        },
+        {
+          "country": "HK",
+          "ip_count": 1,
+          "org": "AS59371 Dimension Network & Communication Limited"
         }
       ],
       "ioc_count": 6,
@@ -10076,6 +9368,10 @@
             "threat_type": "malware"
           },
           "date": "2026-12-24 21:46:32",
+          "net": {
+            "country": "HK",
+            "org": "AS59371 Dimension Network & Communication Limited"
+          },
           "tags": [],
           "tweet": "https://x.com/Malwarehunterr/status/2136216983649780106",
           "type": "ip",
@@ -10421,141 +9717,6 @@
       "types": {
         "domain": 2,
         "url": 4
-      }
-    },
-    {
-      "activity": {
-        "2026-11-29": 2,
-        "2026-11-30": 2,
-        "2026-12-20": 2
-      },
-      "anchors": {
-        "registered_domains": [
-          "cedarbrook.space"
-        ],
-        "tags": [],
-        "url_path_patterns": []
-      },
-      "confidence": "low",
-      "context": "A single domain tagged phishing. Enrichment describes fake cloud account warnings with upgrade links.",
-      "enriched_count": 6,
-      "families": {},
-      "first_seen": "2026-11-29",
-      "history": {
-        "by_pattern": [],
-        "domains_365d": 1,
-        "first_seen_365d": "2026-11-25",
-        "iocs_365d": 8,
-        "iocs_before_window": 2,
-        "last_seen_365d": "2026-12-20",
-        "window_days": 365
-      },
-      "id": "tfc-7cf97a0001ff",
-      "ioc_count": 6,
-      "ioc_count_1d": 0,
-      "ioc_count_30d": 6,
-      "ioc_count_7d": 2,
-      "iocs": [
-        {
-          "ai": {
-            "threat_type": "phishing"
-          },
-          "date": "2026-12-20 00:04:09",
-          "tags": [
-            "#phishing"
-          ],
-          "tweet": "https://x.com/TKemmerling/status/2134439675926626775",
-          "type": "url",
-          "user": "TKemmerling",
-          "value": "http://cedarbrook.space"
-        },
-        {
-          "ai": {
-            "threat_type": "phishing"
-          },
-          "date": "2026-12-20 00:04:09",
-          "tags": [
-            "#phishing"
-          ],
-          "tweet": "https://x.com/TKemmerling/status/2134439675926626775",
-          "type": "domain",
-          "user": "TKemmerling",
-          "value": "cedarbrook.space"
-        },
-        {
-          "ai": {
-            "threat_type": "phishing"
-          },
-          "date": "2026-11-30 22:57:39",
-          "tags": [
-            "#phishing"
-          ],
-          "tweet": "https://x.com/TKemmerling/status/2127537572197114064",
-          "type": "url",
-          "user": "TKemmerling",
-          "value": "http://cedarbrook.space"
-        },
-        {
-          "ai": {
-            "threat_type": "phishing"
-          },
-          "date": "2026-11-30 22:57:39",
-          "tags": [
-            "#phishing"
-          ],
-          "tweet": "https://x.com/TKemmerling/status/2127537572197114064",
-          "type": "domain",
-          "user": "TKemmerling",
-          "value": "cedarbrook.space"
-        },
-        {
-          "ai": {
-            "threat_type": "phishing"
-          },
-          "date": "2026-11-29 01:59:40",
-          "tags": [
-            "#phishing"
-          ],
-          "tweet": "https://x.com/TKemmerling/status/2126858603223220438",
-          "type": "url",
-          "user": "TKemmerling",
-          "value": "http://cedarbrook.space"
-        },
-        {
-          "ai": {
-            "threat_type": "phishing"
-          },
-          "date": "2026-11-29 01:59:40",
-          "tags": [
-            "#phishing"
-          ],
-          "tweet": "https://x.com/TKemmerling/status/2126858603223220438",
-          "type": "domain",
-          "user": "TKemmerling",
-          "value": "cedarbrook.space"
-        }
-      ],
-      "last_seen": "2026-12-20",
-      "member_cluster_ids": [
-        "tfc-7cf97a0001ff"
-      ],
-      "name": "Fake cloud account warning phishing on cedarbrook.space",
-      "reporters": [
-        "TKemmerling"
-      ],
-      "tags": [
-        "#phishing"
-      ],
-      "targeted_brand": null,
-      "targeted_country": null,
-      "targeted_sector": null,
-      "threat_types": {
-        "phishing": 6
-      },
-      "ttps": [],
-      "types": {
-        "domain": 3,
-        "url": 3
       }
     },
     {
@@ -10921,127 +10082,6 @@
       "tags": [],
       "targeted_brand": null,
       "targeted_country": "JP",
-      "targeted_sector": null,
-      "threat_types": {
-        "malware": 5
-      },
-      "ttps": [
-        "T1583.001"
-      ],
-      "types": {
-        "domain": 2,
-        "url": 3
-      }
-    },
-    {
-      "activity": {
-        "2026-12-24": 3,
-        "2026-12-25": 2
-      },
-      "anchors": {
-        "registered_domains": [
-          "cdnjsver.com"
-        ],
-        "tags": [],
-        "url_path_patterns": [
-          "/dist/decoy-entry.html",
-          "/dist/frame.html"
-        ]
-      },
-      "confidence": "medium",
-      "context": "Enrichment says a trojanized sdk.51.la script is served only to iPhones and reports to this domain, with decoy and frame pages. Linked to DarkSword.",
-      "enriched_count": 5,
-      "families": {
-        "DarkSword": 4
-      },
-      "first_seen": "2026-12-24",
-      "history": {
-        "by_pattern": [],
-        "domains_365d": 1,
-        "first_seen_365d": "2026-12-24",
-        "iocs_365d": 5,
-        "iocs_before_window": 0,
-        "last_seen_365d": "2026-12-25",
-        "window_days": 365
-      },
-      "id": "tfc-cde12a48bbd7",
-      "ioc_count": 5,
-      "ioc_count_1d": 2,
-      "ioc_count_30d": 5,
-      "ioc_count_7d": 5,
-      "iocs": [
-        {
-          "ai": {
-            "threat_type": "malware"
-          },
-          "date": "2026-12-25 15:32:30",
-          "tags": [],
-          "tweet": "https://x.com/scanmalware/status/2136485242953507300",
-          "type": "url",
-          "user": "scanmalware",
-          "value": "http://www.cdnjsver.com"
-        },
-        {
-          "ai": {
-            "family": "DarkSword",
-            "threat_type": "malware"
-          },
-          "date": "2026-12-25 15:32:30",
-          "tags": [],
-          "tweet": "https://x.com/scanmalware/status/2136485242953507300",
-          "type": "domain",
-          "user": "scanmalware",
-          "value": "cdnjsver.com"
-        },
-        {
-          "ai": {
-            "family": "DarkSword",
-            "threat_type": "malware"
-          },
-          "date": "2026-12-24 21:46:32",
-          "tags": [],
-          "tweet": "https://x.com/Malwarehunterr/status/2136216983649780106",
-          "type": "url",
-          "user": "Malwarehunterr",
-          "value": "http://www.cdnjsver.com/dist/frame.html"
-        },
-        {
-          "ai": {
-            "family": "DarkSword",
-            "threat_type": "malware"
-          },
-          "date": "2026-12-24 21:46:32",
-          "tags": [],
-          "tweet": "https://x.com/Malwarehunterr/status/2136216983649780106",
-          "type": "url",
-          "user": "Malwarehunterr",
-          "value": "http://www.cdnjsver.com/dist/decoy-entry.html"
-        },
-        {
-          "ai": {
-            "family": "DarkSword",
-            "threat_type": "malware"
-          },
-          "date": "2026-12-24 21:46:32",
-          "tags": [],
-          "tweet": "https://x.com/Malwarehunterr/status/2136216983649780106",
-          "type": "domain",
-          "user": "Malwarehunterr",
-          "value": "cdnjsver.com"
-        }
-      ],
-      "last_seen": "2026-12-25",
-      "member_cluster_ids": [
-        "tfc-cde12a48bbd7"
-      ],
-      "name": "Trojanized 51LA SDK serving iPhone-only implant on cdnjsver.com",
-      "reporters": [
-        "Malwarehunterr",
-        "scanmalware"
-      ],
-      "tags": [],
-      "targeted_brand": null,
-      "targeted_country": null,
       "targeted_sector": null,
       "threat_types": {
         "malware": 5
@@ -11736,6 +10776,122 @@
     },
     {
       "activity": {
+        "2026-12-26": 2,
+        "2026-12-27": 2
+      },
+      "anchors": {
+        "registered_domains": [
+          "sunnyinspaco.com"
+        ],
+        "tags": [],
+        "url_path_patterns": []
+      },
+      "confidence": "medium",
+      "context": "Enrichment describes a phishing lure copying the Japanese Takarakuji lottery site that distributes a malicious APK.",
+      "enriched_count": 4,
+      "families": {},
+      "first_seen": "2026-12-26",
+      "history": {
+        "by_pattern": [],
+        "domains_365d": 1,
+        "first_seen_365d": "2026-12-26",
+        "iocs_365d": 4,
+        "iocs_before_window": 0,
+        "last_seen_365d": "2026-12-27",
+        "window_days": 365
+      },
+      "id": "tfc-0fb536bf609e",
+      "ioc_count": 4,
+      "ioc_count_1d": 2,
+      "ioc_count_30d": 4,
+      "ioc_count_7d": 4,
+      "iocs": [
+        {
+          "ai": {
+            "threat_type": "malware"
+          },
+          "date": "2026-12-27 03:07:39",
+          "tags": [
+            "#malware",
+            "#phishing"
+          ],
+          "tweet": "https://x.com/masaomi346/status/2137022570507722790",
+          "type": "domain",
+          "user": "masaomi346",
+          "value": "sunnyinspaco.com"
+        },
+        {
+          "ai": {
+            "threat_type": "malware"
+          },
+          "date": "2026-12-27 03:07:39",
+          "tags": [
+            "#malware",
+            "#phishing"
+          ],
+          "tweet": "https://x.com/masaomi346/status/2137022570507722790",
+          "type": "url",
+          "user": "masaomi346",
+          "value": "https://sunnyinspaco.com"
+        },
+        {
+          "ai": {
+            "threat_type": "malware"
+          },
+          "date": "2026-12-26 00:35:47",
+          "tags": [
+            "#malware",
+            "#phishing"
+          ],
+          "tweet": "https://x.com/masaomi346/status/2136621963053522968",
+          "type": "domain",
+          "user": "masaomi346",
+          "value": "sunnyinspaco.com"
+        },
+        {
+          "ai": {
+            "threat_type": "malware"
+          },
+          "date": "2026-12-26 00:35:47",
+          "tags": [
+            "#malware",
+            "#phishing"
+          ],
+          "tweet": "https://x.com/masaomi346/status/2136621963053522968",
+          "type": "url",
+          "user": "masaomi346",
+          "value": "https://sunnyinspaco.com"
+        }
+      ],
+      "last_seen": "2026-12-27",
+      "member_cluster_ids": [
+        "tfc-0fb536bf609e"
+      ],
+      "name": "Fake Takarakuji lottery site distributing Android APK",
+      "reporters": [
+        "masaomi346"
+      ],
+      "tags": [
+        "#malware",
+        "#phishing"
+      ],
+      "targeted_brand": "Takarakuji",
+      "targeted_country": "JP",
+      "targeted_sector": null,
+      "threat_types": {
+        "malware": 4
+      },
+      "ttps": [
+        "T1566.002",
+        "T1583.001"
+      ],
+      "types": {
+        "domain": 2,
+        "url": 2
+      }
+    },
+    {
+      "activity": {
         "2026-12-01": 4
       },
       "anchors": {
@@ -12407,132 +11563,217 @@
     },
     {
       "activity": {
-        "2026-12-19": 4
+        "2026-12-17": 2,
+        "2026-12-21": 2
       },
       "anchors": {
         "registered_domains": [
-          "portal-apps1.mywire.org"
+          "newimaceformen.com"
         ],
-        "tags": [
-          "#ClickFix"
-        ],
-        "url_path_patterns": [
-          "/N.exe"
-        ]
+        "tags": [],
+        "url_path_patterns": []
       },
       "confidence": "medium",
-      "context": "A dynamic-DNS host tagged ClickFix, RAT and C2 serves /1.exe. Enrichment mentions fake portals and suspected HVNC panels.",
+      "context": "Enrichment describes Android malware disguised as Seven-Eleven, distributed through a phishing site.",
       "enriched_count": 4,
       "families": {},
-      "first_seen": "2026-12-19",
+      "first_seen": "2026-12-17",
       "history": {
         "by_pattern": [],
         "domains_365d": 1,
-        "first_seen_365d": "2026-12-19",
+        "first_seen_365d": "2026-12-17",
         "iocs_365d": 4,
         "iocs_before_window": 0,
-        "last_seen_365d": "2026-12-19",
+        "last_seen_365d": "2026-12-21",
         "window_days": 365
       },
-      "id": "tfc-3f3d7c31a78d",
+      "id": "tfc-5651b8b67410",
       "ioc_count": 4,
       "ioc_count_1d": 0,
       "ioc_count_30d": 4,
-      "ioc_count_7d": 4,
+      "ioc_count_7d": 2,
       "iocs": [
         {
           "ai": {
             "threat_type": "malware"
           },
-          "date": "2026-12-19 15:56:31",
-          "tags": [
-            "#C2",
-            "#ClickFix",
-            "#RAT",
-            "#phishing"
-          ],
-          "tweet": "https://x.com/Malwarehunterr/status/2134316959919726748",
+          "date": "2026-12-21 11:29:08",
+          "tags": [],
+          "tweet": "https://x.com/harugasumi/status/2134974447161627004",
           "type": "domain",
-          "user": "Malwarehunterr",
-          "value": "portal-apps1.mywire.org"
+          "user": "harugasumi",
+          "value": "newimaceformen.com"
         },
         {
           "ai": {
             "threat_type": "malware"
           },
-          "date": "2026-12-19 15:56:31",
-          "tags": [
-            "#C2",
-            "#ClickFix",
-            "#RAT",
-            "#phishing"
-          ],
-          "tweet": "https://x.com/Malwarehunterr/status/2134316959919726748",
+          "date": "2026-12-21 11:29:08",
+          "tags": [],
+          "tweet": "https://x.com/harugasumi/status/2134974447161627004",
           "type": "url",
-          "user": "Malwarehunterr",
-          "value": "https://portal-apps1.mywire.org/1.exe"
+          "user": "harugasumi",
+          "value": "https://newimaceformen.com"
         },
         {
           "ai": {
             "threat_type": "malware"
           },
-          "date": "2026-12-19 15:56:31",
+          "date": "2026-12-17 03:58:26",
           "tags": [
-            "#C2",
-            "#ClickFix",
-            "#RAT",
+            "#malware",
             "#phishing"
           ],
-          "tweet": "https://x.com/Malwarehunterr/status/2134316959919726748",
-          "type": "url",
-          "user": "Malwarehunterr",
-          "value": "https://portal-apps1.mywire.org//1.exe"
+          "tweet": "https://x.com/masaomi346/status/2133411470180581611",
+          "type": "domain",
+          "user": "masaomi346",
+          "value": "newimaceformen.com"
         },
         {
           "ai": {
             "threat_type": "malware"
           },
-          "date": "2026-12-19 15:56:31",
+          "date": "2026-12-17 03:58:26",
           "tags": [
-            "#C2",
-            "#ClickFix",
-            "#RAT",
+            "#malware",
             "#phishing"
           ],
-          "tweet": "https://x.com/Malwarehunterr/status/2134316959919726748",
+          "tweet": "https://x.com/masaomi346/status/2133411470180581611",
           "type": "url",
-          "user": "Malwarehunterr",
-          "value": "https://portal-apps1.mywire.org"
+          "user": "masaomi346",
+          "value": "https://newimaceformen.com"
         }
       ],
-      "last_seen": "2026-12-19",
+      "last_seen": "2026-12-21",
       "member_cluster_ids": [
-        "tfc-3f3d7c31a78d"
+        "tfc-5651b8b67410"
       ],
-      "name": "ClickFix delivering 1.exe from portal-apps1.mywire.org",
+      "name": "Fake Seven-Eleven Android app on newimaceformen.com",
       "reporters": [
-        "Malwarehunterr"
+        "harugasumi",
+        "masaomi346"
       ],
       "tags": [
-        "#C2",
-        "#ClickFix",
-        "#RAT",
+        "#malware",
         "#phishing"
       ],
-      "targeted_brand": null,
-      "targeted_country": null,
-      "targeted_sector": null,
+      "targeted_brand": "Seven-Eleven",
+      "targeted_country": "JP",
+      "targeted_sector": "retail",
       "threat_types": {
         "malware": 4
       },
       "ttps": [
-        "T1204.004",
-        "T1608.001",
-        "T1568"
+        "T1566.002",
+        "T1583.001"
       ],
       "types": {
-        "domain": 1,
-        "url": 3
+        "domain": 2,
+        "url": 2
+      }
+    },
+    {
+      "activity": {
+        "2026-12-07": 2,
+        "2026-12-21": 2
+      },
+      "anchors": {
+        "registered_domains": [
+          "hnruosen.com",
+          "kfqtmr.com"
+        ],
+        "tags": [],
+        "url_path_patterns": [
+          "/secure/access"
+        ]
+      },
+      "confidence": "medium",
+      "context": "Two domains share a /secure/access path. Enrichment describes Japanese scams posing as the Digital Agency My Number Card and a convenience store gacha, leading to APK downloads.",
+      "enriched_count": 4,
+      "families": {},
+      "first_seen": "2026-12-07",
+      "history": {
+        "by_pattern": [],
+        "domains_365d": 2,
+        "first_seen_365d": "2026-12-07",
+        "iocs_365d": 4,
+        "iocs_before_window": 0,
+        "last_seen_365d": "2026-12-21",
+        "window_days": 365
+      },
+      "id": "tfc-633c046a9ce9",
+      "ioc_count": 4,
+      "ioc_count_1d": 0,
+      "ioc_count_30d": 4,
+      "ioc_count_7d": 2,
+      "iocs": [
+        {
+          "ai": {
+            "threat_type": "phishing"
+          },
+          "date": "2026-12-21 11:29:08",
+          "tags": [],
+          "tweet": "https://x.com/harugasumi/status/2134974447161627004",
+          "type": "url",
+          "user": "harugasumi",
+          "value": "https://hnruosen.com/secure/access/rmkr"
+        },
+        {
+          "ai": {
+            "threat_type": "phishing"
+          },
+          "date": "2026-12-21 11:29:08",
+          "tags": [],
+          "tweet": "https://x.com/harugasumi/status/2134974447161627004",
+          "type": "domain",
+          "user": "harugasumi",
+          "value": "hnruosen.com"
+        },
+        {
+          "ai": {
+            "threat_type": "phishing"
+          },
+          "date": "2026-12-07 13:19:40",
+          "tags": [],
+          "tweet": "https://x.com/harugasumi/status/2129928831490551932",
+          "type": "domain",
+          "user": "harugasumi",
+          "value": "kfqtmr.com"
+        },
+        {
+          "ai": {
+            "threat_type": "phishing"
+          },
+          "date": "2026-12-07 13:19:40",
+          "tags": [],
+          "tweet": "https://x.com/harugasumi/status/2129928831490551932",
+          "type": "url",
+          "user": "harugasumi",
+          "value": "https://kfqtmr.com/secure/access/jwuy"
+        }
+      ],
+      "last_seen": "2026-12-21",
+      "member_cluster_ids": [
+        "tfc-633c046a9ce9"
+      ],
+      "name": "Japanese APK lures on /secure/access paths",
+      "reporters": [
+        "harugasumi"
+      ],
+      "tags": [],
+      "targeted_brand": "Digital Agency",
+      "targeted_country": "JP",
+      "targeted_sector": "government-national",
+      "threat_types": {
+        "phishing": 4
+      },
+      "ttps": [
+        "T1566.002",
+        "T1583.001"
+      ],
+      "types": {
+        "domain": 2,
+        "url": 2
       }
     },
     {
@@ -12642,7 +11883,7 @@
       }
     }
   ],
-  "generated_at": "2026-12-26T06:28:19Z",
+  "generated_at": "2026-12-27T06:27:25Z",
   "stale": false,
   "stale_since": null,
   "version": 1,

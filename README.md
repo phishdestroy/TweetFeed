@@ -54,7 +54,7 @@ If you like the project, please consider:
     </thead>
     <tbody>
     <tr>
-        <th colspan=4>2026-12-27 06:15:15 (UTC)</th>
+        <th colspan=4>2026-12-27 06:30:16 (UTC)</th>
     </tr>
     <tr>
             <th>Today</th>
@@ -189,7 +189,7 @@ Full request/response shapes live in the <a href="https://tweetfeed.live/openapi
 | :--- | :---: | :---: | :---: | :---: |
 | **:link: URLs** | 6 | 1012 | 4139 | 43788 |
 | **:globe_with_meridians: Domains** | 6 | 655 | 3003 | 36761 |
-| **:triangular_flag_on_post: IPs** | 1 | 361 | 1213 | 9383 |
+| **:triangular_flag_on_post: IPs** | 2 | 362 | 1214 | 9384 |
 | **:1234: SHA256** | 3 | 185 | 1115 | 4726 |
 | **:1234: MD5** | 0 | 56 | 249 | 2204 |
 
@@ -208,7 +208,7 @@ Full request/response shapes live in the <a href="https://tweetfeed.live/openapi
 | **#Kimsuky** | 0 | 2 | 54 | 13458 |
 | **#DPRK** | 0 | 0 | 9 | 11696 |
 | **#malware** | 9 | 199 | 1292 | 6323 |
-| **#C2** | 1 | 40 | 222 | 2244 |
+| **#C2** | 2 | 41 | 223 | 2245 |
 | **#scam** | 0 | 2 | 21 | 1850 |
 | **#ClickFix** | 0 | 17 | 232 | 1841 |
 | **#APT** | 0 | 37 | 102 | 1572 |
@@ -230,7 +230,7 @@ These are the busiest 10 of <!-- TAG_COUNT_START -->95<!-- TAG_COUNT_END --> tag
 | Number | User | IOCs |
 | :--- | :---: | :---: |
 | **#1** | [masaomi346](https://x.com/masaomi346) | 15 |
-| **#2** | [Fact_Finder03](https://x.com/Fact_Finder03) | 1 |
+| **#2** | [Fact_Finder03](https://x.com/Fact_Finder03) | 2 |
 | **#3** | [-](https://x.com/-) | 0 |
 | **#4** | [-](https://x.com/-) | 0 |
 | **#5** | [-](https://x.com/-) | 0 |
