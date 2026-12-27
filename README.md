@@ -54,7 +54,7 @@ If you like the project, please consider:
     </thead>
     <tbody>
     <tr>
-        <th colspan=4>2026-12-27 14:45:14 (UTC)</th>
+        <th colspan=4>2026-12-27 15:00:20 (UTC)</th>
     </tr>
     <tr>
             <th>Today</th>
@@ -187,10 +187,10 @@ Full request/response shapes live in the <a href="https://tweetfeed.live/openapi
 
 | Type | Today | Week | Month | Year |
 | :--- | :---: | :---: | :---: | :---: |
-| **:link: URLs** | 54 | 1060 | 4187 | 43836 |
-| **:globe_with_meridians: Domains** | 45 | 694 | 3042 | 36800 |
-| **:triangular_flag_on_post: IPs** | 5 | 365 | 1217 | 9387 |
-| **:1234: SHA256** | 39 | 221 | 1151 | 4762 |
+| **:link: URLs** | 62 | 1068 | 4195 | 43844 |
+| **:globe_with_meridians: Domains** | 48 | 697 | 3045 | 36803 |
+| **:triangular_flag_on_post: IPs** | 9 | 369 | 1221 | 9391 |
+| **:1234: SHA256** | 44 | 226 | 1156 | 4767 |
 | **:1234: MD5** | 1 | 57 | 250 | 2205 |
 
 </div>
@@ -207,7 +207,7 @@ Full request/response shapes live in the <a href="https://tweetfeed.live/openapi
 | **#phishing** | 36 | 239 | 2086 | 31115 |
 | **#Kimsuky** | 0 | 2 | 54 | 13458 |
 | **#DPRK** | 0 | 0 | 9 | 11696 |
-| **#malware** | 107 | 297 | 1390 | 6421 |
+| **#malware** | 115 | 305 | 1398 | 6429 |
 | **#C2** | 2 | 41 | 223 | 2245 |
 | **#ClickFix** | 94 | 111 | 326 | 1935 |
 | **#scam** | 0 | 2 | 21 | 1850 |
@@ -232,12 +232,12 @@ These are the busiest 10 of <!-- TAG_COUNT_START -->95<!-- TAG_COUNT_END --> tag
 | **#1** | [Malwarehunterr](https://x.com/Malwarehunterr) | 112 |
 | **#2** | [masaomi346](https://x.com/masaomi346) | 18 |
 | **#3** | [hey_shi1](https://x.com/hey_shi1) | 9 |
-| **#4** | [mgreen27](https://x.com/mgreen27) | 2 |
-| **#5** | [Fact_Finder03](https://x.com/Fact_Finder03) | 2 |
-| **#6** | [koodous_project](https://x.com/koodous_project) | 1 |
-| **#7** | [-](https://x.com/-) | 0 |
-| **#8** | [-](https://x.com/-) | 0 |
-| **#9** | [-](https://x.com/-) | 0 |
+| **#4** | [orlof_v](https://x.com/orlof_v) | 8 |
+| **#5** | [sdcyberresearch](https://x.com/sdcyberresearch) | 7 |
+| **#6** | [BlinkzSec](https://x.com/BlinkzSec) | 5 |
+| **#7** | [mgreen27](https://x.com/mgreen27) | 2 |
+| **#8** | [Fact_Finder03](https://x.com/Fact_Finder03) | 2 |
+| **#9** | [koodous_project](https://x.com/koodous_project) | 1 |
 | **#10** | [-](https://x.com/-) | 0 |
 <!-- TOP_REPORTERS_END -->
 

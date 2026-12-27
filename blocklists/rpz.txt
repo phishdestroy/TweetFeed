@@ -1,7 +1,7 @@
 ; TweetFeed blocklist - Response Policy Zone (BIND/Unbound/PowerDNS Recursor)
 ; Window: 30 days
-; Entries: 2768
-; Updated: 2026-12-27T12:00:16Z
+; Entries: 2771
+; Updated: 2026-12-27T15:00:19Z
 ; Regenerated every 15 min - poll at most every 15 min
 ; Send If-None-Match (ETag) or If-Modified-Since to receive 304 Not Modified
 ; License: CC0
@@ -10,7 +10,7 @@
 ; Community-reported IOCs. Use at your own risk.
 
 $TTL 300
-@ IN SOA localhost. root.localhost. (1798372816 43200 3600 259200 300)
+@ IN SOA localhost. root.localhost. (1798383619 43200 3600 259200 300)
 @ IN NS localhost.
 
 ; == entries ==
@@ -1144,6 +1144,8 @@ cdn-giuwin.net CNAME .
 *.cdn-giuwin.net CNAME .
 cdn-gmail.com CNAME .
 *.cdn-gmail.com CNAME .
+cdn.adtargett.com CNAME .
+*.cdn.adtargett.com CNAME .
 cdn.coredelivr.com CNAME .
 *.cdn.coredelivr.com CNAME .
 cdn.data-2935.com CNAME .
@@ -2734,6 +2736,8 @@ instacart.mail-verify-center.com CNAME .
 *.instacart.mail-verify-center.com CNAME .
 instance-nmj601-relay.screenconnect.com CNAME .
 *.instance-nmj601-relay.screenconnect.com CNAME .
+instant-metrics-787x.tech6156.workers.dev CNAME .
+*.instant-metrics-787x.tech6156.workers.dev CNAME .
 institutoinfantil.com.br CNAME .
 *.institutoinfantil.com.br CNAME .
 integer.mountmykey.com CNAME .
@@ -4496,6 +4500,8 @@ secure-bot.club CNAME .
 *.secure-bot.club CNAME .
 secure-link.club CNAME .
 *.secure-link.club CNAME .
+secure.afilio.com.br CNAME .
+*.secure.afilio.com.br CNAME .
 secureappsettings.com CNAME .
 *.secureappsettings.com CNAME .
 securedocumentaccess.sfo3.digitaloceanspaces.com CNAME .
