@@ -54,7 +54,7 @@ If you like the project, please consider:
     </thead>
     <tbody>
     <tr>
-        <th colspan=4>2026-12-27 11:00:16 (UTC)</th>
+        <th colspan=4>2026-12-27 11:15:16 (UTC)</th>
     </tr>
     <tr>
             <th>Today</th>
@@ -187,11 +187,11 @@ Full request/response shapes live in the <a href="https://tweetfeed.live/openapi
 
 | Type | Today | Week | Month | Year |
 | :--- | :---: | :---: | :---: | :---: |
-| **:link: URLs** | 18 | 1024 | 4151 | 43800 |
-| **:globe_with_meridians: Domains** | 11 | 660 | 3008 | 36766 |
+| **:link: URLs** | 48 | 1054 | 4181 | 43830 |
+| **:globe_with_meridians: Domains** | 41 | 690 | 3038 | 36796 |
 | **:triangular_flag_on_post: IPs** | 3 | 363 | 1215 | 9385 |
-| **:1234: SHA256** | 4 | 186 | 1116 | 4727 |
-| **:1234: MD5** | 0 | 56 | 249 | 2204 |
+| **:1234: SHA256** | 37 | 219 | 1149 | 4760 |
+| **:1234: MD5** | 1 | 57 | 250 | 2205 |
 
 </div>
 
@@ -207,10 +207,10 @@ Full request/response shapes live in the <a href="https://tweetfeed.live/openapi
 | **#phishing** | 33 | 236 | 2083 | 31112 |
 | **#Kimsuky** | 0 | 2 | 54 | 13458 |
 | **#DPRK** | 0 | 0 | 9 | 11696 |
-| **#malware** | 10 | 200 | 1293 | 6324 |
+| **#malware** | 104 | 294 | 1387 | 6418 |
 | **#C2** | 2 | 41 | 223 | 2245 |
+| **#ClickFix** | 94 | 111 | 326 | 1935 |
 | **#scam** | 0 | 2 | 21 | 1850 |
-| **#ClickFix** | 0 | 17 | 232 | 1841 |
 | **#APT** | 0 | 37 | 102 | 1572 |
 | **#opendir** | 0 | 9 | 25 | 684 |
 | **#ransomware** | 0 | 5 | 35 | 678 |
@@ -229,7 +229,7 @@ These are the busiest 10 of <!-- TAG_COUNT_START -->95<!-- TAG_COUNT_END --> tag
 <!-- TOP_REPORTERS_START -->
 | Number | User | IOCs |
 | :--- | :---: | :---: |
-| **#1** | [Malwarehunterr](https://x.com/Malwarehunterr) | 18 |
+| **#1** | [Malwarehunterr](https://x.com/Malwarehunterr) | 112 |
 | **#2** | [masaomi346](https://x.com/masaomi346) | 15 |
 | **#3** | [Fact_Finder03](https://x.com/Fact_Finder03) | 2 |
 | **#4** | [koodous_project](https://x.com/koodous_project) | 1 |
@@ -251,7 +251,7 @@ Search tweets that contain certain tags **or** that are posted by certain *infos
 
 <!-- TAGS_LIST_START -->
 ```
-#phishing, #Kimsuky, #DPRK, #malware, #C2, #scam, #ClickFix,
+#phishing, #Kimsuky, #DPRK, #malware, #C2, #ClickFix, #scam,
 #APT, #opendir, #ransomware
 ```
 <!-- TAGS_LIST_END -->
