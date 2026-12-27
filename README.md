@@ -54,7 +54,7 @@ If you like the project, please consider:
     </thead>
     <tbody>
     <tr>
-        <th colspan=4>2026-12-27 18:30:18 (UTC)</th>
+        <th colspan=4>2026-12-27 18:45:17 (UTC)</th>
     </tr>
     <tr>
             <th>Today</th>
@@ -187,9 +187,9 @@ Full request/response shapes live in the <a href="https://tweetfeed.live/openapi
 
 | Type | Today | Week | Month | Year |
 | :--- | :---: | :---: | :---: | :---: |
-| **:link: URLs** | 67 | 1073 | 4200 | 43849 |
-| **:globe_with_meridians: Domains** | 53 | 702 | 3050 | 36808 |
-| **:triangular_flag_on_post: IPs** | 9 | 369 | 1221 | 9391 |
+| **:link: URLs** | 74 | 1080 | 4207 | 43856 |
+| **:globe_with_meridians: Domains** | 55 | 704 | 3052 | 36810 |
+| **:triangular_flag_on_post: IPs** | 10 | 370 | 1222 | 9392 |
 | **:1234: SHA256** | 45 | 227 | 1157 | 4768 |
 | **:1234: MD5** | 3 | 59 | 252 | 2207 |
 
@@ -229,7 +229,7 @@ These are the busiest 10 of <!-- TAG_COUNT_START -->95<!-- TAG_COUNT_END --> tag
 <!-- TOP_REPORTERS_START -->
 | Number | User | IOCs |
 | :--- | :---: | :---: |
-| **#1** | [Malwarehunterr](https://x.com/Malwarehunterr) | 112 |
+| **#1** | [Malwarehunterr](https://x.com/Malwarehunterr) | 122 |
 | **#2** | [masaomi346](https://x.com/masaomi346) | 18 |
 | **#3** | [hey_shi1](https://x.com/hey_shi1) | 9 |
 | **#4** | [orlof_v](https://x.com/orlof_v) | 8 |
