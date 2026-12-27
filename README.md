@@ -54,7 +54,7 @@ If you like the project, please consider:
     </thead>
     <tbody>
     <tr>
-        <th colspan=4>2026-12-27 17:45:14 (UTC)</th>
+        <th colspan=4>2026-12-27 18:00:18 (UTC)</th>
     </tr>
     <tr>
             <th>Today</th>
@@ -187,8 +187,8 @@ Full request/response shapes live in the <a href="https://tweetfeed.live/openapi
 
 | Type | Today | Week | Month | Year |
 | :--- | :---: | :---: | :---: | :---: |
-| **:link: URLs** | 66 | 1072 | 4199 | 43848 |
-| **:globe_with_meridians: Domains** | 52 | 701 | 3049 | 36807 |
+| **:link: URLs** | 67 | 1073 | 4200 | 43849 |
+| **:globe_with_meridians: Domains** | 53 | 702 | 3050 | 36808 |
 | **:triangular_flag_on_post: IPs** | 9 | 369 | 1221 | 9391 |
 | **:1234: SHA256** | 45 | 227 | 1157 | 4768 |
 | **:1234: MD5** | 3 | 59 | 252 | 2207 |
@@ -238,7 +238,7 @@ These are the busiest 10 of <!-- TAG_COUNT_START -->95<!-- TAG_COUNT_END --> tag
 | **#7** | [BlinkzSec](https://x.com/BlinkzSec) | 5 |
 | **#8** | [mgreen27](https://x.com/mgreen27) | 2 |
 | **#9** | [Fact_Finder03](https://x.com/Fact_Finder03) | 2 |
-| **#10** | [Now_on_VT](https://x.com/Now_on_VT) | 2 |
+| **#10** | [Scott_Helme](https://x.com/Scott_Helme) | 2 |
 <!-- TOP_REPORTERS_END -->
 
 </div>
