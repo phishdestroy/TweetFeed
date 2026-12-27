@@ -54,7 +54,7 @@ If you like the project, please consider:
     </thead>
     <tbody>
     <tr>
-        <th colspan=4>2026-12-27 16:15:15 (UTC)</th>
+        <th colspan=4>2026-12-27 16:30:18 (UTC)</th>
     </tr>
     <tr>
             <th>Today</th>
@@ -187,8 +187,8 @@ Full request/response shapes live in the <a href="https://tweetfeed.live/openapi
 
 | Type | Today | Week | Month | Year |
 | :--- | :---: | :---: | :---: | :---: |
-| **:link: URLs** | 62 | 1068 | 4195 | 43844 |
-| **:globe_with_meridians: Domains** | 48 | 697 | 3045 | 36803 |
+| **:link: URLs** | 66 | 1072 | 4199 | 43848 |
+| **:globe_with_meridians: Domains** | 52 | 701 | 3049 | 36807 |
 | **:triangular_flag_on_post: IPs** | 9 | 369 | 1221 | 9391 |
 | **:1234: SHA256** | 44 | 226 | 1156 | 4767 |
 | **:1234: MD5** | 1 | 57 | 250 | 2205 |
@@ -233,12 +233,12 @@ These are the busiest 10 of <!-- TAG_COUNT_START -->95<!-- TAG_COUNT_END --> tag
 | **#2** | [masaomi346](https://x.com/masaomi346) | 18 |
 | **#3** | [hey_shi1](https://x.com/hey_shi1) | 9 |
 | **#4** | [orlof_v](https://x.com/orlof_v) | 8 |
-| **#5** | [sdcyberresearch](https://x.com/sdcyberresearch) | 7 |
-| **#6** | [BlinkzSec](https://x.com/BlinkzSec) | 5 |
-| **#7** | [mgreen27](https://x.com/mgreen27) | 2 |
-| **#8** | [Fact_Finder03](https://x.com/Fact_Finder03) | 2 |
-| **#9** | [koodous_project](https://x.com/koodous_project) | 1 |
-| **#10** | [-](https://x.com/-) | 0 |
+| **#5** | [gossy_84](https://x.com/gossy_84) | 8 |
+| **#6** | [sdcyberresearch](https://x.com/sdcyberresearch) | 7 |
+| **#7** | [BlinkzSec](https://x.com/BlinkzSec) | 5 |
+| **#8** | [mgreen27](https://x.com/mgreen27) | 2 |
+| **#9** | [Fact_Finder03](https://x.com/Fact_Finder03) | 2 |
+| **#10** | [koodous_project](https://x.com/koodous_project) | 1 |
 <!-- TOP_REPORTERS_END -->
 
 </div>

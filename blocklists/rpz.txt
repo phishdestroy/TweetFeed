@@ -1,7 +1,7 @@
 ; TweetFeed blocklist - Response Policy Zone (BIND/Unbound/PowerDNS Recursor)
 ; Window: 30 days
-; Entries: 2771
-; Updated: 2026-12-27T15:00:19Z
+; Entries: 2774
+; Updated: 2026-12-27T16:30:17Z
 ; Regenerated every 15 min - poll at most every 15 min
 ; Send If-None-Match (ETag) or If-Modified-Since to receive 304 Not Modified
 ; License: CC0
@@ -10,7 +10,7 @@
 ; Community-reported IOCs. Use at your own risk.
 
 $TTL 300
-@ IN SOA localhost. root.localhost. (1798383619 43200 3600 259200 300)
+@ IN SOA localhost. root.localhost. (1798389017 43200 3600 259200 300)
 @ IN NS localhost.
 
 ; == entries ==
@@ -4146,6 +4146,12 @@ raiffeisen.mail-verify-center.com CNAME .
 *.raiffeisen.mail-verify-center.com CNAME .
 rainbowlodges.com CNAME .
 *.rainbowlodges.com CNAME .
+ransom-db.com CNAME .
+*.ransom-db.com CNAME .
+ransomfeed.it CNAME .
+*.ransomfeed.it CNAME .
+ransomlook.io CNAME .
+*.ransomlook.io CNAME .
 ransomware.live CNAME .
 *.ransomware.live CNAME .
 rapiditltd.com CNAME .
