@@ -54,7 +54,7 @@ If you like the project, please consider:
     </thead>
     <tbody>
     <tr>
-        <th colspan=4>2026-12-28 04:00:20 (UTC)</th>
+        <th colspan=4>2026-12-28 04:15:17 (UTC)</th>
     </tr>
     <tr>
             <th>Today</th>
@@ -187,9 +187,9 @@ Full request/response shapes live in the <a href="https://tweetfeed.live/openapi
 
 | Type | Today | Week | Month | Year |
 | :--- | :---: | :---: | :---: | :---: |
-| **:link: URLs** | 29 | 833 | 4218 | 43825 |
-| **:globe_with_meridians: Domains** | 26 | 563 | 3059 | 36767 |
-| **:triangular_flag_on_post: IPs** | 12 | 274 | 1223 | 9411 |
+| **:link: URLs** | 30 | 834 | 4219 | 43826 |
+| **:globe_with_meridians: Domains** | 27 | 564 | 3060 | 36768 |
+| **:triangular_flag_on_post: IPs** | 13 | 275 | 1224 | 9412 |
 | **:1234: SHA256** | 5 | 170 | 1082 | 4745 |
 | **:1234: MD5** | 0 | 56 | 252 | 2209 |
 
@@ -204,7 +204,7 @@ Full request/response shapes live in the <a href="https://tweetfeed.live/openapi
 <!-- TAG_TABLE_START -->
 | Tag | Today | Week | Month | Year |
 | :--- | :---: | :---: | :---: | :---: |
-| **#phishing** | 70 | 259 | 2136 | 31160 |
+| **#phishing** | 73 | 262 | 2139 | 31163 |
 | **#Kimsuky** | 0 | 2 | 54 | 13458 |
 | **#DPRK** | 0 | 0 | 9 | 11696 |
 | **#malware** | 69 | 239 | 1345 | 6406 |
@@ -231,8 +231,8 @@ These are the busiest 10 of <!-- TAG_COUNT_START -->95<!-- TAG_COUNT_END --> tag
 | :--- | :---: | :---: |
 | **#1** | [masaomi346](https://x.com/masaomi346) | 40 |
 | **#2** | [romonlyht](https://x.com/romonlyht) | 29 |
-| **#3** | [skocherhan](https://x.com/skocherhan) | 2 |
-| **#4** | [PhishStats](https://x.com/PhishStats) | 1 |
+| **#3** | [PhishStats](https://x.com/PhishStats) | 4 |
+| **#4** | [skocherhan](https://x.com/skocherhan) | 2 |
 | **#5** | [-](https://x.com/-) | 0 |
 | **#6** | [-](https://x.com/-) | 0 |
 | **#7** | [-](https://x.com/-) | 0 |
