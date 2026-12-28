@@ -1,7 +1,7 @@
 ; TweetFeed blocklist - Response Policy Zone (BIND/Unbound/PowerDNS Recursor)
 ; Window: 30 days
-; Entries: 2880
-; Updated: 2026-12-28T15:30:18Z
+; Entries: 2882
+; Updated: 2026-12-28T15:45:17Z
 ; Regenerated every 15 min - poll at most every 15 min
 ; Send If-None-Match (ETag) or If-Modified-Since to receive 304 Not Modified
 ; License: CC0
@@ -10,7 +10,7 @@
 ; Community-reported IOCs. Use at your own risk.
 
 $TTL 300
-@ IN SOA localhost. root.localhost. (1798471818 43200 3600 259200 300)
+@ IN SOA localhost. root.localhost. (1798472717 43200 3600 259200 300)
 @ IN NS localhost.
 
 ; == entries ==
@@ -768,6 +768,8 @@ aurelio-store.cfd CNAME .
 *.aurelio-store.cfd CNAME .
 auspost.mail-verify-center.com CNAME .
 *.auspost.mail-verify-center.com CNAME .
+auth.app CNAME .
+*.auth.app CNAME .
 authmail8781.net CNAME .
 *.authmail8781.net CNAME .
 auto.c3pool.org CNAME .
@@ -4164,6 +4166,8 @@ pp.andreeamunteanu.com CNAME .
 *.pp.andreeamunteanu.com CNAME .
 pp98.cc CNAME .
 *.pp98.cc CNAME .
+pr.social CNAME .
+*.pr.social CNAME .
 pradazone-us.northcentralus.cloudapp.azure.com CNAME .
 *.pradazone-us.northcentralus.cloudapp.azure.com CNAME .
 prakashjadhav7473.duckdns.org CNAME .
