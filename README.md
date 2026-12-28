@@ -54,7 +54,7 @@ If you like the project, please consider:
     </thead>
     <tbody>
     <tr>
-        <th colspan=4>2026-12-28 09:45:19 (UTC)</th>
+        <th colspan=4>2026-12-28 10:00:17 (UTC)</th>
     </tr>
     <tr>
             <th>Today</th>
@@ -187,10 +187,10 @@ Full request/response shapes live in the <a href="https://tweetfeed.live/openapi
 
 | Type | Today | Week | Month | Year |
 | :--- | :---: | :---: | :---: | :---: |
-| **:link: URLs** | 73 | 877 | 4262 | 43869 |
-| **:globe_with_meridians: Domains** | 66 | 603 | 3099 | 36807 |
+| **:link: URLs** | 74 | 878 | 4263 | 43870 |
+| **:globe_with_meridians: Domains** | 67 | 604 | 3100 | 36808 |
 | **:triangular_flag_on_post: IPs** | 17 | 279 | 1228 | 9416 |
-| **:1234: SHA256** | 9 | 174 | 1086 | 4749 |
+| **:1234: SHA256** | 11 | 176 | 1088 | 4751 |
 | **:1234: MD5** | 1 | 57 | 253 | 2210 |
 
 </div>
@@ -237,8 +237,8 @@ These are the busiest 10 of <!-- TAG_COUNT_START -->95<!-- TAG_COUNT_END --> tag
 | **#6** | [patialavii](https://x.com/patialavii) | 6 |
 | **#7** | [PhishStats](https://x.com/PhishStats) | 4 |
 | **#8** | [skocherhan](https://x.com/skocherhan) | 2 |
-| **#9** | [malwrhunterteam](https://x.com/malwrhunterteam) | 2 |
-| **#10** | [-](https://x.com/-) | 0 |
+| **#9** | [koodous_project](https://x.com/koodous_project) | 2 |
+| **#10** | [malwrhunterteam](https://x.com/malwrhunterteam) | 2 |
 <!-- TOP_REPORTERS_END -->
 
 </div>
