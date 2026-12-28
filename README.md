@@ -54,7 +54,7 @@ If you like the project, please consider:
     </thead>
     <tbody>
     <tr>
-        <th colspan=4>2026-12-28 13:00:19 (UTC)</th>
+        <th colspan=4>2026-12-28 13:15:17 (UTC)</th>
     </tr>
     <tr>
             <th>Today</th>
@@ -187,10 +187,10 @@ Full request/response shapes live in the <a href="https://tweetfeed.live/openapi
 
 | Type | Today | Week | Month | Year |
 | :--- | :---: | :---: | :---: | :---: |
-| **:link: URLs** | 93 | 897 | 4282 | 43889 |
-| **:globe_with_meridians: Domains** | 83 | 620 | 3116 | 36824 |
+| **:link: URLs** | 99 | 903 | 4288 | 43895 |
+| **:globe_with_meridians: Domains** | 87 | 624 | 3120 | 36828 |
 | **:triangular_flag_on_post: IPs** | 19 | 281 | 1230 | 9418 |
-| **:1234: SHA256** | 15 | 180 | 1092 | 4755 |
+| **:1234: SHA256** | 16 | 181 | 1093 | 4756 |
 | **:1234: MD5** | 3 | 59 | 255 | 2212 |
 
 </div>
@@ -211,7 +211,7 @@ Full request/response shapes live in the <a href="https://tweetfeed.live/openapi
 | **#C2** | 0 | 36 | 219 | 2243 |
 | **#scam** | 0 | 2 | 21 | 1848 |
 | **#ClickFix** | 0 | 2 | 234 | 1843 |
-| **#APT** | 2 | 32 | 104 | 1574 |
+| **#APT** | 5 | 35 | 107 | 1577 |
 | **#opendir** | 0 | 2 | 25 | 684 |
 | **#ransomware** | 0 | 5 | 35 | 678 |
 <!-- TAG_TABLE_END -->
@@ -232,13 +232,13 @@ These are the busiest 10 of <!-- TAG_COUNT_START -->95<!-- TAG_COUNT_END --> tag
 | **#1** | [KesaGataMe0](https://x.com/KesaGataMe0) | 62 |
 | **#2** | [masaomi346](https://x.com/masaomi346) | 44 |
 | **#3** | [romonlyht](https://x.com/romonlyht) | 29 |
-| **#4** | [Scott_Helme](https://x.com/Scott_Helme) | 24 |
+| **#4** | [Scott_Helme](https://x.com/Scott_Helme) | 26 |
 | **#5** | [suyog41](https://x.com/suyog41) | 16 |
 | **#6** | [bomccss](https://x.com/bomccss) | 9 |
 | **#7** | [smica83](https://x.com/smica83) | 7 |
 | **#8** | [patialavii](https://x.com/patialavii) | 6 |
-| **#9** | [PhishStats](https://x.com/PhishStats) | 5 |
-| **#10** | [skocherhan](https://x.com/skocherhan) | 2 |
+| **#9** | [Malwarehunterr](https://x.com/Malwarehunterr) | 6 |
+| **#10** | [PhishStats](https://x.com/PhishStats) | 5 |
 <!-- TOP_REPORTERS_END -->
 
 </div>
