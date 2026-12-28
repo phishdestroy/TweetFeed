@@ -54,7 +54,7 @@ If you like the project, please consider:
     </thead>
     <tbody>
     <tr>
-        <th colspan=4>2026-12-28 16:00:20 (UTC)</th>
+        <th colspan=4>2026-12-28 16:15:18 (UTC)</th>
     </tr>
     <tr>
             <th>Today</th>
@@ -187,9 +187,9 @@ Full request/response shapes live in the <a href="https://tweetfeed.live/openapi
 
 | Type | Today | Week | Month | Year |
 | :--- | :---: | :---: | :---: | :---: |
-| **:link: URLs** | 111 | 915 | 4300 | 43907 |
-| **:globe_with_meridians: Domains** | 96 | 633 | 3129 | 36837 |
-| **:triangular_flag_on_post: IPs** | 24 | 286 | 1235 | 9423 |
+| **:link: URLs** | 112 | 916 | 4301 | 43908 |
+| **:globe_with_meridians: Domains** | 97 | 634 | 3130 | 36838 |
+| **:triangular_flag_on_post: IPs** | 25 | 287 | 1236 | 9424 |
 | **:1234: SHA256** | 22 | 187 | 1099 | 4762 |
 | **:1234: MD5** | 3 | 59 | 255 | 2212 |
 
@@ -204,7 +204,7 @@ Full request/response shapes live in the <a href="https://tweetfeed.live/openapi
 <!-- TAG_TABLE_START -->
 | Tag | Today | Week | Month | Year |
 | :--- | :---: | :---: | :---: | :---: |
-| **#phishing** | 86 | 275 | 2152 | 31176 |
+| **#phishing** | 89 | 278 | 2155 | 31179 |
 | **#Kimsuky** | 0 | 2 | 54 | 13458 |
 | **#DPRK** | 0 | 0 | 9 | 11696 |
 | **#malware** | 71 | 241 | 1347 | 6408 |
@@ -234,9 +234,9 @@ These are the busiest 10 of <!-- TAG_COUNT_START -->95<!-- TAG_COUNT_END --> tag
 | **#3** | [Scott_Helme](https://x.com/Scott_Helme) | 32 |
 | **#4** | [romonlyht](https://x.com/romonlyht) | 29 |
 | **#5** | [suyog41](https://x.com/suyog41) | 16 |
-| **#6** | [bomccss](https://x.com/bomccss) | 9 |
-| **#7** | [moonlock_lab](https://x.com/moonlock_lab) | 9 |
-| **#8** | [PhishStats](https://x.com/PhishStats) | 7 |
+| **#6** | [PhishStats](https://x.com/PhishStats) | 10 |
+| **#7** | [bomccss](https://x.com/bomccss) | 9 |
+| **#8** | [moonlock_lab](https://x.com/moonlock_lab) | 9 |
 | **#9** | [smica83](https://x.com/smica83) | 7 |
 | **#10** | [byrne_emmy12099](https://x.com/byrne_emmy12099) | 7 |
 <!-- TOP_REPORTERS_END -->
