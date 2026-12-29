@@ -1,7 +1,7 @@
 ; TweetFeed blocklist - Response Policy Zone (BIND/Unbound/PowerDNS Recursor)
 ; Window: 30 days
-; Entries: 2900
-; Updated: 2026-12-29T02:15:17Z
+; Entries: 2902
+; Updated: 2026-12-29T04:15:15Z
 ; Regenerated every 15 min - poll at most every 15 min
 ; Send If-None-Match (ETag) or If-Modified-Since to receive 304 Not Modified
 ; License: CC0
@@ -10,7 +10,7 @@
 ; Community-reported IOCs. Use at your own risk.
 
 $TTL 300
-@ IN SOA localhost. root.localhost. (1798510517 43200 3600 259200 300)
+@ IN SOA localhost. root.localhost. (1798517715 43200 3600 259200 300)
 @ IN NS localhost.
 
 ; == entries ==
@@ -730,6 +730,8 @@ artexko.com CNAME .
 *.artexko.com CNAME .
 artextex1.com CNAME .
 *.artextex1.com CNAME .
+artificial-claude.help CNAME .
+*.artificial-claude.help CNAME .
 asajg.com CNAME .
 *.asajg.com CNAME .
 aschei-international-th.co CNAME .
@@ -1266,6 +1268,8 @@ citrusfor.icu CNAME .
 *.citrusfor.icu CNAME .
 clarityws.org CNAME .
 *.clarityws.org CNAME .
+claude.platform-hiring.com CNAME .
+*.claude.platform-hiring.com CNAME .
 claudehr.anthropic-globals.com CNAME .
 *.claudehr.anthropic-globals.com CNAME .
 claudehr.anthropic-hub.com CNAME .
