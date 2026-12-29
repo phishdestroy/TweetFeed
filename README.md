@@ -54,7 +54,7 @@ If you like the project, please consider:
     </thead>
     <tbody>
     <tr>
-        <th colspan=4>2026-12-29 22:30:20 (UTC)</th>
+        <th colspan=4>2026-12-29 22:45:16 (UTC)</th>
     </tr>
     <tr>
             <th>Today</th>
@@ -187,8 +187,8 @@ Full request/response shapes live in the <a href="https://tweetfeed.live/openapi
 
 | Type | Today | Week | Month | Year |
 | :--- | :---: | :---: | :---: | :---: |
-| **:link: URLs** | 326 | 1099 | 4632 | 44216 |
-| **:globe_with_meridians: Domains** | 228 | 755 | 3343 | 37026 |
+| **:link: URLs** | 333 | 1106 | 4639 | 44223 |
+| **:globe_with_meridians: Domains** | 234 | 761 | 3349 | 37032 |
 | **:triangular_flag_on_post: IPs** | 97 | 331 | 1324 | 9526 |
 | **:1234: SHA256** | 45 | 192 | 1136 | 4821 |
 | **:1234: MD5** | 5 | 20 | 257 | 2207 |
@@ -232,8 +232,8 @@ These are the busiest 10 of <!-- TAG_COUNT_START -->95<!-- TAG_COUNT_END --> tag
 | **#1** | [TheM3gatr0n](https://x.com/TheM3gatr0n) | 296 |
 | **#2** | [Malwarehunterr](https://x.com/Malwarehunterr) | 193 |
 | **#3** | [smica83](https://x.com/smica83) | 49 |
-| **#4** | [Gi7w0rm](https://x.com/Gi7w0rm) | 22 |
-| **#5** | [scanmalware](https://x.com/scanmalware) | 14 |
+| **#4** | [scanmalware](https://x.com/scanmalware) | 27 |
+| **#5** | [Gi7w0rm](https://x.com/Gi7w0rm) | 22 |
 | **#6** | [DaveLikesMalwre](https://x.com/DaveLikesMalwre) | 13 |
 | **#7** | [PhishStats](https://x.com/PhishStats) | 11 |
 | **#8** | [masaomi346](https://x.com/masaomi346) | 8 |
