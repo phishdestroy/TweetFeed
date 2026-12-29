@@ -54,7 +54,7 @@ If you like the project, please consider:
     </thead>
     <tbody>
     <tr>
-        <th colspan=4>2026-12-29 17:45:16 (UTC)</th>
+        <th colspan=4>2026-12-29 18:00:24 (UTC)</th>
     </tr>
     <tr>
             <th>Today</th>
@@ -189,8 +189,8 @@ Full request/response shapes live in the <a href="https://tweetfeed.live/openapi
 | :--- | :---: | :---: | :---: | :---: |
 | **:link: URLs** | 295 | 1068 | 4601 | 44185 |
 | **:globe_with_meridians: Domains** | 207 | 734 | 3322 | 37005 |
-| **:triangular_flag_on_post: IPs** | 86 | 320 | 1313 | 9515 |
-| **:1234: SHA256** | 25 | 172 | 1116 | 4801 |
+| **:triangular_flag_on_post: IPs** | 87 | 321 | 1314 | 9516 |
+| **:1234: SHA256** | 31 | 178 | 1122 | 4807 |
 | **:1234: MD5** | 4 | 19 | 256 | 2206 |
 
 </div>
@@ -237,8 +237,8 @@ These are the busiest 10 of <!-- TAG_COUNT_START -->95<!-- TAG_COUNT_END --> tag
 | **#6** | [masaomi346](https://x.com/masaomi346) | 8 |
 | **#7** | [bomccss](https://x.com/bomccss) | 8 |
 | **#8** | [patialavii](https://x.com/patialavii) | 7 |
-| **#9** | [malwrhunterteam](https://x.com/malwrhunterteam) | 7 |
-| **#10** | [_clayegg](https://x.com/_clayegg) | 7 |
+| **#9** | [stop_spammerz](https://x.com/stop_spammerz) | 7 |
+| **#10** | [malwrhunterteam](https://x.com/malwrhunterteam) | 7 |
 <!-- TOP_REPORTERS_END -->
 
 </div>
