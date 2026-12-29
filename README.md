@@ -54,7 +54,7 @@ If you like the project, please consider:
     </thead>
     <tbody>
     <tr>
-        <th colspan=4>2026-12-29 12:30:17 (UTC)</th>
+        <th colspan=4>2026-12-29 12:45:18 (UTC)</th>
     </tr>
     <tr>
             <th>Today</th>
@@ -187,8 +187,8 @@ Full request/response shapes live in the <a href="https://tweetfeed.live/openapi
 
 | Type | Today | Week | Month | Year |
 | :--- | :---: | :---: | :---: | :---: |
-| **:link: URLs** | 37 | 827 | 4367 | 43955 |
-| **:globe_with_meridians: Domains** | 31 | 580 | 3176 | 36863 |
+| **:link: URLs** | 38 | 828 | 4368 | 43956 |
+| **:globe_with_meridians: Domains** | 32 | 581 | 3177 | 36864 |
 | **:triangular_flag_on_post: IPs** | 11 | 250 | 1246 | 9448 |
 | **:1234: SHA256** | 9 | 159 | 1103 | 4788 |
 | **:1234: MD5** | 4 | 22 | 259 | 2209 |
@@ -204,7 +204,7 @@ Full request/response shapes live in the <a href="https://tweetfeed.live/openapi
 <!-- TAG_TABLE_START -->
 | Tag | Today | Week | Month | Year |
 | :--- | :---: | :---: | :---: | :---: |
-| **#phishing** | 27 | 274 | 2158 | 31204 |
+| **#phishing** | 29 | 276 | 2160 | 31206 |
 | **#Kimsuky** | 0 | 2 | 54 | 13458 |
 | **#DPRK** | 0 | 0 | 9 | 11696 |
 | **#malware** | 7 | 246 | 1381 | 6446 |
@@ -230,12 +230,12 @@ These are the busiest 10 of <!-- TAG_COUNT_START -->95<!-- TAG_COUNT_END --> tag
 | Number | User | IOCs |
 | :--- | :---: | :---: |
 | **#1** | [Malwarehunterr](https://x.com/Malwarehunterr) | 11 |
-| **#2** | [bomccss](https://x.com/bomccss) | 8 |
-| **#3** | [patialavii](https://x.com/patialavii) | 7 |
-| **#4** | [malwrhunterteam](https://x.com/malwrhunterteam) | 7 |
-| **#5** | [_clayegg](https://x.com/_clayegg) | 7 |
-| **#6** | [smica83](https://x.com/smica83) | 7 |
-| **#7** | [masaomi346](https://x.com/masaomi346) | 6 |
+| **#2** | [masaomi346](https://x.com/masaomi346) | 8 |
+| **#3** | [bomccss](https://x.com/bomccss) | 8 |
+| **#4** | [patialavii](https://x.com/patialavii) | 7 |
+| **#5** | [malwrhunterteam](https://x.com/malwrhunterteam) | 7 |
+| **#6** | [_clayegg](https://x.com/_clayegg) | 7 |
+| **#7** | [smica83](https://x.com/smica83) | 7 |
 | **#8** | [PhishStats](https://x.com/PhishStats) | 6 |
 | **#9** | [stop_spammerz](https://x.com/stop_spammerz) | 6 |
 | **#10** | [suyog41](https://x.com/suyog41) | 5 |

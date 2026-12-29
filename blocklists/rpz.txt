@@ -1,7 +1,7 @@
 ; TweetFeed blocklist - Response Policy Zone (BIND/Unbound/PowerDNS Recursor)
 ; Window: 30 days
-; Entries: 2921
-; Updated: 2026-12-29T12:30:16Z
+; Entries: 2922
+; Updated: 2026-12-29T12:45:17Z
 ; Regenerated every 15 min - poll at most every 15 min
 ; Send If-None-Match (ETag) or If-Modified-Since to receive 304 Not Modified
 ; License: CC0
@@ -10,7 +10,7 @@
 ; Community-reported IOCs. Use at your own risk.
 
 $TTL 300
-@ IN SOA localhost. root.localhost. (1798547416 43200 3600 259200 300)
+@ IN SOA localhost. root.localhost. (1798548317 43200 3600 259200 300)
 @ IN NS localhost.
 
 ; == entries ==
@@ -28,6 +28,8 @@ $TTL 300
 *.09203976.4438x13.com CNAME .
 0bppplzk12k0ahbjx3zh.store CNAME .
 *.0bppplzk12k0ahbjx3zh.store CNAME .
+0f72fe.f999.website CNAME .
+*.0f72fe.f999.website CNAME .
 0neclaw.com CNAME .
 *.0neclaw.com CNAME .
 0nedrive2026docusign.info CNAME .
