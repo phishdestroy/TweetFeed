@@ -1,7 +1,7 @@
 ; TweetFeed blocklist - Response Policy Zone (BIND/Unbound/PowerDNS Recursor)
 ; Window: 30 days
-; Entries: 2914
-; Updated: 2026-12-29T10:15:17Z
+; Entries: 2915
+; Updated: 2026-12-29T10:30:18Z
 ; Regenerated every 15 min - poll at most every 15 min
 ; Send If-None-Match (ETag) or If-Modified-Since to receive 304 Not Modified
 ; License: CC0
@@ -10,7 +10,7 @@
 ; Community-reported IOCs. Use at your own risk.
 
 $TTL 300
-@ IN SOA localhost. root.localhost. (1798539317 43200 3600 259200 300)
+@ IN SOA localhost. root.localhost. (1798540218 43200 3600 259200 300)
 @ IN NS localhost.
 
 ; == entries ==
@@ -1304,6 +1304,8 @@ cloud.marduk.ee CNAME .
 *.cloud.marduk.ee CNAME .
 cloud.qindhysbzx.asia CNAME .
 *.cloud.qindhysbzx.asia CNAME .
+cloud.tonsoft.tech CNAME .
+*.cloud.tonsoft.tech CNAME .
 cloudappsauthcloudstorage-c25eab-5c88ac.b-cdn.net CNAME .
 *.cloudappsauthcloudstorage-c25eab-5c88ac.b-cdn.net CNAME .
 cloudcap.ink CNAME .
