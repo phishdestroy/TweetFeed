@@ -1,7 +1,7 @@
 ; TweetFeed blocklist - Response Policy Zone (BIND/Unbound/PowerDNS Recursor)
 ; Window: 30 days
-; Entries: 3075
-; Updated: 2026-12-29T19:45:16Z
+; Entries: 3076
+; Updated: 2026-12-29T20:30:16Z
 ; Regenerated every 15 min - poll at most every 15 min
 ; Send If-None-Match (ETag) or If-Modified-Since to receive 304 Not Modified
 ; License: CC0
@@ -10,7 +10,7 @@
 ; Community-reported IOCs. Use at your own risk.
 
 $TTL 300
-@ IN SOA localhost. root.localhost. (1798573516 43200 3600 259200 300)
+@ IN SOA localhost. root.localhost. (1798576216 43200 3600 259200 300)
 @ IN NS localhost.
 
 ; == entries ==
@@ -4998,6 +4998,8 @@ scotiabank.mail-verify-center.com CNAME .
 *.scotiabank.mail-verify-center.com CNAME .
 script-six-tawny.vercel.app CNAME .
 *.script-six-tawny.vercel.app CNAME .
+scudoappwebas.com CNAME .
+*.scudoappwebas.com CNAME .
 sdccomps.co.uk CNAME .
 *.sdccomps.co.uk CNAME .
 sdfbgfdsiuyter6345.eu.cc CNAME .
