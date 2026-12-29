@@ -54,7 +54,7 @@ If you like the project, please consider:
     </thead>
     <tbody>
     <tr>
-        <th colspan=4>2026-12-29 09:30:18 (UTC)</th>
+        <th colspan=4>2026-12-29 09:45:17 (UTC)</th>
     </tr>
     <tr>
             <th>Today</th>
@@ -187,9 +187,9 @@ Full request/response shapes live in the <a href="https://tweetfeed.live/openapi
 
 | Type | Today | Week | Month | Year |
 | :--- | :---: | :---: | :---: | :---: |
-| **:link: URLs** | 20 | 810 | 4350 | 43938 |
-| **:globe_with_meridians: Domains** | 13 | 562 | 3158 | 36845 |
-| **:triangular_flag_on_post: IPs** | 8 | 247 | 1243 | 9445 |
+| **:link: URLs** | 22 | 812 | 4352 | 43940 |
+| **:globe_with_meridians: Domains** | 19 | 568 | 3164 | 36851 |
+| **:triangular_flag_on_post: IPs** | 9 | 248 | 1244 | 9446 |
 | **:1234: SHA256** | 4 | 154 | 1098 | 4783 |
 | **:1234: MD5** | 4 | 22 | 259 | 2209 |
 
@@ -204,7 +204,7 @@ Full request/response shapes live in the <a href="https://tweetfeed.live/openapi
 <!-- TAG_TABLE_START -->
 | Tag | Today | Week | Month | Year |
 | :--- | :---: | :---: | :---: | :---: |
-| **#phishing** | 24 | 271 | 2155 | 31201 |
+| **#phishing** | 27 | 274 | 2158 | 31204 |
 | **#Kimsuky** | 0 | 2 | 54 | 13458 |
 | **#DPRK** | 0 | 0 | 9 | 11696 |
 | **#malware** | 7 | 246 | 1381 | 6446 |
@@ -231,14 +231,14 @@ These are the busiest 10 of <!-- TAG_COUNT_START -->95<!-- TAG_COUNT_END --> tag
 | :--- | :---: | :---: |
 | **#1** | [Malwarehunterr](https://x.com/Malwarehunterr) | 11 |
 | **#2** | [bomccss](https://x.com/bomccss) | 8 |
-| **#3** | [masaomi346](https://x.com/masaomi346) | 6 |
-| **#4** | [PhishStats](https://x.com/PhishStats) | 6 |
-| **#5** | [suyog41](https://x.com/suyog41) | 5 |
-| **#6** | [sicehice](https://x.com/sicehice) | 4 |
-| **#7** | [patialavii](https://x.com/patialavii) | 4 |
-| **#8** | [userlolxxl](https://x.com/userlolxxl) | 2 |
-| **#9** | [_josehelps](https://x.com/_josehelps) | 1 |
-| **#10** | [ReBensk](https://x.com/ReBensk) | 1 |
+| **#3** | [patialavii](https://x.com/patialavii) | 7 |
+| **#4** | [masaomi346](https://x.com/masaomi346) | 6 |
+| **#5** | [PhishStats](https://x.com/PhishStats) | 6 |
+| **#6** | [suyog41](https://x.com/suyog41) | 5 |
+| **#7** | [sicehice](https://x.com/sicehice) | 4 |
+| **#8** | [skocherhan](https://x.com/skocherhan) | 4 |
+| **#9** | [userlolxxl](https://x.com/userlolxxl) | 2 |
+| **#10** | [hackingspace](https://x.com/hackingspace) | 2 |
 <!-- TOP_REPORTERS_END -->
 
 </div>
