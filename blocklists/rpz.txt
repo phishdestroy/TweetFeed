@@ -1,7 +1,7 @@
 ; TweetFeed blocklist - Response Policy Zone (BIND/Unbound/PowerDNS Recursor)
 ; Window: 30 days
-; Entries: 3090
-; Updated: 2026-12-29T20:45:16Z
+; Entries: 3091
+; Updated: 2026-12-29T22:00:18Z
 ; Regenerated every 15 min - poll at most every 15 min
 ; Send If-None-Match (ETag) or If-Modified-Since to receive 304 Not Modified
 ; License: CC0
@@ -10,7 +10,7 @@
 ; Community-reported IOCs. Use at your own risk.
 
 $TTL 300
-@ IN SOA localhost. root.localhost. (1798577116 43200 3600 259200 300)
+@ IN SOA localhost. root.localhost. (1798581618 43200 3600 259200 300)
 @ IN NS localhost.
 
 ; == entries ==
@@ -1370,6 +1370,8 @@ cfucking.lol CNAME .
 *.cfucking.lol CNAME .
 cgpnocome6afiz7a47mj3zc32t4i4th6lhwqai5iikz52bbftupdryyd.onion CNAME .
 *.cgpnocome6afiz7a47mj3zc32t4i4th6lhwqai5iikz52bbftupdryyd.onion CNAME .
+cgworld.jp CNAME .
+*.cgworld.jp CNAME .
 chalengercable.com CNAME .
 *.chalengercable.com CNAME .
 chalx.live CNAME .
