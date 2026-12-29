@@ -54,7 +54,7 @@ If you like the project, please consider:
     </thead>
     <tbody>
     <tr>
-        <th colspan=4>2026-12-29 07:00:17 (UTC)</th>
+        <th colspan=4>2026-12-29 07:15:17 (UTC)</th>
     </tr>
     <tr>
             <th>Today</th>
@@ -187,10 +187,10 @@ Full request/response shapes live in the <a href="https://tweetfeed.live/openapi
 
 | Type | Today | Week | Month | Year |
 | :--- | :---: | :---: | :---: | :---: |
-| **:link: URLs** | 7 | 797 | 4337 | 43925 |
-| **:globe_with_meridians: Domains** | 5 | 554 | 3150 | 36837 |
+| **:link: URLs** | 8 | 798 | 4338 | 43926 |
+| **:globe_with_meridians: Domains** | 6 | 555 | 3151 | 36838 |
 | **:triangular_flag_on_post: IPs** | 4 | 243 | 1239 | 9441 |
-| **:1234: SHA256** | 1 | 151 | 1095 | 4780 |
+| **:1234: SHA256** | 2 | 152 | 1096 | 4781 |
 | **:1234: MD5** | 3 | 21 | 258 | 2208 |
 
 </div>
@@ -204,10 +204,10 @@ Full request/response shapes live in the <a href="https://tweetfeed.live/openapi
 <!-- TAG_TABLE_START -->
 | Tag | Today | Week | Month | Year |
 | :--- | :---: | :---: | :---: | :---: |
-| **#phishing** | 8 | 255 | 2139 | 31185 |
+| **#phishing** | 11 | 258 | 2142 | 31188 |
 | **#Kimsuky** | 0 | 2 | 54 | 13458 |
 | **#DPRK** | 0 | 0 | 9 | 11696 |
-| **#malware** | 3 | 242 | 1377 | 6442 |
+| **#malware** | 6 | 245 | 1380 | 6445 |
 | **#C2** | 0 | 24 | 217 | 2245 |
 | **#ClickFix** | 0 | 54 | 286 | 1895 |
 | **#scam** | 0 | 2 | 21 | 1836 |
@@ -229,10 +229,10 @@ These are the busiest 10 of <!-- TAG_COUNT_START -->95<!-- TAG_COUNT_END --> tag
 <!-- TOP_REPORTERS_START -->
 | Number | User | IOCs |
 | :--- | :---: | :---: |
-| **#1** | [PhishStats](https://x.com/PhishStats) | 5 |
-| **#2** | [suyog41](https://x.com/suyog41) | 5 |
-| **#3** | [sicehice](https://x.com/sicehice) | 4 |
-| **#4** | [masaomi346](https://x.com/masaomi346) | 3 |
+| **#1** | [masaomi346](https://x.com/masaomi346) | 6 |
+| **#2** | [PhishStats](https://x.com/PhishStats) | 5 |
+| **#3** | [suyog41](https://x.com/suyog41) | 5 |
+| **#4** | [sicehice](https://x.com/sicehice) | 4 |
 | **#5** | [userlolxxl](https://x.com/userlolxxl) | 2 |
 | **#6** | [_josehelps](https://x.com/_josehelps) | 1 |
 | **#7** | [-](https://x.com/-) | 0 |

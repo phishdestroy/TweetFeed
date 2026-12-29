@@ -1,7 +1,7 @@
 ; TweetFeed blocklist - Response Policy Zone (BIND/Unbound/PowerDNS Recursor)
 ; Window: 30 days
-; Entries: 2902
-; Updated: 2026-12-29T04:15:15Z
+; Entries: 2903
+; Updated: 2026-12-29T07:15:16Z
 ; Regenerated every 15 min - poll at most every 15 min
 ; Send If-None-Match (ETag) or If-Modified-Since to receive 304 Not Modified
 ; License: CC0
@@ -10,7 +10,7 @@
 ; Community-reported IOCs. Use at your own risk.
 
 $TTL 300
-@ IN SOA localhost. root.localhost. (1798517715 43200 3600 259200 300)
+@ IN SOA localhost. root.localhost. (1798528516 43200 3600 259200 300)
 @ IN NS localhost.
 
 ; == entries ==
@@ -816,6 +816,8 @@ b52vn.fun CNAME .
 *.b52vn.fun CNAME .
 b5ido-8qg3j96fsd1.lol CNAME .
 *.b5ido-8qg3j96fsd1.lol CNAME .
+backgrounddownload.com CNAME .
+*.backgrounddownload.com CNAME .
 backup.hamon-security.nl CNAME .
 *.backup.hamon-security.nl CNAME .
 bain.mountmykey.com CNAME .
