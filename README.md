@@ -54,7 +54,7 @@ If you like the project, please consider:
     </thead>
     <tbody>
     <tr>
-        <th colspan=4>2026-12-29 15:00:20 (UTC)</th>
+        <th colspan=4>2026-12-29 15:15:18 (UTC)</th>
     </tr>
     <tr>
             <th>Today</th>
@@ -187,11 +187,11 @@ Full request/response shapes live in the <a href="https://tweetfeed.live/openapi
 
 | Type | Today | Week | Month | Year |
 | :--- | :---: | :---: | :---: | :---: |
-| **:link: URLs** | 282 | 1072 | 4612 | 44200 |
-| **:globe_with_meridians: Domains** | 205 | 754 | 3350 | 37037 |
-| **:triangular_flag_on_post: IPs** | 82 | 321 | 1317 | 9519 |
-| **:1234: SHA256** | 17 | 167 | 1111 | 4796 |
-| **:1234: MD5** | 4 | 22 | 259 | 2209 |
+| **:link: URLs** | 295 | 1085 | 4625 | 44213 |
+| **:globe_with_meridians: Domains** | 210 | 759 | 3355 | 37042 |
+| **:triangular_flag_on_post: IPs** | 85 | 324 | 1320 | 9522 |
+| **:1234: SHA256** | 19 | 169 | 1113 | 4798 |
+| **:1234: MD5** | 5 | 23 | 260 | 2210 |
 
 </div>
 
@@ -207,9 +207,9 @@ Full request/response shapes live in the <a href="https://tweetfeed.live/openapi
 | **#phishing** | 32 | 279 | 2163 | 31209 |
 | **#Kimsuky** | 0 | 2 | 54 | 13458 |
 | **#DPRK** | 0 | 0 | 9 | 11696 |
-| **#malware** | 7 | 246 | 1381 | 6446 |
-| **#C2** | 0 | 24 | 217 | 2245 |
-| **#ClickFix** | 0 | 54 | 286 | 1895 |
+| **#malware** | 11 | 250 | 1385 | 6450 |
+| **#C2** | 4 | 28 | 221 | 2249 |
+| **#ClickFix** | 4 | 58 | 290 | 1899 |
 | **#scam** | 0 | 2 | 21 | 1836 |
 | **#APT** | 2 | 35 | 111 | 1581 |
 | **#opendir** | 0 | 2 | 25 | 684 |
@@ -231,14 +231,14 @@ These are the busiest 10 of <!-- TAG_COUNT_START -->95<!-- TAG_COUNT_END --> tag
 | :--- | :---: | :---: |
 | **#1** | [TheM3gatr0n](https://x.com/TheM3gatr0n) | 296 |
 | **#2** | [Malwarehunterr](https://x.com/Malwarehunterr) | 177 |
-| **#3** | [smica83](https://x.com/smica83) | 16 |
-| **#4** | [scanmalware](https://x.com/scanmalware) | 14 |
-| **#5** | [masaomi346](https://x.com/masaomi346) | 8 |
-| **#6** | [bomccss](https://x.com/bomccss) | 8 |
-| **#7** | [patialavii](https://x.com/patialavii) | 7 |
-| **#8** | [malwrhunterteam](https://x.com/malwrhunterteam) | 7 |
-| **#9** | [_clayegg](https://x.com/_clayegg) | 7 |
-| **#10** | [PhishStats](https://x.com/PhishStats) | 6 |
+| **#3** | [Gi7w0rm](https://x.com/Gi7w0rm) | 23 |
+| **#4** | [smica83](https://x.com/smica83) | 16 |
+| **#5** | [scanmalware](https://x.com/scanmalware) | 14 |
+| **#6** | [masaomi346](https://x.com/masaomi346) | 8 |
+| **#7** | [bomccss](https://x.com/bomccss) | 8 |
+| **#8** | [patialavii](https://x.com/patialavii) | 7 |
+| **#9** | [malwrhunterteam](https://x.com/malwrhunterteam) | 7 |
+| **#10** | [_clayegg](https://x.com/_clayegg) | 7 |
 <!-- TOP_REPORTERS_END -->
 
 </div>
