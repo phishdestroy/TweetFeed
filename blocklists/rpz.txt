@@ -1,7 +1,7 @@
 ; TweetFeed blocklist - Response Policy Zone (BIND/Unbound/PowerDNS Recursor)
 ; Window: 30 days
-; Entries: 2915
-; Updated: 2026-12-29T10:30:18Z
+; Entries: 2917
+; Updated: 2026-12-29T11:00:20Z
 ; Regenerated every 15 min - poll at most every 15 min
 ; Send If-None-Match (ETag) or If-Modified-Since to receive 304 Not Modified
 ; License: CC0
@@ -10,7 +10,7 @@
 ; Community-reported IOCs. Use at your own risk.
 
 $TTL 300
-@ IN SOA localhost. root.localhost. (1798540218 43200 3600 259200 300)
+@ IN SOA localhost. root.localhost. (1798542020 43200 3600 259200 300)
 @ IN NS localhost.
 
 ; == entries ==
@@ -974,6 +974,8 @@ blndl4kr.wuaixkw2.sbs CNAME .
 *.blndl4kr.wuaixkw2.sbs CNAME .
 blockchain.mail-verify-center.com CNAME .
 *.blockchain.mail-verify-center.com CNAME .
+blockchannel.airrates.net CNAME .
+*.blockchannel.airrates.net CNAME .
 blocksoffs.org CNAME .
 *.blocksoffs.org CNAME .
 bloomingdales.mail-verify-center.com CNAME .
@@ -4068,6 +4070,8 @@ paofu.one CNAME .
 *.paofu.one CNAME .
 papayaglobal.mountmykey.com CNAME .
 *.papayaglobal.mountmykey.com CNAME .
+paperelay.shares.zrok.io CNAME .
+*.paperelay.shares.zrok.io CNAME .
 paradise-automobile.fr CNAME .
 *.paradise-automobile.fr CNAME .
 paramount.centralus.cloudapp.azure.com CNAME .
