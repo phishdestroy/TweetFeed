@@ -54,7 +54,7 @@ If you like the project, please consider:
     </thead>
     <tbody>
     <tr>
-        <th colspan=4>2026-12-29 10:00:20 (UTC)</th>
+        <th colspan=4>2026-12-29 10:15:19 (UTC)</th>
     </tr>
     <tr>
             <th>Today</th>
@@ -187,10 +187,10 @@ Full request/response shapes live in the <a href="https://tweetfeed.live/openapi
 
 | Type | Today | Week | Month | Year |
 | :--- | :---: | :---: | :---: | :---: |
-| **:link: URLs** | 25 | 815 | 4355 | 43943 |
-| **:globe_with_meridians: Domains** | 22 | 571 | 3167 | 36854 |
-| **:triangular_flag_on_post: IPs** | 9 | 248 | 1244 | 9446 |
-| **:1234: SHA256** | 5 | 155 | 1099 | 4784 |
+| **:link: URLs** | 27 | 817 | 4357 | 43945 |
+| **:globe_with_meridians: Domains** | 23 | 572 | 3168 | 36855 |
+| **:triangular_flag_on_post: IPs** | 10 | 249 | 1245 | 9447 |
+| **:1234: SHA256** | 6 | 156 | 1100 | 4785 |
 | **:1234: MD5** | 4 | 22 | 259 | 2209 |
 
 </div>
@@ -234,11 +234,11 @@ These are the busiest 10 of <!-- TAG_COUNT_START -->95<!-- TAG_COUNT_END --> tag
 | **#3** | [patialavii](https://x.com/patialavii) | 7 |
 | **#4** | [masaomi346](https://x.com/masaomi346) | 6 |
 | **#5** | [PhishStats](https://x.com/PhishStats) | 6 |
-| **#6** | [suyog41](https://x.com/suyog41) | 5 |
-| **#7** | [sicehice](https://x.com/sicehice) | 4 |
-| **#8** | [skocherhan](https://x.com/skocherhan) | 4 |
-| **#9** | [_clayegg](https://x.com/_clayegg) | 3 |
-| **#10** | [userlolxxl](https://x.com/userlolxxl) | 2 |
+| **#6** | [stop_spammerz](https://x.com/stop_spammerz) | 6 |
+| **#7** | [suyog41](https://x.com/suyog41) | 5 |
+| **#8** | [sicehice](https://x.com/sicehice) | 4 |
+| **#9** | [skocherhan](https://x.com/skocherhan) | 4 |
+| **#10** | [_clayegg](https://x.com/_clayegg) | 3 |
 <!-- TOP_REPORTERS_END -->
 
 </div>
