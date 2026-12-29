@@ -54,7 +54,7 @@ If you like the project, please consider:
     </thead>
     <tbody>
     <tr>
-        <th colspan=4>2026-12-29 13:45:16 (UTC)</th>
+        <th colspan=4>2026-12-29 14:00:20 (UTC)</th>
     </tr>
     <tr>
             <th>Today</th>
@@ -187,10 +187,10 @@ Full request/response shapes live in the <a href="https://tweetfeed.live/openapi
 
 | Type | Today | Week | Month | Year |
 | :--- | :---: | :---: | :---: | :---: |
-| **:link: URLs** | 275 | 1065 | 4605 | 44193 |
-| **:globe_with_meridians: Domains** | 199 | 748 | 3344 | 37031 |
-| **:triangular_flag_on_post: IPs** | 78 | 317 | 1313 | 9515 |
-| **:1234: SHA256** | 15 | 165 | 1109 | 4794 |
+| **:link: URLs** | 280 | 1070 | 4610 | 44198 |
+| **:globe_with_meridians: Domains** | 203 | 752 | 3348 | 37035 |
+| **:triangular_flag_on_post: IPs** | 80 | 319 | 1315 | 9517 |
+| **:1234: SHA256** | 17 | 167 | 1111 | 4796 |
 | **:1234: MD5** | 4 | 22 | 259 | 2209 |
 
 </div>
@@ -232,13 +232,13 @@ These are the busiest 10 of <!-- TAG_COUNT_START -->95<!-- TAG_COUNT_END --> tag
 | **#1** | [TheM3gatr0n](https://x.com/TheM3gatr0n) | 296 |
 | **#2** | [Malwarehunterr](https://x.com/Malwarehunterr) | 177 |
 | **#3** | [smica83](https://x.com/smica83) | 16 |
-| **#4** | [masaomi346](https://x.com/masaomi346) | 8 |
-| **#5** | [bomccss](https://x.com/bomccss) | 8 |
-| **#6** | [patialavii](https://x.com/patialavii) | 7 |
-| **#7** | [malwrhunterteam](https://x.com/malwrhunterteam) | 7 |
-| **#8** | [_clayegg](https://x.com/_clayegg) | 7 |
-| **#9** | [PhishStats](https://x.com/PhishStats) | 6 |
-| **#10** | [stop_spammerz](https://x.com/stop_spammerz) | 6 |
+| **#4** | [scanmalware](https://x.com/scanmalware) | 14 |
+| **#5** | [masaomi346](https://x.com/masaomi346) | 8 |
+| **#6** | [bomccss](https://x.com/bomccss) | 8 |
+| **#7** | [patialavii](https://x.com/patialavii) | 7 |
+| **#8** | [malwrhunterteam](https://x.com/malwrhunterteam) | 7 |
+| **#9** | [_clayegg](https://x.com/_clayegg) | 7 |
+| **#10** | [PhishStats](https://x.com/PhishStats) | 6 |
 <!-- TOP_REPORTERS_END -->
 
 </div>
