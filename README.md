@@ -54,7 +54,7 @@ If you like the project, please consider:
     </thead>
     <tbody>
     <tr>
-        <th colspan=4>2026-12-30 14:15:17 (UTC)</th>
+        <th colspan=4>2026-12-30 14:30:20 (UTC)</th>
     </tr>
     <tr>
             <th>Today</th>
@@ -187,10 +187,10 @@ Full request/response shapes live in the <a href="https://tweetfeed.live/openapi
 
 | Type | Today | Week | Month | Year |
 | :--- | :---: | :---: | :---: | :---: |
-| **:link: URLs** | 69 | 1098 | 4676 | 44125 |
-| **:globe_with_meridians: Domains** | 29 | 743 | 3353 | 36967 |
+| **:link: URLs** | 80 | 1109 | 4687 | 44136 |
+| **:globe_with_meridians: Domains** | 40 | 754 | 3364 | 36978 |
 | **:triangular_flag_on_post: IPs** | 31 | 334 | 1351 | 9533 |
-| **:1234: SHA256** | 11 | 169 | 1136 | 4830 |
+| **:1234: SHA256** | 12 | 170 | 1137 | 4831 |
 | **:1234: MD5** | 11 | 30 | 268 | 2203 |
 
 </div>
@@ -230,15 +230,15 @@ These are the busiest 10 of <!-- TAG_COUNT_START -->95<!-- TAG_COUNT_END --> tag
 | Number | User | IOCs |
 | :--- | :---: | :---: |
 | **#1** | [TheM3gatr0n](https://x.com/TheM3gatr0n) | 49 |
-| **#2** | [Cyberteam008](https://x.com/Cyberteam008) | 15 |
-| **#3** | [naumovax](https://x.com/naumovax) | 13 |
-| **#4** | [bomccss](https://x.com/bomccss) | 11 |
-| **#5** | [Tuxxin](https://x.com/Tuxxin) | 10 |
-| **#6** | [PhishStats](https://x.com/PhishStats) | 9 |
-| **#7** | [masaomi346](https://x.com/masaomi346) | 9 |
-| **#8** | [smica83](https://x.com/smica83) | 9 |
-| **#9** | [suyog41](https://x.com/suyog41) | 8 |
-| **#10** | [orlof_v](https://x.com/orlof_v) | 8 |
+| **#2** | [silentpush](https://x.com/silentpush) | 18 |
+| **#3** | [Cyberteam008](https://x.com/Cyberteam008) | 15 |
+| **#4** | [smica83](https://x.com/smica83) | 14 |
+| **#5** | [naumovax](https://x.com/naumovax) | 13 |
+| **#6** | [bomccss](https://x.com/bomccss) | 11 |
+| **#7** | [Tuxxin](https://x.com/Tuxxin) | 10 |
+| **#8** | [PhishStats](https://x.com/PhishStats) | 9 |
+| **#9** | [masaomi346](https://x.com/masaomi346) | 9 |
+| **#10** | [suyog41](https://x.com/suyog41) | 8 |
 <!-- TOP_REPORTERS_END -->
 
 </div>
