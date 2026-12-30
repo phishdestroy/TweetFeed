@@ -1,7 +1,7 @@
 ; TweetFeed blocklist - Response Policy Zone (BIND/Unbound/PowerDNS Recursor)
 ; Window: 30 days
-; Entries: 3083
-; Updated: 2026-12-30T00:45:15Z
+; Entries: 3084
+; Updated: 2026-12-30T02:15:17Z
 ; Regenerated every 15 min - poll at most every 15 min
 ; Send If-None-Match (ETag) or If-Modified-Since to receive 304 Not Modified
 ; License: CC0
@@ -10,7 +10,7 @@
 ; Community-reported IOCs. Use at your own risk.
 
 $TTL 300
-@ IN SOA localhost. root.localhost. (1798591515 43200 3600 259200 300)
+@ IN SOA localhost. root.localhost. (1798596917 43200 3600 259200 300)
 @ IN NS localhost.
 
 ; == entries ==
@@ -480,6 +480,8 @@ aliexpress.mail-verify-center.com CNAME .
 *.aliexpress.mail-verify-center.com CNAME .
 allegro-lokalnie.52gao3828f.cc CNAME .
 *.allegro-lokalnie.52gao3828f.cc CNAME .
+allegro.7586743.lat CNAME .
+*.allegro.7586743.lat CNAME .
 allegro.dbbdbdd.sbs CNAME .
 *.allegro.dbbdbdd.sbs CNAME .
 allegro.kfkfkfk.sbs CNAME .
