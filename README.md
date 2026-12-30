@@ -54,7 +54,7 @@ If you like the project, please consider:
     </thead>
     <tbody>
     <tr>
-        <th colspan=4>2026-12-30 08:30:19 (UTC)</th>
+        <th colspan=4>2026-12-30 08:45:19 (UTC)</th>
     </tr>
     <tr>
             <th>Today</th>
@@ -187,11 +187,11 @@ Full request/response shapes live in the <a href="https://tweetfeed.live/openapi
 
 | Type | Today | Week | Month | Year |
 | :--- | :---: | :---: | :---: | :---: |
-| **:link: URLs** | 16 | 1045 | 4623 | 44072 |
+| **:link: URLs** | 27 | 1056 | 4634 | 44083 |
 | **:globe_with_meridians: Domains** | 14 | 728 | 3338 | 36952 |
-| **:triangular_flag_on_post: IPs** | 2 | 305 | 1322 | 9504 |
+| **:triangular_flag_on_post: IPs** | 4 | 307 | 1324 | 9506 |
 | **:1234: SHA256** | 5 | 163 | 1130 | 4824 |
-| **:1234: MD5** | 0 | 19 | 257 | 2192 |
+| **:1234: MD5** | 4 | 23 | 261 | 2196 |
 
 </div>
 
@@ -207,11 +207,11 @@ Full request/response shapes live in the <a href="https://tweetfeed.live/openapi
 | **#phishing** | 16 | 276 | 2152 | 31021 |
 | **#Kimsuky** | 0 | 2 | 54 | 13458 |
 | **#DPRK** | 0 | 0 | 9 | 11696 |
-| **#malware** | 9 | 237 | 1386 | 6456 |
+| **#malware** | 24 | 252 | 1401 | 6471 |
 | **#C2** | 0 | 29 | 225 | 2253 |
 | **#ClickFix** | 0 | 52 | 283 | 1892 |
 | **#scam** | 0 | 2 | 21 | 1826 |
-| **#APT** | 0 | 30 | 110 | 1580 |
+| **#APT** | 15 | 45 | 125 | 1595 |
 | **#opendir** | 0 | 2 | 25 | 684 |
 | **#ransomware** | 0 | 2 | 31 | 670 |
 <!-- TAG_TABLE_END -->
@@ -229,12 +229,12 @@ These are the busiest 10 of <!-- TAG_COUNT_START -->95<!-- TAG_COUNT_END --> tag
 <!-- TOP_REPORTERS_START -->
 | Number | User | IOCs |
 | :--- | :---: | :---: |
-| **#1** | [bomccss](https://x.com/bomccss) | 11 |
-| **#2** | [Tuxxin](https://x.com/Tuxxin) | 10 |
-| **#3** | [masaomi346](https://x.com/masaomi346) | 9 |
-| **#4** | [PhishStats](https://x.com/PhishStats) | 7 |
-| **#5** | [-](https://x.com/-) | 0 |
-| **#6** | [-](https://x.com/-) | 0 |
+| **#1** | [Cyberteam008](https://x.com/Cyberteam008) | 15 |
+| **#2** | [bomccss](https://x.com/bomccss) | 11 |
+| **#3** | [Tuxxin](https://x.com/Tuxxin) | 10 |
+| **#4** | [masaomi346](https://x.com/masaomi346) | 9 |
+| **#5** | [PhishStats](https://x.com/PhishStats) | 7 |
+| **#6** | [naumovax](https://x.com/naumovax) | 2 |
 | **#7** | [-](https://x.com/-) | 0 |
 | **#8** | [-](https://x.com/-) | 0 |
 | **#9** | [-](https://x.com/-) | 0 |
