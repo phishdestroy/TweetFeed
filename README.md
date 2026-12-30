@@ -54,7 +54,7 @@ If you like the project, please consider:
     </thead>
     <tbody>
     <tr>
-        <th colspan=4>2026-12-30 21:15:18 (UTC)</th>
+        <th colspan=4>2026-12-30 21:30:18 (UTC)</th>
     </tr>
     <tr>
             <th>Today</th>
@@ -187,11 +187,11 @@ Full request/response shapes live in the <a href="https://tweetfeed.live/openapi
 
 | Type | Today | Week | Month | Year |
 | :--- | :---: | :---: | :---: | :---: |
-| **:link: URLs** | 100 | 1129 | 4707 | 44156 |
-| **:globe_with_meridians: Domains** | 51 | 765 | 3375 | 36989 |
-| **:triangular_flag_on_post: IPs** | 40 | 343 | 1360 | 9542 |
-| **:1234: SHA256** | 15 | 173 | 1140 | 4834 |
-| **:1234: MD5** | 13 | 32 | 270 | 2205 |
+| **:link: URLs** | 102 | 1131 | 4709 | 44158 |
+| **:globe_with_meridians: Domains** | 52 | 766 | 3376 | 36990 |
+| **:triangular_flag_on_post: IPs** | 42 | 345 | 1362 | 9544 |
+| **:1234: SHA256** | 16 | 174 | 1141 | 4835 |
+| **:1234: MD5** | 15 | 34 | 272 | 2207 |
 
 </div>
 
@@ -232,8 +232,8 @@ These are the busiest 10 of <!-- TAG_COUNT_START -->95<!-- TAG_COUNT_END --> tag
 | **#1** | [TheM3gatr0n](https://x.com/TheM3gatr0n) | 49 |
 | **#2** | [silentpush](https://x.com/silentpush) | 18 |
 | **#3** | [orlof_v](https://x.com/orlof_v) | 16 |
-| **#4** | [Cyberteam008](https://x.com/Cyberteam008) | 15 |
-| **#5** | [smica83](https://x.com/smica83) | 15 |
+| **#4** | [smica83](https://x.com/smica83) | 16 |
+| **#5** | [Cyberteam008](https://x.com/Cyberteam008) | 15 |
 | **#6** | [naumovax](https://x.com/naumovax) | 13 |
 | **#7** | [PhishStats](https://x.com/PhishStats) | 12 |
 | **#8** | [bomccss](https://x.com/bomccss) | 11 |
