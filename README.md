@@ -54,7 +54,7 @@ If you like the project, please consider:
     </thead>
     <tbody>
     <tr>
-        <th colspan=4>2026-12-30 16:00:19 (UTC)</th>
+        <th colspan=4>2026-12-30 16:15:17 (UTC)</th>
     </tr>
     <tr>
             <th>Today</th>
@@ -187,9 +187,9 @@ Full request/response shapes live in the <a href="https://tweetfeed.live/openapi
 
 | Type | Today | Week | Month | Year |
 | :--- | :---: | :---: | :---: | :---: |
-| **:link: URLs** | 81 | 1110 | 4688 | 44137 |
+| **:link: URLs** | 85 | 1114 | 4692 | 44141 |
 | **:globe_with_meridians: Domains** | 40 | 754 | 3364 | 36978 |
-| **:triangular_flag_on_post: IPs** | 33 | 336 | 1353 | 9535 |
+| **:triangular_flag_on_post: IPs** | 37 | 340 | 1357 | 9539 |
 | **:1234: SHA256** | 12 | 170 | 1137 | 4831 |
 | **:1234: MD5** | 11 | 30 | 268 | 2203 |
 
@@ -207,7 +207,7 @@ Full request/response shapes live in the <a href="https://tweetfeed.live/openapi
 | **#phishing** | 18 | 278 | 2154 | 31023 |
 | **#Kimsuky** | 0 | 2 | 54 | 13458 |
 | **#DPRK** | 0 | 0 | 9 | 11696 |
-| **#malware** | 32 | 260 | 1409 | 6479 |
+| **#malware** | 40 | 268 | 1417 | 6487 |
 | **#C2** | 0 | 29 | 225 | 2253 |
 | **#ClickFix** | 0 | 52 | 283 | 1892 |
 | **#scam** | 0 | 2 | 21 | 1826 |
@@ -231,14 +231,14 @@ These are the busiest 10 of <!-- TAG_COUNT_START -->95<!-- TAG_COUNT_END --> tag
 | :--- | :---: | :---: |
 | **#1** | [TheM3gatr0n](https://x.com/TheM3gatr0n) | 49 |
 | **#2** | [silentpush](https://x.com/silentpush) | 18 |
-| **#3** | [Cyberteam008](https://x.com/Cyberteam008) | 15 |
-| **#4** | [smica83](https://x.com/smica83) | 14 |
-| **#5** | [naumovax](https://x.com/naumovax) | 13 |
-| **#6** | [bomccss](https://x.com/bomccss) | 11 |
-| **#7** | [Tuxxin](https://x.com/Tuxxin) | 10 |
-| **#8** | [PhishStats](https://x.com/PhishStats) | 9 |
-| **#9** | [masaomi346](https://x.com/masaomi346) | 9 |
-| **#10** | [suyog41](https://x.com/suyog41) | 8 |
+| **#3** | [orlof_v](https://x.com/orlof_v) | 16 |
+| **#4** | [Cyberteam008](https://x.com/Cyberteam008) | 15 |
+| **#5** | [smica83](https://x.com/smica83) | 14 |
+| **#6** | [naumovax](https://x.com/naumovax) | 13 |
+| **#7** | [bomccss](https://x.com/bomccss) | 11 |
+| **#8** | [Tuxxin](https://x.com/Tuxxin) | 10 |
+| **#9** | [PhishStats](https://x.com/PhishStats) | 9 |
+| **#10** | [masaomi346](https://x.com/masaomi346) | 9 |
 <!-- TOP_REPORTERS_END -->
 
 </div>
