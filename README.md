@@ -54,7 +54,7 @@ If you like the project, please consider:
     </thead>
     <tbody>
     <tr>
-        <th colspan=4>2026-12-30 13:00:19 (UTC)</th>
+        <th colspan=4>2026-12-30 13:15:18 (UTC)</th>
     </tr>
     <tr>
             <th>Today</th>
@@ -187,8 +187,8 @@ Full request/response shapes live in the <a href="https://tweetfeed.live/openapi
 
 | Type | Today | Week | Month | Year |
 | :--- | :---: | :---: | :---: | :---: |
-| **:link: URLs** | 42 | 1071 | 4649 | 44098 |
-| **:globe_with_meridians: Domains** | 24 | 738 | 3348 | 36962 |
+| **:link: URLs** | 43 | 1072 | 4650 | 44099 |
+| **:globe_with_meridians: Domains** | 25 | 739 | 3349 | 36963 |
 | **:triangular_flag_on_post: IPs** | 9 | 312 | 1329 | 9511 |
 | **:1234: SHA256** | 8 | 166 | 1133 | 4827 |
 | **:1234: MD5** | 10 | 29 | 267 | 2202 |
@@ -204,7 +204,7 @@ Full request/response shapes live in the <a href="https://tweetfeed.live/openapi
 <!-- TAG_TABLE_START -->
 | Tag | Today | Week | Month | Year |
 | :--- | :---: | :---: | :---: | :---: |
-| **#phishing** | 16 | 276 | 2152 | 31021 |
+| **#phishing** | 18 | 278 | 2154 | 31023 |
 | **#Kimsuky** | 0 | 2 | 54 | 13458 |
 | **#DPRK** | 0 | 0 | 9 | 11696 |
 | **#malware** | 32 | 260 | 1409 | 6479 |
@@ -233,10 +233,10 @@ These are the busiest 10 of <!-- TAG_COUNT_START -->95<!-- TAG_COUNT_END --> tag
 | **#2** | [naumovax](https://x.com/naumovax) | 13 |
 | **#3** | [bomccss](https://x.com/bomccss) | 11 |
 | **#4** | [Tuxxin](https://x.com/Tuxxin) | 10 |
-| **#5** | [masaomi346](https://x.com/masaomi346) | 9 |
-| **#6** | [suyog41](https://x.com/suyog41) | 8 |
-| **#7** | [orlof_v](https://x.com/orlof_v) | 8 |
-| **#8** | [PhishStats](https://x.com/PhishStats) | 7 |
+| **#5** | [PhishStats](https://x.com/PhishStats) | 9 |
+| **#6** | [masaomi346](https://x.com/masaomi346) | 9 |
+| **#7** | [suyog41](https://x.com/suyog41) | 8 |
+| **#8** | [orlof_v](https://x.com/orlof_v) | 8 |
 | **#9** | [TMRansomMon](https://x.com/TMRansomMon) | 4 |
 | **#10** | [smica83](https://x.com/smica83) | 4 |
 <!-- TOP_REPORTERS_END -->

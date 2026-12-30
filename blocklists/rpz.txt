@@ -1,7 +1,7 @@
 ; TweetFeed blocklist - Response Policy Zone (BIND/Unbound/PowerDNS Recursor)
 ; Window: 30 days
-; Entries: 3103
-; Updated: 2026-12-30T12:30:19Z
+; Entries: 3104
+; Updated: 2026-12-30T13:15:17Z
 ; Regenerated every 15 min - poll at most every 15 min
 ; Send If-None-Match (ETag) or If-Modified-Since to receive 304 Not Modified
 ; License: CC0
@@ -10,7 +10,7 @@
 ; Community-reported IOCs. Use at your own risk.
 
 $TTL 300
-@ IN SOA localhost. root.localhost. (1798633819 43200 3600 259200 300)
+@ IN SOA localhost. root.localhost. (1798636517 43200 3600 259200 300)
 @ IN NS localhost.
 
 ; == entries ==
@@ -1836,6 +1836,8 @@ downloading-pdf-file.com CNAME .
 *.downloading-pdf-file.com CNAME .
 downloads-outlook.com CNAME .
 *.downloads-outlook.com CNAME .
+dpd.fyqho.click CNAME .
+*.dpd.fyqho.click CNAME .
 dpr.mountmykey.com CNAME .
 *.dpr.mountmykey.com CNAME .
 dragoonxx.top CNAME .
