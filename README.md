@@ -54,7 +54,7 @@ If you like the project, please consider:
     </thead>
     <tbody>
     <tr>
-        <th colspan=4>2026-12-30 10:30:19 (UTC)</th>
+        <th colspan=4>2026-12-30 10:45:18 (UTC)</th>
     </tr>
     <tr>
             <th>Today</th>
@@ -187,9 +187,9 @@ Full request/response shapes live in the <a href="https://tweetfeed.live/openapi
 
 | Type | Today | Week | Month | Year |
 | :--- | :---: | :---: | :---: | :---: |
-| **:link: URLs** | 36 | 1065 | 4643 | 44092 |
+| **:link: URLs** | 40 | 1069 | 4647 | 44096 |
 | **:globe_with_meridians: Domains** | 23 | 737 | 3347 | 36961 |
-| **:triangular_flag_on_post: IPs** | 4 | 307 | 1324 | 9506 |
+| **:triangular_flag_on_post: IPs** | 8 | 311 | 1328 | 9510 |
 | **:1234: SHA256** | 6 | 164 | 1131 | 4825 |
 | **:1234: MD5** | 7 | 26 | 264 | 2199 |
 
@@ -207,7 +207,7 @@ Full request/response shapes live in the <a href="https://tweetfeed.live/openapi
 | **#phishing** | 16 | 276 | 2152 | 31021 |
 | **#Kimsuky** | 0 | 2 | 54 | 13458 |
 | **#DPRK** | 0 | 0 | 9 | 11696 |
-| **#malware** | 24 | 252 | 1401 | 6471 |
+| **#malware** | 32 | 260 | 1409 | 6479 |
 | **#C2** | 0 | 29 | 225 | 2253 |
 | **#ClickFix** | 0 | 52 | 283 | 1892 |
 | **#scam** | 0 | 2 | 21 | 1826 |
@@ -234,11 +234,11 @@ These are the busiest 10 of <!-- TAG_COUNT_START -->95<!-- TAG_COUNT_END --> tag
 | **#3** | [bomccss](https://x.com/bomccss) | 11 |
 | **#4** | [Tuxxin](https://x.com/Tuxxin) | 10 |
 | **#5** | [masaomi346](https://x.com/masaomi346) | 9 |
-| **#6** | [PhishStats](https://x.com/PhishStats) | 7 |
-| **#7** | [suyog41](https://x.com/suyog41) | 5 |
-| **#8** | [TMRansomMon](https://x.com/TMRansomMon) | 4 |
-| **#9** | [skocherhan](https://x.com/skocherhan) | 2 |
-| **#10** | [-](https://x.com/-) | 0 |
+| **#6** | [orlof_v](https://x.com/orlof_v) | 8 |
+| **#7** | [PhishStats](https://x.com/PhishStats) | 7 |
+| **#8** | [suyog41](https://x.com/suyog41) | 5 |
+| **#9** | [TMRansomMon](https://x.com/TMRansomMon) | 4 |
+| **#10** | [skocherhan](https://x.com/skocherhan) | 2 |
 <!-- TOP_REPORTERS_END -->
 
 </div>
