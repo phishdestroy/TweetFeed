@@ -54,7 +54,7 @@ If you like the project, please consider:
     </thead>
     <tbody>
     <tr>
-        <th colspan=4>2026-12-30 08:45:19 (UTC)</th>
+        <th colspan=4>2026-12-30 09:00:20 (UTC)</th>
     </tr>
     <tr>
             <th>Today</th>
@@ -187,10 +187,10 @@ Full request/response shapes live in the <a href="https://tweetfeed.live/openapi
 
 | Type | Today | Week | Month | Year |
 | :--- | :---: | :---: | :---: | :---: |
-| **:link: URLs** | 27 | 1056 | 4634 | 44083 |
-| **:globe_with_meridians: Domains** | 14 | 728 | 3338 | 36952 |
+| **:link: URLs** | 32 | 1061 | 4639 | 44088 |
+| **:globe_with_meridians: Domains** | 19 | 733 | 3343 | 36957 |
 | **:triangular_flag_on_post: IPs** | 4 | 307 | 1324 | 9506 |
-| **:1234: SHA256** | 5 | 163 | 1130 | 4824 |
+| **:1234: SHA256** | 6 | 164 | 1131 | 4825 |
 | **:1234: MD5** | 4 | 23 | 261 | 2196 |
 
 </div>
@@ -230,11 +230,11 @@ These are the busiest 10 of <!-- TAG_COUNT_START -->95<!-- TAG_COUNT_END --> tag
 | Number | User | IOCs |
 | :--- | :---: | :---: |
 | **#1** | [Cyberteam008](https://x.com/Cyberteam008) | 15 |
-| **#2** | [bomccss](https://x.com/bomccss) | 11 |
-| **#3** | [Tuxxin](https://x.com/Tuxxin) | 10 |
-| **#4** | [masaomi346](https://x.com/masaomi346) | 9 |
-| **#5** | [PhishStats](https://x.com/PhishStats) | 7 |
-| **#6** | [naumovax](https://x.com/naumovax) | 2 |
+| **#2** | [naumovax](https://x.com/naumovax) | 13 |
+| **#3** | [bomccss](https://x.com/bomccss) | 11 |
+| **#4** | [Tuxxin](https://x.com/Tuxxin) | 10 |
+| **#5** | [masaomi346](https://x.com/masaomi346) | 9 |
+| **#6** | [PhishStats](https://x.com/PhishStats) | 7 |
 | **#7** | [-](https://x.com/-) | 0 |
 | **#8** | [-](https://x.com/-) | 0 |
 | **#9** | [-](https://x.com/-) | 0 |
