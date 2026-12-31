@@ -1,7 +1,7 @@
 ; TweetFeed blocklist - Response Policy Zone (BIND/Unbound/PowerDNS Recursor)
 ; Window: 30 days
-; Entries: 3067
-; Updated: 2026-12-31T01:45:16Z
+; Entries: 3068
+; Updated: 2026-12-31T02:15:18Z
 ; Regenerated every 15 min - poll at most every 15 min
 ; Send If-None-Match (ETag) or If-Modified-Since to receive 304 Not Modified
 ; License: CC0
@@ -10,7 +10,7 @@
 ; Community-reported IOCs. Use at your own risk.
 
 $TTL 300
-@ IN SOA localhost. root.localhost. (1798681516 43200 3600 259200 300)
+@ IN SOA localhost. root.localhost. (1798683318 43200 3600 259200 300)
 @ IN NS localhost.
 
 ; == entries ==
@@ -4976,6 +4976,8 @@ script-six-tawny.vercel.app CNAME .
 *.script-six-tawny.vercel.app CNAME .
 scudoappwebas.com CNAME .
 *.scudoappwebas.com CNAME .
+sdc3xmlcg3ujxmfgfsora3bm2z7ofjmyj37eeao3mbzgvepcpcnp3cad.onion CNAME .
+*.sdc3xmlcg3ujxmfgfsora3bm2z7ofjmyj37eeao3mbzgvepcpcnp3cad.onion CNAME .
 sdccomps.co.uk CNAME .
 *.sdccomps.co.uk CNAME .
 sdfbgfdsiuyter6345.eu.cc CNAME .
