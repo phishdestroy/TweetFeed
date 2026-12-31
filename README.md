@@ -54,7 +54,7 @@ If you like the project, please consider:
     </thead>
     <tbody>
     <tr>
-        <th colspan=4>2026-12-31 14:30:18 (UTC)</th>
+        <th colspan=4>2026-12-31 14:45:16 (UTC)</th>
     </tr>
     <tr>
             <th>Today</th>
@@ -187,10 +187,10 @@ Full request/response shapes live in the <a href="https://tweetfeed.live/openapi
 
 | Type | Today | Week | Month | Year |
 | :--- | :---: | :---: | :---: | :---: |
-| **:link: URLs** | 37 | 846 | 4558 | 43975 |
+| **:link: URLs** | 39 | 848 | 4560 | 43977 |
 | **:globe_with_meridians: Domains** | 25 | 577 | 3323 | 36797 |
-| **:triangular_flag_on_post: IPs** | 13 | 243 | 1265 | 9557 |
-| **:1234: SHA256** | 26 | 176 | 1125 | 4863 |
+| **:triangular_flag_on_post: IPs** | 14 | 244 | 1266 | 9558 |
+| **:1234: SHA256** | 27 | 177 | 1126 | 4864 |
 | **:1234: MD5** | 37 | 67 | 301 | 2233 |
 
 </div>
@@ -211,7 +211,7 @@ Full request/response shapes live in the <a href="https://tweetfeed.live/openapi
 | **#C2** | 0 | 24 | 210 | 2249 |
 | **#ClickFix** | 0 | 52 | 277 | 1892 |
 | **#scam** | 0 | 3 | 22 | 1811 |
-| **#APT** | 1 | 34 | 128 | 1594 |
+| **#APT** | 3 | 36 | 130 | 1596 |
 | **#opendir** | 0 | 0 | 25 | 684 |
 | **#ransomware** | 2 | 2 | 32 | 672 |
 <!-- TAG_TABLE_END -->
@@ -230,15 +230,15 @@ These are the busiest 10 of <!-- TAG_COUNT_START -->95<!-- TAG_COUNT_END --> tag
 | Number | User | IOCs |
 | :--- | :---: | :---: |
 | **#1** | [tdatwja](https://x.com/tdatwja) | 83 |
-| **#2** | [smica83](https://x.com/smica83) | 14 |
+| **#2** | [smica83](https://x.com/smica83) | 16 |
 | **#3** | [suyog41](https://x.com/suyog41) | 10 |
 | **#4** | [masaomi346](https://x.com/masaomi346) | 8 |
 | **#5** | [PhishStats](https://x.com/PhishStats) | 5 |
 | **#6** | [FABO97662188](https://x.com/FABO97662188) | 4 |
-| **#7** | [SquiblydooBlog](https://x.com/SquiblydooBlog) | 2 |
-| **#8** | [patialavii](https://x.com/patialavii) | 2 |
-| **#9** | [ReBensk](https://x.com/ReBensk) | 2 |
-| **#10** | [RakeshKrish12](https://x.com/RakeshKrish12) | 2 |
+| **#7** | [skocherhan](https://x.com/skocherhan) | 4 |
+| **#8** | [SquiblydooBlog](https://x.com/SquiblydooBlog) | 2 |
+| **#9** | [patialavii](https://x.com/patialavii) | 2 |
+| **#10** | [ReBensk](https://x.com/ReBensk) | 2 |
 <!-- TOP_REPORTERS_END -->
 
 </div>
