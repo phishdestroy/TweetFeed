@@ -54,7 +54,7 @@ If you like the project, please consider:
     </thead>
     <tbody>
     <tr>
-        <th colspan=4>2026-12-31 01:30:18 (UTC)</th>
+        <th colspan=4>2026-12-31 01:45:16 (UTC)</th>
     </tr>
     <tr>
             <th>Today</th>
@@ -187,8 +187,8 @@ Full request/response shapes live in the <a href="https://tweetfeed.live/openapi
 
 | Type | Today | Week | Month | Year |
 | :--- | :---: | :---: | :---: | :---: |
-| **:link: URLs** | 2 | 809 | 4521 | 43938 |
-| **:globe_with_meridians: Domains** | 2 | 553 | 3299 | 36773 |
+| **:link: URLs** | 3 | 811 | 4523 | 43940 |
+| **:globe_with_meridians: Domains** | 3 | 554 | 3300 | 36774 |
 | **:triangular_flag_on_post: IPs** | 0 | 230 | 1252 | 9544 |
 | **:1234: SHA256** | 1 | 151 | 1100 | 4838 |
 | **:1234: MD5** | 0 | 30 | 264 | 2196 |
@@ -204,7 +204,7 @@ Full request/response shapes live in the <a href="https://tweetfeed.live/openapi
 <!-- TAG_TABLE_START -->
 | Tag | Today | Week | Month | Year |
 | :--- | :---: | :---: | :---: | :---: |
-| **#phishing** | 3 | 258 | 2068 | 31019 |
+| **#phishing** | 5 | 260 | 2070 | 31021 |
 | **#Kimsuky** | 0 | 0 | 54 | 13458 |
 | **#DPRK** | 0 | 0 | 9 | 11696 |
 | **#malware** | 3 | 254 | 1363 | 6499 |
@@ -229,7 +229,7 @@ These are the busiest 10 of <!-- TAG_COUNT_START -->95<!-- TAG_COUNT_END --> tag
 <!-- TOP_REPORTERS_START -->
 | Number | User | IOCs |
 | :--- | :---: | :---: |
-| **#1** | [masaomi346](https://x.com/masaomi346) | 3 |
+| **#1** | [masaomi346](https://x.com/masaomi346) | 5 |
 | **#2** | [SquiblydooBlog](https://x.com/SquiblydooBlog) | 2 |
 | **#3** | [-](https://x.com/-) | 0 |
 | **#4** | [-](https://x.com/-) | 0 |
