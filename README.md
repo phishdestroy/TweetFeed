@@ -54,7 +54,7 @@ If you like the project, please consider:
     </thead>
     <tbody>
     <tr>
-        <th colspan=4>2026-12-31 10:45:17 (UTC)</th>
+        <th colspan=4>2026-12-31 11:00:19 (UTC)</th>
     </tr>
     <tr>
             <th>Today</th>
@@ -187,9 +187,9 @@ Full request/response shapes live in the <a href="https://tweetfeed.live/openapi
 
 | Type | Today | Week | Month | Year |
 | :--- | :---: | :---: | :---: | :---: |
-| **:link: URLs** | 29 | 838 | 4550 | 43967 |
-| **:globe_with_meridians: Domains** | 20 | 572 | 3318 | 36792 |
-| **:triangular_flag_on_post: IPs** | 9 | 239 | 1261 | 9553 |
+| **:link: URLs** | 30 | 839 | 4551 | 43968 |
+| **:globe_with_meridians: Domains** | 21 | 573 | 3319 | 36793 |
+| **:triangular_flag_on_post: IPs** | 10 | 240 | 1262 | 9554 |
 | **:1234: SHA256** | 21 | 171 | 1120 | 4858 |
 | **:1234: MD5** | 37 | 67 | 301 | 2233 |
 
@@ -204,7 +204,7 @@ Full request/response shapes live in the <a href="https://tweetfeed.live/openapi
 <!-- TAG_TABLE_START -->
 | Tag | Today | Week | Month | Year |
 | :--- | :---: | :---: | :---: | :---: |
-| **#phishing** | 12 | 267 | 2077 | 31028 |
+| **#phishing** | 15 | 270 | 2080 | 31031 |
 | **#Kimsuky** | 0 | 0 | 54 | 13458 |
 | **#DPRK** | 0 | 0 | 9 | 11696 |
 | **#malware** | 14 | 265 | 1374 | 6510 |
@@ -232,11 +232,11 @@ These are the busiest 10 of <!-- TAG_COUNT_START -->95<!-- TAG_COUNT_END --> tag
 | **#1** | [tdatwja](https://x.com/tdatwja) | 83 |
 | **#2** | [suyog41](https://x.com/suyog41) | 10 |
 | **#3** | [masaomi346](https://x.com/masaomi346) | 8 |
-| **#4** | [FABO97662188](https://x.com/FABO97662188) | 4 |
-| **#5** | [SquiblydooBlog](https://x.com/SquiblydooBlog) | 2 |
-| **#6** | [patialavii](https://x.com/patialavii) | 2 |
-| **#7** | [ReBensk](https://x.com/ReBensk) | 2 |
-| **#8** | [PhishStats](https://x.com/PhishStats) | 2 |
+| **#4** | [PhishStats](https://x.com/PhishStats) | 5 |
+| **#5** | [FABO97662188](https://x.com/FABO97662188) | 4 |
+| **#6** | [SquiblydooBlog](https://x.com/SquiblydooBlog) | 2 |
+| **#7** | [patialavii](https://x.com/patialavii) | 2 |
+| **#8** | [ReBensk](https://x.com/ReBensk) | 2 |
 | **#9** | [RakeshKrish12](https://x.com/RakeshKrish12) | 2 |
 | **#10** | [TheBoredEng](https://x.com/TheBoredEng) | 1 |
 <!-- TOP_REPORTERS_END -->
