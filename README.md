@@ -54,7 +54,7 @@ If you like the project, please consider:
     </thead>
     <tbody>
     <tr>
-        <th colspan=4>2026-12-31 19:30:18 (UTC)</th>
+        <th colspan=4>2026-12-31 19:45:19 (UTC)</th>
     </tr>
     <tr>
             <th>Today</th>
@@ -187,10 +187,10 @@ Full request/response shapes live in the <a href="https://tweetfeed.live/openapi
 
 | Type | Today | Week | Month | Year |
 | :--- | :---: | :---: | :---: | :---: |
-| **:link: URLs** | 54 | 863 | 4575 | 43992 |
-| **:globe_with_meridians: Domains** | 32 | 584 | 3330 | 36804 |
-| **:triangular_flag_on_post: IPs** | 27 | 257 | 1279 | 9571 |
-| **:1234: SHA256** | 33 | 183 | 1132 | 4870 |
+| **:link: URLs** | 61 | 870 | 4582 | 43999 |
+| **:globe_with_meridians: Domains** | 35 | 587 | 3333 | 36807 |
+| **:triangular_flag_on_post: IPs** | 28 | 258 | 1280 | 9572 |
+| **:1234: SHA256** | 35 | 185 | 1134 | 4872 |
 | **:1234: MD5** | 38 | 68 | 302 | 2234 |
 
 </div>
@@ -207,9 +207,9 @@ Full request/response shapes live in the <a href="https://tweetfeed.live/openapi
 | **#phishing** | 21 | 276 | 2086 | 31037 |
 | **#Kimsuky** | 0 | 0 | 54 | 13458 |
 | **#DPRK** | 0 | 0 | 9 | 11696 |
-| **#malware** | 22 | 273 | 1382 | 6518 |
+| **#malware** | 31 | 282 | 1391 | 6527 |
 | **#C2** | 0 | 24 | 210 | 2249 |
-| **#ClickFix** | 0 | 52 | 277 | 1892 |
+| **#ClickFix** | 9 | 61 | 286 | 1901 |
 | **#scam** | 0 | 3 | 22 | 1811 |
 | **#APT** | 3 | 36 | 130 | 1596 |
 | **#opendir** | 0 | 0 | 25 | 684 |
@@ -233,12 +233,12 @@ These are the busiest 10 of <!-- TAG_COUNT_START -->95<!-- TAG_COUNT_END --> tag
 | **#2** | [smica83](https://x.com/smica83) | 21 |
 | **#3** | [PhishStats](https://x.com/PhishStats) | 11 |
 | **#4** | [suyog41](https://x.com/suyog41) | 10 |
-| **#5** | [masaomi346](https://x.com/masaomi346) | 8 |
-| **#6** | [orlof_v](https://x.com/orlof_v) | 8 |
-| **#7** | [sicehice](https://x.com/sicehice) | 7 |
-| **#8** | [FABO97662188](https://x.com/FABO97662188) | 4 |
-| **#9** | [skocherhan](https://x.com/skocherhan) | 4 |
-| **#10** | [ElementalX2](https://x.com/ElementalX2) | 4 |
+| **#5** | [Tuxxin](https://x.com/Tuxxin) | 9 |
+| **#6** | [masaomi346](https://x.com/masaomi346) | 8 |
+| **#7** | [orlof_v](https://x.com/orlof_v) | 8 |
+| **#8** | [sicehice](https://x.com/sicehice) | 7 |
+| **#9** | [malwrhunterteam](https://x.com/malwrhunterteam) | 6 |
+| **#10** | [FABO97662188](https://x.com/FABO97662188) | 4 |
 <!-- TOP_REPORTERS_END -->
 
 </div>
