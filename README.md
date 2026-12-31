@@ -54,7 +54,7 @@ If you like the project, please consider:
     </thead>
     <tbody>
     <tr>
-        <th colspan=4>2026-12-31 09:30:18 (UTC)</th>
+        <th colspan=4>2026-12-31 09:45:16 (UTC)</th>
     </tr>
     <tr>
             <th>Today</th>
@@ -187,11 +187,11 @@ Full request/response shapes live in the <a href="https://tweetfeed.live/openapi
 
 | Type | Today | Week | Month | Year |
 | :--- | :---: | :---: | :---: | :---: |
-| **:link: URLs** | 16 | 825 | 4537 | 43954 |
-| **:globe_with_meridians: Domains** | 10 | 562 | 3308 | 36782 |
+| **:link: URLs** | 21 | 830 | 4542 | 43959 |
+| **:globe_with_meridians: Domains** | 15 | 567 | 3313 | 36787 |
 | **:triangular_flag_on_post: IPs** | 6 | 236 | 1258 | 9550 |
-| **:1234: SHA256** | 11 | 161 | 1110 | 4848 |
-| **:1234: MD5** | 19 | 49 | 283 | 2215 |
+| **:1234: SHA256** | 13 | 163 | 1112 | 4850 |
+| **:1234: MD5** | 23 | 53 | 287 | 2219 |
 
 </div>
 
@@ -207,7 +207,7 @@ Full request/response shapes live in the <a href="https://tweetfeed.live/openapi
 | **#phishing** | 12 | 267 | 2077 | 31028 |
 | **#Kimsuky** | 0 | 0 | 54 | 13458 |
 | **#DPRK** | 0 | 0 | 9 | 11696 |
-| **#malware** | 10 | 261 | 1370 | 6506 |
+| **#malware** | 14 | 265 | 1374 | 6510 |
 | **#C2** | 0 | 24 | 210 | 2249 |
 | **#ClickFix** | 0 | 52 | 277 | 1892 |
 | **#scam** | 0 | 3 | 22 | 1811 |
@@ -229,16 +229,16 @@ These are the busiest 10 of <!-- TAG_COUNT_START -->95<!-- TAG_COUNT_END --> tag
 <!-- TOP_REPORTERS_START -->
 | Number | User | IOCs |
 | :--- | :---: | :---: |
-| **#1** | [tdatwja](https://x.com/tdatwja) | 39 |
+| **#1** | [tdatwja](https://x.com/tdatwja) | 51 |
 | **#2** | [masaomi346](https://x.com/masaomi346) | 8 |
 | **#3** | [suyog41](https://x.com/suyog41) | 4 |
-| **#4** | [SquiblydooBlog](https://x.com/SquiblydooBlog) | 2 |
-| **#5** | [patialavii](https://x.com/patialavii) | 2 |
-| **#6** | [ReBensk](https://x.com/ReBensk) | 2 |
-| **#7** | [PhishStats](https://x.com/PhishStats) | 2 |
-| **#8** | [RakeshKrish12](https://x.com/RakeshKrish12) | 2 |
-| **#9** | [TheBoredEng](https://x.com/TheBoredEng) | 1 |
-| **#10** | [-](https://x.com/-) | 0 |
+| **#4** | [FABO97662188](https://x.com/FABO97662188) | 4 |
+| **#5** | [SquiblydooBlog](https://x.com/SquiblydooBlog) | 2 |
+| **#6** | [patialavii](https://x.com/patialavii) | 2 |
+| **#7** | [ReBensk](https://x.com/ReBensk) | 2 |
+| **#8** | [PhishStats](https://x.com/PhishStats) | 2 |
+| **#9** | [RakeshKrish12](https://x.com/RakeshKrish12) | 2 |
+| **#10** | [TheBoredEng](https://x.com/TheBoredEng) | 1 |
 <!-- TOP_REPORTERS_END -->
 
 </div>
