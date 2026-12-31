@@ -54,7 +54,7 @@ If you like the project, please consider:
     </thead>
     <tbody>
     <tr>
-        <th colspan=4>2026-12-31 08:45:19 (UTC)</th>
+        <th colspan=4>2026-12-31 09:00:20 (UTC)</th>
     </tr>
     <tr>
             <th>Today</th>
@@ -187,11 +187,11 @@ Full request/response shapes live in the <a href="https://tweetfeed.live/openapi
 
 | Type | Today | Week | Month | Year |
 | :--- | :---: | :---: | :---: | :---: |
-| **:link: URLs** | 11 | 820 | 4532 | 43949 |
-| **:globe_with_meridians: Domains** | 8 | 560 | 3306 | 36780 |
-| **:triangular_flag_on_post: IPs** | 4 | 234 | 1256 | 9548 |
-| **:1234: SHA256** | 6 | 156 | 1105 | 4843 |
-| **:1234: MD5** | 7 | 37 | 271 | 2203 |
+| **:link: URLs** | 15 | 824 | 4536 | 43953 |
+| **:globe_with_meridians: Domains** | 10 | 562 | 3308 | 36782 |
+| **:triangular_flag_on_post: IPs** | 5 | 235 | 1257 | 9549 |
+| **:1234: SHA256** | 9 | 159 | 1108 | 4846 |
+| **:1234: MD5** | 17 | 47 | 281 | 2213 |
 
 </div>
 
@@ -229,15 +229,15 @@ These are the busiest 10 of <!-- TAG_COUNT_START -->95<!-- TAG_COUNT_END --> tag
 <!-- TOP_REPORTERS_START -->
 | Number | User | IOCs |
 | :--- | :---: | :---: |
-| **#1** | [tdatwja](https://x.com/tdatwja) | 17 |
+| **#1** | [tdatwja](https://x.com/tdatwja) | 33 |
 | **#2** | [masaomi346](https://x.com/masaomi346) | 8 |
-| **#3** | [SquiblydooBlog](https://x.com/SquiblydooBlog) | 2 |
-| **#4** | [patialavii](https://x.com/patialavii) | 2 |
-| **#5** | [ReBensk](https://x.com/ReBensk) | 2 |
-| **#6** | [PhishStats](https://x.com/PhishStats) | 2 |
-| **#7** | [RakeshKrish12](https://x.com/RakeshKrish12) | 2 |
-| **#8** | [TheBoredEng](https://x.com/TheBoredEng) | 1 |
-| **#9** | [-](https://x.com/-) | 0 |
+| **#3** | [suyog41](https://x.com/suyog41) | 4 |
+| **#4** | [SquiblydooBlog](https://x.com/SquiblydooBlog) | 2 |
+| **#5** | [patialavii](https://x.com/patialavii) | 2 |
+| **#6** | [ReBensk](https://x.com/ReBensk) | 2 |
+| **#7** | [PhishStats](https://x.com/PhishStats) | 2 |
+| **#8** | [RakeshKrish12](https://x.com/RakeshKrish12) | 2 |
+| **#9** | [TheBoredEng](https://x.com/TheBoredEng) | 1 |
 | **#10** | [-](https://x.com/-) | 0 |
 <!-- TOP_REPORTERS_END -->
 
