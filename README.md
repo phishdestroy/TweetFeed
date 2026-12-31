@@ -54,7 +54,7 @@ If you like the project, please consider:
     </thead>
     <tbody>
     <tr>
-        <th colspan=4>2026-12-31 17:45:16 (UTC)</th>
+        <th colspan=4>2026-12-31 18:00:21 (UTC)</th>
     </tr>
     <tr>
             <th>Today</th>
@@ -187,9 +187,9 @@ Full request/response shapes live in the <a href="https://tweetfeed.live/openapi
 
 | Type | Today | Week | Month | Year |
 | :--- | :---: | :---: | :---: | :---: |
-| **:link: URLs** | 48 | 857 | 4569 | 43986 |
-| **:globe_with_meridians: Domains** | 28 | 580 | 3326 | 36800 |
-| **:triangular_flag_on_post: IPs** | 23 | 253 | 1275 | 9567 |
+| **:link: URLs** | 49 | 858 | 4570 | 43987 |
+| **:globe_with_meridians: Domains** | 29 | 581 | 3327 | 36801 |
+| **:triangular_flag_on_post: IPs** | 25 | 255 | 1277 | 9569 |
 | **:1234: SHA256** | 27 | 177 | 1126 | 4864 |
 | **:1234: MD5** | 38 | 68 | 302 | 2234 |
 
@@ -213,7 +213,7 @@ Full request/response shapes live in the <a href="https://tweetfeed.live/openapi
 | **#scam** | 0 | 3 | 22 | 1811 |
 | **#APT** | 3 | 36 | 130 | 1596 |
 | **#opendir** | 0 | 0 | 25 | 684 |
-| **#ransomware** | 2 | 2 | 32 | 672 |
+| **#ransomware** | 4 | 4 | 34 | 674 |
 <!-- TAG_TABLE_END -->
 
 These are the busiest 10 of <!-- TAG_COUNT_START -->95<!-- TAG_COUNT_END --> tags being matched. Every one of them is queryable through the [API](#gear-programmatic-access) and has its own [RSS feed](https://tweetfeed.live/rss/tag/phishing.xml); the highest-volume ones also get a curated landing page at [tweetfeed.live/tags/](https://tweetfeed.live/tags/).
