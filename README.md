@@ -54,7 +54,7 @@ If you like the project, please consider:
     </thead>
     <tbody>
     <tr>
-        <th colspan=4>2026-12-31 00:30:19 (UTC)</th>
+        <th colspan=4>2026-12-31 00:45:16 (UTC)</th>
     </tr>
     <tr>
             <th>Today</th>
@@ -187,8 +187,8 @@ Full request/response shapes live in the <a href="https://tweetfeed.live/openapi
 
 | Type | Today | Week | Month | Year |
 | :--- | :---: | :---: | :---: | :---: |
-| **:link: URLs** | 1 | 808 | 4520 | 43937 |
-| **:globe_with_meridians: Domains** | 1 | 552 | 3298 | 36772 |
+| **:link: URLs** | 2 | 809 | 4521 | 43938 |
+| **:globe_with_meridians: Domains** | 2 | 553 | 3299 | 36773 |
 | **:triangular_flag_on_post: IPs** | 0 | 230 | 1252 | 9544 |
 | **:1234: SHA256** | 1 | 151 | 1100 | 4838 |
 | **:1234: MD5** | 0 | 30 | 264 | 2196 |
@@ -230,7 +230,7 @@ These are the busiest 10 of <!-- TAG_COUNT_START -->95<!-- TAG_COUNT_END --> tag
 | Number | User | IOCs |
 | :--- | :---: | :---: |
 | **#1** | [masaomi346](https://x.com/masaomi346) | 3 |
-| **#2** | [-](https://x.com/-) | 0 |
+| **#2** | [SquiblydooBlog](https://x.com/SquiblydooBlog) | 2 |
 | **#3** | [-](https://x.com/-) | 0 |
 | **#4** | [-](https://x.com/-) | 0 |
 | **#5** | [-](https://x.com/-) | 0 |
