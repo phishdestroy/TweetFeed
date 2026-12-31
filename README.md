@@ -54,7 +54,7 @@ If you like the project, please consider:
     </thead>
     <tbody>
     <tr>
-        <th colspan=4>2026-12-31 18:00:21 (UTC)</th>
+        <th colspan=4>2026-12-31 18:15:15 (UTC)</th>
     </tr>
     <tr>
             <th>Today</th>
@@ -187,10 +187,10 @@ Full request/response shapes live in the <a href="https://tweetfeed.live/openapi
 
 | Type | Today | Week | Month | Year |
 | :--- | :---: | :---: | :---: | :---: |
-| **:link: URLs** | 49 | 858 | 4570 | 43987 |
-| **:globe_with_meridians: Domains** | 29 | 581 | 3327 | 36801 |
-| **:triangular_flag_on_post: IPs** | 25 | 255 | 1277 | 9569 |
-| **:1234: SHA256** | 27 | 177 | 1126 | 4864 |
+| **:link: URLs** | 53 | 862 | 4574 | 43991 |
+| **:globe_with_meridians: Domains** | 31 | 583 | 3329 | 36803 |
+| **:triangular_flag_on_post: IPs** | 27 | 257 | 1279 | 9571 |
+| **:1234: SHA256** | 30 | 180 | 1129 | 4867 |
 | **:1234: MD5** | 38 | 68 | 302 | 2234 |
 
 </div>
@@ -204,7 +204,7 @@ Full request/response shapes live in the <a href="https://tweetfeed.live/openapi
 <!-- TAG_TABLE_START -->
 | Tag | Today | Week | Month | Year |
 | :--- | :---: | :---: | :---: | :---: |
-| **#phishing** | 18 | 273 | 2083 | 31034 |
+| **#phishing** | 21 | 276 | 2086 | 31037 |
 | **#Kimsuky** | 0 | 0 | 54 | 13458 |
 | **#DPRK** | 0 | 0 | 9 | 11696 |
 | **#malware** | 22 | 273 | 1382 | 6518 |
@@ -230,15 +230,15 @@ These are the busiest 10 of <!-- TAG_COUNT_START -->95<!-- TAG_COUNT_END --> tag
 | Number | User | IOCs |
 | :--- | :---: | :---: |
 | **#1** | [tdatwja](https://x.com/tdatwja) | 83 |
-| **#2** | [smica83](https://x.com/smica83) | 16 |
-| **#3** | [suyog41](https://x.com/suyog41) | 10 |
-| **#4** | [masaomi346](https://x.com/masaomi346) | 8 |
-| **#5** | [PhishStats](https://x.com/PhishStats) | 8 |
+| **#2** | [smica83](https://x.com/smica83) | 18 |
+| **#3** | [PhishStats](https://x.com/PhishStats) | 11 |
+| **#4** | [suyog41](https://x.com/suyog41) | 10 |
+| **#5** | [masaomi346](https://x.com/masaomi346) | 8 |
 | **#6** | [orlof_v](https://x.com/orlof_v) | 8 |
 | **#7** | [sicehice](https://x.com/sicehice) | 7 |
 | **#8** | [FABO97662188](https://x.com/FABO97662188) | 4 |
 | **#9** | [skocherhan](https://x.com/skocherhan) | 4 |
-| **#10** | [SquiblydooBlog](https://x.com/SquiblydooBlog) | 2 |
+| **#10** | [ElementalX2](https://x.com/ElementalX2) | 4 |
 <!-- TOP_REPORTERS_END -->
 
 </div>
