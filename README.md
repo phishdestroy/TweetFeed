@@ -54,7 +54,7 @@ If you like the project, please consider:
     </thead>
     <tbody>
     <tr>
-        <th colspan=4>2027-01-01 15:00:19 (UTC)</th>
+        <th colspan=4>2027-01-01 15:15:20 (UTC)</th>
     </tr>
     <tr>
             <th>Today</th>
@@ -187,8 +187,8 @@ Full request/response shapes live in the <a href="https://tweetfeed.live/openapi
 
 | Type | Today | Week | Month | Year |
 | :--- | :---: | :---: | :---: | :---: |
-| **:link: URLs** | 18 | 852 | 4472 | 44005 |
-| **:globe_with_meridians: Domains** | 11 | 571 | 3236 | 36804 |
+| **:link: URLs** | 29 | 863 | 4483 | 44016 |
+| **:globe_with_meridians: Domains** | 22 | 582 | 3247 | 36815 |
 | **:triangular_flag_on_post: IPs** | 8 | 251 | 1272 | 9581 |
 | **:1234: SHA256** | 7 | 183 | 1117 | 4878 |
 | **:1234: MD5** | 1 | 66 | 297 | 2233 |
@@ -204,7 +204,7 @@ Full request/response shapes live in the <a href="https://tweetfeed.live/openapi
 <!-- TAG_TABLE_START -->
 | Tag | Today | Week | Month | Year |
 | :--- | :---: | :---: | :---: | :---: |
-| **#phishing** | 19 | 289 | 2063 | 31063 |
+| **#phishing** | 41 | 311 | 2085 | 31085 |
 | **#Kimsuky** | 0 | 0 | 54 | 13458 |
 | **#DPRK** | 0 | 0 | 9 | 11696 |
 | **#malware** | 8 | 285 | 1360 | 6533 |
@@ -229,13 +229,13 @@ These are the busiest 10 of <!-- TAG_COUNT_START -->95<!-- TAG_COUNT_END --> tag
 <!-- TOP_REPORTERS_START -->
 | Number | User | IOCs |
 | :--- | :---: | :---: |
-| **#1** | [smica83](https://x.com/smica83) | 19 |
-| **#2** | [PhishStats](https://x.com/PhishStats) | 11 |
-| **#3** | [masaomi346](https://x.com/masaomi346) | 8 |
-| **#4** | [suyog41](https://x.com/suyog41) | 3 |
-| **#5** | [0xKabukii](https://x.com/0xKabukii) | 2 |
-| **#6** | [malwrhunterteam](https://x.com/malwrhunterteam) | 2 |
-| **#7** | [-](https://x.com/-) | 0 |
+| **#1** | [patialavii](https://x.com/patialavii) | 22 |
+| **#2** | [smica83](https://x.com/smica83) | 19 |
+| **#3** | [PhishStats](https://x.com/PhishStats) | 11 |
+| **#4** | [masaomi346](https://x.com/masaomi346) | 8 |
+| **#5** | [suyog41](https://x.com/suyog41) | 3 |
+| **#6** | [0xKabukii](https://x.com/0xKabukii) | 2 |
+| **#7** | [malwrhunterteam](https://x.com/malwrhunterteam) | 2 |
 | **#8** | [-](https://x.com/-) | 0 |
 | **#9** | [-](https://x.com/-) | 0 |
 | **#10** | [-](https://x.com/-) | 0 |
