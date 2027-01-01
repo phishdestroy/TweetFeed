@@ -54,7 +54,7 @@ If you like the project, please consider:
     </thead>
     <tbody>
     <tr>
-        <th colspan=4>2027-01-01 20:45:17 (UTC)</th>
+        <th colspan=4>2027-01-01 21:00:20 (UTC)</th>
     </tr>
     <tr>
             <th>Today</th>
@@ -187,10 +187,10 @@ Full request/response shapes live in the <a href="https://tweetfeed.live/openapi
 
 | Type | Today | Week | Month | Year |
 | :--- | :---: | :---: | :---: | :---: |
-| **:link: URLs** | 48 | 882 | 4502 | 44035 |
-| **:globe_with_meridians: Domains** | 41 | 601 | 3266 | 36834 |
-| **:triangular_flag_on_post: IPs** | 9 | 252 | 1273 | 9582 |
-| **:1234: SHA256** | 8 | 184 | 1118 | 4879 |
+| **:link: URLs** | 54 | 888 | 4508 | 44041 |
+| **:globe_with_meridians: Domains** | 44 | 604 | 3269 | 36837 |
+| **:triangular_flag_on_post: IPs** | 11 | 254 | 1275 | 9584 |
+| **:1234: SHA256** | 10 | 186 | 1120 | 4881 |
 | **:1234: MD5** | 8 | 73 | 304 | 2240 |
 
 </div>
@@ -232,13 +232,13 @@ These are the busiest 10 of <!-- TAG_COUNT_START -->95<!-- TAG_COUNT_END --> tag
 | **#1** | [AleandroSy](https://x.com/AleandroSy) | 24 |
 | **#2** | [patialavii](https://x.com/patialavii) | 22 |
 | **#3** | [smica83](https://x.com/smica83) | 19 |
-| **#4** | [PhishStats](https://x.com/PhishStats) | 11 |
-| **#5** | [volrant136](https://x.com/volrant136) | 10 |
-| **#6** | [masaomi346](https://x.com/masaomi346) | 8 |
-| **#7** | [skocherhan](https://x.com/skocherhan) | 7 |
-| **#8** | [suyog41](https://x.com/suyog41) | 3 |
-| **#9** | [byrne_emmy12099](https://x.com/byrne_emmy12099) | 3 |
-| **#10** | [0xKabukii](https://x.com/0xKabukii) | 2 |
+| **#4** | [Root0ne](https://x.com/Root0ne) | 13 |
+| **#5** | [PhishStats](https://x.com/PhishStats) | 11 |
+| **#6** | [volrant136](https://x.com/volrant136) | 10 |
+| **#7** | [masaomi346](https://x.com/masaomi346) | 8 |
+| **#8** | [skocherhan](https://x.com/skocherhan) | 7 |
+| **#9** | [suyog41](https://x.com/suyog41) | 3 |
+| **#10** | [byrne_emmy12099](https://x.com/byrne_emmy12099) | 3 |
 <!-- TOP_REPORTERS_END -->
 
 </div>
