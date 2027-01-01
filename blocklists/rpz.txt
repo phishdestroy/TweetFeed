@@ -1,7 +1,7 @@
 ; TweetFeed blocklist - Response Policy Zone (BIND/Unbound/PowerDNS Recursor)
 ; Window: 30 days
-; Entries: 3001
-; Updated: 2027-01-01T10:45:17Z
+; Entries: 3003
+; Updated: 2027-01-01T12:15:16Z
 ; Regenerated every 15 min - poll at most every 15 min
 ; Send If-None-Match (ETag) or If-Modified-Since to receive 304 Not Modified
 ; License: CC0
@@ -10,7 +10,7 @@
 ; Community-reported IOCs. Use at your own risk.
 
 $TTL 300
-@ IN SOA localhost. root.localhost. (1798800317 43200 3600 259200 300)
+@ IN SOA localhost. root.localhost. (1798805716 43200 3600 259200 300)
 @ IN NS localhost.
 
 ; == entries ==
@@ -4282,6 +4282,8 @@ payoneer.mountmykey.com CNAME .
 *.payoneer.mountmykey.com CNAME .
 paypal.mail-verify-center.com CNAME .
 *.paypal.mail-verify-center.com CNAME .
+paytochka24.com CNAME .
+*.paytochka24.com CNAME .
 pc.66111w5.com CNAME .
 *.pc.66111w5.com CNAME .
 pctrainerhub.com CNAME .
@@ -5626,6 +5628,8 @@ vma75-ckyvdz1.rotexweer-riseup-net-5-ffe3-eb2923.workers.dev CNAME .
 *.vma75-ckyvdz1.rotexweer-riseup-net-5-ffe3-eb2923.workers.dev CNAME .
 vnwcou4.top CNAME .
 *.vnwcou4.top CNAME .
+vo.la CNAME .
+*.vo.la CNAME .
 vodafone.supportassistances.com CNAME .
 *.vodafone.supportassistances.com CNAME .
 vodafoner.top CNAME .
