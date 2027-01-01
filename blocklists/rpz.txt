@@ -1,7 +1,7 @@
 ; TweetFeed blocklist - Response Policy Zone (BIND/Unbound/PowerDNS Recursor)
 ; Window: 30 days
-; Entries: 3000
-; Updated: 2027-01-01T10:15:15Z
+; Entries: 3001
+; Updated: 2027-01-01T10:45:17Z
 ; Regenerated every 15 min - poll at most every 15 min
 ; Send If-None-Match (ETag) or If-Modified-Since to receive 304 Not Modified
 ; License: CC0
@@ -10,7 +10,7 @@
 ; Community-reported IOCs. Use at your own risk.
 
 $TTL 300
-@ IN SOA localhost. root.localhost. (1798798515 43200 3600 259200 300)
+@ IN SOA localhost. root.localhost. (1798800317 43200 3600 259200 300)
 @ IN NS localhost.
 
 ; == entries ==
@@ -3038,6 +3038,8 @@ insidebidensbasement.org CNAME .
 *.insidebidensbasement.org CNAME .
 instacart.mail-verify-center.com CNAME .
 *.instacart.mail-verify-center.com CNAME .
+installflie.com CNAME .
+*.installflie.com CNAME .
 instance-nmj601-relay.screenconnect.com CNAME .
 *.instance-nmj601-relay.screenconnect.com CNAME .
 instant-metrics-787x.tech6156.workers.dev CNAME .
