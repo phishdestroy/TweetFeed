@@ -1,7 +1,7 @@
 ; TweetFeed blocklist - Response Policy Zone (BIND/Unbound/PowerDNS Recursor)
 ; Window: 30 days
-; Entries: 2998
-; Updated: 2027-01-01T07:15:16Z
+; Entries: 2999
+; Updated: 2027-01-01T09:30:17Z
 ; Regenerated every 15 min - poll at most every 15 min
 ; Send If-None-Match (ETag) or If-Modified-Since to receive 304 Not Modified
 ; License: CC0
@@ -10,7 +10,7 @@
 ; Community-reported IOCs. Use at your own risk.
 
 $TTL 300
-@ IN SOA localhost. root.localhost. (1798787716 43200 3600 259200 300)
+@ IN SOA localhost. root.localhost. (1798795817 43200 3600 259200 300)
 @ IN NS localhost.
 
 ; == entries ==
@@ -3608,6 +3608,8 @@ mail.sabineriverbook.com CNAME .
 *.mail.sabineriverbook.com CNAME .
 mail.verification-amaz0n-u8aw2.162-222-205-219.cpanel.site CNAME .
 *.mail.verification-amaz0n-u8aw2.162-222-205-219.cpanel.site CNAME .
+mailcookies.net CNAME .
+*.mailcookies.net CNAME .
 mailgoogle.app CNAME .
 *.mailgoogle.app CNAME .
 main-sendgrld.com CNAME .
