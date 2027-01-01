@@ -1,7 +1,7 @@
 ; TweetFeed blocklist - Response Policy Zone (BIND/Unbound/PowerDNS Recursor)
 ; Window: 30 days
-; Entries: 3016
-; Updated: 2027-01-01T15:15:19Z
+; Entries: 3017
+; Updated: 2027-01-01T15:45:15Z
 ; Regenerated every 15 min - poll at most every 15 min
 ; Send If-None-Match (ETag) or If-Modified-Since to receive 304 Not Modified
 ; License: CC0
@@ -10,7 +10,7 @@
 ; Community-reported IOCs. Use at your own risk.
 
 $TTL 300
-@ IN SOA localhost. root.localhost. (1798816519 43200 3600 259200 300)
+@ IN SOA localhost. root.localhost. (1798818315 43200 3600 259200 300)
 @ IN NS localhost.
 
 ; == entries ==
@@ -4494,6 +4494,8 @@ pub-7cbef238df104d05b99f75e357cec794.r2.dev CNAME .
 *.pub-7cbef238df104d05b99f75e357cec794.r2.dev CNAME .
 pub-b81e92de7da34b9481a54a85d25b70d2.r2.dev CNAME .
 *.pub-b81e92de7da34b9481a54a85d25b70d2.r2.dev CNAME .
+pub-da0d4a5a7a1b4ddb9cbff801fea7a66e.r2.dev CNAME .
+*.pub-da0d4a5a7a1b4ddb9cbff801fea7a66e.r2.dev CNAME .
 public.bscdnweb.com CNAME .
 *.public.bscdnweb.com CNAME .
 publicconsultinggroup.mountmykey.com CNAME .
