@@ -54,7 +54,7 @@ If you like the project, please consider:
     </thead>
     <tbody>
     <tr>
-        <th colspan=4>2027-01-01 17:45:18 (UTC)</th>
+        <th colspan=4>2027-01-01 18:00:21 (UTC)</th>
     </tr>
     <tr>
             <th>Today</th>
@@ -187,8 +187,8 @@ Full request/response shapes live in the <a href="https://tweetfeed.live/openapi
 
 | Type | Today | Week | Month | Year |
 | :--- | :---: | :---: | :---: | :---: |
-| **:link: URLs** | 31 | 865 | 4485 | 44018 |
-| **:globe_with_meridians: Domains** | 23 | 583 | 3248 | 36816 |
+| **:link: URLs** | 36 | 870 | 4490 | 44023 |
+| **:globe_with_meridians: Domains** | 28 | 588 | 3253 | 36821 |
 | **:triangular_flag_on_post: IPs** | 9 | 252 | 1273 | 9582 |
 | **:1234: SHA256** | 8 | 184 | 1118 | 4879 |
 | **:1234: MD5** | 8 | 73 | 304 | 2240 |
@@ -211,7 +211,7 @@ Full request/response shapes live in the <a href="https://tweetfeed.live/openapi
 | **#C2** | 0 | 13 | 208 | 2247 |
 | **#ClickFix** | 0 | 61 | 286 | 1901 |
 | **#scam** | 0 | 1 | 22 | 1811 |
-| **#APT** | 3 | 39 | 133 | 1599 |
+| **#APT** | 13 | 49 | 143 | 1609 |
 | **#opendir** | 0 | 0 | 25 | 682 |
 | **#ransomware** | 0 | 4 | 34 | 674 |
 <!-- TAG_TABLE_END -->
@@ -232,13 +232,13 @@ These are the busiest 10 of <!-- TAG_COUNT_START -->95<!-- TAG_COUNT_END --> tag
 | **#1** | [patialavii](https://x.com/patialavii) | 22 |
 | **#2** | [smica83](https://x.com/smica83) | 19 |
 | **#3** | [PhishStats](https://x.com/PhishStats) | 11 |
-| **#4** | [masaomi346](https://x.com/masaomi346) | 8 |
-| **#5** | [skocherhan](https://x.com/skocherhan) | 7 |
-| **#6** | [suyog41](https://x.com/suyog41) | 3 |
-| **#7** | [byrne_emmy12099](https://x.com/byrne_emmy12099) | 3 |
-| **#8** | [0xKabukii](https://x.com/0xKabukii) | 2 |
-| **#9** | [malwrhunterteam](https://x.com/malwrhunterteam) | 2 |
-| **#10** | [Sophos](https://x.com/Sophos) | 2 |
+| **#4** | [volrant136](https://x.com/volrant136) | 10 |
+| **#5** | [masaomi346](https://x.com/masaomi346) | 8 |
+| **#6** | [skocherhan](https://x.com/skocherhan) | 7 |
+| **#7** | [suyog41](https://x.com/suyog41) | 3 |
+| **#8** | [byrne_emmy12099](https://x.com/byrne_emmy12099) | 3 |
+| **#9** | [0xKabukii](https://x.com/0xKabukii) | 2 |
+| **#10** | [malwrhunterteam](https://x.com/malwrhunterteam) | 2 |
 <!-- TOP_REPORTERS_END -->
 
 </div>
